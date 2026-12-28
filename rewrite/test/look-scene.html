@@ -1,0 +1,144 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Cutscenes</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #222; color: #fff; }
+  canvas { display: block; width: 100%; height: 100%; object-fit: contain; }
+  p, output { position: fixed; margin: 0; text-shadow: 0 0 2px #000, 0 0 2px #000; }
+  p { left: 0; right: 0; bottom: 4%; font: 22px serif; text-align: center; white-space: pre-line; }
+  output { left: 4px; top: 4px; font: 12px monospace; }
+</style>
+<canvas width="1280" height="960"></canvas>
+<p></p>
+<output></output>
+<!--
+  A cutscene with the real script, world and drawing code, without the rest of the game. No sound.
+
+    ?scene=102&step=900    runs to that step as fast as it can and shows it
+    ?scene=102&play        from there in real time; add &step= to begin later
+
+  `&line=276` stops when the script comes to that line. `&n13=2` and `&f7046=1` set a number or flag of
+  the story before the script asks for it. `&quiet` leaves out the text on top.
+  From a script, once `look.ready` is true: `await look.to(1200)` or `await look.toLine(301)`, which go
+  on from where they are, then `look.story`, `look.view`. Both give `{ step, at }`.
+-->
+<script type="module">
+  import { Assets, filesOfCutscene } from '/engine/assets.mjs';
+  import { Stage } from '/engine/stage.mjs';
+  import { Story } from '/engine/story.mjs';
+  import { Painter } from '/web/painter.mjs';
+  import { Pictures } from '/web/pictures.mjs';
+  import { SceneView } from '/web/three/scene-view.mjs';
+
+  const STEP = 1000 / 60;
+  const MOST_STEPS = 6;
+  const SMEAR = 60; // steps to draw before the last one, for the filter that shows old pictures
+  const LONGEST = 60 * 60 * 10;
+
+  const query = new URLSearchParams(location.search);
+  const id = Number(query.get('scene') ?? 102);
+  const [canvas] = document.getElementsByTagName('canvas');
+  const [subtitle] = document.getElementsByTagName('p');
+  const [note] = document.getElementsByTagName('output');
+  note.hidden = query.has('quiet');
+
+  const later = (ms = 0) => new Promise((done) => { setTimeout(done, ms); });
+  const nextFrame = () => new Promise((done) => { requestAnimationFrame(done); });
+
+  async function read(path) {
+    const answer = await fetch(`/3d/${path}`);
+    return answer.ok ? new Uint8Array(await answer.arrayBuffer()) : null;
+  }
+
+  const scripts = await (await fetch('/scripts.json')).json();
+  const pictures = new Pictures();
+  const assets = new Assets(read);
+  const stage = new Stage(pictures.get);
+  const story = new Story({ script: (path) => scripts[path] ?? null, stage, assets });
+  const { world } = story;
+  const painter = new Painter(canvas);
+  const view = new SceneView();
+
+  let step = 0;
+  let undrawn = 0;
+  let cost = 0;
+
+  function draw() {
+    const start = performance.now();
+    const picture = view.draw(world, { steps: undrawn, cover: stage.cover, behind: painter.behind(stage) });
+    painter.draw(stage, null, picture);
+    cost = cost * 0.95 + (performance.now() - start) * 0.05;
+    undrawn = 0;
+    subtitle.textContent = stage.subtitle;
+    note.value = `${step}  ${place()}  ${cost.toFixed(1)} ms`;
+  }
+
+  const loading = () => assets.waiting > 0 || [...pictures.handles.values()].some(({ ready }) => !ready);
+
+  function advance() {
+    story.update();
+    step += 1;
+    undrawn += 1;
+  }
+
+  /** Steps on until `done()`. The last pictures before `end` are drawn too, for what they leave behind. */
+  async function run(done, end = Infinity) {
+    while (!done() && !over() && step < LONGEST) {
+      while (loading()) await later();
+      advance();
+      if (world.blur && end - step < SMEAR) draw();
+      if (step % 300 === 0) await later();
+    }
+    while (loading()) await later();
+    draw();
+    await later(50); // shading and faces are pictures that figures load by themselves
+    undrawn = 1;
+    if (!world.blur) draw();
+    return { step, at: place() };
+  }
+
+  const over = () => Boolean(story.over || story.request) || !story.inCutscene; // or a fight comes
+  const place = () => (over() ? 'over' : story.location);
+  const lineNow = () => Number(story.location.split(':')[1]);
+
+  async function play() {
+    let last = performance.now();
+    let owed = 0;
+    while (!over()) {
+      const now = await nextFrame();
+      owed = Math.min(owed + now - last, STEP * MOST_STEPS);
+      last = now;
+      for (; owed >= STEP; owed -= STEP) if (!loading()) advance();
+      draw();
+    }
+  }
+
+  /** Everything the cutscene needs, on the graphics card before it starts. */
+  async function prepare() {
+    const files = filesOfCutscene(scripts[`btl/${String(id).padStart(3, '0')}/start`], assets);
+    while (!files.ready) await later(10);
+    while (!view.warm(files.handles)) await later();
+  }
+
+  window.look = {
+    story,
+    world,
+    view,
+    painter,
+    ready: false,
+    to: (end) => run(() => step >= end, end),
+    toLine: (line) => run(() => lineNow() >= line),
+  };
+  note.value = 'loading';
+  await prepare();
+  story.start();
+  story.cutscene(id);
+  for (const [name, value] of query) {
+    const [, kind, number] = /^([nf])(\d+)$/.exec(name) ?? [];
+    if (kind === 'n') story.variables.setNumber(Number(number), Number(value));
+    if (kind === 'f') story.variables.setFlag(Number(number), Number(value));
+  }
+  await (query.has('line') ? look.toLine(Number(query.get('line'))) : look.to(Number(query.get('step') ?? 1)));
+  look.ready = true;
+  if (query.has('play')) await play();
+</script>

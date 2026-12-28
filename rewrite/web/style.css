@@ -1,0 +1,383 @@
+/*
+ * Direction: the game's own window art (d/win/tex). Dark teal plates with two cut
+ * corners and a pewter edge, Mincho lettering, ice blue for whatever is selected.
+ * - Dark page: the picture is letterboxed in black, so the page stays out of its way.
+ * - Mincho type: the original menus are lettered in it.
+ * - Ice blue: only the selected or pressed thing, as in the original menus.
+ * - Pewter gradient: a lit metal edge, only on plates.
+ * - Title menu: bare lettering that glows when selected, as in the original (tex/013).
+ * Energy 2, rhythm 2, motion 1 (the game itself supplies the movement).
+ */
+
+:root {
+  --page: #070d0f;
+  --plate: #0c2a30;
+  --plate-high: #14424a;
+  --pewter: #8f9c92;
+  --ink: #f1f5ef;
+  --quiet: #b3c0b8;
+  --ice: #a5e6f6;
+  --on-ice: #06242b;
+  --mincho: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", "MS PMincho", serif;
+  --page-width: 100vw;
+  --page-height: 100dvh;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+button, select, input { font: inherit; color: inherit; }
+button:enabled, select, input, label:has(select, input) { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+[hidden] { display: none !important; }
+
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+body {
+  min-height: var(--page-height);
+  display: grid;
+  place-items: center;
+  background: var(--page);
+  color: var(--ink);
+  font: 600 1rem/1.4 var(--mincho);
+}
+
+/* A phone that is held upright: the page lies in it, a quarter to the right. See phone.mjs. */
+.turned {
+  --page-width: 100dvh;
+  --page-height: 100vw;
+  overflow: hidden;
+  overscroll-behavior: none;
+
+  body {
+    position: fixed;
+    top: 0;
+    left: 100%;
+    width: var(--page-width);
+    height: var(--page-height);
+    overflow: hidden;
+    transform-origin: 0 0;
+    rotate: 90deg;
+  }
+}
+
+/* English lines break where they fit in Times New Roman (engine/latin.mjs). */
+.english {
+  --mincho: "Times New Roman", Times, "Liberation Serif", Tinos, serif;
+  body { font-weight: 400; }
+}
+
+/* Everything on the game's 640x480 screen is measured in its own pixels, --px. */
+.game {
+  position: relative;
+  width: min(var(--page-width), var(--page-height) * 4 / 3);
+  container-type: inline-size;
+}
+
+.game > * { --px: calc(100cqw / 640); }
+
+.screen {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: black;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none; /* a finger that is held means something here */
+}
+
+.drawn > .screen { touch-action: pinch-zoom; } /* and one that strokes over the picture, see gestures.mjs */
+
+.screen canvas { display: block; width: 100%; height: 100%; }
+.screen:focus { outline: 0; } /* only holds the focus between lines, so that Enter goes on */
+.screen.looking { cursor: none; }
+.screen:is(.looking, .sliding) { touch-action: none; }
+
+/* A plate: the pewter shows as a thin edge around the teal. */
+.plate {
+  --cut: calc(10 * var(--px));
+  --edge: calc(2 * var(--px));
+  --shape: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  background: linear-gradient(165deg, #d5ddd3, #66736c 40%, #9aa79c);
+  clip-path: var(--shape);
+  color: var(--ink);
+}
+
+.plate::before {
+  content: "";
+  position: absolute;
+  inset: var(--edge);
+  z-index: -1;
+  clip-path: var(--shape);
+  background: linear-gradient(var(--plate-high), var(--plate) 60%);
+}
+
+button.plate:is(:hover, :focus-visible, [aria-pressed="true"]) { color: var(--on-ice); }
+button.plate:is(:hover, :focus-visible, [aria-pressed="true"])::before { background: var(--ice); }
+button.plate:focus-visible { outline: 0; --edge: calc(3.5 * var(--px)); }
+button.plate:active::before { background: var(--pewter); }
+
+/* What the page itself says on the picture */
+
+.no-3d {
+  position: absolute;
+  left: 50%;
+  top: calc(200 * var(--px));
+  translate: -50%;
+  width: max-content;
+  max-width: 86%;
+  padding: calc(6 * var(--px)) calc(18 * var(--px));
+  text-align: center;
+  color: var(--quiet);
+  font-size: max(12px, calc(15 * var(--px)));
+}
+
+/* Before the logos, which come out of black, too. The words stand where the original has its "now loading" (window 057). */
+.preloader {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  align-content: end;
+  justify-items: end;
+  gap: calc(6 * var(--px));
+  padding: calc(30 * var(--px)) calc(35 * var(--px));
+  background: black;
+  text-align: right;
+  font-size: max(13px, calc(18 * var(--px)));
+  transition: opacity 0.3s;
+}
+
+.preloader.gone { opacity: 0; pointer-events: none; }
+
+.preloader .track {
+  --cut: calc(4 * var(--px));
+  --edge: max(1px, calc(1.5 * var(--px)));
+  width: calc(200 * var(--px));
+  height: calc(12 * var(--px));
+}
+
+/* It grows over the teal, inside of the edge. */
+.preloader .track::after {
+  content: "";
+  position: absolute;
+  inset: var(--edge);
+  clip-path: var(--shape);
+  background: linear-gradient(var(--ice) 0 0) left / calc(var(--done, 0) * 100%) 100% no-repeat;
+  transition: background-size 0.15s;
+}
+
+/* The same place, for the files of a scene. */
+.loading {
+  position: absolute;
+  right: calc(35 * var(--px));
+  bottom: calc(30 * var(--px));
+  padding: calc(4 * var(--px)) calc(16 * var(--px));
+  color: var(--quiet);
+  font-size: max(12px, calc(15 * var(--px)));
+}
+
+.scene-tools {
+  position: absolute;
+  top: calc(4 * var(--px));
+  right: calc(8 * var(--px));
+  display: flex;
+  gap: calc(6 * var(--px));
+  font-size: max(12px, calc(13 * var(--px)));
+}
+
+.scene-tools.left { right: auto; left: calc(8 * var(--px)); }
+.scene-tools button { padding: calc(3 * var(--px)) calc(12 * var(--px)); }
+.lesson .scene-tools { top: calc(72 * var(--px)); } /* the text of the tutorial stays at the top of the picture */
+
+/* The game's windows, and over them the buttons that can't be seen, see web/windows/hotspots.mjs. What is selected shows only
+   in the game's own drawing: they never get a frame. */
+
+.screen :is(#windows, #hotspots) { position: absolute; inset: 0; }
+#windows { pointer-events: none; }
+#hotspots:focus { outline: 0; } /* only holds the focus until something can be chosen */
+.hotspots { position: absolute; inset: 0; pointer-events: none; }
+
+.hotspot {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: none;
+  pointer-events: auto;
+  touch-action: pinch-zoom; /* a finger may slide from one line to the next */
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hotspot:focus-visible { outline: 0; }
+
+.hotspot[aria-disabled] { cursor: not-allowed; }
+
+.hotspot input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  appearance: none;
+  background: none;
+  outline: 0;
+}
+
+.hotspot input::-webkit-slider-thumb { appearance: none; width: var(--step); height: 100%; opacity: 0; }
+.hotspot input::-moz-range-thumb { width: var(--step); height: 100%; opacity: 0; }
+.hotspot input::-webkit-slider-runnable-track { height: 100%; }
+
+/* For a finger: what opens the pause menu, and ends the pause of a fight. */
+@media (pointer: coarse) {
+  .scene-tools button { min-height: 44px; }
+}
+
+.panel button {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0 0.9rem;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: none;
+  color: var(--quiet);
+}
+
+.panel button:active:enabled { background: var(--plate-high); }
+.panel :focus-visible { outline: 0; }
+.panel button:focus-visible { background: var(--ice); color: var(--on-ice); }
+.panel button:focus-visible small { color: inherit; }
+.panel label:has(:focus-visible) { background: var(--plate-high); }
+
+/* Upright phones: whatever is not in the picture goes under it, at a size a thumb can use. */
+@media (max-width: 40rem) and (orientation: portrait) {
+  :root:not(.turned) {
+    body { place-items: start center; }
+    .game { width: 100%; }
+  }
+}
+
+/* A fight for fingers, see web/touch-pad.mjs: a stick for the left thumb, buttons for the right one. They stand below an
+   upright picture and beside one that lies, so they never cover it. */
+
+.touching { --stick: 8.5rem; --key: 3.25rem; } /* a key is 52 pixels, more than the 44 that a thumb needs */
+.touching .scene-tools button { min-height: 44px; }
+@media (orientation: landscape) and (max-width: 46rem), (orientation: portrait) and (max-width: 22rem) {
+  .touching { --stick: 7.25rem; --key: 2.75rem; }
+}
+@media (max-height: 46rem) {
+  .turned .touching { --stick: 7.25rem; --key: 2.75rem; }
+}
+
+.touch {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.stick {
+  position: relative;
+  width: var(--stick);
+  aspect-ratio: 1;
+  flex: none;
+  container-type: inline-size;
+  border: 2px solid var(--pewter);
+  border-radius: 50%;
+  background: radial-gradient(var(--plate-high), var(--plate) 70%);
+  touch-action: none;
+}
+
+.knob {
+  position: absolute;
+  inset: 28%;
+  border-radius: 50%;
+  background: var(--pewter);
+  box-shadow: 0 0 0 1px var(--page);
+}
+
+.pad-buttons {
+  display: grid;
+  grid-template: repeat(4, var(--key)) / repeat(3, var(--key));
+  gap: 0.25rem;
+}
+
+.pad-buttons button {
+  --cut: 8px;
+  --edge: 2px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 0;
+  font: 500 0.8125rem/1.2 system-ui, sans-serif;
+  touch-action: none;
+}
+
+.pad-buttons button.down { color: var(--on-ice); }
+.pad-buttons button.down::before { background: var(--ice); }
+.pad-buttons button:hover:not(.down, :focus-visible) { color: var(--ink); } /* a finger leaves it behind */
+.pad-buttons button:hover:not(.down, :focus-visible)::before { background: linear-gradient(var(--plate-high), var(--plate) 60%); }
+.pad-buttons .sign { font-size: 0.75rem; }
+
+.pad-lock { grid-area: 1 / 1; }
+.pad-next { grid-area: 1 / 2; }
+.pad-grab { grid-area: 1 / 3; }
+.pad-top { grid-area: 2 / 2; }
+.pad-left { grid-area: 3 / 1; }
+.pad-right { grid-area: 3 / 3; }
+.pad-bottom { grid-area: 4 / 2; }
+.pad-r1 { grid-area: 2 / 1; }
+.pad-r2 { grid-area: 2 / 3; }
+.touch:not([data-mode="stamp"]) :is(.pad-r1, .pad-r2) { display: none; }
+.touch[data-mode="stamp"] :is(.pad-next, .stick) { visibility: hidden; }
+.touch[data-mode="shake"] :is(.pad-lock, .pad-next, .pad-grab) { visibility: hidden; } /* the four below are the right stick */
+.touch[data-mode="bow"] .pad-buttons:not(.pad-bow), .touch:not([data-mode="bow"]) .pad-bow { display: none; }
+.pad-bow { grid-template: repeat(2, calc(2 * var(--key))) / repeat(2, calc(1.5 * var(--key) + 0.125rem)); }
+.pad-bow .sign { font: 700 1.75rem/1 system-ui, sans-serif; color: var(--arrow); }
+.pad-bow .down .sign { color: inherit; }
+.pad-far { --arrow: #f79a3b; }
+.pad-near { --arrow: #7fd05a; }
+
+:root:not(.lying) {
+  .drawn.touching {
+    width: min(100%, (100dvh - 15.5rem) * 4 / 3);
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+  .drawn.touching > .touch { margin-block: auto; } /* where thumbs are, on a tall phone */
+}
+
+/* The stick at the left, the buttons at the right. */
+.lying {
+  .drawn.touching {
+    --wide: min(var(--page-height) * 4 / 3, var(--page-width) - var(--stick) - 3 * var(--key) - 2.5rem);
+    width: 100%;
+    min-height: var(--page-height);
+    display: grid;
+    grid-template: 1fr auto / minmax(calc(var(--stick) + 1rem), 1fr) auto minmax(calc(3 * var(--key) + 1.5rem), 1fr);
+    justify-items: center;
+  }
+  .drawn.touching > * { --px: calc(var(--wide) / 640); }
+  .drawn.touching > .screen { grid-area: 1 / 2 / 3; width: var(--wide); align-self: center; }
+  .drawn.touching > .menu { width: var(--wide); }
+  .drawn.touching > .touch:not([hidden]) { display: contents; }
+  .drawn.touching .stick { grid-area: 2 / 1; margin: 0.5rem; }
+  .drawn.touching .pad-buttons { grid-area: 1 / 3 / 3; align-self: end; margin: 0.5rem 0.75rem; }
+}

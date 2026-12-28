@@ -1,0 +1,3202 @@
+{
+ "source": "d/prm/atkparam.hpd, layout as read by 0x351c00, 0x351a60, 0x352050, 0x3520d0, 0x2fb400",
+ "units": {
+  "force": "kg*m/s, speed change = force / weight in m/s",
+  "dirXDeg": "degrees, positive = upwards",
+  "dirYDeg": "degrees around y",
+  "near": "1 = 1 cm, not used by the hit code (only by the computer minds)",
+  "far": "same",
+  "invincibleFrames": "frames of 1/60 s, divided by the clip speed of the attacker",
+  "mark": "number of the effect character, 0 = none",
+  "sound": "sound number, 0 = none"
+ },
+ "defaults": {
+  "note": "used when no record matches (0x2fb400, set up in 0x351c00)",
+  "technique": {
+   "motionId": 60,
+   "near": 0,
+   "far": 50,
+   "directionDeg": 0,
+   "angleDeg": 45
+  },
+  "attack": {
+   "id": 0,
+   "power": 1,
+   "extraPower": 0,
+   "force": 150,
+   "dirXDeg": 0,
+   "dirYDeg": 0,
+   "invincibleFrames": 30,
+   "blow": 0,
+   "blowName": "none",
+   "calc": 1,
+   "ignoreInvincible": false,
+   "ignoreFriends": false,
+   "mark": 432,
+   "sound": 0
+  }
+ },
+ "counts": {
+  "characters": 18,
+  "techniques": 90,
+  "attacks": 141
+ },
+ "characters": [
+  {
+   "number": 1,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1064
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 130,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1064
+      }
+     ]
+    },
+    {
+     "motionId": 80,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1023
+      }
+     ]
+    },
+    {
+     "motionId": 502,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1023
+      }
+     ]
+    },
+    {
+     "motionId": 504,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1023
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 130,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 101,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 1,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 1,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 1,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 1,
+       "force": 300.0,
+       "dirXDeg": 60.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1020
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 1,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 2,
+       "extraPower": 1,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1011
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 1,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1016
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 1,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 1,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 1,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 1,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 2,
+       "extraPower": 1,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 2,
+       "force": 700.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 55,
+     "near": 0,
+     "far": 130,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 2,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 56,
+     "near": 0,
+     "far": 160,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 2,
+       "force": 1000.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 80,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1023
+      }
+     ]
+    },
+    {
+     "motionId": 88,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 6,
+       "extraPower": 1,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1013
+      }
+     ]
+    },
+    {
+     "motionId": 100,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1023
+      }
+     ]
+    },
+    {
+     "motionId": 115,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 8,
+       "extraPower": 2,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": true,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 0
+      }
+     ]
+    },
+    {
+     "motionId": 501,
+     "near": 0,
+     "far": 6000,
+     "directionDeg": 0.0,
+     "angleDeg": 360.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 300,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": true,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 0
+      }
+     ]
+    },
+    {
+     "motionId": 502,
+     "near": 0,
+     "far": 1200,
+     "directionDeg": 0.0,
+     "angleDeg": 360.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 300,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": true,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 0
+      }
+     ]
+    },
+    {
+     "motionId": 505,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 0
+      }
+     ]
+    },
+    {
+     "motionId": 507,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 6,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 510,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 511,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1016
+      }
+     ]
+    },
+    {
+     "motionId": 522,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 4,
+       "extraPower": 0,
+       "force": 20.0,
+       "dirXDeg": 60.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 180,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 523,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1023
+      }
+     ]
+    },
+    {
+     "motionId": 533,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1023
+      }
+     ]
+    },
+    {
+     "motionId": 536,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 8,
+       "extraPower": 2,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": true,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 102,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 60.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1020
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1011
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1016
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 120,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1011
+      }
+     ]
+    },
+    {
+     "motionId": 55,
+     "near": 0,
+     "far": 130,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 56,
+     "near": 0,
+     "far": 160,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 500.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 103,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 60.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1020
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1011
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1016
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 55,
+     "near": 0,
+     "far": 130,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 56,
+     "near": 0,
+     "far": 160,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 500.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 104,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 60.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1020
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1011
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1016
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 3,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      },
+      {
+       "id": 4,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 5,
+       "power": 1,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 120,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1011
+      }
+     ]
+    },
+    {
+     "motionId": 55,
+     "near": 0,
+     "far": 130,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    },
+    {
+     "motionId": 56,
+     "near": 0,
+     "far": 160,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 500.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1019
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 105,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1036
+      },
+      {
+       "id": 1,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1036
+      },
+      {
+       "id": 2,
+       "power": 1,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1036
+      },
+      {
+       "id": 3,
+       "power": 3,
+       "extraPower": 0,
+       "force": 500.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1036
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 300,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 60.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1036
+      },
+      {
+       "id": 1,
+       "power": 2,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1037
+      },
+      {
+       "id": 2,
+       "power": 3,
+       "extraPower": 0,
+       "force": 600.0,
+       "dirXDeg": 40.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1037
+      }
+     ]
+    },
+    {
+     "motionId": 115,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1037
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 106,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 1,
+       "power": 3,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1016
+      },
+      {
+       "id": 2,
+       "power": 5,
+       "extraPower": 0,
+       "force": 2000.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1020
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 8,
+       "extraPower": 0,
+       "force": 1000.0,
+       "dirXDeg": 50.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 60,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1001
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 250,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 12,
+       "extraPower": 0,
+       "force": 3000.0,
+       "dirXDeg": 10.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 60,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1004
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1016
+      },
+      {
+       "id": 1,
+       "power": 3,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 5,
+       "extraPower": 0,
+       "force": 2000.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1023
+      }
+     ]
+    },
+    {
+     "motionId": 115,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 107,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 250,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 0,
+       "force": 2000.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1001
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1023
+      },
+      {
+       "id": 1,
+       "power": 3,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      },
+      {
+       "id": 2,
+       "power": 5,
+       "extraPower": 0,
+       "force": 2000.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1020
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 1000,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 8,
+       "extraPower": 0,
+       "force": 1500.0,
+       "dirXDeg": 10.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 15,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1005
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 300,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 8,
+       "extraPower": 0,
+       "force": 1400.0,
+       "dirXDeg": 50.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 60,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1001
+      }
+     ]
+    },
+    {
+     "motionId": 64,
+     "near": 0,
+     "far": 300,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 12,
+       "extraPower": 0,
+       "force": 5000.0,
+       "dirXDeg": 10.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 60,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1004
+      }
+     ]
+    },
+    {
+     "motionId": 65,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 68,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 69,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 115,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 201,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 280,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1066
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 280,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1066
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 280,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 20.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 150.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1066
+      }
+     ]
+    },
+    {
+     "motionId": 64,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 1600.0,
+       "dirXDeg": 20.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 115,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 1000.0,
+       "dirXDeg": 20.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 213,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1065
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1065
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 0,
+       "force": 350.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1065
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 3,
+       "extraPower": 0,
+       "force": 350.0,
+       "dirXDeg": 45.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1065
+      }
+     ]
+    },
+    {
+     "motionId": 1000,
+     "near": 230,
+     "far": 270,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 1000,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 214,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 1000,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 10,
+       "extraPower": 0,
+       "force": 200.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 120,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": true,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 1000,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 3400.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": true,
+       "ignoreFriends": true,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 216,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1066
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1066
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1066
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 200,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1066
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 218,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 1,
+       "extraPower": 0,
+       "force": 1200.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 1,
+       "blowName": "small",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 61,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 1600.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 62,
+     "near": 0,
+     "far": 500,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 2,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 30.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1018
+      }
+     ]
+    },
+    {
+     "motionId": 63,
+     "near": 0,
+     "far": 500,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 15,
+       "extraPower": 0,
+       "force": 4800.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1005
+      }
+     ]
+    },
+    {
+     "motionId": 100,
+     "near": 0,
+     "far": 210,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 115,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 800.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 2,
+       "blowName": "medium",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    },
+    {
+     "motionId": 116,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 5,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 0,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": true,
+       "ignoreFriends": false,
+       "mark": 0,
+       "sound": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 219,
+   "techniques": [
+    {
+     "motionId": 60,
+     "near": 0,
+     "far": 150,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 300.0,
+       "dirXDeg": 50.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 0,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 217,
+   "techniques": [
+    {
+     "motionId": 1,
+     "near": 0,
+     "far": 0,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 0,
+       "extraPower": 0,
+       "force": 0.0,
+       "dirXDeg": 0.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 0,
+       "blowName": "none",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": false,
+       "mark": 432,
+       "sound": 1015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 303,
+   "techniques": [
+    {
+     "motionId": 1,
+     "near": 0,
+     "far": 1000,
+     "directionDeg": 0.0,
+     "angleDeg": 90.0,
+     "attacks": [
+      {
+       "id": 0,
+       "power": 9,
+       "extraPower": 0,
+       "force": 3000.0,
+       "dirXDeg": 20.0,
+       "dirYDeg": 0.0,
+       "invincibleFrames": 30,
+       "blow": 3,
+       "blowName": "large",
+       "calc": 1,
+       "ignoreInvincible": false,
+       "ignoreFriends": true,
+       "mark": 432,
+       "sound": 1005
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The game's windows</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/web/style.css">
+  <style>
+    main { width: min(100vw, (100dvh - 3.5rem) * 4 / 3); }
+    main .screen { container-type: inline-size; --px: calc(100cqw / 640); }
+    .bare main { width: 100vw; }
+    .bare nav { display: none; }
+    .behind { display: block; width: 100%; height: 100%; object-fit: cover; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; padding: 0.75rem; justify-content: center; }
+    nav [aria-current] { color: var(--ice); }
+    #sheet { display: block; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="screen">
+      <img class="behind" src="/tex/bg/008.png" alt="">
+      <canvas id="windows"></canvas>
+      <div id="hotspots" tabindex="-1"></div>
+    </div>
+    <nav aria-label="Examples"></nav>
+  </main>
+  <script type="module">
+// Every kind of window once, with the real files. `?show=gallery` picks one, `&instant` is for reduced motion,
+// `&bare` leaves out the links, `&still` waits for `look.step(frames)`. `?sheet=1` to 5 shows all sixty, twelve at a time.
+import { Assets } from '/engine/assets.mjs';
+import { Cursor } from '/engine/cursor.mjs';
+import { CHOSEN, Window, WindowSet } from '/engine/windows.mjs';
+import { el } from '/web/dom.mjs';
+import { Pictures } from '/web/pictures.mjs';
+import { WindowView } from '/web/three/window-view.mjs';
+import { Hotspots } from '/web/windows/hotspots.mjs';
+
+const query = new URLSearchParams(location.search);
+const pictures = new Pictures();
+const assets = new Assets(async (path) => {
+  const answer = await fetch(`/3d/${path}`);
+  return answer.ok ? new Uint8Array(await answer.arrayBuffer()) : null;
+});
+const windows = new WindowSet();
+const view = new WindowView(document.querySelector('#windows'));
+const cover = document.querySelector('#hotspots');
+
+const instant = query.has('instant') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+const add = (n, { enter, idle, ...place } = {}) => {
+  const window = new Window(n, assets, { instant, ...place }).open({ enter, idle });
+  windows.add(window);
+  return window;
+};
+
+/**
+ * A row or list of parts of a window that can be picked. This is what most screens are: a cursor for the keys,
+ * buttons for everything else, and `light` for showing where the cursor is.
+ */
+function choice({ window, sideways = false, items, light, pick = () => {}, group, index = 0, ...cursor }) {
+  const at = new Cursor({ count: items.length, index, ...cursor });
+  const go = (id) => {
+    at.index = id;
+    show();
+  };
+  const spots = new Hotspots(cover, { onpoint: go, onpick: (id) => { go(id); pick(id); } });
+  let shown = false;
+  function show({ focus = false } = {}) {
+    light(at.index);
+    spots.show(items.map((item, id) => ({ id, ...item, box: item.box(), current: id === at.index })), { ...group, focus });
+    shown = true;
+  }
+  light(index);
+  const hide = () => {
+    spots.hide();
+    shown = false;
+  };
+  return {
+    at,
+    show,
+    hide,
+    key: (step, isSideways, down) => {
+      if (isSideways === sideways) at[down ? 'press' : 'release'](step);
+    },
+    confirm: () => pick(at.index),
+    update() {
+      const result = at.update(window.settled);
+      if (shown && !window.isOpen) hide();
+      else if (window.settled && !shown) show({ focus: true });
+      else if (result === 'moved') show();
+      return result;
+    },
+  };
+}
+
+const lightOnly = (window, nodes) => (index) => { window.lit = new Set(nodes[index]); };
+
+const EXAMPLES = {
+  message() {
+    const box = add(10, { z: 700 });
+    const name = add(11, { z: 700 });
+    name.hiddenNodes.add(101); // the plate on the left
+    name.setText(300, '綾波レイ');
+    const text = 'ＡＢＣ１２３、half 12:30、“引用”『題』。\n二行目は、ここまで……！';
+    let frame = 0;
+    return {
+      update() {
+        if (box.settled) frame += 1;
+        const letters = Math.floor(frame / 3);
+        box.setText(300, text.slice(0, letters));
+        if (letters < text.length) box.hiddenNodes.add(101); // the mark for "go on"
+        else box.hiddenNodes.delete(101);
+      },
+    };
+  },
+
+  command() {
+    const window = add(15, { z: 600 });
+    const items = [['移動', 'Move'], ['話す', 'Talk'], ['調べる', 'Examine'], ['ファイル', 'File']]
+      .map(([label, gloss], i) => ({ label, gloss, box: () => window.restBox(100 + i) }));
+    return choice({ window, items, sideways: true, light: lightOnly(window, [[100, 105], [101, 106], [102, 107], [103, 108]]) });
+  },
+
+  list() {
+    return list(['第一発令所へ行く', '休憩室で話を聞く', '総司令の部屋へ行く', '駅前の商店街を歩いてみる', '学校', 'やめる']);
+  },
+
+  chapters() {
+    const names = ['見本の題名', '見本の題名です', '見本の題名です見本', '見本の題名です見本の題', '見本の題名です見本の題名です見'];
+    return list(['はじめから', ...names.map((name, i) => `第${'壱弐参四伍'[i]}章　『${name}』`), '最終章　『終』']);
+  },
+
+  items() {
+    let page = add(16, { z: 600 });
+    const fill = (number) => {
+      for (let i = 0; i < 6; i += 1) page.setText(300 + i, `証拠品その${'１２３４５６７８９'[number * 6 + i] ?? '？'}`);
+    };
+    let [number, rows] = [0, null];
+    const open = () => {
+      rows = choice({
+        window: page,
+        items: Array.from({ length: 6 }, (_, i) => ({ label: `証拠品${i + 1}`, box: () => page.restBox(100 + i) })),
+        light: lightOnly(page, [100, 101, 102, 103, 104, 105].map((id) => [id])),
+      });
+    };
+    fill(0);
+    open();
+    return {
+      key(step, sideways, down) {
+        if (!sideways) rows.key(step, sideways, down);
+        else if (down && page.settled) {
+          const old = page;
+          rows.hide();
+          number = 1 - number;
+          page = add(16, { z: 600, enter: step > 0 ? 4 : 5 });
+          old.close({ leave: step > 0 ? 7 : 6 });
+          fill(number);
+          open();
+        }
+      },
+      update: () => rows.update(),
+    };
+  },
+
+  evidence() {
+    const window = add(18, { z: 590 });
+    window.setText(301, '壊れた時計');
+    window.setText(300, ['現場に落ちていた腕時計。', '針は三時十二分で止まっている。', '裏に小さな文字が彫ってある。']);
+    window.pictures = [{ image: pictures.get('itm/001'), node: 102, width: 128, height: 96 }];
+    return {};
+  },
+
+  load() {
+    add(20, { z: 500, enter: 2 });
+    const tabs = [21, 22, 23].map((n) => add(n, { z: 500, enter: 2 }));
+    const page = add(44, { z: 500 });
+    page.setText(324, '０１　／　１０');
+    ['第壱章『見本』', '第弐章『見本』'].forEach((chapter, i) => {
+      page.setText(300 + i * 6, `ＦＩＬＥ０${'１２'[i]}`);
+      page.setText(301 + i * 6, chapter);
+      page.setText(302 + i * 6, 'レイ「ここに最後のせりふが入ります…');
+      page.setText(303 + i * 6, `更新日時　２００６／０３／３１　１２：３${'４５'[i]}`);
+    });
+    page.setText(317, 'ＮＯ　ＦＩＬＥ');
+    page.setText(323, 'ＢＲＯＫＥＮ　ＦＩＬＥ');
+    page.pictures = ['tcg/028', 'tcg/084'].map((path, i) => ({
+      image: pictures.get(path), node: 110 + i, x: 0.6, y: 0.5, width: 147 * 0.39, height: 110 * 0.39,
+    }));
+    // NEW! is on the last file only, and an empty place has no picture (0x2d43f0).
+    page.hiddenNodes = new Set([103, 104, 105, 112, 113]);
+    const names = [['データ', 'Data'], ['音量調節', 'Volume'], ['振動/表示', 'Display']];
+    let chosen = null;
+    return choice({
+      window: page,
+      sideways: true,
+      group: { name: 'Pages', role: 'tablist' },
+      items: names.map(([label, gloss], i) => ({ label, gloss, role: 'tab', box: () => tabs[i].restBox(100) })),
+      light(index) {
+        if (index === chosen) return;
+        if (chosen !== null) tabs[chosen].play(6).play(2, { loop: true });
+        tabs[index].play(4).play(5, { loop: true });
+        chosen = index;
+      },
+    });
+  },
+
+  gallery() {
+    const window = add(34, { z: 100 });
+    window.setText(300, '第壱章　『見本』');
+    window.setText(301, '１／１１');
+    const seen = [1, 2, 4, 5, 23, 28, 84, null, 51];
+    window.pictures = seen.map((n, i) => ({
+      image: pictures.get(n ? `tcg/${String(n).padStart(3, '0')}` : 'nothumb'), node: 109 + i, width: 147, height: 110, z: -50,
+    }));
+    const light = (index) => {
+      window.lit = new Set([109 + index]);
+      window.pictures.forEach((picture, i) => { picture.shade = i === index ? 1 : 0.5; });
+    };
+    const cells = choice({
+      window,
+      light,
+      items: seen.map((n, i) => ({
+        label: n ? `ＣＧ${i + 1}` : '未公開', gloss: n ? '' : 'Not seen yet', disabled: !n, box: () => window.restBox(109 + i),
+      })),
+      sideways: true,
+    });
+    const rows = new Cursor({ count: 3 });
+    return {
+      ...cells,
+      key(step, sideways, down) {
+        if (sideways) cells.key(step, sideways, down);
+        else rows[down ? 'press' : 'release'](step);
+      },
+      update() {
+        cells.update();
+        rows.index = Math.floor(cells.at.index / 3);
+        if (rows.update(window.settled) !== 'moved') return;
+        cells.at.index = rows.index * 3 + (cells.at.index % 3);
+        cells.show();
+      },
+    };
+  },
+
+  music() {
+    const window = add(35, { z: 50 });
+    const names = [
+      '長い曲の名前は横に縮めて書かれる', '残酷な見本', 'ＳＡＭＰＬＥ　ＭＵＳＩＣ', '襲来', '静かな夜', '決戦前夜', '見本のワルツ',
+    ];
+    window.setText(314, '１／２');
+    return choice({
+      window,
+      light: lightOnly(window, Array.from({ length: 14 }, (_, i) => [101 + i])),
+      items: Array.from({ length: 14 }, (_, i) => {
+        window.setText(300 + i, names[i % 7]);
+        return { label: names[i % 7], box: () => window.restBox(101 + i) };
+      }),
+    });
+  },
+
+  title() {
+    const window = add(43, { z: 1000, enter: 5, idle: 4 });
+    const words = ['NEW GAME', 'DATA LOAD', 'EXTRA', 'OPTION'];
+    return choice({
+      window,
+      light: lightOnly(window, [[100], [101], [102], [103]]),
+      items: words.map((label, i) => ({ label, box: () => window.restBox(100 + i) })),
+    });
+  },
+
+  over: () => ({ window: add(56, { z: 0 }) }),
+
+  talk() {
+    const window = add(8, { z: 300 });
+    window.setText(300, 'こちら発令所。\n聞こえますか？');
+    let face = 1;
+    window.portrait = face;
+    return {
+      confirm() {
+        face = (face % 5) + 1;
+        window.portrait = face;
+      },
+    };
+  },
+
+  /** Moved so far to the left that only the portrait is seen, over the message window. */
+  portrait() {
+    const window = add(8, { x: 750, y: 50, z: 300 });
+    window.portrait = 3;
+    add(10, { z: 700 }).setText(300, '……聞こえています。');
+    return {};
+  },
+
+  volume() {
+    add(20, { z: 500, enter: 2 });
+    add(26, { z: 500 });
+    const bars = add(27, { z: 500 });
+    const values = [9, 5, 5, 9, 5, 5];
+    const names = [['音声', 'Voices'], ['ＢＧＭ', 'Music'], ['効果音', 'Effects']];
+    const light = () => {
+      bars.lit = new Set(values.flatMap((value, row) => Array.from({ length: value + 1 }, (_, i) => 100 + row * 10 + i)));
+    };
+    const spots = new Hotspots(cover, {
+      onslide(row, value) {
+        values[row] = value;
+        light();
+      },
+    });
+    light();
+    let shown = false;
+    return {
+      update() {
+        if (!bars.settled || shown) return;
+        shown = true;
+        spots.show(values.map((value, id) => {
+          const [, top, , bottom] = bars.restBox(109 + id * 10);
+          const [label, gloss] = names[id % 3];
+          return { id, label, gloss, box: [202, top, 562, bottom], range: { min: 0, max: 9, value } };
+        }), { name: 'Volume' });
+      },
+    };
+  },
+
+  question() {
+    const menu = add(12, { z: 500 });
+    menu.lit.add(103);
+    const window = add(60, { z: -100 });
+    window.setText(300, 'タイトルに戻りますか？\n保存していないところは消えます。');
+    return choice({
+      window,
+      sideways: true,
+      index: 1,
+      group: { name: 'Back to the title?' },
+      light: lightOnly(window, [[101], [102]]),
+      items: [['はい', 'Yes'], ['いいえ', 'No']].map(([label, gloss], i) => ({ label, gloss, box: () => window.restBox(101 + i) })),
+      pick: () => window.close(),
+    });
+  },
+
+  /** A bare layer of text in colours, and over it a picture that comes and goes. */
+  layer() {
+    const window = add(null, { z: 601 });
+    window.addArea('words', { x: 320, y: 80, size: 26, align: 'center', color: [1, 1, 1] });
+    window.setText('words', ['まんなかの文字', { text: 'えらばれた行', color: CHOSEN }]);
+    const picture = { image: pictures.get('tcg/051'), x: 320, y: 280, width: 294, height: 220, alpha: 0 };
+    window.pictures.push(picture);
+    let frame = 0;
+    return {
+      update() {
+        frame += 1;
+        picture.alpha = Math.min(1, frame / 20);
+      },
+    };
+  },
+};
+
+function list(lines) {
+  const window = add(40, { z: 600 });
+  return choice({
+    window,
+    light: (index) => window.setList(lines, index),
+    pick: (index) => { globalThis.picked = lines[index]; },
+    items: lines.map((label, i) => ({ label, box: () => window.rowBox(i) })),
+  });
+}
+
+const DIRECTIONS = { ArrowUp: [-1, false], ArrowDown: [1, false], ArrowLeft: [-1, true], ArrowRight: [1, true] };
+
+function play(name) {
+  const example = EXAMPLES[name]();
+  for (const type of ['keydown', 'keyup']) addEventListener(type, (event) => {
+    const down = type === 'keydown';
+    const [step, sideways] = DIRECTIONS[event.key] ?? [];
+    if (step && !(event.target.type === 'range' && sideways)) example.key?.(step, sideways, down);
+    else if (down && event.key === 'Enter' && !event.repeat && !event.target.closest('button')) example.confirm?.();
+  });
+  const step = (frames = 1) => {
+    for (let i = 0; i < frames; i += 1) {
+      windows.update();
+      example.update?.();
+    }
+    view.draw(windows);
+  };
+  globalThis.look = { step, windows, view, example, assets, pictures };
+  document.querySelector('nav').append(...Object.keys(EXAMPLES)
+    .map((one) => el('a', { href: `?show=${one}`, 'aria-current': one === name && 'page' }, one)));
+  document.body.classList.toggle('bare', query.has('bare'));
+  if (query.has('still')) return;
+  let last = performance.now();
+  let owed = 0;
+  requestAnimationFrame(function loop(now) {
+    owed = Math.min(owed + (now - last) * 0.06, 6);
+    last = now;
+    step(Math.floor(owed));
+    owed %= 1;
+    requestAnimationFrame(loop);
+  });
+}
+
+/** Twelve windows side by side, opened, with their numbers in all text areas. */
+async function sheet(number) {
+  const [width, height, columns] = [400, 300, 4];
+  const canvas = el('canvas', { id: 'sheet', width: width * columns, height: height * 3 });
+  const pen = canvas.getContext('2d');
+  document.querySelector('main').style.width = `${width}px`;
+  document.body.append(canvas);
+  await view.ready;
+  const others = { 5: { enter: 2 }, 7: { enter: 4, idle: 5 }, 43: { enter: 5, idle: 4 } };
+  for (let i = 0; i < 12; i += 1) {
+    const n = (number - 1) * 12 + i + 1;
+    const window = new Window(n, assets, { instant: true }).open(others[n]);
+    while (!window.ready) await new Promise((done) => { setTimeout(done, 20); });
+    window.update(); // the areas are known from here on
+    for (const [id] of window.areas) window.setText(id, `${id}文字`);
+    for (let frame = 0; frame < 30; frame += 1) window.update();
+    view.draw([window]);
+    pen.save();
+    pen.translate((i % columns) * width, Math.floor(i / columns) * height);
+    pen.fillStyle = '#41596e';
+    pen.fillRect(0, 0, width - 2, height - 2);
+    pen.drawImage(document.querySelector('#windows'), 0, 0, width - 2, height - 2);
+    pen.fillStyle = '#ff0';
+    pen.font = '14px sans-serif';
+    pen.fillText(`${n}${window.missing ? ' missing' : ''}`, 6, 16);
+    pen.restore();
+  }
+  globalThis.look = { done: true };
+}
+
+if (query.has('sheet')) sheet(Number(query.get('sheet')));
+else play(query.get('show') in EXAMPLES ? query.get('show') : 'message');
+  </script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The windows of the fights</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/web/style.css">
+  <style>
+    main { width: min(100vw, (100dvh - 6rem) * 4 / 3); }
+    main .screen { container-type: inline-size; --px: calc(100cqw / 640); }
+    .bare main { width: 100vw; }
+    #gloss { min-height: 2.75rem; padding: 0.25rem 0.5rem; font: 500 0.95rem/1.125rem system-ui, sans-serif; text-align: center; }
+    .bare nav, .bare #gloss { display: none; }
+    .behind { display: block; width: 100%; height: 100%; object-fit: cover; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; padding: 0.75rem; justify-content: center; }
+    nav [aria-current] { color: var(--ice); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="screen">
+      <img class="behind" src="/tex/bg/008.png" alt="">
+      <canvas id="windows"></canvas>
+      <div id="hotspots" tabindex="-1"></div>
+    </div>
+    <p id="gloss"></p>
+    <nav aria-label="Examples"></nav>
+  </main>
+  <script type="module">
+// Every window of the fights, with the real files and a fight that only pretends. `?show=pause` picks one, `&bare` leaves
+// out the links, `&still` waits for `look.step(steps)`, `&calm` is for reduced motion, `&device=touch`, `gamepad` or `xbox` for
+// its words, and `&en` for English. `look.fight` is the fight.
+import { Assets } from '/engine/assets.mjs';
+import { useEnglish } from '/engine/translation.mjs';
+import { fakeFight } from '/test/fake-fight.mjs';
+import { el } from '/web/dom.mjs';
+import { WindowView } from '/web/three/window-view.mjs';
+import { Desk } from '/web/windows/desk.mjs';
+import { Hotspots } from '/web/windows/hotspots.mjs';
+import { FightHud } from '/web/windows/hud/fight-hud.mjs';
+
+const query = new URLSearchParams(location.search);
+if (query.has('en')) useEnglish(await (await fetch('/english.json')).json());
+const gloss = document.querySelector('#gloss');
+
+const TUTORIAL = ['□ボタンでパンチ　×ボタンでキック　○ボタンで防御', '防御中に左スティックで入力方向に回避を行います'];
+
+/** By name: the fight, and `at`, what happens at some of its steps. */
+const EXAMPLES = {
+  gauge: () => ({ fight: fakeFight() }),
+  talk: () => ({
+    fight: fakeFight(),
+    at: {
+      5: ({ talk }) => { talk.call(1); talk.say('見本の台詞です。'); talk.show(); },
+      400: ({ talk }) => talk.hide(),
+    },
+  }),
+  pilot: () => ({ fight: fakeFight(), at: { 5: ({ talk }) => { talk.call(0); talk.say('見本の台詞です。'); talk.show(false, true); } } }),
+  student: () => ({ fight: fakeFight({ player: 1 }) }),
+  hit: () => ({
+    fight: fakeFight(),
+    at: {
+      70: ({ arena }) => { arena.player.hp = 300; },
+      90: ({ arena }) => { arena.player.hp = 180; },
+      110: ({ arena }) => { arena.player.sync = 1.6; },
+    },
+  }),
+  bacillus: () => ({
+    fight: fakeFight({ id: 13, kinds: [{ kind: 'GaugeBasillus', bacillus: true, closing: false }] }),
+    at: { 70: ({ arena }) => { arena.player.hp = 300; } },
+  }),
+  lesson: () => ({ fight: fakeFight({ id: 2 }), at: { 5: ({ talk }) => talk.tell(TUTORIAL.join('/')) } }),
+  lock: () => ({ fight: fakeFight(), at: { 60: ({ arena }) => { arena.camera.lockTarget = arena.fighters[1]; } } }),
+  pause: () => ({
+    fight: fakeFight({ help: ['Ｌ２ボタン・Ｒ２ボタンで「つかむ」', '触手を引き抜いて助けろ！'] }),
+    at: { 70: (fight) => fight.pause() },
+  }),
+  bowlingPause: () => ({ fight: fakeFight({ id: 11, kinds: ['Gauge'] }), at: { 70: (fight) => fight.pause() } }),
+  shakePause: () => ({ fight: fakeFight({ id: 13, kinds: ['GaugeBasillus'] }), at: { 70: (fight) => fight.pause() } }),
+  radar: () => ({
+    fight: fakeFight({ id: 5, kinds: ['Gauge', 'Radar', 'Talk'] }),
+    at: { 330: ({ arena }) => { arena.effects.push({ n: 403, clip: { slot: 1, over: false } }); } },
+  }),
+  lost: () => ({
+    fight: fakeFight({ id: 5, kinds: ['Gauge', 'Radar', 'Talk'] }),
+    at: { 330: ({ arena }) => { arena.fighters.pop(); } },
+  }),
+  bowling: () => ({
+    fight: fakeFight({ id: 10, kinds: ['Gauge', 'BowlingWindow', 'Talk'], bowling: { way: 300, limit: 1000, isAiming: false } }),
+    at: {
+      40: ({ arena }) => { arena.player.held = { n: 302 }; },
+      140: ({ bowling }) => { bowling.isAiming = true; bowling.way = 950; },
+    },
+  }),
+  tune: () => ({
+    fight: fakeFight({
+      id: 4, kinds: ['Talk', 'MusicGameManager'], player: 1,
+      music: {
+        arrows: [1, 2, 3, 4].map((lever, i) => ({ lever, x: 277 - 90 * i, glows: i === 0 })),
+        words: [],
+      },
+    }),
+    at: {
+      410: ({ music }) => { music.words.push({ judgement: 2, z: 1000 }); },
+      430: ({ music }) => { music.words.push({ judgement: 4, z: 998.5 }); },
+    },
+  }),
+  shake: () => ({
+    fight: fakeFight({ id: 13, kinds: ['GaugeBasillus', { kind: 'AnalogStick', time: 24 }, { kind: 'AnalogStick2', time: 0 }, 'Talk'] }),
+    at: { 30: ({ hud }) => { hud[1].isShown = true; hud[2].isShown = true; } },
+    each: ({ hud }) => { for (const stick of hud.slice(1, 3)) if (stick.isShown) stick.time += 3; },
+  }),
+  stamp: () => ({
+    fight: fakeFight({ id: 13, kinds: ['GaugeBasillus', { kind: 'Continuation', button: null }] }),
+    at: { 30: ({ hud }) => { hud[1].button = 'l2'; } },
+  }),
+};
+
+const desk = new Desk({
+  assets: new Assets(async (path) => {
+    const answer = await fetch(`/3d/${path}`);
+    return answer.ok ? new Uint8Array(await answer.arrayBuffer()) : null;
+  }),
+  openView: () => new WindowView(document.querySelector('#windows')),
+  openSpots: (on) => new Hotspots(document.querySelector('#hotspots'), on),
+  tell: () => {},
+  sound: () => null,
+  isCalm: () => query.has('calm'),
+  onplain: () => {},
+});
+desk.prepare(FightHud.windows);
+
+const show = query.get('show') ?? 'gauge';
+const { fight, at = {}, each = () => {} } = EXAMPLES[show]();
+const hud = new FightHud({ fight, device: () => query.get('device') ?? 'keys' });
+let steps = 0;
+
+function step(count = 1) {
+  for (let i = 0; i < count; i += 1) {
+    steps += 1;
+    at[steps]?.(fight);
+    if (!desk.holds) {
+      each(fight);
+      fight.update();
+    }
+    desk.update();
+  }
+  gloss.textContent = desk.working ? desk.caption : 'plain';
+  desk.draw();
+}
+
+globalThis.look = { step, fight, desk, hud, ready: false };
+document.body.classList.toggle('bare', query.has('bare'));
+document.querySelector('nav').append(...Object.keys(EXAMPLES).map((name) => el('a', {
+  href: `?show=${name}`, 'aria-current': name === show ? 'page' : undefined,
+}, name)));
+
+const begin = () => {
+  if (!desk.ready || desk.assets.waiting) {
+    setTimeout(begin, 30);
+    return;
+  }
+  desk.open(hud);
+  look.ready = true;
+  if (query.has('still')) return;
+  let last = performance.now();
+  const frame = (now) => {
+    const count = Math.min(6, Math.floor((now - last) / (1000 / 60)));
+    if (count) step(count);
+    last += count * (1000 / 60);
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+};
+begin();
+  </script>
+</body>
+</html>

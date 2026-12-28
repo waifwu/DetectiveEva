@@ -1,0 +1,12 @@
+# Only the program is kept here. The game's own files, and what was made from them, are copyrighted.
+/*
+!/.gitignore
+!/rewrite/
+/rewrite/research/decompiled/
+/rewrite/text/en/
+
+# Leftovers of test runs
+/rewrite/output/
+/rewrite/t/
+/rewrite/.playwright-cli/
+.DS_Store

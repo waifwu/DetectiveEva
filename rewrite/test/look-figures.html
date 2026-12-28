@@ -1,0 +1,267 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Figures and places</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #444; }
+  canvas { display: block; width: 100%; height: 100%; object-fit: contain; }
+  output { position: fixed; left: 4px; bottom: 4px; font: 12px monospace; color: #fff; text-shadow: 0 0 2px #000; }
+</style>
+<canvas></canvas>
+<output></output>
+<!--
+  For looking at models with the real drawing code. It needs a server that gives d/ as /3d/.
+
+    ?chr=001&set=01&clip=005&time=30&yaw=30    a character; also chr=101,102 for several side by side
+    ?map=002&eye=0,100,-400&target=0,60,0      a place
+
+  Without `eye` the camera steps back until all fits, and turns by yaw and pitch. More: lens (as in
+  the scripts), scale, edge (as `chredge` after it), pin (face of chr 303), uv (frame of moving
+  pictures), ghosts (blend name), fog (r,g,b,near,far), back (colour), en (English signs).
+  From a script: `await look({ cast: [{ chr, set, clip, time, position, angle, scale }], map, ... })`,
+  then `measure()`.
+-->
+<script type="module">
+  import { Box3, PerspectiveCamera, Quaternion, Scene, Sphere, Vector3, WebGLRenderer } from '/web/vendor/three/three.module.js';
+  import { ModelKit } from '/web/three/model-kit.mjs';
+  import { useEnglish } from '/engine/translation.mjs';
+  import { prepareRenderer } from '/web/three/materials.mjs';
+  import { createPose, readAnimations, samplePose } from '/formats/animation.mjs';
+  import { readCurves, sampleCurve } from '/formats/curves.mjs';
+  import { notesOf, readModel } from '/formats/model.mjs';
+  import { readInks, readPaints } from '/formats/toon.mjs';
+
+  const query = new URLSearchParams(location.search);
+  if (query.has('en')) useEnglish(await (await fetch('/english.json')).json());
+  const listOf = (text) => text?.split(',').map(Number);
+  const pad = (n, size = 3) => String(n).padStart(size, '0');
+
+  const canvas = document.querySelector('canvas');
+  canvas.width = Number(query.get('width') ?? 1280);
+  canvas.height = canvas.width * 0.75;
+  const renderer = new WebGLRenderer({ canvas, antialias: query.get('smooth') !== '0', preserveDrawingBuffer: true });
+  renderer.setSize(canvas.width, canvas.height, false);
+  prepareRenderer(renderer);
+  const camera = new PerspectiveCamera(45, 4 / 3, 1, 30000);
+
+  async function read(path, parse) {
+    const answer = await fetch(`/3d/${path}`);
+    return answer.ok ? parse(new Uint8Array(await answer.arrayBuffer())) : null;
+  }
+
+  const kits = new Map();
+  async function kitOf(path, options = {}) {
+    if (!kits.has(path)) kits.set(path, new ModelKit(await read(path, readModel), { ...options, path }));
+    const kit = kits.get(path);
+    while (!kit.ready) await new Promise((done) => { setTimeout(done, 10); });
+    return kit;
+  }
+
+  function materialsOf(curves, frameOf) {
+    const materials = new Map();
+    for (const track of curves?.tracks ?? []) {
+      if (track.channel !== 'color' && track.channel !== 'alpha') continue;
+      const one = materials.get(track.target) ?? { color: null, alpha: null };
+      const value = sampleCurve(track, frameOf(track.target), curves.duration);
+      if (track.channel === 'color') one.color = value;
+      else [one.alpha] = value;
+      materials.set(track.target, one);
+    }
+    return materials;
+  }
+
+  const poseAt = (clip, frame) => (
+    samplePose(clip, frame / 60, createPose(clip.tracks.length, clip.tracks.some(({ scales }) => scales))));
+
+  function posesOf(clips, frame) {
+    const poses = new Map(clips.map((clip) => [clip.name, poseAt(clip, frame)]));
+    return (name) => poses.get(name) ?? null;
+  }
+
+  /** The plain data that the engine's `Character` has. */
+  async function characterOf({ chr, set = 1, clip = 0, time = 0, position = [0, 0, 0], angle = 0, scale = 1, edge = 1, hidden = [], uv = null, pin = null, ghosts = null }) {
+    const n = pad(chr);
+    const base = `chr/${n}/mod/${n}`;
+    const [inks, paints] = await Promise.all([read(`${base}.ink`, readInks), read(`${base}.pnt`, readPaints)]);
+    const kit = await kitOf(`${base}.rp2`, { inks, paints });
+    const file = `chr/${n}/a${pad(set, 2)}/${n}_${pad(clip)}`;
+    const [clips, curves] = clip === null ? [null, null] : await Promise.all([read(`${file}.rp2`, readAnimations), read(`${file}.han`, readCurves)]);
+    const turn = new Quaternion().setFromAxisAngle(new Vector3(0, 1, 0), (angle * Math.PI) / 180).toArray();
+    const stand = { position, turn, scale: [scale, scale, scale] };
+    const character = {
+      ...stand, visible: true, hidden: new Set(hidden), edge: edge / scale,
+      pose: posesOf(clips ?? [], time),
+      materials: materialsOf(curves, () => time),
+      textures: new Map(uv === null ? [] : kit.parts.map(({ node }) => [node, uv])),
+      face: pin === null ? null : `chr/303/mod/pin${pad(pin, 2)}.png`,
+      ghosts: ghosts && {
+        blend: ghosts,
+        list: Array.from({ length: 6 }, (_, i) => ({
+          ...stand, pose: posesOf(clips ?? [], Math.max(0, time - 2 * (6 - i))), color: [0.8 + 0.04 * i, 0, 0, 0.2 + 0.14 * i], // as in scene 306
+        })),
+      },
+    };
+    if (pin !== null) {
+      kit.picture(character.face);
+      while (!kit.ready) await new Promise((done) => { setTimeout(done, 10); });
+    }
+    return { figure: kit.figure(), character, clips, name: `${n} set ${set} clip ${clip}` };
+  }
+
+  /** The plain data that the engine's `Place` has. */
+  async function placeOf(map, time) {
+    const path = `map/${pad(map)}/${pad(map)}`;
+    const [model, clips, curves] = await Promise.all([
+      read(`${path}.rp2`, readModel), read(`${path}.rp2`, readAnimations), read(`${path}.han`, readCurves),
+    ]);
+    const poses = new Map();
+    const frames = new Map(); // node -> how far its clip is
+    for (const { name, frames: all, bones } of model.clumps) {
+      const clip = clips.find((one) => one.name === name);
+      if (!clip) continue;
+      const notes = Object.assign({}, ...all.map(({ userData }) => notesOf(userData)));
+      const start = Number(notes.animstart ?? 0);
+      const frame = notes.animhalt ? 0 : start + (time % (Number(notes.animend ?? clip.duration * 60) - start));
+      poses.set(name, poseAt(clip, frame));
+      for (const { id } of bones) frames.set(id, frame);
+    }
+    const kit = await kitOf(`${path}.rp2`);
+    return {
+      figure: kit.place(),
+      place: { time, pose: (name) => poses.get(name) ?? null, materials: materialsOf(curves, (node) => frames.get(node) ?? time) },
+    };
+  }
+
+  let shown = [];
+  let draw = () => {};
+
+  /** Some of a mesh's points in the world, worked out as the shader does. */
+  function* pointsOf({ geometry, material, matrixWorld }) {
+    const { position, boneNumbers, boneWeights } = geometry.attributes;
+    const { bones, skin } = (material[0] ?? material).uniforms;
+    for (let i = 0; i < position.count; i += Math.ceil(position.count / 500)) {
+      const from = new Vector3().fromBufferAttribute(position, i);
+      if (!bones) {
+        yield from.applyMatrix4(matrixWorld);
+        continue;
+      }
+      const { data, width } = bones.value.image;
+      const to = [0, 0, 0];
+      for (let k = 0; k < 4; k += 1) {
+        const at = (skin.value * width + boneNumbers.array[i * 4 + k] * 3) * 4;
+        for (let row = 0; row < 3; row += 1) {
+          const [x, y, z, w] = data.subarray(at + row * 4, at + row * 4 + 4);
+          to[row] += boneWeights.array[i * 4 + k] * (x * from.x + y * from.y + z * from.z + w);
+        }
+      }
+      yield from.fromArray(to);
+    }
+  }
+
+  /** Where the camera stands so that everything fits. At yaw 0 characters look at it. */
+  function standBack(figures, yaw, pitch, viewY) {
+    const box = new Box3();
+    for (const { group } of figures) {
+      group.updateMatrixWorld();
+      group.traverse((mesh) => {
+        if (!mesh.visible || !mesh.geometry?.attributes.position) return;
+        for (const point of pointsOf(mesh)) box.expandByPoint(point);
+      });
+    }
+    const { center, radius } = box.getBoundingSphere(new Sphere());
+    const [a, b] = [yaw, pitch].map((angle) => (angle * Math.PI) / 180);
+    const away = new Vector3(-Math.sin(a) * Math.cos(b), Math.sin(b), -Math.cos(a) * Math.cos(b));
+    return { target: center.toArray(), eye: center.clone().addScaledVector(away, (radius * 1.05) / viewY).toArray() };
+  }
+
+  async function look({ cast = [], map = null, mapTime = 0, eye, target, yaw = 0, pitch = 8, lens = 45, roll = 0, fog = null, back = 0x808080 }) {
+    for (const { figure } of shown) figure.dispose();
+    const actors = await Promise.all(cast.map(characterOf));
+    const place = map === null ? null : await placeOf(map, mapTime);
+    shown = [...(place ? [place] : []), ...actors];
+    const scene = new Scene();
+    for (const { figure } of shown) scene.add(figure.group);
+    const viewY = 0.75 * Math.atan((lens * Math.PI) / 180);
+    camera.fov = (2 * Math.atan(viewY) * 180) / Math.PI;
+    camera.updateProjectionMatrix();
+    const stand = (from, to) => {
+      camera.position.fromArray(from);
+      camera.lookAt(...to);
+      camera.rotateZ((roll * Math.PI) / 180);
+      camera.updateMatrixWorld();
+    };
+    stand(eye ?? [0, 0, -1], target ?? [0, 0, 0]);
+    renderer.setClearColor(fog ? (Math.round(fog[0] * 255) << 16) + (Math.round(fog[1] * 255) << 8) + Math.round(fog[2] * 255) : back);
+    const view = {
+      camera,
+      viewY,
+      toLight: new Vector3(-Math.SQRT1_2, 0, Math.SQRT1_2).applyQuaternion(camera.quaternion),
+      fog: fog && { color: fog.slice(0, 3), near: fog[3], far: fog[4] },
+      time: 0,
+    };
+    draw = () => {
+      place?.figure.update(place.place, view);
+      for (const { figure, character } of actors) figure.update(character, view);
+      renderer.render(scene, camera);
+    };
+    if (!eye) {
+      draw();
+      const found = standBack(shown.map(({ figure }) => figure), yaw, pitch, viewY);
+      stand(found.eye, target ?? found.target);
+      view.toLight.set(-Math.SQRT1_2, 0, Math.SQRT1_2).applyQuaternion(camera.quaternion);
+    }
+    draw();
+    const { calls, triangles } = renderer.info.render;
+    const names = actors.map(({ name, clips }) => name + (clips ? '' : ' (no such clip)'));
+    document.querySelector('output').textContent = [map === null ? '' : `place ${pad(map)}`, ...names, `${calls} draw calls`, `${triangles} triangles`].filter(Boolean).join(', ');
+    return { calls, triangles };
+  }
+
+  /** Milliseconds a frame: only this code and three.js, and until the picture is done. */
+  function measure(frames = 100) {
+    const gl = renderer.getContext();
+    const pixel = new Uint8Array(4);
+    const finish = () => gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixel);
+    draw();
+    finish();
+    let script = 0;
+    const start = performance.now();
+    for (let i = 0; i < frames; i += 1) {
+      const before = performance.now();
+      draw();
+      script += performance.now() - before;
+      finish();
+    }
+    return { script: script / frames, whole: (performance.now() - start) / frames };
+  }
+
+  Object.assign(window, { look, measure });
+
+  const number = (name, fallback) => (query.has(name) ? Number(query.get(name)) : fallback);
+  const numbers = listOf(query.get('chr')) ?? [];
+  if (numbers.length || query.has('map')) {
+    await look({
+      cast: numbers.map((chr, i) => ({
+        chr,
+        set: number('set', 1),
+        clip: number('clip', 0),
+        time: number('time', 0),
+        position: [(i - (numbers.length - 1) / 2) * 80, 0, 0],
+        scale: number('scale', 1),
+        edge: number('edge', 1),
+        uv: number('uv', null),
+        pin: number('pin', null),
+        ghosts: query.get('ghosts'),
+      })),
+      map: number('map', null),
+      mapTime: number('time', 0),
+      eye: listOf(query.get('eye')),
+      target: listOf(query.get('target')),
+      yaw: number('yaw', 0),
+      pitch: number('pitch', 8),
+      lens: number('lens', 45),
+      fog: listOf(query.get('fog')) ?? null,
+      back: Number(`0x${query.get('back') ?? '808080'}`),
+    });
+  }
+  window.ready = true;
+</script>

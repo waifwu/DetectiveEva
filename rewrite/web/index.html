@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detective Evangelion in the browser</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/web/style.css">
+  <link rel="stylesheet" href="/web/plain.css">
+  <!-- main.mjs tells of all other errors. This is for itself and the few files that it needs to do so. -->
+  <script type="module" src="/web/main.mjs" onerror="Object.assign(document.querySelector('#preloader'), { role: 'alert', textContent: 'The page couldn\'t load all its files. Check that the server is running, then reload.' })"></script>
+</head>
+<body>
+  <main class="game" id="game">
+    <h1 class="unseen">Detective Evangelion in the browser</h1>
+
+    <div class="screen" id="screen" tabindex="-1">
+      <canvas id="scene" width="1280" height="960" role="img" aria-label="Game picture"></canvas>
+      <p class="place plate" id="place" lang="ja" hidden></p>
+      <p class="no-3d plate" id="no-3d" hidden>This browser can't draw 3D, so this scene has no picture.</p>
+      <p class="subtitle" id="subtitle" lang="ja"></p>
+      <section class="message plate" id="message" aria-label="Message" hidden>
+        <p class="speaker plate" id="speaker" lang="ja" aria-hidden="true"></p>
+        <p class="lines" id="lines" lang="ja" aria-hidden="true"><span></span><span></span><span></span></p>
+        <button type="button" class="next" id="next" aria-label="Next line"></button>
+      </section>
+      <canvas id="windows" aria-hidden="true"></canvas>
+      <div id="hotspots" tabindex="-1"></div>
+      <p class="loading plate" id="loading" role="status" hidden>Loading</p>
+      <div class="scene-tools left">
+        <button type="button" class="plate" id="open-pause" hidden>Menu</button>
+      </div>
+      <div class="scene-tools">
+        <button type="button" class="plate" id="pause-fight" title="P" hidden>Pause</button>
+        <button type="button" class="plate" id="skip-scene" title="S" hidden>Skip scene</button>
+      </div>
+      <p class="unseen" id="spoken" lang="ja" aria-live="polite"></p>
+      <p class="unseen" id="told" role="status"></p>
+      <div class="preloader" id="preloader" role="progressbar" aria-label="Loading the game" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <p>Now loading</p>
+        <div class="track plate"></div>
+      </div>
+    </div>
+
+    <div class="touch" id="touch" hidden></div>
+
+    <div class="menu" id="menu"></div>
+  </main>
+
+  <dialog class="panel" id="saves" aria-labelledby="saves-title">
+    <header class="head">
+      <h1 id="saves-title">Save</h1>
+      <p class="hint" id="saves-hint" role="status"></p>
+    </header>
+    <ul class="slots" id="slots"></ul>
+    <form method="dialog"><button id="saves-close">Close</button></form>
+  </dialog>
+
+  <dialog class="panel" id="settings" aria-labelledby="settings-title"></dialog>
+
+  <dialog class="panel small" id="pausing" aria-labelledby="pausing-title">
+    <h1 id="pausing-title">Pause</h1>
+    <div class="ways" id="pause-ways"></div>
+  </dialog>
+
+  <dialog class="panel small" id="leaving" aria-labelledby="leaving-title" aria-describedby="leaving-note">
+    <h1 id="leaving-title">Go back to the title screen?</h1>
+    <p id="leaving-note"></p>
+    <form method="dialog" class="answers">
+      <button value="stay" autofocus>Keep playing</button>
+      <button value="leave">Title screen</button>
+    </form>
+  </dialog>
+</body>
+</html>
