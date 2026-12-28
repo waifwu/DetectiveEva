@@ -1,0 +1,355 @@
+@627 通行人
+ja: おいおい、何だよあれ？　ボウリング場の広告？
+en: Whoa, what's that? An ad for the bowling alley?
+
+@667 通行人
+ja: 気合入ってるなぁ……
+en: They really went all out...
+
+@719 通行人
+ja: あれは何のイベントですか？
+en: What's all that for? Some kind of event?
+
+@774 通行人
+ja: あのピンにサイズ合わせたボールも見てみたいね……
+en: I'd love to see the ball that goes with pins that size...
+
+@840 通行人
+ja: 新吉祥寺ボウルの宣伝？　あそこって人気あったっけ？
+en: An ad for New Kichijoji Bowl? Does anybody even go there?
+
+@907 通行人
+ja: なんだ、あの無性に倒したくなる造形は！
+en: What is it about that shape that makes me want to knock it over so bad?!
+
+@975
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1163 アスカ
+ja: 街中探すなんて気が遠くなるわ……ったく、あの３人は何考えてんのかしら！？
+en: Search the whole town? That'll take forever... Sheesh, what are those three thinking?!
+
+@1241 シンジ
+ja: トウジとケンスケは何も考えてないかも……
+en: Toji and Kensuke might not be thinking at all...
+
+@1302 レイ
+ja: 委員長はそんなことないと思う
+en: I don't think that's true of Class Rep.
+
+@1358 シンジ
+ja: うん、それは僕も思うよ
+en: Yeah, me neither.
+
+@1411 アスカ
+ja: ま、いいわ。街を歩いてテキトーに探してみましょう
+en: Oh, well. Let's just walk around town and see what turns up.
+
+@1519 アスカ
+ja: 街を歩いてテキトーに探してみましょう
+en: Let's just walk around town and see what turns up.
+
+@1578 レイ
+ja: 今はそれしかないと思うわ
+en: I think that's all we can do for now.
+
+@1794 アスカ
+ja: そうよ、そうよ！　中学生３人が見つからずに店外へ出るなんて不可能に等しいわ！
+en: Exactly! There's practically no way three junior high kids could get out of there without anybody seeing them!
+
+@1874 アスカ
+ja: ってことは、まだ店内にいるってことじゃない！　ファースト、あんたは気づかなかったの？
+en: Which means they're still inside! Didn't you figure that out, First?
+
+@1957 レイ
+ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
+en: It wasn't difficult. Even if I hadn't figured it out, someone would have, sooner or later...
+
+@2036 アスカ
+ja: 言ってくれるじゃない……
+en: Ooh, aren't we smug...
+
+@2090 シンジ
+ja: まぁ、ヒントが出てきてよかったよ
+en: Well, I'm just glad we've got a lead.
+
+@2202 シンジ
+ja: ３人がボウリング場の中にいたとすると、一体どこにいるんだろう？　僕らがあそこにいた時間を考えるとなさそうだし……
+en: If they're still inside the bowling alley, then where are they? We were there so long, you'd think we would've run into them...
+
+@2299 レイ
+ja: 私たちを避ける理由もないわ
+en: And they have no reason to avoid us.
+
+@2354 アスカ
+ja: 面倒かけてくれるわ、まったく！
+en: I swear, those three are such a pain!
+
+@2453 アスカ
+ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
+en: We're going to the bowling alley. If First is right, those three never left!
+
+@2606 アスカ
+ja: ったく、何よこんな時に！
+en: Argh, now of all times!
+
+@2660 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+en: What can we do? It's not like Angels are going to work around our schedule.
+
+@2732 アスカ
+ja: わかってるわよ、んなこと！
+en: I know that!
+
+@2829 アスカ
+ja: こっちよ！
+en: This way!
+
+@2876 シンジ
+ja: アスカに任せよう
+en: We should let Asuka take the lead.
+
+@2996 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+en: What are Misato and Ritsuko up to at a time like this?!
+
+@3060 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+en: I'm worried about Misato, sure, but what really surprises me is Ritsuko being gone.
+
+@3139 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+en: Dr. Akagi is often at HQ even on her days off.
+
+@3199 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+en: Those two are pushing middle age! They've got no business getting lost like little kids!
+
+@3274 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+en: If you said that to their faces, they'd kill you, Asuka.
+
+@3377 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+en: Misato and Ritsuko can wait. Let's go tell Aoba and the others to get back to HQ before we do anything else.
+
+@3455 レイ
+ja: 場所はボウリング場よ
+en: They're at the bowling alley.
+
+@3532
+ja: セリフ追加待ち
+en: (line to be added)
+
+@3583
+ja: セリフ追加待ち
+en: (line to be added)
+
+@3615
+ja: 会話
+en: Talk
+
+@3758 シンジ
+ja: （ん？　……あれは）
+en: (Hm? ...Isn't that...?)
+
+@3848 シンジ
+ja: （みんなあの巨大なピンを見上げてる……まぁ見ない方がおかしいか……）
+en: (Everybody's looking up at those giant pins... Well, it'd be weird if they weren't.)
+
+@3968 シンジ
+ja: （さて、通行人に話を聞いてみよう）
+en: (Okay, I'll try asking some people on the street.)
+
+@4003 シンジ
+ja: （なるべく、たくさんの場所に回って聞きたいけど……）
+en: (I should cover as much ground as I can...)
+
+@4068 シンジ
+ja: （そういえば、ボウリング場があるんだっけ？　そこにも行ってみよう）
+en: (Oh, right, there's the bowling alley, too. I should go check it out.)
+
+@4174
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4266 シンジ
+ja: （ん？　……あれは）
+en: (Hm? ...Isn't that...?)
+
+@4335 シンジ
+ja: （巨大ボウリングピンが見える……いったい、あれは何なんだろう？）
+en: (There they are, those giant bowling pins... What in the world could they be?)
+
+@4469 シンジ
+ja: （あそこにいるのは……）
+en: (Over there... Isn't that...?)
+
+@4540 シンジ
+ja: （巨大ボウリングピンは今も佇んでいる。死徒なのか、とも思ったけれど、ネルフシーバーの反応はない）
+en: (The giant bowling pins are still standing there. I thought they might be an Angel, but the transceiver isn't picking up a signal.)
+
+@4677 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+en: (There are a lot of people on the streets. If an Angel went on a rampage here, it'd be a disaster...)
+
+@4806 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+en: (None of these people know an Angel's shown up. I hope we can take care of it before there's a panic...)
+
+@4908
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4959
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4991
+ja: 調べる
+en: Examine
+
+@5196 シンジ
+ja: あれ、どうして……
+en: Huh? What are you doing here...?
+
+@5221 冬月
+ja: うむ、私用で人と会う約束があるんだが……
+en: Mm. I'm supposed to be meeting someone. A private matter. The thing is...
+
+@5279 シンジ
+ja: 何か困ったことでもあるんですか？
+en: Is something wrong?
+
+@5332 冬月
+ja: …………
+en: ......
+
+@5352 冬月
+ja: サイフを忘れて電車に乗れんのだ
+en: I've forgotten my wallet. I can't get on the train.
+
+@5405 シンジ
+ja: え？
+en: Huh?
+
+@5444 冬月
+ja: すまんが、２００円ほど貸してくれないか？
+en: I'm sorry to ask, but could you lend me 200 yen or so?
+
+@5502 シンジ
+ja: い、いいですけど
+en: S-sure...
+
+@5547 冬月
+ja: 悪いな
+en: Much obliged.
+
+@5645 冬月
+ja: すまん、帰りの電車代も貸してもらえないか？
+en: Sorry, could I also borrow the fare for the trip back?
+
+@5682 冬月
+ja: ついでに新聞代ももらえるとありがたい
+en: And while you're at it, enough for a newspaper would be much appreciated.
+
+@5738 シンジ
+ja: は、はい……
+en: O-okay...
+
+@5781 冬月
+ja: それから、このことは碇には黙っていてくれ……面倒だからな
+en: One more thing. Not a word of this to Ikari... to your father, that is. I don't need the headache.
+
+@5847 シンジ
+ja: わかりました……
+en: I understand...
+
+@5995 シンジ
+ja: どうしたんですか？　こんなところで
+en: What brings you out here?
+
+@6049 冬月
+ja: 用事を済ませて、今から本部に帰るところだ……しかし、暑いな
+en: I've finished my business, and I'm just heading back to HQ... Whew, it certainly is hot.
+
+@6116 アスカ
+ja: 確かに、今日は日差しが強いわね
+en: You can say that again. The sun's brutal today.
+
+@6168 冬月
+ja: そうだ。飲み物でもおごろう。捜査で歩き続けて、疲れているだろう？
+en: I have an idea. Let me buy you all something to drink. You must be tired after all that legwork.
+
+@6237 レイ
+ja: でも……
+en: But...
+
+@6257 冬月
+ja: かまわんさ。時には休憩も必要だ
+en: It's quite all right. Everyone needs a rest now and then.
+
+@6310 アスカ
+ja: やったー！
+en: Yay!
+
+@6352 冬月
+ja: そこの自動販売機でいいかな？
+en: Will that vending machine do?
+
+@6404 シンジ
+ja: はい、ありがとうございます
+en: Yes, that's fine. Thank you.
+
+@6485 アスカ
+ja: わたし、コーラね
+en: I'll have a cola.
+
+@6539 レイ
+ja: お茶
+en: Tea.
+
+@6577 シンジ
+ja: ボクはオレンジジュースで
+en: Orange juice for me, please.
+
+@6641 冬月
+ja: ああ、わかった。私はコーヒーでも……
+en: Very well. And I'll have a coffee...
+
+@6696 冬月
+ja: …………
+en: ......
+
+@6759 冬月
+ja: なんだと！！
+en: Good Lord!!
+
+@6850 シンジ
+ja: ど、どうしたんですか！？
+en: Wh-what's wrong?!
+
+@6899 冬月
+ja: 小銭がない
+en: I have no change.
+
+@6960 アスカ
+ja: え～！
+en: Awww!
+
+@7000 冬月
+ja: 期待させておいてすまないが、また次の機会ということにしてくれないか？
+en: I'm sorry I got your hopes up. Could we make it some other time?
+
+@7079 レイ
+ja: 残念
+en: That's a shame.
+
+@7119 シンジ
+ja: うん、そうだね
+en: Yeah, it is.
+
+@7163 冬月
+ja: すまない
+en: My apologies.

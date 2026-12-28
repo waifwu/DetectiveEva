@@ -1,0 +1,1023 @@
+@210 シンジ
+ja: この写真を見てください
+en: Please take a look at this photo.
+
+@434 シンジ
+ja: あなたを襲ったのは、この子に間違いありませんか？
+en: Is this definitely the girl who attacked you?
+
+@495 ネルフ隊員
+ja: ……一瞬のことでしたから……でも、綾波レイではなく、この子だったと思います……
+en: ...It was all over in an instant... But I think it was this girl, not Rei Ayanami...
+
+@580 シンジ
+ja: 思います、か……証言としては弱い。あの、他に何か覚えていませんか？　どんな些細なことでもいいんです
+en: "I think," huh... That's weak, as testimony goes. Um, do you remember anything else? Anything at all, no matter how small.
+
+@678 ネルフ隊員
+ja: ……ううん……うっ、アタマが割れるように痛い……！
+en: ...Nnngh... Ugh, my head... It's splitting...!
+
+@734 看護士
+ja: すみませんが、これ以上のお話は……
+en: I'm sorry, but I can't let him talk any longer...
+
+@797 シンジ
+ja: わかりました。協力ありがとうございました。お大事に
+en: All right. Thank you for your help. Take care of yourself.
+
+@946 シンジ
+ja: あの……監視カメラの映像とかってないんですか？　綾波さんが病室を出入りしたことがわかるような……
+en: Um... You wouldn't have any security camera footage, would you? Something that shows Ayanami going in or out of her room...?
+
+@1052 看護士
+ja: プライバシーの問題がありますから、そういうのは……
+en: It's a privacy issue, so I'm afraid we can't...
+
+@1123 シンジ
+ja: そうですか……
+en: Oh...
+
+@1161 看護士
+ja: それより、彼女の持ち物、持っていっていただけませんか？　こちらで処分するわけにも行きませんし……
+en: Actually, could you take her belongings with you? We can't very well just throw them away...
+
+@1258 シンジ
+ja: 持ち物……はあ……
+en: Her belongings... Uh, sure...
+
+@1390 シンジ
+ja: 何か手がかりはないかな……
+en: Maybe there's some kind of clue here...
+
+@1623 シンジ
+ja: 綾波さんの匂いがする……
+en: It smells like Ayanami...
+
+@1699 シンジ
+ja: ……って、そういう問題じゃない。このケガ……こんなケガをしたのに、まだ犯人を追いかけようとしてたなんて……
+en: ...I mean, that's not the point. Look how badly she was hurt... Injuries like these, and she was still going to go after the killer...
+
+@1882 シンジ
+ja: こここここれは……見ちゃダメだ、見ちゃダメだ見ちゃダメだ見ちゃダメだ……でも、捜査なんだ、こ、これは……
+en: Th-th-th-these are... I mustn't look, I mustn't look, I mustn't look, I mustn't look... But this is an investigation. Th-this is...
+
+@1987 シンジ
+ja: …………
+en: ......
+
+@2148 シンジ
+ja: 父さんの写真だ……どうして、こんなもの持ってるんだろ……
+en: A photo of Father... Why would she have something like this...?
+
+@2333 シンジ
+ja: このメガネ……綾波さんのものにしてはずいぶんおっさんクサイな……
+en: These glasses... They're Ayanami's? They look more like some old guy's...
+
+@2440 シンジ
+ja: ず、ずいぶん度の強いメガネだな。目が悪いのかな……メガネといえば、アオイさんはメガネなしで書類が読めるのかな……
+en: Wh-whoa, that's a really strong prescription. Are her eyes that bad...? Speaking of glasses, I wonder if Aoi can even read without hers...
+
+@2736 シンジ
+ja: それにしても……彼女のケガ、やっぱり歩けるような状態じゃないよ……ん？　ケガ……！？
+en: Still... with injuries like that, Ayanami really was in no condition to walk... Wait... Injuries...?!
+
+@2855 シンジ
+ja: ケガ……そうか、監視カメラに映った綾波さんは……！！
+en: Injuries... That's it! The Ayanami on the security camera was...!!
+
+@3083 ミサト
+ja: そしたらスミスのやつ、こういったんですよ。『おいおい、それはウチのワイフだよ！』
+en: So then Smith goes, "Hey, hey, that's my wife!"
+
+@3188 ミサト
+ja: あ、あの……面白くなかったかしら？
+en: U-um... Wasn't that funny?
+
+@3278 キール
+ja: 当たり前だ！　我々をバカにする気か！　これ以上歌も寒いジョークも必要ない！　さあ、証明してみせろ！　綾波レイの無実を！
+en: Of course it was not! Do you take us for fools?! We need no more of your songs or your feeble jokes! Now, prove it to us! Prove that Rei Ayanami is innocent!
+
+@3385 ミサト
+ja: ……それは……
+en: ...Well, that's...
+
+@3440 キール
+ja: できんというのならば、審判はここまでとし、結審する
+en: If you cannot, this trial ends here, and we shall pass judgment.
+
+@3513 ミサト
+ja: そ、その前に、もうひとつお話が……
+en: B-but first, I've got just one more story...
+
+@3598 キール
+ja: やめろと言っているのだ！
+en: Enough, I say!
+
+@3675 ミサト
+ja: ……くっ
+en: ...Ngh.
+
+@3769 レイ
+ja: …………
+en: ......
+
+@3821 カヲル
+ja: ミサトさん。あなたの努力には、心から敬意を表しますよ。でも、ここまでのようですね。キール委員長、審判を！
+en: Misato. You have my deepest respect for your efforts. But it would seem that this is as far as you go. Chairman Keel, your verdict!
+
+@3921 キール
+ja: うむ……では、審判を下す。被告、綾波レイは……死徒……
+en: Hm... Then I shall deliver the verdict. The defendant, Rei Ayanami, is... an Angel...
+
+@4012 シンジ
+ja: 異議あり！
+en: Objection!
+
+@4800 シンジ
+ja: 繰り返します。ネルフは被告、綾波レイの完全な無実を主張します！
+en: I repeat. NERV asserts the complete innocence of the defendant, Rei Ayanami!
+
+@5016 キール
+ja: よかろう。そこまで言うからには、確たる証拠があるのだろうな？
+en: Very well. If you are willing to go that far, I take it that you have solid evidence?
+
+@5141 シンジ
+ja: あります
+en: I do.
+
+@5193 キール
+ja: ならば、証明してみせるが良い。改めて審判を始めよう。ゼーレ代表、渚カヲル、始めよ
+en: Then let us see you prove it. We shall begin the trial anew. Kaworu Nagisa, representing SEELE, proceed.
+
+@5305 カヲル
+ja: はい……
+en: As you wish...
+
+@5457 カヲル
+ja: 碇シンジ君、いきなりだけど、ボクはキミの主張を全面的に否定する。今回の事件は、２つの殺人事件からなっている
+en: Forgive me for being so abrupt, Shinji Ikari, but I reject your claim in its entirety. What we have here are two murder cases.
+
+@5541 カヲル
+ja: 昨日の午後、吉祥寺区で発生した第１の事件。被害者は、殺害された１年Ａ組の香椎ユキと多数の警察官
+en: The first took place yesterday afternoon in the Kichijoji district. The murder victims: Yuki Kashii of Class 1-A, and a large number of police officers.
+
+@5619 カヲル
+ja: 第壱中学の美術室前で起こった第２の事件。被害者は加古ナツコと、軽傷を負ったネルフ隊員３名
+en: The second took place outside the art room of First Junior High. The victims: Natsuko Kako, and three NERV personnel, who suffered minor injuries.
+
+@5694 カヲル
+ja: 事件の犯人は謎の生命体・死徒だ。自在に姿を変化させる死徒だが、第２の事件では、犯行の様子をネルフの隊員たちが目撃し、監視カメラにも記録されている
+en: The culprit is the mysterious life-form called the Angel. It changes its shape at will, but in the second case, NERV personnel witnessed the crime, and a security camera recorded it as well.
+
+@5843 カヲル
+ja: そう、そしてその死徒とは……ご覧の通り、被告・綾波レイに他なりません！
+en: And that Angel, as you can see for yourselves, is none other than the defendant, Rei Ayanami!
+
+@5957 レイ
+ja: …………
+en: ......
+
+@6010 カヲル
+ja: これは、いわば『現行犯』なのです
+en: In effect, she was caught in the act.
+
+@6105 シンジ
+ja: 確かに、ボクを含め、多くの人々が『死徒』の犯行を目撃しました。しかし、それは『綾波さん』ではありません
+en: It's true that a lot of people, including me, saw the Angel commit that crime. But that was not Ayanami.
+
+@6235 キール
+ja: キミは、渚カヲルの説明を聞いていなかったのかね？
+en: Were you not listening to Kaworu Nagisa's explanation?
+
+@6308 シンジ
+ja: 聞いていました。だから、訂正したんです。ボクたちが見たのは『死徒』であって、そこにいる本物の綾波さんではないと！
+en: I was listening. That's why I'm correcting it. What we saw was the Angel, not the real Ayanami, who's right there!
+
+@6413 カヲル
+ja: 本物の綾波レイ……？
+en: The real Rei Ayanami...?
+
+@6472 シンジ
+ja: 本物の綾波さんは、その時、病院にいました
+en: The real Ayanami was in the hospital at that time.
+
+@6541 カヲル
+ja: アリバイはない
+en: She has no alibi.
+
+@6597 シンジ
+ja: アリバイなんて問題じゃない。問題なのは、なぜ、綾波さんが病院にいたか、ってことだよ。そして、それは、彼女が死徒ではない証拠なんだ
+en: This isn't about her alibi. It's about WHY Ayanami was in the hospital. And that reason proves she's not the Angel.
+
+@6710 カヲル
+ja: …………？
+en: ......?
+
+@6764 キール
+ja: 碇シンジ、わかるように証拠を提示せよ
+en: Shinji Ikari, present your evidence in a way that we can understand.
+
+@6831 シンジ
+ja: はい……
+en: Yes, sir...
+
+@7186 キール
+ja: 本当にそれは証拠となるのかね？
+en: Is that truly evidence?
+
+@7241 シンジ
+ja: は、はい……たぶん……
+en: Y-yes... Probably...
+
+@7292 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+en: A vague word like "probably" won't do in a court of law, Shinji.
+
+@7359 ミサト
+ja: シンジ君、偽者と比較するには本物しかないでしょう。頭では理解しているはずよ、しっかりして
+en: Shinji, the only thing you can compare a fake to is the real thing, right? You know that already. Now pull yourself together!
+
+@7443 シンジ
+ja: は、はい
+en: R-right.
+
+@7565 キール
+ja: それが証拠だと言うのかね？
+en: You claim that this is evidence?
+
+@7618 シンジ
+ja: え、えっと……
+en: U-um...
+
+@7665 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+en: Shinji... I'm deeply disappointed in you. I thought there was more to you than this...
+
+@7735 ミサト
+ja: シンジ君……
+en: Shinji...
+
+@7781 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+en: Chairman Keel. Any more of this would be a waste of time. Your verdict, please.
+
+@7843 キール
+ja: うむ、そのようだな
+en: Hm. So it would seem.
+
+@7892 キール
+ja: 被告、綾波レイを有罪とする！
+en: The defendant, Rei Ayanami, is found guilty!
+
+@7946 シンジ
+ja: そんな……
+en: No...
+
+@7990 レイ
+ja: ……さようなら
+en: ...Goodbye.
+
+@8052 シンジ
+ja: こんなはずじゃ……
+en: It wasn't supposed to turn out like this...
+
+@8112 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+en: (Ayanami was found guilty, and SEELE took her away. I couldn't save her...)
+
+@8180 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+en: (And so my first case was also my last...)
+
+@8337 シンジ
+ja: ボクの提示する証拠は……！
+en: The evidence I present is...!
+
+@8419 シンジ
+ja: 被告人、綾波レイ、本人です！
+en: The defendant herself, Rei Ayanami!
+
+@8493 キール
+ja: からかっているのか、碇シンジ
+en: Are you mocking us, Shinji Ikari?
+
+@8550 シンジ
+ja: ボクは大マジメですよ、キール委員長。ここにいる彼女と、監視カメラの映像の彼女を見比べてください！
+en: I'm dead serious, Chairman Keel. Please compare the Ayanami who's here with the one in the security footage!
+
+@8664 シンジ
+ja: 画像の綾波さんは返り血を浴びてはいるものの、無傷です。しかし、ここにいる綾波さんは、体中に大ケガを負っています。これは昨日、新吉祥寺駅前で死徒との交戦中に受けた傷です。そして、それが綾波さんが入院した理由なんです。だから、彼女が病院にいたことが、彼女が死徒ではない、という大きな証拠なんです
+en: The Ayanami on camera has her victim's blood on her, but no injuries. The one here is covered in serious wounds, from fighting the Angel yesterday outside New Kichijoji Station. That's why she was in the hospital, and it's strong evidence she isn't the Angel!
+
+@8852 キール
+ja: ……なるほど
+en: ...Indeed.
+
+@8931 ミサト
+ja: シンジ君、ナイス！
+en: Nice one, Shinji!
+
+@8995 カヲル
+ja: 喜ぶのはまだ早い。碇シンジ君、キミの主張は一理あるが、穴だらけだ
+en: It's too early to celebrate. Shinji Ikari, there is something to your argument, but it's full of holes.
+
+@9069 シンジ
+ja: …………？
+en: ......?
+
+@9117 カヲル
+ja: さっきも言ったように、綾波レイにはアリバイがない。第四武州病院に彼女が存在した記録は午後２時４０分まで。その後明確な理由もなく忽然と姿をけしてしまった。そして、それは、死徒が学校で暴れていた時間と一致する
+en: As I said before, Rei Ayanami has no alibi. Fourth Bushu Hospital has no record of her after 2:40 p.m. She vanished into thin air, for no clear reason. And that coincides with the time when the Angel was running wild at the school.
+
+@9262 ミサト
+ja: あっ……！
+en: Oh...!
+
+@9312 カヲル
+ja: でもね、碇シンジ君。ここにいる綾波レイを拘束したのは君自身だよ。しかも死徒によって破壊された理科室でね
+en: But you see, Shinji Ikari, it was you who took this Rei Ayanami into custody. In the very science lab the Angel had destroyed, no less.
+
+@9406 キール
+ja: なるほど。渚カヲルの主張は、非常に合理的だと言える
+en: Indeed. Kaworu Nagisa's argument is eminently logical.
+
+@9474 シンジ
+ja: …………ふふっ
+en: ...Heh.
+
+@9524 キール
+ja: 碇シンジ、その笑みは何を意味する？
+en: Shinji Ikari, what is the meaning of that smile?
+
+@9584 シンジ
+ja: カヲル君の言うとおりなら、おかしな点があります
+en: If Kaworu is right, then there's something odd here.
+
+@9650 キール
+ja: おかしな点？
+en: Something odd?
+
+@9699 シンジ
+ja: 仮に死徒が街で綾波さんに出会ったとしましょう。でも、どうしてわざわざ綾波さんに擬態する必要があるんですか？　他の人間にだって擬態できるのに、綾波さんになって、わざわざ病院に行く必要はないはずです
+en: Let's suppose the Angel ran into Ayanami in town. Why would it go out of its way to mimic her? It could've mimicked anybody. It had no reason to turn into Ayanami and go all the way to the hospital.
+
+@9839 カヲル
+ja: 綾波レイに擬態することで、何らかのメリットがあるに違いない
+en: There must be some advantage to mimicking Rei Ayanami.
+
+@9911 シンジ
+ja: それは何ですか？
+en: And what's that?
+
+@9962 カヲル
+ja: 調査中とだけ言っておこう
+en: Let's just say that it's under investigation.
+
+@10017 ミサト
+ja: 苦しいわね、渚カヲル！
+en: You're grasping at straws, Kaworu Nagisa!
+
+@10071 カヲル
+ja: だが、死徒が綾波レイ以外の人物に擬態しているという証拠はない
+en: But there is no evidence that the Angel is mimicking anyone other than Rei Ayanami.
+
+@10144 シンジ
+ja: 証拠ならあります……！
+en: I do have evidence...!
+
+@10198 カヲル
+ja: 何……？
+en: What...?
+
+@10245 キール
+ja: ならば、その証拠を提示せよ！
+en: Then present that evidence!
+
+@10619 キール
+ja: 本当にそれは証拠となるのかね？
+en: Is that truly evidence?
+
+@10674 シンジ
+ja: は、はい……たぶん……
+en: Y-yes... Probably...
+
+@10725 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+en: A vague word like "probably" won't do in a court of law, Shinji.
+
+@10792 ミサト
+ja: 何やってるの、シンジ君。死徒が人間に擬態できる証拠よ。落ち着いて考えてみれば、すぐにわかるはずよ
+en: What are you doing, Shinji? You need evidence that the Angel can mimic humans. If you calm down and think about it, you'll get it right away.
+
+@10880 シンジ
+ja: は、はい
+en: R-right.
+
+@11005 キール
+ja: それが証拠だと言うのかね？
+en: You claim that this is evidence?
+
+@11058 シンジ
+ja: え、えっと……
+en: U-um...
+
+@11105 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+en: Shinji... I'm deeply disappointed in you. I thought there was more to you than this...
+
+@11175 ミサト
+ja: シンジ君……
+en: Shinji...
+
+@11221 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+en: Chairman Keel. Any more of this would be a waste of time. Your verdict, please.
+
+@11283 キール
+ja: うむ、そのようだな
+en: Hm. So it would seem.
+
+@11332 キール
+ja: 被告、綾波レイを有罪とする！
+en: The defendant, Rei Ayanami, is found guilty!
+
+@11386 シンジ
+ja: そんな……
+en: No...
+
+@11430 レイ
+ja: ……さようなら
+en: ...Goodbye.
+
+@11477 シンジ
+ja: こんなはずじゃ……
+en: It wasn't supposed to turn out like this...
+
+@11537 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+en: (Ayanami was found guilty, and SEELE took her away. I couldn't save her...)
+
+@11605 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+en: (And so my first case was also my last...)
+
+@11856 シンジ
+ja: 証拠は……これです！
+en: My evidence is... this!
+
+@11960 カヲル
+ja: これは……？　美術室前で殺害された、加古ナツコ……！
+en: This is...? The girl who was murdered outside the art room... Natsuko Kako...!
+
+@12035 シンジ
+ja: そう、タイムスタンプを見てもらえばわかるように、事件後に撮影された、被害者・加古ナツコの写真です
+en: That's right. This is the victim, Natsuko Kako. And as you can tell from the time stamp, the photo was taken AFTER the murder.
+
+@12132 キール
+ja: 事件後だと？　殺害された人物が、事件後に撮影されているということは……つまり……
+en: After the murder? If the victim was photographed after her own death, then... that means...
+
+@12221 シンジ
+ja: そう、死徒は綾波さんの姿を捨て、加古ナツコに擬態したんです！
+en: Yes. The Angel cast off Ayanami's form and took on Natsuko Kako's!
+
+@12300 ミサト
+ja: シンジ君、よくこんな写真見つけたわね！　どう、渚カヲル？
+en: Shinji, how did you ever find a photo like that?! Well, Kaworu Nagisa? What do you say to that?
+
+@12469 カヲル
+ja: どうもなにも、この写真では、何の証拠にもなりませんよ、葛城ミサトさん？
+en: What is there to say? This photo isn't evidence of anything, Misato Katsuragi.
+
+@12553 ミサト
+ja: えっ……？
+en: Huh...?
+
+@12607 カヲル
+ja: よく見てください。この写真に写っている女の子は、非常に色白だ。でも、殺害された加古ナツコは……
+en: Please look closely. The girl in this photo is very pale. But the Natsuko Kako who was murdered was...
+
+@12725 ミサト
+ja: ああっ……小麦色だわ！
+en: Oh...! She had a deep tan!
+
+@12785 シンジ
+ja: さすがはカヲル君。良く気づいたね
+en: Nothing gets past you, Kaworu. Good catch.
+
+@12850 カヲル
+ja: キミの地道な捜査には敬服する。しかし、この写真に写っているのは彼女そっくりの別人の可能性が高い。死徒が彼女をコピーしたなら、こんな色白にはならないはずだ
+en: I admire your painstaking work. However, the girl in this photo is most likely someone else who looks just like her. If the Angel had copied her, she wouldn't be this pale.
+
+@12975 ミサト
+ja: くっ……！
+en: Ngh...!
+
+@13029 シンジ
+ja: そうかな……
+en: Are you sure about that...?
+
+@13084 カヲル
+ja: えっ……？
+en: What...?
+
+@13138 シンジ
+ja: 色白だからこそ、ボクは、これが死徒だと言ってるんだよ！
+en: It's BECAUSE she's pale that I'm saying she's the Angel!
+
+@13214 ミサト
+ja: シンジ君……！？
+en: Shinji...?!
+
+@13271 キール
+ja: どういうことかね？　我々にわかるように、根拠を提示した上で、説明したまえ
+en: What do you mean? State your grounds, and explain yourself in terms that we can understand.
+
+@13356 シンジ
+ja: はい。色白の彼女が死徒だという根拠は……
+en: Yes, sir. The proof that the pale girl is the Angel is...
+
+@13724 キール
+ja: 本当にそれは証拠となるのかね？
+en: Is that truly evidence?
+
+@13779 シンジ
+ja: は、はい……たぶん……
+en: Y-yes... Probably...
+
+@13830 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+en: A vague word like "probably" won't do in a court of law, Shinji.
+
+@13897 ミサト
+ja: しっかりして、シンジ君。今は何の話をしているかわかっていれば、すぐにわかるはずよ！
+en: Pull yourself together, Shinji. Just remember what we're talking about right now, and you'll get it right away!
+
+@13978 シンジ
+ja: は、はい
+en: R-right.
+
+@14105 キール
+ja: それが証拠だと言うのかね？
+en: You claim that this is evidence?
+
+@14158 シンジ
+ja: え、えっと……
+en: U-um...
+
+@14205 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+en: Shinji... I'm deeply disappointed in you. I thought there was more to you than this...
+
+@14275 ミサト
+ja: シンジ君……
+en: Shinji...
+
+@14321 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+en: Chairman Keel. Any more of this would be a waste of time. Your verdict, please.
+
+@14383 キール
+ja: うむ、そのようだな
+en: Hm. So it would seem.
+
+@14432 キール
+ja: 被告、綾波レイを有罪とする！
+en: The defendant, Rei Ayanami, is found guilty!
+
+@14486 シンジ
+ja: そんな……
+en: No...
+
+@14530 レイ
+ja: ……さようなら
+en: ...Goodbye.
+
+@14592 シンジ
+ja: こんなはずじゃ……
+en: It wasn't supposed to turn out like this...
+
+@14652 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+en: (Ayanami was found guilty, and SEELE took her away. I couldn't save her...)
+
+@14720 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+en: (And so my first case was also my last...)
+
+@14912 シンジ
+ja: ここに、根拠があります！
+en: The proof is right here!
+
+@15034 シンジ
+ja: 死徒は、人間の血を吸い、そこから抽出したＤＮＡをコピーし、その体内で再生することで、自らをクローン化します。つまり、その人間の本来あるべき姿に変化するわけです
+en: When an Angel drinks a human's blood, it extracts the DNA, copies it, and reproduces it inside its own body. That's how it turns itself into a clone. In other words, it takes on that person's natural appearance.
+
+@15162 キール
+ja: その理屈はわかった。だから何だというのだ？
+en: I understand the theory. But what of it?
+
+@15232 シンジ
+ja: 被害者の加古ナツコは、死体検分からもわかるように、全身こんがりと日焼けしていました
+en: As the examination of the body showed, the victim, Natsuko Kako, was deeply tanned from head to toe.
+
+@15322 カヲル
+ja: …………
+en: ......
+
+@15375 シンジ
+ja: ですが、もともとの肌は小麦色ではないのです！　死徒が加古ナツコのＤＮＡを使って自分をクローン化したのなら、その肌の色は……
+en: But she wasn't born with that tan! If the Angel used Natsuko Kako's DNA to turn itself into a clone, then its skin should be...
+
+@15485 シンジ
+ja: 白いはずです
+en: Pale.
+
+@15544 シンジ
+ja: もちろん、加古ナツコそっくりの色白な生徒が、第壱中学にいないことの裏付けも取ってあります
+en: And of course, I've also confirmed that there's no pale student at First Junior High who looks just like Natsuko Kako.
+
+@15637 ミサト
+ja: すごい、すごいわ、シンジ君！
+en: Wow! That's amazing, Shinji!
+
+@15779 キール
+ja: ならば死徒は今、その生徒に成りすましていると言うのかね？
+en: Are you saying, then, that the Angel is now posing as that student?
+
+@15856 シンジ
+ja: そうは思いません。残念ながら、その後、街での彼女の目撃情報はありません。おそらく、別の人物になりすましていると考えられます
+en: I don't think so. Unfortunately, nobody has reported seeing her in town since then. It's probably posing as somebody else.
+
+@15966 カヲル
+ja: 何だって！？　キミは、その人物に心当たりがあるのかい？
+en: What?! Do you have someone in mind?
+
+@16042 シンジ
+ja: ……もちろん
+en: ...Of course.
+
+@16097 カヲル
+ja: …………！！
+en: ......!!
+
+@16152 キール
+ja: ならば、その人物とは誰なのだ？
+en: Then who is this person?
+
+@16216 シンジ
+ja: それは……
+en: It's...
+
+@16563 キール
+ja: 本当にその人物が死徒なのかね？
+en: Is that person truly the Angel?
+
+@16618 シンジ
+ja: は、はい……たぶん……
+en: Y-yes... Probably...
+
+@16669 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+en: A vague word like "probably" won't do in a court of law, Shinji.
+
+@16736 ミサト
+ja: 最も疑わしいのは誰なのか。思い当たる人物がいるんじゃないの？
+en: Who looks the most suspicious? Doesn't somebody come to mind?
+
+@16806 シンジ
+ja: は、はい
+en: Y-yes.
+
+@16929 キール
+ja: その人物が死徒だと言うのかね？
+en: You claim that this person is the Angel?
+
+@16984 シンジ
+ja: え、えっと……
+en: U-um...
+
+@17031 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+en: Shinji... I'm deeply disappointed in you. I thought there was more to you than this...
+
+@17101 ミサト
+ja: シンジ君……
+en: Shinji...
+
+@17147 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+en: Chairman Keel. Any more of this would be a waste of time. Your verdict, please.
+
+@17209 キール
+ja: うむ、そのようだな
+en: Hm. So it would seem.
+
+@17258 キール
+ja: 被告、綾波レイを有罪とする！
+en: The defendant, Rei Ayanami, is found guilty!
+
+@17312 シンジ
+ja: そんな……
+en: No...
+
+@17356 レイ
+ja: ……さようなら
+en: ...Goodbye.
+
+@17418 シンジ
+ja: こんなはずじゃ……
+en: It wasn't supposed to turn out like this...
+
+@17478 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+en: (Ayanami was found guilty, and SEELE took her away. I couldn't save her...)
+
+@17546 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+en: (And so my first case was also my last...)
+
+@17749 シンジ
+ja: ……この人、最上アオイです
+en: ...Her. Aoi Mogami.
+
+@17813 ミサト
+ja: アオイが……！？　ウソでしょ？
+en: Aoi...?! You're kidding, right?
+
+@17871 シンジ
+ja: ウソじゃありません
+en: No, I'm not.
+
+@17939 カヲル
+ja: 最上アオイを死徒だとする根拠はあるのかい？
+en: Do you have any grounds for calling Aoi Mogami the Angel?
+
+@18009 シンジ
+ja: 根拠なしで、人を死徒扱いはできないよ
+en: Well, you can't call a person an Angel without proof, can you?
+
+@18078 カヲル
+ja: …………
+en: ......
+
+@18131 キール
+ja: ならば、その根拠を示すのだ
+en: Then show us that proof.
+
+@18193 シンジ
+ja: はい。その根拠となるのは……
+en: Yes, sir. My proof is...
+
+@18567 キール
+ja: 本当にそれは証拠となるのかね？
+en: Is that truly evidence?
+
+@18622 シンジ
+ja: は、はい……たぶん……
+en: Y-yes... Probably...
+
+@18673 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+en: A vague word like "probably" won't do in a court of law, Shinji.
+
+@18740 ミサト
+ja: 今はレイの話をしていたわけじゃないのよ。気を使う必要はないわ。……真実を明かしなさい。それがあなたの使命なのよ
+en: We're not talking about Rei anymore. You don't have to spare anybody's feelings. ...Bring the truth to light. That's your mission.
+
+@18836 シンジ
+ja: は、はい
+en: R-right.
+
+@18963 キール
+ja: それが証拠だと言うのかね？
+en: You claim that this is evidence?
+
+@19016 シンジ
+ja: え、えっと……
+en: U-um...
+
+@19063 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+en: Shinji... I'm deeply disappointed in you. I thought there was more to you than this...
+
+@19133 ミサト
+ja: シンジ君……
+en: Shinji...
+
+@19179 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+en: Chairman Keel. Any more of this would be a waste of time. Your verdict, please.
+
+@19241 キール
+ja: うむ、そのようだな
+en: Hm. So it would seem.
+
+@19290 キール
+ja: 被告、綾波レイを有罪とする！
+en: The defendant, Rei Ayanami, is found guilty!
+
+@19344 シンジ
+ja: そんな……
+en: No...
+
+@19388 レイ
+ja: ……さようなら
+en: ...Goodbye.
+
+@19450 シンジ
+ja: こんなはずじゃ……
+en: It wasn't supposed to turn out like this...
+
+@19510 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+en: (Ayanami was found guilty, and SEELE took her away. I couldn't save her...)
+
+@19578 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+en: (And so my first case was also my last...)
+
+@19847 シンジ
+ja: この写真です
+en: These photos.
+
+@19904 シンジ
+ja: まず、１枚目の写真を見てください。この写真では、アオイさんはメガネを着用しています。彼女のメガネを拾った際に確かめましたが近眼用で、かなり強い度数のものでした。おそらく、メガネなしでは歩くのもおぼつかないはずです
+en: Please look at the first photo. Here, Aoi's wearing her glasses. I checked them when I picked them up. She's nearsighted, and it's a really strong prescription. Without them, she'd probably have trouble even walking.
+
+@20059 ミサト
+ja: でも、２枚目の写真では、メガネなしで本を読んでるわね？
+en: But in the second one, she's reading a book without her glasses, isn't she?
+
+@20135 シンジ
+ja: そうなんです。これは、昨日の事件後に、相田ケンスケが盗み撮りしたアオイさんの写真です。ボクも同様の現場を目撃しましたが、アオイさんはメガネなしで名簿を読んでいました
+en: Exactly. Kensuke Aida secretly took this photo of Aoi after yesterday's murder. I saw the same kind of thing myself: Aoi was reading the class roster without her glasses.
+
+@20276 カヲル
+ja: コンタクトの可能性だって考えられる
+en: She might simply be wearing contacts.
+
+@20342 シンジ
+ja: コンタクトじゃないよ
+en: She isn't wearing contacts.
+
+@20401 キール
+ja: その根拠はあるのかね？
+en: Have you proof of that?
+
+@20461 シンジ
+ja: あります。これを見てください！
+en: I do. Please look at this!
+
+@20819 キール
+ja: 本当にそれは証拠となるのかね？
+en: Is that truly evidence?
+
+@20874 シンジ
+ja: は、はい……たぶん……
+en: Y-yes... Probably...
+
+@20925 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+en: A vague word like "probably" won't do in a court of law, Shinji.
+
+@20992 ミサト
+ja: 聞き込みの時に何を聞いたがよく思い出して。大丈夫、あなたの考えはきっと正しいから
+en: Think back carefully to what you heard when you were asking around. It's okay. I'm sure you're on the right track.
+
+@21072 シンジ
+ja: は、はい
+en: R-right.
+
+@21198 キール
+ja: それが証拠だと言うのかね？
+en: You claim that this is evidence?
+
+@21251 シンジ
+ja: え、えっと……
+en: U-um...
+
+@21298 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+en: Shinji... I'm deeply disappointed in you. I thought there was more to you than this...
+
+@21368 ミサト
+ja: シンジ君……
+en: Shinji...
+
+@21414 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+en: Chairman Keel. Any more of this would be a waste of time. Your verdict, please.
+
+@21476 キール
+ja: うむ、そのようだな
+en: Hm. So it would seem.
+
+@21545 キール
+ja: 被告、綾波レイを有罪とする！
+en: The defendant, Rei Ayanami, is found guilty!
+
+@21599 シンジ
+ja: そんな……
+en: No...
+
+@21643 レイ
+ja: ……さようなら
+en: ...Goodbye.
+
+@21705 シンジ
+ja: こんなはずじゃ……
+en: It wasn't supposed to turn out like this...
+
+@21765 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+en: (Ayanami was found guilty, and SEELE took her away. I couldn't save her...)
+
+@21833 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+en: (And so my first case was also my last...)
+
+@22023 シンジ
+ja: アオイさんのプロファイルにある通り、彼女は昔、事故で失明寸前になり、それが原因で今でもコンタクトは使用できないんです。その彼女が、メガネなしで書類を読むことができるとするならば、その理由は……
+en: As it says in Aoi's profile, she nearly lost her sight in an accident years ago, and she still can't wear contacts because of it. So if she's able to read without her glasses, that means...
+
+@22168 シンジ
+ja: 死徒が最上アオイに擬態している。これ以外にはありえません
+en: The Angel is mimicking Aoi Mogami. There's no other possibility.
+
+@22239 シンジ
+ja: ボクの証明は以上です
+en: I rest my case.
+
+@22298 ミサト
+ja: さあ、審判を！
+en: Now, your verdict!
+
+@22426 シンジ
+ja: キール委員長、お願いします！
+en: Chairman Keel, please!
+
+@22471 キール
+ja: …………
+en: ......
+
+@22539 キール
+ja: 満場一致で、綾波レイを無罪とする
+en: By unanimous vote, Rei Ayanami is found not guilty.
+
+@22646 ミサト
+ja: やったわ！
+en: We did it!
+
+@22716 レイ
+ja: …………
+en: ......
+
+@22802 シンジ
+ja: まだです！　すぐに死徒を確保してください！
+en: It's not over yet! Please, you have to catch the Angel, right away!
+
+@22995 カヲル
+ja: ボクです。最上アオイの確保をお願いします
+en: This is Nagisa. Please apprehend Aoi Mogami.
+
+@23050 ゼーレ特殊部隊
+ja: 了解！　突入します！
+en: Roger! We're going in!
+
+@23307 ゼーレ特殊部隊
+ja: 最上アオイ……おまえを拘束する！
+en: Aoi Mogami... We're taking you into custody!
+
+@23400 アオイ
+ja: ……ううぅ……ウギャァァァァァァァ！！
+en: ...Uuugh... GYAAAAAAAAAH!!
+
+@23697 日向
+ja: パターン青！　死徒です！
+en: Pattern Blue! It's an Angel!
+
+@23760 マヤ
+ja: 死徒、第壱中学から吉祥寺駅方面に向かって逃走！
+en: The Angel is fleeing from First Junior High toward New Kichijoji Station!
+
+@23834 青葉
+ja: 市街地で巨大化を始めています！
+en: It's growing! It's getting huge, right in the middle of the city!
+
+@23914 碇
+ja: エヴァンゲリオン初号機を出せ
+en: Deploy Evangelion Unit-01.
+
+@24033 ミサト
+ja: 行くわよ、シンジ君！
+en: Let's go, Shinji!
+
+@24095 シンジ
+ja: ええっ！？
+en: Huh?!
+
+@24147 ミサト
+ja: おねえさんと、初体験しましょ！
+en: Come on, Misato's taking you for your very first ride!

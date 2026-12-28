@@ -1,0 +1,31 @@
+@225 アスカ
+ja: ネルフシーバーの警告！？
+en: The transceiver's alarm?!
+
+@319 シンジ
+ja: どこかでパターン青が感知されたんだ！
+en: It must've picked up Pattern Blue somewhere!
+
+@390 アスカ
+ja: どこ？　場所は！
+en: Where? Where is it?!
+
+@434 シンジ
+ja: 死徒に近づけば音が大きくなるはずなんだけど……
+en: It's supposed to get louder the closer we get to the Angel...
+
+@493 アスカ
+ja: それぐらいのこと、言われなくたって知ってるわよ！　ついて来なさい！
+en: I don't need you to tell me that! Come on, follow me!
+
+@602 シンジ
+ja: アスカ、そっちなの？
+en: Is it that way, Asuka?
+
+@670 レイ
+ja: ……音はやんだわ。今はどっちに行っても同じこと
+en: ...The sound has stopped. It makes no difference now which way we go.
+
+@746 シンジ
+ja: はぁ……それじゃあ、アスカについて行ってみようか
+en: Sigh... Then I guess we might as well follow Asuka.

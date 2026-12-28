@@ -1,0 +1,203 @@
+@230 碇
+ja: そうだ。その問題に関しては、すでに委員会と政府に話はつけてある……ああ。そうだ。彼は今ごろ、太平洋上空だ
+en: Correct. I have already settled that with the Committee and the government... Yes. That is correct. He should be over the Pacific by now.
+
+@646 トウジ
+ja: いやあ、どんなベッピンさんが来るんか、楽しみやなぁ
+en: Man, I can't wait to see what kinda babe they're sendin' us!
+
+@728 ケンスケ
+ja: パイロットより、弐号機だよ弐号機。プロトタイプの零号機や初号機とは違って、正式番号の付いた初めてのエヴァ……ああ、早く見たい！
+en: Forget the pilot, it's all about Unit-02! Unit-00 and Unit-01 are prototypes, but this is the first Eva ever to get an official production number... Ahh, I'm dying to see it!
+
+@871 シンジ
+ja: どんな子なんだろ。なんだか、緊張するね、綾波さん
+en: I wonder what she'll be like. This is kind of nerve-racking, huh, Ayanami?
+
+@926 レイ
+ja: 別に
+en: Not really.
+
+@960 シンジ
+ja: ……ミサトさんは、パイロットも弐号機も知ってるんですよね？　どんな感じなんですか？
+en: ...Misato, you already know the pilot and Unit-02, right? What are they like?
+
+@1057 ミサト
+ja: ふふ～ん、それは見てのお楽しみよ！　そろそろ時間ね
+en: Heh heh, you'll just have to wait and see! It should be any minute now.
+
+@1228 シンジ
+ja: どうなってるんですか、ミサトさん？　到着予定時間を、もう２時間も過ぎてますよ？
+en: What's going on, Misato? It's already two hours past the scheduled arrival time.
+
+@1323 ミサト
+ja: おかしいわね。何かあれば、本部から連絡があるはずだし、スケジュールでは、今日の１２時に到着予定なんだけど……
+en: That's funny. HQ would've called if anything was up, and the schedule says she gets in today at 12:00...
+
+@1432 レイ
+ja: そのスケジュール表、見せて
+en: Let me see that schedule.
+
+@1502 レイ
+ja: このスケジュール、ドイツで作成したもの？
+en: Was this schedule drawn up in Germany?
+
+@1554 ミサト
+ja: ええ、向こうから電送されてきたものよ
+en: Yeah, they faxed it over from there.
+
+@1603 レイ
+ja: もしかしたら、この１２時……深夜のことかも
+en: This 12:00... It might mean midnight.
+
+@1656 ミサト
+ja: え！？　ま、まさかぁ！　いくらなんでも、あたしがそんなマヌケなミスを……
+en: What?! N-no way! Even I wouldn't make a mistake that dumb...
+
+@1748 シンジ
+ja: ……よく見ると、手紙の『１２時』の隣、文字がにじんでる……コーヒーこぼした跡だ。もしかして、ここに『深夜』とか書いてあったんじゃ？？
+en: ...If you look closely, the writing next to the "12:00" is smeared... That's a coffee stain. Maybe it said "midnight" here?
+
+@1870 ミサト
+ja: ゲッ……！
+en: Urk...!
+
+@1907 シンジ
+ja: っていうか、ミサトさん！　しかもこれ、出発時間じゃないですか！
+en: Wait a minute, Misato! This isn't even the arrival time! It's the DEPARTURE time!
+
+@1970 ミサト
+ja: げげげげ～っ！？　まじ！？
+en: Aaaaagh?! Seriously?!
+
+@2039 トウジ
+ja: じゃあ、一体、いつ到着するんや？
+en: So when the heck's she gettin' here?
+
+@2087 シンジ
+ja: えーと……ドイツを出るのが今夜の０時ってことは、つまり、日本に来るのは……
+en: Um... If she leaves Germany at midnight tonight, then that means she'll get to Japan...
+
+@2400 トウジ
+ja: 困るで、センセ。昨日はせっかく新人歓迎のボウリング大会を準備しとったのに、無駄になってしもうたやないか
+en: Thanks a lot, Professor. We had a whole bowlin' tournament set for yesterday to welcome the new girl, and it was all for nothin'!
+
+@2498 シンジ
+ja: ボ、ボクのせいじゃないんだけど……
+en: Th-that's not my fault...
+
+@2569 ケンスケ
+ja: まあまあ。明日、仕切り直しってことでいいじゃない。新吉祥寺のボウリング場なら、いつもそんなに混まないし
+en: Hey, it's no big deal. We can just do it tomorrow instead. That bowling alley in New Kichijoji never gets very crowded anyway.
+
+@2673 ヒカリ
+ja: どんな子がくるのかな？　碇くん、聞いてる？
+en: I wonder what she's like. Have you heard anything, Ikari?
+
+@2769 シンジ
+ja: さあ？　ドイツから来る女の子だってことしか……
+en: Not really. Just that she's a girl from Germany...
+
+@2899 レイ
+ja: ……あれは
+en: ...What is that?
+
+@2955 シンジ
+ja: 綾波さん？　どうしたの？
+en: Ayanami? What's wrong?
+
+@3013 レイ
+ja: 空から、何か近づいてくる
+en: Something is approaching. From the sky.
+
+@3057 シンジ
+ja: 空？
+en: The sky?
+
+@6666 加持
+ja: 遅れて申し訳ありません。出掛けに、死徒と一戦交えたもので。やはり、コレのせいですか？
+en: Sorry I'm late. I had a run-in with an Angel just as I was leaving. I'm guessing this is why.
+
+@6787 加持
+ja: すでにここまで復元されています、硬化ベークライトで固めてありますが、生きてます。間違いなく
+en: The restoration's already this far along. It's sealed in hardened Bakelite, but it's alive. No doubt about it.
+
+@6969 加持
+ja: 人類補完計画の要ですね
+en: The key to the Human Instrumentality Project, isn't it?
+
+@7010 碇
+ja: そうだ。最初の人間、アダムだよ
+en: Yes. The first human being. Adam.
+
+@7602 サツキ
+ja: 新吉祥寺区に、謎の巨大建造物出現！
+en: Unidentified giant structures have appeared in New Kichijoji!
+
+@7710 アスカ
+ja: 死徒のお出ましね！
+en: Here comes the Angel!
+
+@7772 カエデ
+ja: パターンオレンジ。死徒の反応はありません！
+en: Pattern Orange. No Angel signal!
+
+@7934 アスカ
+ja: ええっ、違うの？　こんなものが突然、街なかに現れるなんて死徒以外、考えられないじゃない
+en: What?! It's not an Angel? Those things popped up out of nowhere, right in the middle of town! What else could it be?!
+
+@8029 冬月
+ja: ……葛城君はどうした？
+en: ...Where is Captain Katsuragi?
+
+@8093 リツコ
+ja: 新兵器のセッティングに立ち会うため、外出中です
+en: She's out supervising the setup of a new weapon.
+
+@8147 冬月
+ja: どうする？
+en: What do we do, then?
+
+@8203 碇
+ja: 問題ない。私が指揮を執る。捜査官は全員、調査に向かえ
+en: There is no problem. I will take command. All investigators, go and examine the site.
+
+@8348 一同
+ja: 了解！
+en: Roger!
+
+@8445 アスカ
+ja: ２人とも、私の足、引っ張らないでよね！
+en: You two had better not slow me down!
+
+@8537 加持
+ja: おいおい、そんなに張り切りすぎると、後が大変だよ
+en: Whoa, there. Go in that fired up and you'll pay for it later.
+
+@8609 アスカ
+ja: ナニ言ってんのよ、加持さん！　記念すべき、私の日本初出動じゃない。見事死徒を倒して、勝利を加持さんに捧げるわ！
+en: What are you talking about, Kaji?! This is my big debut in Japan! I'll take down that Angel in style and dedicate the victory to you!
+
+@8695 加持
+ja: ……ただの調査だろう？　落ち着いてやるんだ
+en: ...It's just an investigation, right? Take it nice and easy.
+
+@8763 アスカ
+ja: でもぉ～！
+en: But, Kajiii!
+
+@8820 レイ
+ja: 先に行くわ
+en: I'll go first.
+
+@8879 アスカ
+ja: ちょ、ちょっと待ちなさいよ！　私が最初に行くんだから！
+en: H-hey, wait up! I'm supposed to go first!
+
+@8999 加持
+ja: 君も大変だな、シンジ君
+en: You've got your hands full, don't you, Shinji?
+
+@9084 シンジ
+ja: ……みたいですね。行って来ます
+en: ...Looks that way. Well, I'd better get going.

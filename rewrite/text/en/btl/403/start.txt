@@ -1,0 +1,171 @@
+@1175 [subtitle]
+ja: 発進！
+en: Launch!
+
+@1788 [subtitle]
+ja: ミサトさん
+en: Misato?
+
+@1872 [subtitle]
+ja: どうしていきなりエヴァで出動するんですか？
+en: Why are we being sent out in our Evas all of a sudden?
+
+@1923 [subtitle]
+ja: 相手が死徒だからに決まってるでしょ？
+en: Because we're up against an Angel, obviously!
+
+@2014 [subtitle]
+ja: それもあるけど
+en: That's part of it.
+
+@2096 [subtitle]
+ja: 今回の被害者は……巨人だからよ
+en: But this time, the victims are... giants.
+
+@2438 [subtitle]
+ja: はぁ？　巨人？　日本にはそんなのがいるわけ？
+en: Huh? Giants? You have those in Japan?
+
+@2546 [subtitle]
+ja: 　シンジ、どうなのよ？
+en: Well, Shinji? Do you?
+
+@2591 [subtitle]
+ja: そんなのいるわけないじゃないか。たとえだろ？
+en: Of course we don't. It's a figure of speech, right?
+
+@2690 [subtitle]
+ja: じゃあ、何なのよ……
+en: Then what are they...?
+
+@2959 [subtitle]
+ja: もしかして、殺されたのは、エヴァ？
+en: The ones who were killed... Were they Evas?
+
+@3047 [subtitle]
+ja: ファースト、あんたまでバカになったの？
+en: Are you going stupid on me too, First?
+
+@3152 [subtitle]
+ja: エヴァはロボットでしょうに
+en: Evas are robots, remember?
+
+@3195 [subtitle]
+ja: 人造人間はロボットじゃないわ
+en: An artificial human is not a robot.
+
+@3277 [subtitle]
+ja: 人造人間……
+en: An artificial human...
+
+@3866 [subtitle]
+ja: 正解よ、レイ
+en: That's right, Rei.
+
+@3924 [subtitle]
+ja: エヴァが殺された……どういうことよ？
+en: Evas got killed...? What's that supposed to mean?
+
+@4019 [subtitle]
+ja: 事件発生は、昨夜
+en: It happened last night,
+
+@4189 [subtitle]
+ja: ２３時５０分から、今日の未明にかけて
+en: between 23:50 and the early hours of this morning,
+
+@4235 [subtitle]
+ja: 新高尾基地が停電していた間
+en: during a blackout at New Takao Base.
+
+@4276 [subtitle]
+ja: 犯人は、２名の被害者たちを次々に殺害
+en: The killer claimed two victims, one right after the other.
+
+@4322 [subtitle]
+ja: 現場にいて重傷を負ったエヴァンゲリオン参号機は
+en: Evangelion Unit-03 was there and was badly wounded.
+
+@4373 [subtitle]
+ja: 操縦者とともに重要参考人として
+en: The Eva and its pilot are persons of interest,
+
+@4416 [subtitle]
+ja: 現場にとどめてあるわ
+en: so we're holding them both at the scene.
+
+@4460 [subtitle]
+ja: 参号機の操縦者？　誰なんですか？
+en: Unit-03's pilot? Who is it?
+
+@4547 [subtitle]
+ja: それは……
+en: It's...
+
+@4629 [subtitle]
+ja: それは……現場で本人に会えるわ
+en: Well... You can meet the pilot in person at the scene.
+
+@4745 [subtitle]
+ja: そこで詳しく話を聞くことにしましょう
+en: We'll hear the details there.
+
+@4791 [subtitle]
+ja: その方がいい……と、思うわ
+en: It's better that way... I think.
+
+@4836 [subtitle]
+ja: 何よ。ミサトにしては歯切れが悪いわね
+en: What's the deal? That's awfully vague for you, Misato.
+
+@4927 [subtitle]
+ja: ……そう？
+en: ...Is it?
+
+@5295 [subtitle]
+ja: まあいいわ
+en: Well, whatever.
+
+@5398 [subtitle]
+ja: 一番怪しいヤツが捕まってるってんなら
+en: If the prime suspect's already been caught,
+
+@5444 [subtitle]
+ja: 話は早いじゃない
+en: that makes this one easy.
+
+@5479 [subtitle]
+ja: あとは証拠固めだけでしょ？
+en: All that's left is nailing down the proof, right?
+
+@5522 [subtitle]
+ja: ……まずは現場を見てもらうしかないわね
+en: ...You'll just have to take a look at the scene for yourselves first.
+
+@5615 [subtitle]
+ja: ねえ、ミサトやっぱり変よ？
+en: Hey, Misato really is acting weird.
+
+@5704 [subtitle]
+ja: なんだか暗くない？
+en: Doesn't she seem kinda gloomy?
+
+@5743 [subtitle]
+ja: ……基地が見えたわ。あそこに降りるわよ
+en: ...I can see the base. That's where we land.
+
+@5861 [subtitle]
+ja: 台風が近づいてるみたいだから
+en: It looks like a typhoon's heading this way,
+
+@5903 [subtitle]
+ja: 早めに作業を進めるわよ
+en: so let's get this done quickly.
+
+@5944 [subtitle]
+ja: は、はい……
+en: R-right...
+
+@6010 [subtitle]
+ja: ……変なの
+en: ...Weird.

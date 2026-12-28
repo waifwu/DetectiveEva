@@ -1,0 +1,19 @@
+@1015 [subtitle]
+ja: よいしょっ！
+en: Heave-ho!
+
+@1441 [subtitle]
+ja: う、うわ、わわわわわっ！
+en: Wh-whoa, whoa, whoaaa!
+
+@1691 [subtitle]
+ja: あ～あ！　何やってんのよ！　ヘボシンジ！
+en: Ugh! What are you doing, Shinji?! Butterfingers!
+
+@2414 [subtitle]
+ja: てやっ！
+en: Hyah!
+
+@2798 [subtitle]
+ja: へえ、シンジのくせになかなかやるじゃない
+en: Well, well. Not bad, for Shinji.

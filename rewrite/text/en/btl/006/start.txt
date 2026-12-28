@@ -1,0 +1,3 @@
+@1525 [help]
+ja: 「□ボタン」でビルに音叉を当て/死徒の位置を確認し接近したら、/「×ボタン」の音叉を至近距離で/当てて死徒を実体化させろ！
+en: Press □ to strike the fork on a building and/find the Angel's position. When you're right/next to it, press × to strike the fork/and make the Angel materialize!

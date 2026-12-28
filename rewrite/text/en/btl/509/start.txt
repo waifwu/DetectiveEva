@@ -1,0 +1,415 @@
+@2500 [subtitle]
+ja: カヲル君！
+en: Kaworu!
+
+@7557 [subtitle]
+ja: ありがとう、シンジ君
+en: Thank you, Shinji.
+
+@7797 [subtitle]
+ja: カヲル君……キミは本当に死徒なんだな……
+en: Kaworu... So you really are an Angel...
+
+@8057 [subtitle]
+ja: …………
+en: ......
+
+@8224 [subtitle]
+ja: 零号機や弐号機を操ったように
+en: The same way you controlled Unit-00 and Unit-02,
+
+@8510 [subtitle]
+ja: 初号機を操って
+en: you controlled Unit-01, too...
+
+@8549 [subtitle]
+ja: 加持さんや……父さんを殺したのは……
+en: You killed Kaji... and my father...
+
+@8915 [subtitle]
+ja: キミなんだな！
+en: It was you!
+
+@9053 [subtitle]
+ja: …………
+en: ......
+
+@9227 [subtitle]
+ja: 教えてよ、カヲル君……
+en: Tell me, Kaworu...
+
+@9391 [subtitle]
+ja: どうして、キミは父さんや加持さんを……
+en: Why did you... Why my father? Why Kaji...?
+
+@9543 [subtitle]
+ja: ボクが生き続けることが、ボクの運命だからだよ
+en: Because it is my fate to go on living.
+
+@9718 [subtitle]
+ja: 結果、人が滅びてもね
+en: Even if it means the end of humankind.
+
+@9799 [subtitle]
+ja: だったら
+en: Then why
+
+@10143 [subtitle]
+ja: どうしてボクを助けたりしたんだよ……！
+en: did you even save me...?!
+
+@10425 [subtitle]
+ja: …………
+en: ......
+
+@10650 [subtitle]
+ja: ボクがエヴァに取り込まれた時
+en: When the Eva absorbed me,
+
+@10805 [subtitle]
+ja: 心の世界にカヲル君、キミが現れた
+en: you came to me, Kaworu... inside my mind.
+
+@10954 [subtitle]
+ja: ボクは、自分の願望を夢に見たんだと思った
+en: I thought it was just a dream, something I'd wished for.
+
+@11123 [subtitle]
+ja: でも、そうじゃなかった
+en: But it wasn't.
+
+@11267 [subtitle]
+ja: キミはエヴァ初号機に入り込み
+en: You got inside Eva Unit-01,
+
+@11388 [subtitle]
+ja: シンクロ率を極限まで高めることで
+en: pushed your sync rate to the limit,
+
+@11436 [subtitle]
+ja: 生命のスープとなり、初号機と同化した
+en: dissolved into the soup of life, and merged with Unit-01.
+
+@11595 [subtitle]
+ja: そして、今度はシンクロ率を操作して
+en: Then you adjusted my sync rate,
+
+@11765 [subtitle]
+ja: 生命のスープとなったボクを
+en: and even though I'd dissolved into the soup of life,
+
+@11924 [subtitle]
+ja: 元の人間に戻してくれた
+en: you turned me back into a human being.
+
+@12085 [subtitle]
+ja: そのとおりだよ……
+en: That's right...
+
+@12337 [subtitle]
+ja: どうしてなんだよ、カヲル君！
+en: Why, Kaworu?!
+
+@12477 [subtitle]
+ja: キミと出会ったからさ……
+en: Because I met you...
+
+@12891 [subtitle]
+ja: そんなこと言ったって
+en: What difference does that make?!
+
+@13101 [subtitle]
+ja: ヒトと死徒は敵同士じゃないか！
+en: Humans and Angels are enemies!
+
+@13148 [subtitle]
+ja: 殺しあわなくちゃならないのに……
+en: We have to kill each other...
+
+@13296 [subtitle]
+ja: どちらかが死ななきゃならないのに……
+en: One side or the other has to die...
+
+@13447 [subtitle]
+ja: だったら、助けないほうがいいじゃないか！
+en: So you never should've saved me!
+
+@13617 [subtitle]
+ja: ……死……そう
+en: ...Death... Yes.
+
+@13869 [subtitle]
+ja: 理由は、そこにある
+en: That is the reason.
+
+@14011 [subtitle]
+ja: えっ……
+en: What...?
+
+@14186 [subtitle]
+ja: ボクはこのまま死ぬこともできる
+en: I could just as well die, here and now.
+
+@14371 [subtitle]
+ja: 生と死は等価値なんだ
+en: Life and death are of equal value.
+
+@14413 [subtitle]
+ja: 自らの死、それが唯一ボクの絶対的自由なんだよ
+en: My own death is the one absolute freedom I have.
+
+@14568 [subtitle]
+ja: 何を……カヲル君？
+en: What do you mean... Kaworu?
+
+@14731 [subtitle]
+ja: キミが何を言ってるのかわからないよ……
+en: I don't understand what you're saying...
+
+@14782 [subtitle]
+ja: カヲル君！
+en: Kaworu!
+
+@14908 [subtitle]
+ja: 遺言だよ
+en: These are my last words.
+
+@15138 [subtitle]
+ja: …………！！
+en: ...!!
+
+@15448 [subtitle]
+ja: さあ、ボクを消してくれ
+en: Now, destroy me.
+
+@15630 [subtitle]
+ja: そうしなければキミらが消えることになる
+en: If you don't, you will all be destroyed.
+
+@15782 [subtitle]
+ja: 滅びの時を免れ、未来を与えられる生命体は
+en: One form of life will escape the hour of ruin and be given a future.
+
+@15834 [subtitle]
+ja: ひとつしか、選ばれないんだ
+en: Only one can be chosen.
+
+@15879 [subtitle]
+ja: そして、キミは死すべき存在ではない
+en: And you are not the one who should die.
+
+@16032 [subtitle]
+ja: キミたちには、未来が必要だ
+en: Your people need a future.
+
+@16481 [subtitle]
+ja: ありがとう
+en: Thank you.
+
+@16745 [subtitle]
+ja: キミに逢えて、うれしかったよ
+en: I'm glad I met you.
+
+@19328 [subtitle]
+ja: なぜだ、シンジ君？
+en: Why, Shinji?
+
+@19576 [subtitle]
+ja: できないよ……
+en: I can't do it...
+
+@19840 [subtitle]
+ja: キミを殺すなんて、ボクにはできないよ……
+en: I can't bring myself to kill you...
+
+@20032 [subtitle]
+ja: ボクを殺さなければ、キミたちが死ぬ
+en: If you don't kill me, you will all die.
+
+@20208 [subtitle]
+ja: それでいいのかい？
+en: Is that what you want?
+
+@20350 [subtitle]
+ja: わかんないよ！
+en: I don't know!
+
+@20537 [subtitle]
+ja: どうして一緒に生きて行けないんだよ！
+en: Why can't we both just go on living, together?!
+
+@20684 [subtitle]
+ja: 友だちを殺して、自分たちが生き残ったからって
+en: If I have to kill a friend so the rest of us can survive,
+
+@20738 [subtitle]
+ja: そんなの全然うれしくないよ！
+en: how am I supposed to be happy about that?!
+
+@20886 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@21206 [subtitle]
+ja: 好きなんだよ、カヲル君……
+en: I love you, Kaworu...
+
+@21454 [subtitle]
+ja: キミが父さんや加持さんを殺した犯人だとしても……
+en: Even if you're the one who killed my father and Kaji...
+
+@21508 [subtitle]
+ja: 人類を滅ぼす死徒だったとしても……
+en: Even if you're an Angel who'll wipe out the human race...
+
+@21739 [subtitle]
+ja: ボクはキミが好きなんだ！
+en: I love you!
+
+@21897 [subtitle]
+ja: ボクたちは、友だちじゃないか！
+en: We're friends, aren't we?!
+
+@22061 [subtitle]
+ja: ボクは
+en: Perhaps I
+
+@22212 [subtitle]
+ja: キミに逢うために生まれて来たのかもしれない
+en: was born to meet you.
+
+@22400 [subtitle]
+ja: カヲル君……
+en: Kaworu...
+
+@22626 [subtitle]
+ja: やはり、ボクは死ななくてはならない
+en: So I really do have to die.
+
+@22819 [subtitle]
+ja: ボクもキミが好きだ……
+en: I love you, too...
+
+@22862 [subtitle]
+ja: 大切な友だちを死なせたくない
+en: You're a dear friend, and I don't want you to die.
+
+@23007 [subtitle]
+ja: 早く殺してくれ
+en: Please, kill me. Hurry.
+
+@23184 [subtitle]
+ja: いやだよ！
+en: I won't!
+
+@23354 [subtitle]
+ja: 時間がないんだ……
+en: There's no time...
+
+@23553 [subtitle]
+ja: これはボクの、友だちとしての
+en: I'm asking you this as your friend,
+
+@23599 [subtitle]
+ja: 心からのお願いだ……
+en: with all my heart...
+
+@23641 [subtitle]
+ja: ボクを殺してくれ、シンジ君……
+en: Kill me, Shinji...
+
+@23945 [subtitle]
+ja: いやだ……絶対にいやだ！
+en: No... Never!
+
+@24075 [subtitle]
+ja: 一緒に生きようよ、カヲル君！
+en: We can live, Kaworu! Together!
+
+@24223 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@25488 [subtitle]
+ja: エヴァ乙型！！
+en: It's the Type-B!!
+
+@27099 [subtitle]
+ja: カヲル君！！
+en: Kaworu!!
+
+@27299 [subtitle]
+ja: エヴァ出現！！　初号機とゼーレの乙型です！
+en: Evas sighted!! It's Unit-01 and SEELE's Type-B!
+
+@27418 [subtitle]
+ja: いつの間に乙型が！？　反応はなかったわよ！
+en: When did the Type-B get here?! We never picked up a signal!
+
+@27538 [subtitle]
+ja: 零号機と弐号機はどうなっている？
+en: What's the status of Unit-00 and Unit-02?
+
+@27647 [subtitle]
+ja: レイとアスカ搭乗しました
+en: Rei and Asuka are aboard.
+
+@27771 [subtitle]
+ja: 共に損傷率４０％を超えていますが、動きます！
+en: Both Evas are over 40% damaged, but they can still move!
+
+@27825 [subtitle]
+ja: 出せ。総力戦だ！
+en: Send them out. Hold nothing back!
+
+@28958 [subtitle]
+ja: シンジ！
+en: Shinji!
+
+@29135 [subtitle]
+ja: 碇君
+en: Ikari.
+
+@29390 [subtitle]
+ja: もうすぐボクの心は消える……
+en: Soon my mind will be gone...
+
+@29509 [subtitle]
+ja: シンジ君、頼む……
+en: Shinji, please...
+
+@29652 [subtitle]
+ja: ボクが出来ることは、もう死ぬことだけなんだ……
+en: All I can do now is die...
+
+@30051 [subtitle]
+ja: カヲル君！！
+en: Kaworu!!
+
+@30600 [subtitle]
+ja: アスカ、綾波さん……絶対に手を出さないで……
+en: Asuka, Ayanami... Stay out of this, no matter what...
+
+@30701 [subtitle]
+ja: でも！
+en: But...!
+
+@30763 [subtitle]
+ja: 手を出すなって言ってるんだ！
+en: I said stay out of it!
+
+@30848 [subtitle]
+ja: 碇君……
+en: Ikari...
+
+@31011 [subtitle]
+ja: この戦いは……
+en: This fight...
+
+@31096 [subtitle]
+ja: この死徒だけは、ボクが倒す！
+en: I'll be the one to beat this Angel!
+
+@31553 [subtitle]
+ja: カヲル君……行くよ！
+en: Kaworu... I'm coming!

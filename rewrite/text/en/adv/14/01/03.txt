@@ -1,0 +1,179 @@
+@140 シンジ
+ja: やった！
+en: Got him!
+
+@197 アスカ
+ja: シンジ！ペンペンの身体を調べて！
+en: Shinji! Frisk him!
+
+@260 シンジ
+ja: うん！
+en: Right!
+
+@440 シンジ
+ja: あった、これだ！
+en: Found it! This has to be it!
+
+@582 シンジ
+ja: なんだろ、コレ……
+en: But what is it...?
+
+@664 レイ
+ja: マイクロチップね……ネルフシーバーで再生できるわ
+en: It's a microchip... We can play it on a NERV transceiver.
+
+@741 アスカ
+ja: 貸して！
+en: Give it here!
+
+@828 アスカ
+ja: 再生するわよ……
+en: Okay, I'm hitting play...
+
+@1156 音声
+ja: ガフの扉が開くと同時に熱滅却処理を開始
+en: Begin thermal annihilation the moment the Door of Guf opens.
+
+@1206 音声
+ja: 表面の発光を止めろ！予定限界値を超えている！
+en: Suppress that surface glow! It's past the projected limit!
+
+@1260 音声
+ja: 槍だ、槍を引き戻せ！
+en: The Lance! Pull back the Lance!
+
+@1301 音声
+ja: ＡＴフィールドが、全て解放されていきます
+en: The A.T. Fields are being released! All of them!
+
+@1352 音声
+ja: コンマ１秒でいい！　やつ自身にアンチＡＴフィールドに干渉可能な、エネルギーを絞り出させるんだ！
+en: Even a tenth of a second will do! Force that thing to put out enough energy of its own to disrupt the Anti-A.T. Field!
+
+@1430 音声
+ja: ダメだ……セカンドインパクトはもう止められない……そうか、これはすべて……人類補完計画は……始まっていたのか！
+en: It's no use... There's no stopping Second Impact now... So that's what all this is... The Human Instrumentality Project... it's already begun!
+
+@1557 レイ
+ja: これって……
+en: This is...
+
+@1616 アスカ
+ja: ええっ……どういうこと、コレ……
+en: Wha...? What does this mean...?
+
+@1703 シンジ
+ja: アレは……セカンドインパクトは、人為的に起こされたものだったんだ！　それが、人類補完計画の始まりだったんだよ！
+en: It was... Second Impact was man-made! And that was the beginning of the Human Instrumentality Project!
+
+@1805 アスカ
+ja: ウソでしょ……？　どうして、誰がそんなことを？
+en: You're kidding, right...? Why? Who'd do a thing like that?
+
+@1860 シンジ
+ja: そんなのボクにもわからないよ！
+en: I don't know any more than you do!
+
+@1927 レイ
+ja: キール委員長は、人類補完委員会のメンバーよ
+en: Chairman Keel is a member of the Human Instrumentality Committee.
+
+@2019 シンジ・アスカ
+ja: えっ……？
+en: What...?
+
+@2055 レイ
+ja: 碇司令に聞いたことがある
+en: Commander Ikari told me once.
+
+@2135 アスカ
+ja: それが本当なら、このことが明るみに出れば、キールはおしまいね……って、ちょっと待ってよ！　それって、まさか……
+en: If that's true and this gets out, Keel's finished... Wait, hold on a second! You don't mean...
+
+@2243 シンジ
+ja: そう……加持さんを殺した犯人……おそらく、死徒を裏で操ってるのは、人類補完委員会だってことになる……！
+en: Yeah... Kaji's killer... Whoever's behind the Angels, pulling their strings... It's most likely the Human Instrumentality Committee...!
+
+@2358 レイ
+ja: この死徒審判は仕組まれたもの。昨日、碇君が審判の申し立てをした時、渚カヲルが即座に、審判の時間を口にしたのがその証拠
+en: This Angel Trial was rigged. When you petitioned for one yesterday, Kaworu Nagisa could tell you right away when it would be held. That proves it.
+
+@2463 アスカ
+ja: ……じゃあ、このマイクロチップはどうすればいいの？
+en: ...So what do we do with this microchip?
+
+@2535 シンジ
+ja: キール議長に渡せば、真実は闇に葬られる……
+en: If we hand it over to Chairman Keel, the truth will be buried for good...
+
+@2603 アスカ
+ja: でも、手ぶらで戻ったら、その場で審判は終わって、碇司令は……
+en: But if we go back empty-handed, the trial's over then and there, and Commander Ikari...
+
+@2686 シンジ
+ja: そうだ……カヲル君……！　アスカ！　綾波さん！　カヲル君と取引しよう！
+en: That's it... Kaworu...! Asuka! Ayanami! Let's make a deal with Kaworu!
+
+@2811 レイ・アスカ
+ja: えっ……！？
+en: What...?!
+
+@2865 シンジ
+ja: この審判のカラクリをカヲル君に話して、父さんの死徒審判そのものを取り下げてもらうんだ
+en: We tell him how this trial was rigged, and in exchange, he drops the whole case against Father.
+
+@2981 アスカ
+ja: 渚カヲルはキールと同じ、ゼーレのメンバーよ！？
+en: Kaworu Nagisa's a member of SEELE, just like Keel!
+
+@3036 シンジ
+ja: でも、人類補完委員会のメンバーじゃない
+en: But he's not a member of the Human Instrumentality Committee.
+
+@3102 アスカ
+ja: 裏でつながってるに決まってるわよ！
+en: Of course they're in cahoots!
+
+@3151 シンジ
+ja: でも、それならわざわざボクたちの行動を盗聴してまで、父さんの容疑を固める必要なんてなかったはずだ
+en: But if they were, he never would've had to eavesdrop on us just to build a case against Father.
+
+@3247 アスカ
+ja: それは、そうだけど……信用できるの？
+en: That's true, but... can we trust him?
+
+@3312 シンジ
+ja: カヲル君とは審判では敵同士だけど、死徒を倒したいという気持ちは一緒のはずだよ……だから、ボクはカヲル君を信じたい
+en: In court, Kaworu and I are enemies, but I'm sure he wants to defeat the Angels just as much as we do... So I want to trust him.
+
+@3415 アスカ
+ja: シンジ……
+en: Shinji...
+
+@3466 レイ
+ja: 碇君が信じるなら、私も信じる。今はそれ以外に、碇司令を救う方法は考え付かないもの
+en: If you trust him, I will, too. I can't think of any other way to save Commander Ikari now.
+
+@3553 アスカ
+ja: ……これまで、あんたに賭けて失敗したことってなかったわよね？　いいわ、私も渚カヲルとの取引に賛成するわ
+en: ...I haven't lost a bet on you yet, have I? Fine. I'm in. Let's make a deal with Kaworu Nagisa.
+
+@3653 シンジ
+ja: ありがとう、アスカ、綾波さん……
+en: Thank you, Asuka, Ayanami...
+
+@3729 シンジ
+ja: よし、カヲル君のところへ行こう！
+en: Okay, let's go see Kaworu!
+
+@3898 シンジ
+ja: カヲル君……
+en: Kaworu...
+
+@3936 カヲル
+ja: ……ボクをお探しかな？
+en: ...Looking for me?
+
+@3979 シンジ
+ja: …………
+en: ......

@@ -1,0 +1,2281 @@
+# Who speaks
+
+ja: シンジ
+en: Shinji
+
+ja: レイ
+en: Rei
+
+ja: アスカ
+en: Asuka
+
+ja: カヲル
+en: Kaworu
+
+ja: ミサト
+en: Misato
+
+ja: リツコ
+en: Ritsuko
+
+ja: 加持
+en: Kaji
+
+ja: 碇
+en: Gendo
+
+ja: ゲンドウ
+en: Gendo
+
+ja: 冬月
+en: Fuyutsuki
+
+ja: 日向
+en: Hyuga
+
+ja: 青葉
+en: Aoba
+
+ja: マヤ
+en: Maya
+
+ja: 伊吹
+en: Maya
+
+ja: ケンスケ
+en: Kensuke
+
+ja: ヒカリ
+en: Hikari
+
+ja: トウジ
+en: Toji
+
+ja: サツキ
+en: Satsuki
+
+ja: マミコ
+en: Mamiko
+
+ja: アオイ
+en: Aoi
+
+ja: カエデ
+en: Kaede
+
+ja: ペンペン
+en: Penpen
+
+ja: キール
+en: Keel
+
+ja: オオイズミ市長徳さん
+en: Toku
+
+ja: 徳さん
+en: Toku
+
+ja: 白瀬市長
+en: Mayor Shirase
+
+ja: 通行人
+en: Passerby
+
+ja: 通行人Ａ
+en: Passerby A
+
+ja: 通行人Ｂ
+en: Passerby B
+
+ja: 葛城博士
+en: Dr. Katsuragi
+
+ja: 国分寺
+en: Kokubunji
+
+ja: 店員
+en: Clerk
+
+ja: 本屋の店員
+en: Bookstore Clerk
+
+ja: 客Ａ
+en: Customer A
+
+ja: 一同
+en: Everyone
+
+ja: ３人
+en: All Three
+
+ja: ２人
+en: Both
+
+ja: ネルフ隊員
+en: NERV Guard
+
+ja: ネルフ警備
+en: NERV Guard
+
+ja: 隊員たちの声
+en: Expedition Members
+
+ja: 捜査員Ａ
+en: Investigator A
+
+ja: ゼーレ特殊部隊
+en: SEELE Commando
+
+ja: 警官Ａの声
+en: Officer A's Voice
+
+ja: 加持の声
+en: Kaji's Voice
+
+ja: 加持の声１
+en: Kaji's Voice (1)
+
+ja: 加持の声２
+en: Kaji's Voice (2)
+
+ja: 加持の声３
+en: Kaji's Voice (3)
+
+ja: 加持の声４
+en: Kaji's Voice (4)
+
+ja: 加持の声５
+en: Kaji's Voice (5)
+
+ja: ミサトの声
+en: Misato's Voice
+
+ja: リツコの声
+en: Ritsuko's Voice
+
+ja: 碇の声
+en: Gendo's Voice
+
+ja: 冬月の声
+en: Fuyutsuki's Voice
+
+ja: カヲルの声
+en: Kaworu's Voice
+
+ja: 音声
+en: Voice
+
+ja: 留守電の音声
+en: Voicemail
+
+ja: 電話の声
+en: Voice on the Phone
+
+ja: アナウンス
+en: Announcer
+
+ja: アナウンス男
+en: Male Announcer
+
+ja: アナウンス女
+en: Female Announcer
+
+ja: レポーター
+en: Reporter
+
+ja: ナガラ
+en: Nagara
+
+ja: マリモ
+en: Marimo
+
+ja: 岸田
+en: Kishida
+
+ja: 先生
+en: Teacher
+
+ja: 看護士
+en: Nurse
+
+ja: 死徒Ａ
+en: Angel A
+
+ja: 死徒Ａの声
+en: Angel A's Voice
+
+ja: エヴァ乙型
+en: Eva Type-B
+
+ja: モノリス
+en: Monolith
+
+ja: 委員１
+en: Committee Member 1
+
+ja: 委員２
+en: Committee Member 2
+
+ja: 委員３
+en: Committee Member 3
+
+ja: 委員４
+en: Committee Member 4
+
+ja: 委員Ａ
+en: Committee Member A
+
+ja: 委員Ｂ
+en: Committee Member B
+
+ja: 委員Ｃ
+en: Committee Member C
+
+ja: 委員Ｄ
+en: Committee Member D
+
+ja: レイレイ
+en: Rei
+
+ja: キールキール
+en: Keel
+
+ja: コマンドシンジ
+en: Shinji
+
+ja: シンジ、おもむろに通信を入れる
+en: Shinji
+
+ja: シンジ・アスカ
+en: Shinji & Asuka
+
+ja: レイ・アスカ
+en: Rei & Asuka
+
+ja: アスカ・レイ
+en: Asuka & Rei
+
+ja: カヲル・キール
+en: Kaworu & Keel
+
+ja: サツキ・カエデ
+en: Satsuki & Kaede
+
+ja: 青葉・マヤ
+en: Aoba & Maya
+
+ja: 青葉・伊吹
+en: Aoba & Maya
+
+ja: 碇・冬月
+en: Gendo & Fuyutsuki
+
+ja: 葛城親子
+en: The Katsuragis
+
+ja: トウジ証言１
+en: Toji: Testimony 1
+
+ja: トウジ証言２
+en: Toji: Testimony 2
+
+ja: トウジ証言３
+en: Toji: Testimony 3
+
+ja: トウジ証言４
+en: Toji: Testimony 4
+
+ja: ヒカリ証言１
+en: Hikari: Testimony 1
+
+ja: ヒカリ証言２
+en: Hikari: Testimony 2
+
+ja: ヒカリ証言３
+en: Hikari: Testimony 3
+
+ja: ヒカリ証言４
+en: Hikari: Testimony 4
+
+ja: ヒカリ証言５
+en: Hikari: Testimony 5
+
+ja: ミサト証言１
+en: Misato: Testimony 1
+
+ja: ミサト証言２
+en: Misato: Testimony 2
+
+ja: リツコ証言１
+en: Ritsuko: Testimony 1
+
+ja: リツコ証言２
+en: Ritsuko: Testimony 2
+
+ja: レイ証言１
+en: Rei: Testimony 1
+
+ja: レイ証言２
+en: Rei: Testimony 2
+
+ja: レイ証言３
+en: Rei: Testimony 3
+
+ja: レイ証言４
+en: Rei: Testimony 4
+
+ja: 冬月証言１
+en: Fuyutsuki: Testimony 1
+
+ja: 冬月証言２
+en: Fuyutsuki: Testimony 2
+
+ja: 冬月証言３
+en: Fuyutsuki: Testimony 3
+
+ja: 冬月証言４
+en: Fuyutsuki: Testimony 4
+
+ja: 冬月証言５
+en: Fuyutsuki: Testimony 5
+
+ja: 碇証言１
+en: Gendo: Testimony 1
+
+ja: 碇証言２
+en: Gendo: Testimony 2
+
+ja: 碇証言３
+en: Gendo: Testimony 3
+
+ja: 碇証言４
+en: Gendo: Testimony 4
+
+ja: 碇証言５
+en: Gendo: Testimony 5
+
+ja: ？？？
+en: ???
+
+ja: エヴァ参号機
+en: Unit-03
+
+ja: トウジの声
+en: Toji's Voice
+
+# Places, and where to go
+
+ja: 第壱章『死徒、襲来』
+en: Chapter 1: Angel Attack
+
+ja: 第弐章『音を奏でしもの』
+en: Chapter 2: A Musical Work
+
+ja: 第参章『明日か、来日』
+en: Chapter 3: Asuka Strikes... Tomorrow?
+
+ja: 第四章『静止した山の中で』
+en: Chapter 4: The Day the Mountain Stood Still
+
+ja: 第伍章『法廷の中心でアイを叫んだけもの』
+en: Chapter 5: The Beast That Shouted "I" at the Heart of the Courtroom
+
+ja: 最終章『渚』
+en: Final Chapter: Nagisa
+
+ja: 第３新東京市
+en: Tokyo-3
+
+ja: パリコ／八百屋
+en: PARICO / Produce Stand
+
+ja: 元町通り
+en: Motomachi Street
+
+ja: 公園前交差点
+en: Park Intersection
+
+ja: 藤急前
+en: Outside Tohkyu
+
+ja: あの子を追う
+en: Follow her
+
+ja: 新吉祥寺ボウル前
+en: Outside New Kichijoji Bowl
+
+ja: レフト前
+en: Outside the LEFT Store
+
+ja: アーケードの見えるほう
+en: Toward the Shopping Arcade
+
+ja: アーケード街
+en: Shopping Arcade
+
+ja: 本屋
+en: Bookstore
+
+ja: ＳＡＹＹＯＵ前通り
+en: Street Outside SAYYOU
+
+ja: 神社前交差点
+en: Shrine Intersection
+
+ja: 第壱中学校・正門前
+en: First Junior High, Main Gate
+
+ja: 前方へ
+en: Straight Ahead
+
+ja: 右手の店へ
+en: Shop on the Right
+
+ja: ネルフ本部・発令所
+en: NERV HQ, Command Center
+
+ja: 第四武州病院
+en: Fourth Bushu Hospital
+
+ja: 職員室
+en: Faculty Room
+
+ja: ネルフ本部・発令室
+en: NERV HQ, Command Center
+
+ja: 西校舎・１階廊下
+en: West Building, 1F Hallway
+
+ja: 西校舎・２階廊下
+en: West Building, 2F Hallway
+
+ja: 玄関・下駄箱
+en: Student Entrance
+
+ja: 視聴覚室
+en: AV Room
+
+ja: 東校舎・１階廊下
+en: East Building, 1F Hallway
+
+ja: 家庭科室
+en: Home Ec Room
+
+ja: 理科室前
+en: Outside the Science Lab
+
+ja: 保健室前
+en: Outside the Infirmary
+
+ja: 東校舎・２階廊下
+en: East Building, 2F Hallway
+
+ja: 理科室
+en: Science Lab
+
+ja: 保健室
+en: Infirmary
+
+ja: ２－Ｂ教室前
+en: Outside Class 2-B
+
+ja: ２－Ａ教室前
+en: Outside Class 2-A
+
+ja: ２－Ａ教室
+en: Class 2-A
+
+ja: 音楽室前
+en: Outside the Music Room
+
+ja: 美術室
+en: Art Room
+
+ja: 音楽室
+en: Music Room
+
+ja: 理科準備室
+en: Science Prep Room
+
+ja: 西棟２階廊下
+en: West Building, 2F Hallway
+
+ja: ２－Ｂ教室
+en: Class 2-B
+
+ja: ネルフ本部・司令執務室
+en: NERV HQ, Commander's Office
+
+ja: 西校舎Ｆ２・廊下
+en: West Building, 2F Hallway
+
+ja: 第壱中学校・校門
+en: First Junior High, Gate
+
+ja: 監視カメラ
+en: Security Camera
+
+ja: 映像装置
+en: Video Equipment
+
+ja: 西校舎１階廊下
+en: West Building, 1F Hallway
+
+ja: 生徒玄関
+en: Student Entrance
+
+ja: 教室
+en: Classroom
+
+ja: 音楽室前・廊下
+en: Outside the Music Room
+
+ja: ネルフ本部・廊下
+en: NERV HQ, Corridor
+
+ja: 第壱中学・校門
+en: First Junior High, Gate
+
+ja: ２－Ａ廊下前
+en: Outside Class 2-A
+
+ja: 第壱中学校・校庭
+en: First Junior High, Schoolyard
+
+ja: 新吉祥寺・市街地
+en: Downtown New Kichijoji
+
+ja: 第四武州病院・３０４号室
+en: Fourth Bushu Hospital, Room 304
+
+ja: 第壱中学校
+en: First Junior High
+
+ja: ネルフ本部・ケイジ
+en: NERV HQ, Cage
+
+ja: 御前崎秘密基地
+en: Omaezaki Secret Base
+
+ja: 新吉祥寺駅前
+en: Outside New Kichijoji Station
+
+ja: 新吉祥寺ボウル・カウンター
+en: New Kichijoji Bowl, Front Desk
+
+ja: フロア内
+en: Lanes
+
+ja: 新吉祥寺ボウル・第１０レーン
+en: New Kichijoji Bowl, Lane 10
+
+ja: 新吉祥寺・第１０レーン
+en: New Kichijoji Bowl, Lane 10
+
+ja: バッグの中を調べる
+en: Look inside the bags
+
+ja: 新吉祥寺ボウル・フロア内
+en: New Kichijoji Bowl, Lanes
+
+ja: 第１０レーン
+en: Lane 10
+
+ja: カウンター
+en: Front Desk
+
+ja: アーケード街入口
+en: Shopping Arcade Entrance
+
+ja: 新吉祥寺駅北口
+en: New Kichijoji Station, North Exit
+
+ja: ボウリング場内へ
+en: Go into the bowling alley
+
+ja: エレベーター
+en: Elevator
+
+ja: 新高尾基地・ケイジ
+en: New Takao Base, Cage
+
+ja: 新高尾基地・会議室
+en: New Takao Base, Conference Room
+
+ja: 新高尾基地・宿舎
+en: New Takao Base, Living Quarters
+
+ja: 参号機を調べる
+en: Examine Unit-03
+
+ja: 足跡
+en: Footprints
+
+ja: 加持の銃
+en: Kaji's Gun
+
+ja: 薬莢
+en: Shell Casing
+
+ja: 銃弾
+en: Bullet
+
+ja: ネルフ本部・作戦管制室
+en: NERV HQ, Command Center
+
+ja: 加持の菜園
+en: Kaji's Garden
+
+ja: 廊下
+en: Corridor
+
+ja: 監視モニター
+en: Monitors
+
+ja: 発令所
+en: Command Center
+
+ja: 司令執務室
+en: Commander's Office
+
+ja: ケイジ
+en: Cage
+
+ja: 第四武州病院・廊下
+en: Fourth Bushu Hospital, Corridor
+
+ja: 霊安室
+en: Morgue
+
+ja: ネルフ本部
+en: NERV HQ
+
+ja: １２：００
+en: 12:00
+
+ja: １８：００
+en: 18:00
+
+ja: ００：００
+en: 00:00
+
+ja: ０６：００
+en: 06:00
+
+ja: ゼーレ第九法廷
+en: SEELE, Ninth Courtroom
+
+ja: ゼーレ・第九法廷
+en: SEELE, Ninth Courtroom
+
+ja: アスカに話しかける
+en: Talk to Asuka
+
+ja: レイに話しかける
+en: Talk to Rei
+
+# Evidence and choices
+
+ja: 綾波レイ
+en: Rei Ayanami
+
+ja: 綾波レイの写真
+en: Photo of Rei Ayanami
+
+ja: 血まみれの制服
+en: Bloodstained Uniform
+
+ja: ネルフ手帳
+en: NERV ID
+
+ja: 捜査ファイル
+en: Case File
+
+ja: ネルフシーバー
+en: NERV Transceiver
+
+ja: ロンギヌスガン
+en: Longinus Gun
+
+ja: 大井サツキ
+en: Satsuki Ooi
+
+ja: 阿賀野カエデ
+en: Kaede Agano
+
+ja: 加古ナツコ
+en: Natsuko Kako
+
+ja: 工具
+en: Tools
+
+ja: 死徒の情報
+en: Information on the Angel
+
+ja: 加古ナツコの幽霊
+en: Natsuko Kako's Ghost
+
+ja: 綾波レイの現場写真
+en: Crime Scene Photo of Rei Ayanami
+
+ja: 最上アオイ
+en: Aoi Mogami
+
+ja: アオイの写真Ａ
+en: Photo of Aoi (A)
+
+ja: アオイの写真Ｂ
+en: Photo of Aoi (B)
+
+ja: 綾波レイの持ち物一式
+en: Rei Ayanami's Belongings
+
+ja: 第１の被害者　香椎ユキ
+en: First Victim: Yuki Kashii
+
+ja: 那智キョウコ殺害事件
+en: Kyoko Nachi Murder
+
+ja: 那智キョウコ殺人事件
+en: Kyoko Nachi Murder
+
+ja: キョウコ事件：現場の状況
+en: Kyoko Case: Crime Scene
+
+ja: 香椎エリカ殺害事件
+en: Erika Kashii Murder
+
+ja: 香椎エリカ殺人事件
+en: Erika Kashii Murder
+
+ja: エリカ事件：現場の状況
+en: Erika Case: Crime Scene
+
+ja: 薩摩ミミ殺害事件
+en: Mimi Satsuma Murder
+
+ja: 薩摩ミミ殺人事件
+en: Mimi Satsuma Murder
+
+ja: ミミ事件：現場の状況
+en: Mimi Case: Crime Scene
+
+ja: 楽譜
+en: Sheet Music
+
+ja: データディスク
+en: Data Disc
+
+ja: キーボード
+en: Keyboard
+
+ja: 楽譜のコピー
+en: Copy of the Sheet Music
+
+ja: ピアノ　再チェック
+en: Piano (Second Look)
+
+ja: 市街地の『塔』
+en: The Downtown "Towers"
+
+ja: 国分寺ノリオ
+en: Norio Kokubunji
+
+ja: トウジたちの使ったベンチ
+en: Toji's Group: Bench
+
+ja: トウジたちの名前
+en: Toji's Group: Names
+
+ja: 青葉たちの使ったベンチ
+en: Aoba's Group: Bench
+
+ja: 青葉たちのバッグ
+en: Aoba's Group: Bags
+
+ja: 青葉たちの名前
+en: Aoba's Group: Names
+
+ja: 受付ノートの情報
+en: Front Desk Sign-in Book
+
+ja: 第１０レーンでのボウリング
+en: Bowling on Lane 10
+
+ja: エヴァ殺人事件：参号機
+en: Eva Murders: Unit-03
+
+ja: エヴァ殺人事件：参号機のボディ
+en: Eva Murders: Unit-03's Body
+
+ja: エヴァ殺人事件：四号機
+en: Eva Murders: Unit-04
+
+ja: エヴァ殺人事件：四号機の死体
+en: Eva Murders: Unit-04's Corpse
+
+ja: エヴァ殺人事件：参号機のナイフ
+en: Eva Murders: Unit-03's Knife
+
+ja: エヴァ殺人事件：伍号機の死体
+en: Eva Murders: Unit-05's Corpse
+
+ja: トウジの夢
+en: Toji's Dream
+
+ja: 第２の事件：六号機の死体
+en: Second Incident: Unit-06's Corpse
+
+ja: 第２の事件：六号機の剣
+en: Second Incident: Unit-06's Sword
+
+ja: 第２の事件：伍号機の剣
+en: Second Incident: Unit-05's Sword
+
+ja: 第２の事件：七号機の死体
+en: Second Incident: Unit-07's Corpse
+
+ja: 第２の事件：七号機の剣
+en: Second Incident: Unit-07's Sword
+
+ja: 第２の事件：八号機の死体
+en: Second Incident: Unit-08's Corpse
+
+ja: 第２の事件：八号機の剣
+en: Second Incident: Unit-08's Sword
+
+ja: 第２の事件：伍号機の死体
+en: Second Incident: Unit-05's Corpse
+
+ja: 参号機調査：口周りの拘束具
+en: Unit-03 Examination: Mouth Restraints
+
+ja: 参号機調査：ボディ
+en: Unit-03 Examination: Body
+
+ja: 第３の事件：九号機の死体
+en: Third Incident: Unit-09's Corpse
+
+ja: 第３の事件：十号機の死体
+en: Third Incident: Unit-10's Corpse
+
+ja: 第３の事件：十号機の剣
+en: Third Incident: Unit-10's Sword
+
+ja: 第３の事件：十号機殺害の凶器
+en: Third Incident: Weapon Used on Unit-10
+
+ja: 第３の事件：参号機の傷
+en: Third Incident: Unit-03's Wounds
+
+ja: 参号機の右頬
+en: Unit-03's Right Cheek
+
+ja: スイカの種
+en: Watermelon Seed
+
+ja: 加持の遺品
+en: Kaji's Belongings
+
+ja: ケンスケが撮影した綾波レイ
+en: Kensuke's Photo of Rei Ayanami
+
+ja: ケンスケの目撃証言
+en: Kensuke's Eyewitness Account
+
+ja: ピアノ
+en: Piano
+
+ja: はい
+en: Yes
+
+ja: いいえ
+en: No
+
+ja: ある
+en: Yes, a little more
+
+ja: ない
+en: No, that's all
+
+ja: 制服
+en: Uniform
+
+ja: 下着
+en: Underwear
+
+ja: 右手
+en: Right Hand
+
+ja: 左手
+en: Left Hand
+
+ja: ＃６
+en: #6
+
+ja: ＃７
+en: #7
+
+ja: ＃１３
+en: #13
+
+ja: ＃１４
+en: #14
+
+ja: ＃１５
+en: #15
+
+ja: ＃１６
+en: #16
+
+ja: ＃１７
+en: #17
+
+ja: ＃１（１章）
+en: #1 (Ch. 1)
+
+ja: ＃２（１章）
+en: #2 (Ch. 1)
+
+ja: ＃３（１章）
+en: #3 (Ch. 1)
+
+ja: ＃４（１章）
+en: #4 (Ch. 1)
+
+ja: ＃５（２章）
+en: #5 (Ch. 2)
+
+ja: メガネ
+en: Glasses
+
+ja: バトル
+en: Battle
+
+ja: その他
+en: Something Else
+
+ja: スイカ
+en: Watermelon
+
+ja: 質問終了
+en: No more questions
+
+ja: 次ページ
+en: Next Page
+
+ja: 前ページ
+en: Previous Page
+
+ja: バトル１
+en: Battle 1
+
+ja: バトル２
+en: Battle 2
+
+ja: バトル３
+en: Battle 3
+
+ja: バトル４
+en: Battle 4
+
+ja: バトル５
+en: Battle 5
+
+ja: バトル６
+en: Battle 6
+
+ja: バトル１０
+en: Battle 10
+
+ja: バトル１１
+en: Battle 11
+
+ja: バトル１２
+en: Battle 12
+
+ja: バトル１５
+en: Battle 15
+
+ja: 遺体周辺
+en: Area Around the Body
+
+ja: 加持の噂
+en: Rumors About Kaji
+
+ja: 壊れた壁
+en: Broken Wall
+
+ja: もう十分
+en: I've heard enough
+
+ja: それ以外
+en: Something Else
+
+ja: 思わない
+en: I don't
+
+ja: 死徒だと思う
+en: I think she's an Angel
+
+ja: 周囲の地面
+en: Surrounding Ground
+
+ja: 死徒の残骸
+en: The Angel's Remains
+
+ja: 店長が死徒
+en: The manager is the Angel
+
+ja: 意見を聞く
+en: Ask for advice
+
+ja: 遺体の状況
+en: Condition of the Body
+
+ja: 室内の様子
+en: Condition of the Room
+
+ja: 日向マコト
+en: Makoto Hyuga
+
+ja: 葛城ミサト
+en: Misato Katsuragi
+
+ja: 赤木リツコ
+en: Ritsuko Akagi
+
+ja: 冬月コウゾウ
+en: Kozo Fuyutsuki
+
+ja: キール・ロレンツ
+en: Keel Lorenz
+
+ja: 留守番電話
+en: The Voicemail
+
+ja: 室内を調べる
+en: Examine the room
+
+ja: それでも楽譜
+en: I still think it's the sheet music
+
+ja: それでもピアノ
+en: I still think it's the piano
+
+ja: やっぱり別のもの
+en: No, something else
+
+ja: 楽譜を調べる
+en: Examine the sheet music
+
+ja: ピアノを調べる
+en: Examine the piano
+
+ja: 楽譜が気になる
+en: There's something about the sheet music
+
+ja: ピアノが気になる
+en: There's something about the piano
+
+ja: ミサトのこと
+en: About Misato
+
+ja: 伍号機の死体
+en: Unit-05's Corpse
+
+ja: その他の死体
+en: The Other Corpses
+
+ja: 加持の上半身
+en: Kaji's Upper Body
+
+ja: 加持の下半身
+en: Kaji's Lower Body
+
+ja: アリバイ検証
+en: A Closer Look at the Alibis
+
+ja: ボールが死徒
+en: The bowling ball is the Angel
+
+ja: ベンチを調べる
+en: Examine the bench
+
+ja: 参号機は死徒だ
+en: Unit-03 is the Angel
+
+ja: 死徒は参号機ではない
+en: The Angel isn't Unit-03
+
+ja: アドベンチャー
+en: Adventure
+
+ja: レーンを調べる
+en: Examine the lane
+
+ja: レイに話を聞く
+en: Ask Rei
+
+ja: アスカに話を聞く
+en: Ask Asuka
+
+ja: ゲンドウの死体
+en: Gendo's Body
+
+ja: 冬月のアリバイ
+en: Fuyutsuki's Alibi
+
+ja: 日向のアリバイ
+en: Hyuga's Alibi
+
+ja: リツコのアリバイ
+en: Ritsuko's Alibi
+
+ja: ゲンドウのアリバイ
+en: Gendo's Alibi
+
+ja: みんなのアリバイ
+en: Everyone's Alibis
+
+ja: 初号機のおしり
+en: Unit-01's Butt
+
+ja: ＡＤＶはじめから
+en: Adventure from the Start
+
+ja: 最上アオイの情報
+en: Information on Aoi Mogami
+
+ja: 最上アオイの写真
+en: Photos of Aoi Mogami
+
+ja: 加持が会った人物
+en: The People Kaji Met
+
+ja: あいまいな３人の話
+en: The Three Vague Accounts
+
+ja: ピアノを破壊する
+en: Destroy the piano
+
+ja: もう少し話を聞く
+en: I'd like to hear more
+
+ja: ボール棚を調べる
+en: Examine the ball rack
+
+ja: 量産機の到着を待つ
+en: Wait for the mass-production units
+
+ja: 受付ノートを調べる
+en: Examine the front desk sign-in book
+
+ja: このスコアラーだよ
+en: This scoring machine
+
+ja: 第１０レーン全体だよ
+en: All of Lane 10
+
+ja: ファイルを確認する
+en: Check the files
+
+ja: バトル（対死徒戦）
+en: Battle (vs. Angel)
+
+ja: 死徒の死体を調べる
+en: Examine the Angel's remains
+
+ja: もう少し考えてみる
+en: Think it over some more
+
+ja: スコアラーを調べる
+en: Examine the scoring machine
+
+ja: スコアラーを破壊する！
+en: Destroy the scoring machine!
+
+ja: スコアラーに名前を入れてみる
+en: Enter a name into the scoring machine
+
+ja: エヴァ零号機を調べる
+en: Examine Unit-00
+
+ja: エヴァ初号機を調べる
+en: Examine Unit-01
+
+ja: エヴァ弐号機を調べる
+en: Examine Unit-02
+
+ja: レーンの内側を調べる
+en: Look behind the lane
+
+ja: 事件発生時の状況が知りたい
+en: I want to know what happened last night
+
+ja: アドベンチャー（第壱章序盤）
+en: Adventure (Start of Chapter 1)
+
+ja: 参号機パイロットの話を聞きたい
+en: Let me talk to Unit-03's pilot
+
+# What fighters say
+
+ja: ダメだ効いてない！
+en: No good! It's not working!
+
+ja: 殴ってもダメだ、別の方法でなんとかしないと！
+en: Punching won't help! I have to try something else!
+
+ja: レイ　実体化状態のデータをできるだけ採取して
+en: Rei, it's materialized. Get all the data you can.
+
+ja: レイ　何か弱点のようなものは無い？
+en: Rei, does it have any kind of weak spot?
+
+ja: 逃げて
+en: Run.
+
+ja: 危ないっ
+en: Look out.
+
+ja: あっ・・・
+en: Ah...
+
+ja: えっ・・・
+en: What...?
+
+ja: よし、効いてる！
+en: All right, it's working!
+
+ja: 今だ！　弐号機をつかまえて動きを封じないと！
+en: Now! Got to grab Unit-02 and hold it still!
+
+ja: まず弐号機の動きを何とかしないと・・・
+en: First I've got to stop Unit-02 from moving...
+
+ja: 零号機から離れすぎてる、一緒に行動しなきゃ
+en: Too far from Unit-00! We have to stay together!
+
+ja: バラバラに探すのは危険だ、すぐに合流しなきゃ
+en: It's not safe to search alone! Got to regroup now!
+
+ja: 一人では死徒を倒せない、綾波と合流しないと
+en: I can't beat it alone! I have to get to Ayanami!
+
+ja: うおぉぉぉぉぉぉッ！！
+en: Raaaaaaaah!!
+
+ja: 行っけぇぇぇぇぇッ！！
+en: Go, go, goooooooo!!
+
+ja: 食らえぇぇぇぇぇッ！！
+en: Take thiiiiiis!!
+
+ja: 当たれぇぇぇぇぇッ！！
+en: Come oooooon, hit!!
+
+ja: 必殺！　ポジトロンハンマー！！
+en: Finishing move! Positron Hammer!!
+
+ja: Ｌ２ボタン・Ｒ２ボタンで「触手をつかむ」ことができます
+en: Press L2 or R2 to grab the tentacles.
+
+ja: メロディにのって流れてくる矢印に従い/「右スティック」でチェロを演奏します//演奏は方向さえあっていれば成功となり/グリーンの矢印は浅くオレンジの矢印は/深く倒すことで、より高評価となります
+en: Play the cello with the right stick, following/the arrows in time to the melody.//Any tilt in the correct direction counts./For a better rating, tilt slightly on green/arrows and all the way on orange ones.
+
+ja: やめて
+en: Stop it.
+
+ja: 遊んでいる場合じゃないわ
+en: This is no time to play around.
+
+ja: シンジ・・・
+en: Shinji...
+
+ja: ちょっとシンジ！
+en: Hey, Shinji!
+
+ja: 碇くん！
+en: Ikari!
+
+ja: シンジ！
+en: Shinji!
+
+ja: シンジくん！
+en: Shinji!
+
+ja: シンジくん！！！
+en: Shinji!!
+
+ja: ビルに当てた音波では、障害物で干渉波が乱れて
+en: Waves from a building get distorted by obstacles,
+
+ja: ちゃんと実体化させられない、位置を確認したら
+en: so the Angel won't materialize. Once I find it,
+
+ja: 接近して、至近距離で音波を当てないとダメだ
+en: I have to get in close and hit it with the waves.
+
+# The program: menus, chapters, tunes, questions
+
+ja: はじめから
+en: From the Beginning
+
+ja: 第零章
+en: Prologue
+
+ja: 第壱章　『死徒、襲来』
+en: Chapter 1: Angel Attack
+
+ja: 第弐章　『音を奏でしもの』
+en: Chapter 2: A Musical Work
+
+ja: 第参章　『明日か、来日』
+en: Chapter 3: Asuka Strikes... Tomorrow?
+
+ja: 第四章　『静止した山の中で』
+en: Chapter 4: The Day the Mountain Stood Still
+
+ja: 第伍章　『法廷の中心でアイを叫んだけもの』
+en: Chapter 5: The Beast That Shouted "I" at the Heart of the Courtroom
+
+ja: 最終章　『渚』
+en: Final Chapter: Nagisa
+
+ja: サブタイトル
+en: Title Cards
+
+ja: 残酷な天使のテーゼ
+en: A Cruel Angel's Thesis
+
+ja: ａ Ｒａｙ Ｏｆ Ｌｉｇｈｔ
+en: A Ray of Light
+
+ja: 雨足、遠退いて
+en: The Rain Recedes
+
+ja: ＤＥＣＩＳＩＶＥ　ＢＡＴＴＬＥ
+en: Decisive Battle
+
+ja: 予感
+en: Premonition
+
+ja: 予感　Ｖｅｒ２
+en: Premonition, Ver. 2
+
+ja: Ｑｕｅｓｔｉｏｎｓ
+en: Questions
+
+ja: Ｄａｙ Ｂｙ Ｄａｙ
+en: Day by Day
+
+ja: Ｇｒｏｓｓ　Ｄａｒｋｎｅｓｓ
+en: Gross Darkness
+
+ja: 次回予告
+en: Next Episode Preview
+
+ja: Ｖｉｎｅｙａｒｄ
+en: Vineyard
+
+ja: オルゴール　残酷な天使のテーゼ
+en: Music Box: A Cruel Angel's Thesis
+
+ja: オルゴール　第九
+en: Music Box: Ode to Joy
+
+ja: オルゴール　Ｇ線上のアリア
+en: Music Box: Air on the G String
+
+ja: Ｅｖｉｌ　Ａｔｔａｃｋ
+en: Evil Attack
+
+ja: ＧＯ ＡＨＥＡＤ！！
+en: Go Ahead!!
+
+ja: ＮＥＲＶ　ＷＡＲＫＳ
+en: NERV Works
+
+ja: 命潰えて
+en: A Life Runs Out
+
+ja: Ｌａｕｇｈｓ　ｔｈｅ　Ｆａｔｅ
+en: Laughs the Fate
+
+ja: ファンファーレ
+en: Fanfare
+
+ja: 折れる意思
+en: A Breaking Will
+
+ja: 湖面に映る青い月
+en: Blue Moon on the Lake
+
+ja: ＮＯ　ＦＩＬＥ
+en: NO FILE
+
+ja: ＢＲＯＫＥＮ　ＦＩＬＥ
+en: CORRUPTED FILE
+
+ja: 更新日時
+en: Saved
+
+ja: CGギャラリー
+en: Gallery
+
+ja: 音楽鑑賞
+en: Music
+
+ja: 次の絵
+en: Next Picture
+
+ja: 続き
+en: More
+
+ja: 閉じる
+en: Close
+
+ja: 戻る
+en: Back
+
+ja: 移動
+en: Move
+
+ja: 話す
+en: Talk
+
+ja: 調べる
+en: Examine
+
+ja: 会話
+en: Talk
+
+ja: ファイル
+en: Files
+
+ja: 使う
+en: Use
+
+ja: 最初から
+en: First Line
+
+ja: 前へ
+en: Previous
+
+ja: 次へ
+en: Next
+
+ja: データ
+en: Data
+
+ja: セーブ
+en: Save
+
+ja: ロード
+en: Load
+
+ja: データ削除
+en: Delete
+
+ja: 戦闘
+en: Fights
+
+ja: 物語
+en: Story
+
+ja: イベントをスキップしますか？
+en: Skip this scene?
+
+ja: 戦闘をスキップしますか？
+en: Skip this fight?
+
+ja: コンティニューしますか？
+en: Continue?
+
+ja: タイトルに戻りますか？
+en: Return to the title screen?
+
+ja: ここまでのデータをセーブしますか？
+en: Save your progress?
+
+ja: セーブを行わずこのままゲームを続けますか？
+en: Continue without saving?
+
+ja: セーブ処理を終了します。\nよろしいですか？
+en: Exit the save screen?
+
+ja: ＊にはすでにデータがあります。\n上書きしてもよろしいですか？
+en: ＊ already contains save data.\nOverwrite it?
+
+ja: ＊のデータをロードします。\nよろしいですか？
+en: Load ＊?
+
+ja: ＊のデータを削除します。\nよろしいですか？
+en: Delete ＊?\nAre you sure?
+
+ja: データの書き込みと更新が\n完了しました。
+en: Your game has been saved.
+
+ja: データ＊の書き込みに失敗しました。
+en: Could not save ＊.
+
+ja: データ＊の読み込みに失敗しました。\nデータが壊れている可能性があります。
+en: Could not load ＊.\nThe data may be corrupted.
+
+ja: データ＊の削除が完了しました。
+en: ＊ has been deleted.
+
+ja: データ＊の削除に失敗しました。
+en: Could not delete ＊.
+
+ja: ブラウザの保存容量が不足しています。
+en: Your browser is out of storage space.
+
+ja: ブラウザの保存機能が使えません。
+en: Your browser can't store save data.
+
+ja: 戦闘に戻る
+en: Back to the Fight
+
+ja: ゲームに戻る
+en: Back to the Game
+
+ja: オプション
+en: Options
+
+ja: ボタン確認
+en: Controls
+
+ja: タイトルに戻る
+en: Title Screen
+
+ja: 最後の選択肢に戻る
+en: Back to Last Choice
+
+ja: 戦闘をスキップ
+en: Skip Fight
+
+ja: スタッフロールをスキップ
+en: Skip Credits
+
+ja: イベントをスキップ
+en: Skip Scene
+
+ja: 次の選択肢までスキップ
+en: Skip to Next Choice
+
+ja: オートテキスト
+en: Auto Text
+
+ja: オートテキスト解除
+en: Turn Off Auto Text
+
+ja: 読み返しモード
+en: Text Log
+
+ja: 決定／テキストを進める
+en: Confirm / Next line
+
+ja: キャンセル
+en: Cancel
+
+ja: メニューを開く
+en: Open the menu
+
+ja: 表示中の台詞の音声を再生
+en: Replay voice line
+
+ja: ウインドウを消す
+en: Hide the text window
+
+ja: テキストスキップ
+en: Skip text
+
+ja: サブメニュー
+en: Pause menu
+
+ja: ボタン確認を開く／閉じる
+en: Show / hide controls
+
+ja: アイテムを確認する
+en: Check an item
+
+ja: アイテム・コマンドの説明
+en: Item and command help
+
+ja: 移動（Shiftで歩く）
+en: Move (Shift to walk)
+
+ja: パンチ／投げる
+en: Punch / Throw
+
+ja: キック
+en: Kick
+
+ja: 防御／回避
+en: Guard / Dodge
+
+ja: ジャンプ
+en: Jump
+
+ja: つかむ
+en: Grab
+
+ja: ロックオン
+en: Lock on
+
+ja: 目標の切り替え
+en: Switch target
+
+ja: 必殺技
+en: Special move
+
+ja: ポーズ
+en: Pause
+
+ja: ボタン機能
+en: Controls
+
+ja: ボタン機能（戦闘）
+en: Controls (Fights)
+
+ja: 効果音
+en: Effects
+
+ja: BGM
+en: Music
+
+ja: アドベンチャーパート
+en: Adventure
+
+ja: アクションパート
+en: Action
+
+ja: このアイテムを使用しますか？
+en: Use this item?
+
+ja: = 再生
+en: = Play
+
+ja: = 停止
+en: = Stop
+
+ja: (C) GAINAX・カラー
+en: (C) GAINAX·khara
+
+ja: 書き出し
+en: Export
+
+ja: 読み込み
+en: Import
+
+ja: 書き出すデータがありません。
+en: There is nothing to export yet.
+
+ja: データをファイルに\n書き出しました。
+en: The saves are in a file now.
+
+ja: このファイルは読み込めません。\nデータが壊れている可能性があります。
+en: This file can't be imported.\nIt may be damaged.
+
+ja: ファイルのデータを読み込みます。\n今のデータに上書きしてもよろしいですか？
+en: Import the saves in this file?\nSome of yours will be replaced.
+
+ja: データの読み込みが\n完了しました。
+en: The import is complete.
+
+ja: データを読み込めませんでした。
+en: The saves couldn't be imported.
+
+ja: 音量調節
+en: Volume
+
+ja: 音量テスト
+en: Test
+
+ja: 遅い
+en: Slow
+
+ja: やや遅い
+en: A Bit Slow
+
+ja: 普通
+en: Normal
+
+ja: やや速い
+en: A Bit Fast
+
+ja: 速い
+en: Fast
+
+ja: 瞬時
+en: Instant
+
+ja: なし
+en: Off
+
+ja: 既読スキップ
+en: Read Text
+
+ja: 全文スキップ
+en: All Text
+
+ja: フルスクリーン
+en: Full Screen
+
+ja: ON
+en: On
+
+ja: OFF
+en: Off
+
+ja: 言語
+en: Language
+
+ja: 英語のテキストを読み込めませんでした。\nサーバーを確認してください。
+en: The English texts can't be loaded.\nCheck that the server is running.
+
+ja: 文字表示速度
+en: Text Speed
+
+ja: メッセージスキップ
+en: Skip Mode
+
+ja: 振動/表示
+en: Display
+
+ja: 初めて見る波形です……\n分析パターン青！！
+en: I've never seen a waveform like it...\nAnalysis says... Pattern Blue!!
+
+ja: で投球フォーム
+en: Take your stance
+
+ja: で投球
+en: Bowl
+
+ja: 左右で方向調整
+en: Aim left / right
+
+ja: (C) GAINAX・カラー (C) BROCCOLI
+en: (C) GAINAX / khara (C) BROCCOLI
+
+ja: スタッフロール
+en: Credits
+
+# Quick save, hints and the flowchart
+
+ja: クイックセーブ
+en: Quick Save
+
+ja: クイックロード
+en: Quick Load
+
+ja: クイックセーブしました
+en: Quick save made
+
+ja: クイックセーブがありません
+en: There is no quick save yet
+
+ja: クイックセーブを読み込めません
+en: The quick save can't be loaded
+
+ja: クイックセーブをロードしますか？
+en: Load the quick save?
+
+ja: ここではセーブできません
+en: You can't save here
+
+ja: セーブできませんでした
+en: The save couldn't be made
+
+ja: ヒント
+en: Hint
+
+ja: 考えています……
+en: Thinking...
+
+ja: ヒントは見つかりませんでした
+en: No hint was found
+
+ja: このまま読み進めてください
+en: Just read on
+
+ja: この先はゲームオーバーです
+en: This way ends in a GAME OVER
+
+ja: 前の場面に戻ってください
+en: Go back to an earlier point
+
+ja: 左上
+en: upper left
+
+ja: 上
+en: top
+
+ja: 右上
+en: upper right
+
+ja: 左
+en: left
+
+ja: 中央
+en: middle
+
+ja: 右
+en: right
+
+ja: 左下
+en: lower left
+
+ja: 下
+en: bottom
+
+ja: 右下
+en: lower right
+
+ja: フローチャート
+en: Flowchart
+
+ja: ここからやり直しますか？
+en: Go back to this point?
+
+ja: この場面には戻れません
+en: You can't go back to this point
+
+ja: （ゲームオーバー）
+en: (GAME OVER)
+
+ja: ボタン機能（その他）
+en: Controls (More)
+
+ja: セーブの書き出し／読み込み
+en: Export / import saves
+
+ja: ほか
+en: More
+
+ja: 証言
+en: Testimony
+
+ja: 右クリック
+en: Right click
+
+ja: キャンセル／ポーズ
+en: Cancel / pause
+
+ja: ホイール↑
+en: Wheel up
+
+ja: 下スワイプ
+en: Swipe down
+
+ja: 長押し
+en: Hold
+
+ja: 早送り／戻る
+en: Skip / go back
+
+ja: 章のはじめ
+en: The beginning
+
+ja: 捜査
+en: Investigation
+
+ja: 綾波レイを救え
+en: Rescue Rei
+
+ja: 初号機の初陣
+en: Unit-01's First Battle
+
+ja: チェロと音の死徒
+en: The Cello and the Sound Angel
+
+ja: 見えない死徒　１
+en: The Invisible Angel 1
+
+ja: 見えない死徒　２
+en: The Invisible Angel 2
+
+ja: 市街地のボウリング
+en: Bowling in the City
+
+ja: 弐号機のもとへ
+en: Run to Unit-02
+
+ja: 最後の投球
+en: The Last Throw
+
+ja: 弐号機を止めろ
+en: Stop Unit-02
+
+ja: ボールの死徒
+en: The Ball Angel
+
+ja: ペンペンを捕まえろ
+en: Catch Penpen
+
+ja: ＬＣＬの中のカヲル
+en: Kaworu in the LCL
+
+ja: 葛城博士との戦い
+en: Dr. Katsuragi
+
+ja: 乙号機　１
+en: The Type-B 1
+
+ja: 乙号機　２
+en: The Type-B 2
+
+ja: 審議　証拠１
+en: Trial: Evidence 1
+
+ja: 審議　証拠２
+en: Trial: Evidence 2
+
+ja: 審議　証拠３
+en: Trial: Evidence 3
+
+ja: 審議　証拠４
+en: Trial: Evidence 4
+
+ja: 審議　証拠５
+en: Trial: Evidence 5
+
+ja: 審議　証拠６
+en: Trial: Evidence 6
+
+ja: 彼女は死徒か
+en: Is she an Angel?
+
+ja: 気になるもの
+en: What bothers you?
+
+ja: 本当に楽譜か
+en: Really the sheet music?
+
+ja: 楽譜の証拠１
+en: Sheet music: Evidence 1
+
+ja: 楽譜の証拠２
+en: Sheet music: Evidence 2
+
+ja: 本当にピアノか
+en: Really the piano?
+
+ja: ピアノの証拠１
+en: Piano: Evidence 1
+
+ja: ピアノの証拠２
+en: Piano: Evidence 2
+
+ja: ピアノをどうする
+en: What about the piano?
+
+ja: ピアノではない証拠
+en: Why not the piano?
+
+ja: 楽譜ではない証拠
+en: Why not the sheet music?
+
+ja: 死徒の正体
+en: What is the Angel?
+
+ja: 死徒はどこに
+en: Where is the Angel?
+
+ja: ボールではない証拠１
+en: Not the balls: Evidence 1
+
+ja: ボールではない証拠２
+en: Not the balls: Evidence 2
+
+ja: スコアラーの証拠
+en: Why the scoring machine?
+
+ja: 証明する方法
+en: How to prove it
+
+ja: 真犯人の手がかり
+en: The real culprit
+
+ja: もう一つの手がかり
+en: One more clue
+
+ja: 残る疑問
+en: What doesn't fit
+
+ja: 事件のあと
+en: What now?
+
+ja: 参号機は死徒か
+en: Is Unit-03 the Angel?
+
+ja: 決定的な証拠
+en: The decisive proof
+
+ja: 無実の根拠
+en: Any further grounds?
+
+ja: 証人は誰か
+en: Who is the witness?
+
+ja: 死徒は誰か
+en: Who is the Angel?
+
+ja: 真犯人は誰か
+en: Who is the culprit?
+
+ja: コントローラー
+en: Controller
+
+ja: コントローラー（戦闘）
+en: Controller (Fights)
+
+ja: コントローラー（その他）
+en: Controller (More)
+
+ja: パッド
+en: Controller
+
+ja: 初期設定
+en: Defaults
+
+ja: 行を選んでから、新しいボタンを押してください
+en: Pick a line, then press its new button
+
+ja: コントローラーのボタンを押してください
+en: Press a button on the controller
+
+ja: そのボタンは必要です。他のボタンを押してください
+en: That button is needed. Press another one
+
+# What was cut, in EXTRA
+
+ja: 没コンテンツ
+en: Cut Content
+
+ja: 試作の戦闘
+en: Prototype Fights
+
+ja: 体験版のエンディング
+en: Demo Ending
+
+ja: ゲームショウ体験版の最後の会話です。\n音声は収録されていません。
+en: How the trade show demo ended.\nIt was never voiced.
+
+ja: 巨大なピンの前で
+en: Facing the Pins
+
+ja: 巨大なピンを見上げるシンジ、アスカ、レイ。\n本編でもギャラリーでも表示されないＣＧです。
+en: Shinji, Asuka and Rei look up at the giant pins.\nNeither the story nor the gallery ever shows this.
+
+ja: 発令所のモニター
+en: NERV's Main Screen
+
+ja: 発令所のモニターに映った場面が３枚。\n本編でもギャラリーでも表示されないＣＧです。
+en: Three shots of the screen in the command center.\nNeither the story nor the gallery ever shows them.
+
+ja: シンジのボウリング
+en: Shinji Goes Bowling
+
+ja: 初号機の代わりにシンジが立っています。ボールは持てますが、\n投げる動作がディスクにないので、勝てません。\nポーズメニューから戻ってください。
+en: Shinji stands in for Unit-01. He can pick up the ball, but\nhis throw isn't on the disc, so this can't be won.\nLeave through the pause menu.
+
+ja: ピンを破壊せよ
+en: Smash the Pins
+
+ja: 初号機と弐号機が巨大なピンに立ち向かいます。\nピンに一撃を当てれば、それで終わりです。\nスクリプトには「９／１８カット」とメモがあります。
+en: Units 01 and 02 against the giant pins.\nIt is over as soon as you hit one.\nA note in its script says that it was cut on 9/18.
+
+ja: セントラルドグマへ
+en: Into Central Dogma
+
+ja: ドグマへ降りる場面になるはずでした。\n今は仮の相手として、動かない初号機がいるだけです。
+en: This was going to be the descent into Central Dogma.\nInstead, a second Unit-01 stands there without moving.
+
+ja: 弐号機と零号機
+en: Units 02 and 00
+
+ja: 相手は二体とも、まだ仮の初号機のままです。\n体力は三体で一つなので、攻撃すると自分の体力も減ります。
+en: Both opponents are still copies of Unit-01.\nAll three share one health bar, so your hits hurt you, too.
+
+ja: ＥＸＴＲＡに戻る
+en: Back to EXTRA
+
+ja: ＥＸＴＲＡに戻りますか？
+en: Return to EXTRA?
+
+ja: 参号機の抜歯
+en: Pulling the Bad Tooth
+
+ja: 削除された会話
+en: Deleted Dialogue
+
+ja: 見られない場面
+en: Unreachable Scenes
+
+ja: 使われなかった場所
+en: Unused Places
+
+ja: 使われなかった絵
+en: Unused Pictures
+
+ja: 手に入らない証拠
+en: Unused Evidence
+
+ja: 使われなかった音声
+en: Unused Recordings
+
+ja: 綾波さん、ありがとう
+en: Thanking Rei
+
+ja: 病院でシンジがレイに謝り、礼を言う会話です。\nスクリプトに「削除しました」とあります。音声つき。
+en: In the hospital, Shinji says sorry and thank you to Rei.\nA note in the script says "deleted". Fully voiced.
+
+ja: ミサトがシンジに渡すはずだった、身を守るための銃。\n「使ってないのでカット」とメモがあります。音声つき。
+en: Misato was going to give Shinji a gun for protection.\nA note says "not used, so cut". Fully voiced.
+
+ja: 街の地図
+en: A Map of the City
+
+ja: ケンスケにすすめられて、シンジは地図を買いに行きます。\nでも、本屋では売り切れでした。音声つき。
+en: Kensuke tells Shinji to buy a map, but the bookstore\nhas none left. Fully voiced.
+
+ja: 本編の３Ｄイベントの初期版です。歯を抜くくだりの\n音声つきの会話６つは、本編にありません。\nディスクにないＣＧがあり、その間は画面が黒くなります。
+en: An early version of one of the 3D scenes. Six voiced\nlines about pulling the tooth are only here. Some of its\npictures aren't on the disc: then the screen is black.
+
+ja: エヴァの中の二人
+en: Two in the Cockpit
+
+ja: トウジとケンスケが初号機に乗る場面の初期版です。\n本編にない音声つきのセリフがあります。\nＣＧはディスクになく、画面はほとんど黒いままです。
+en: An early version of the 3D scene with Toji and Kensuke in\nUnit-01. Some voiced lines are only here. Its pictures\naren't on the disc, so the screen is mostly black.
+
+ja: 削除されたセリフ集
+en: Deleted Single Lines
+
+ja: 収録後に削除されたセリフ１２個を、章の順に流します。\nもとの場面の絵がないものは、黒い画面で流れます。
+en: Twelve lines that were recorded and then deleted,\none after another. Most have no picture, so the screen\nstays black.
+
+ja: 副司令と話す
+en: A Word with Fuyutsuki
+
+ja: 冬月がシンジに、ゲンドウに敵が多かった理由を語ります。\nこの時点で発令所へ行く道がなく、本編では見られません。\n音声は収録されていません。
+en: Fuyutsuki tells Shinji why Gendo had so many enemies.\nIn the game there is no way to the command center at that\npoint, so nobody sees this. It was never voiced.
+
+ja: 病院の廊下で
+en: The Hospital Hallway
+
+ja: 「父さんを殺したのは、僕かもしれない」\nこの時点で病院へ戻る道がなく、本編では見られません。\n音声は収録されていません。
+en: Shinji fears that he killed his own father.\nIn the game there is no way back to the hospital at that\npoint, so nobody sees this. It was never voiced.
+
+ja: ボウリング失敗
+en: The Last Throw Misses
+
+ja: 巨大なピンを倒せなかったときの会話です。音声つき、絵なし。\n本編では失敗するとゲームオーバーになるので、\nここへは来られません。
+en: What everyone says if the giant pins are still standing.\nIt is fully voiced, but has no picture. The game shows\nits game over screen instead.
+
+ja: カメラのリハーサル
+en: Camera Rehearsal
+
+ja: オープニングのカメラワークを、３Ｄの街で試したものです。\nセリフも音もありません。
+en: A test of the camera moves for the opening, around the\n3D city. It has no words and no sound.
+
+ja: 屋上（第１話）
+en: School Roof (Ch. 1)
+
+ja: 第１話の校舎の屋上。背景の絵はディスクにありません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で１２段階。音声は収録されていません。
+en: Its background isn't on the disc. Each time you leave\nwith "Move", it starts again at the next step of the\nstory, of 12 in all. It was never voiced.
+
+ja: 第２話の職員室。背景の絵は指定されていません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
+en: Chapter 2. It has no background. Each time you leave with\n"Move", it starts again at the next step of the story,\nof 6 in all. It was never voiced.
+
+ja: 屋上（第２話）
+en: School Roof (Ch. 2)
+
+ja: 第２話の校舎の屋上。背景の絵はディスクにありません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
+en: Its background isn't on the disc. Each time you leave\nwith "Move", it starts again at the next step of the\nstory, of 6 in all. It was never voiced.
+
+ja: 第２話の美術室。この場所には背景の絵があります。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
+en: Chapter 2. This one has its background. Each time you\nleave with "Move", it starts again at the next step of\nthe story, of 6 in all. It was never voiced.
+
+ja: 街の通り
+en: City Street
+
+ja: 第３話の通り。「セリフ追加待ち」のままの所があり、\n背景の絵もありません。「移動」で次の段階に進みます。\n全部で５段階。音声は収録されていません。
+en: Chapter 3. Parts of it still say that lines are missing,\nand it has no background. "Move" leads to the next step\nof the story, of 5 in all. It was never voiced.
+
+ja: 駅の南口
+en: Station, South Exit
+
+ja: 第３話の駅の南口。「セリフ追加待ち」のままの所があり、\n背景の絵もありません。「移動」で次の段階に進みます。\n全部で５段階。音声は収録されていません。
+en: Chapter 3. Parts of it still say that lines are missing,\nand it has no background. "Move" leads to the next step\nof the story, of 5 in all. It was never voiced.
+
+ja: 背景
+en: Backgrounds
+
+ja: どの場面でも使われない背景が１４枚。\n夜の街、夜の学校、碇司令の部屋、ボウリング場など。
+en: Fourteen backgrounds that no scene uses: the city and\nthe school at night, Gendo's office, a bowling alley...
+
+ja: 立ち絵
+en: Portraits
+
+ja: どの場面でも使われない立ち絵が１８枚。\nシンジ、レイ、アスカ、カヲルなどの別の表情やポーズです。
+en: Eighteen portraits that no scene uses: other faces and\nposes of Shinji, Rei, Asuka, Kaworu and more.
+
+ja: 時刻と字幕のカード
+en: Title Cards
+
+ja: どの場面でも表示されない字幕のカードが６枚。
+en: Six cards with a time or a title that no scene shows.
+
+ja: 失われたカード
+en: Lost Title Cards
+
+ja: 小さな見本だけが残っているカードが１５枚。\n元の大きさの絵は、もうディスクにありません。
+en: Fifteen cards of which only small thumbnails are left.\nThe full pictures aren't on the disc anymore.
+
+ja: 初期のタイトルロゴ
+en: Early Title Logo
+
+ja: 使われなかったタイトルロゴです。
+en: A version of the title logo that the game doesn't use.
+
+ja: 証拠の絵
+en: Evidence Pictures
+
+ja: どの証拠にも使われない絵が２枚。\n「ＤＡＴＡ」と書かれた端末と、血の中の白い体です。
+en: Two pictures that belong to no evidence: a handheld that\nsays "DATA", and a white body lying in blood.
+
+ja: 証拠：キール
+en: Evidence: Keel
+
+ja: 証拠：リツコ
+en: Evidence: Ritsuko
+
+ja: 名前も説明も絵も完成していますが、\n本編では手に入りません。
+en: Its name, text and picture are finished,\nbut in the game you never get it.
+
+ja: どこからも呼ばれない音声です。\n選ぶたびに、次の一つが流れます。
+en: Recordings that nothing in the game plays.\nEach time you choose this, you hear the next one.
+
+ja: どこからも呼ばれない音声です。誰の声かは、\nディスクのどこにも書かれていません。
+en: Recordings that nothing in the game plays. Nothing on the\ndisc says whose voice this is.
+
+ja: ？？？（onb）
+en: ??? (onb)
+
+ja: ？？？（ona）
+en: ??? (ona)
+
+ja: ？？？（tam）
+en: ??? (tam)
+
+ja: ？？？（tei）
+en: ??? (tei)
+
+ja: どこからも呼ばれない、ほかの音声です。\nガヤ、ネルフの職員、ナレーションなど。
+en: All other recordings that nothing in the game plays:\ncrowds, NERV staff, narration and more.
+
+ja: ほかの声
+en: Everyone Else

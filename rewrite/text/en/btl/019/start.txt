@@ -1,0 +1,3 @@
+@771 [help]
+ja: 防御を忘れずに！
+en: Don't forget to guard!

@@ -1,0 +1,39 @@
+@268 ミサト
+ja: シンジ君、状況は？
+en: Shinji, what's your status?
+
+@331 シンジ
+ja: 死徒の殺害映像に映っていた３名の生存を確認しました。被害者は１名
+en: I've confirmed that the three people in the footage of the Angel's attack are alive. One person was killed.
+
+@397 ミサト
+ja: 了解よ。リツコが殺害現場でシンジ君の意見を聞きたいそうなの。行ける？
+en: Roger. Ritsuko's at the murder scene, and she'd like your opinion. Can you get over there?
+
+@465 シンジ
+ja: はい
+en: Yes.
+
+@538 ミサト
+ja: シンジ君、まだ１人いるはずよ。手遅れになる前に急いで見つけ出して
+en: Shinji, there should still be one more person. Hurry and find them before it's too late.
+
+@614 シンジ
+ja: わ、わかりました
+en: A-all right.
+
+@676 ミサト
+ja: シンジ君、校内にはあと２人いるはずよ。確保を急いで
+en: Shinji, there should be two more people in the school. Hurry and get them to safety.
+
+@738 シンジ
+ja: 了解です。他の場所を探します
+en: Got it. I'll search somewhere else.
+
+@796 ミサト
+ja: シンジ君、他にも生存者がいるはずよ。探してちょうだい
+en: Shinji, there should be more survivors. Keep looking, okay?
+
+@859 シンジ
+ja: わかりました。他の場所を見てきます
+en: All right. I'll go check somewhere else.

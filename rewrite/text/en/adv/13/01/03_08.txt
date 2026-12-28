@@ -1,0 +1,451 @@
+@193 シンジ
+ja: やっと見えて来た……先生、徳さん、白瀬市長……加持さんが死ぬ前に会った人たちには共通点があった。３人と加持さんを結ぶキーワード、それは……セカンドインパクト！
+en: It's finally coming together... Our teacher, Toku, Mayor Shirase... The people Kaji met before he died all had something in common. And the one thing that ties all three of them to Kaji is... Second Impact!
+
+@324 日向
+ja: セカンドインパクトで検索をかけよう！
+en: Let's run a search on Second Impact!
+
+@423 青葉・マヤ
+ja: 了解！
+en: Roger!
+
+@610 日向
+ja: 何！？　セカンドインパクトのデータが無い！？
+en: What?! There's no data on Second Impact?!
+
+@684 青葉
+ja: 何かの間違いだろう？　サードインパクトの対策のために作られたネルフに、セカンドインパクトのデータが無いはずがない！
+en: There must be some mistake! NERV was created to guard against Third Impact. It has to have data on Second Impact!
+
+@793 マヤ
+ja: メルキオール、バルタザール、カスパー、全システム及びバックアップにも、関連情報はありません
+en: Melchior, Balthasar, Casper, all systems and backups: no relevant information.
+
+@885 青葉
+ja: 誰かに消されたのか！？
+en: Did somebody delete it?!
+
+@927 マヤ
+ja: データへのアクセスログさえ見つかりません
+en: I can't even find any access logs for the data.
+
+@994 青葉
+ja: そんなバカな……
+en: That's crazy...
+
+@1055 シンジ
+ja: 他のキーワードで出ませんか？　例えば、葛城博士、葛城ミサト、最初の死徒……
+en: Can you try some other keywords? Like... Dr. Katsuragi, Misato Katsuragi, the first Angel...
+
+@1141 マヤ
+ja: やってみます！
+en: I'll try!
+
+@1336 日向
+ja: えっ……？　葛城博士のデータが、ない？　そんなバカな……
+en: What...? There's no data on Dr. Katsuragi? That can't be...
+
+@1438 アスカ
+ja: 葛城博士は死徒に殺されたんでしょ？　何のデータもないなんてありえないわ！
+en: Dr. Katsuragi was killed by an Angel, right? You can't tell me there's nothing on him at all!
+
+@1521 日向
+ja: メルキオール、バルタザール、カスパー、全システム及びバックアップにも、関連情報はありません
+en: Melchior, Balthasar, Casper, all systems and backups: no relevant information.
+
+@1854 マヤ
+ja: こっちは、出ました
+en: I've got a hit here.
+
+@1916 シンジ
+ja: １５年前、ミサトさんも死徒に襲われたんですよね？　そのときの診察記録などはありませんか？
+en: An Angel attacked Misato too, 15 years ago, right? Aren't there any medical records from back then?
+
+@2040 マヤ
+ja: ……ありません……
+en: ...There's nothing...
+
+@2101 日向
+ja: 変だな。前にリツコさんが閲覧していたような気がするんだが……
+en: That's odd. I seem to remember Ritsuko looking at them a while back...
+
+@2178 日向
+ja: そんな……なぜだ……なぜなんだ！？
+en: No... Why...? WHY?!
+
+@2242 シンジ
+ja: えっ、何が……？
+en: Huh? Why what...?
+
+@2297 日向
+ja: なぜ、ミサトさんの体重も３サイズも不明なんだ……！？
+en: Why are Misato's weight AND her measurements listed as unknown...?!
+
+@2376 アスカ
+ja: それ知ってどうすんのよ、このヘンタイ！
+en: And just what would you do with that information, you pervert?!
+
+@2447 レイ
+ja: 最低……
+en: Disgusting...
+
+@2498 日向
+ja: ごめん、つい……
+en: Sorry, it just slipped out...
+
+@2694 青葉
+ja: こっちも出ました
+en: I've got something here too.
+
+@2755 シンジ
+ja: ……これ以外は？
+en: ...Are there any others?
+
+@2794 青葉
+ja: これ以外というと？
+en: Others? Like what?
+
+@2835 シンジ
+ja: ここに出てるのは、ボクたちが戦った死徒だけですよね？　ミサトさんのお父さんを殺した死徒のデータは……？
+en: These are just the Angels we've fought, right? What about data on the one that killed Misato's father...?
+
+@2917 青葉
+ja: 確かに……どこかにあると思うけど……
+en: You're right... It should be in here somewhere...
+
+@3109 青葉
+ja: 無い……？
+en: It's not here...?
+
+@3176 マヤ
+ja: 変ですね……正体は不明でも、この死徒には死徒０号という正式ナンバーまで振られているはずなのに……
+en: That's strange... We may not know what it really is, but that Angel's supposed to have an official number and everything. Angel Zero...
+
+@3295 レイ
+ja: 葛城博士、セカンドインパクト……あるべきはずのデータが、どこにもないなんて……
+en: Dr. Katsuragi, Second Impact... The data that should be here is nowhere to be found.
+
+@3387 シンジ
+ja: やられた……！　全部、消されたんだ！　犯人に！
+en: They got to it first...! It's all gone! The killer erased everything!
+
+@3501 日向
+ja: しかし……犯人が死徒だとしても、足跡も残さずにＭＡＧＩからデータを消し去るなんて、理論上、不可能に近い……
+en: But... even if the killer's an Angel, wiping data from the MAGI without leaving a trace should be next to impossible...
+
+@3632 青葉
+ja: あくまでも可能性の話だけど、アクセスログを任意にいじることができれば……
+en: This is just a what-if, but if somebody could mess with the access logs however they wanted...
+
+@3721 アスカ
+ja: それをできるのって、もしかして？
+en: And who could do that? Don't tell me...
+
+@3768 マヤ
+ja: ちょっと待ってください！　リツコ先輩がそんなことするはずありませんよ！　だいいち、セカンドインパクトが起きた時、リツコ先輩はまだ１５歳の学生だったのよ。事件のあった南極にどうやって行ったっていうの？
+en: Wait just a minute! Ritsuko would never do that! Besides, when Second Impact happened, she was still a 15-year-old student. How was she supposed to get all the way to Antarctica?
+
+@3934 日向
+ja: ……あるいは、リツコさんにやらせた人物がいる、と考えるなら……
+en: ...Unless somebody made Ritsuko do it...
+
+@4014 シンジ
+ja: 一体、誰が……！？
+en: But who...?!
+
+@4072 アスカ
+ja: セカンドインパクトに関わっていて、しかも、リツコを動かせるような人物って言ったら……
+en: Somebody who was mixed up in Second Impact, and who can make Ritsuko do what they want... That'd have to be...
+
+@4171 一同
+ja: …………
+en: ......
+
+@4228 シンジ
+ja: そんな……まさか……！
+en: No... It can't be...!
+
+@4313 アスカ
+ja: あんたもそう思うの……？
+en: You're thinking it too...?
+
+@4357 シンジ
+ja: ……そんな！
+en: ...But that's...!
+
+@4395 アスカ
+ja: ファースト、あんたは？
+en: What about you, First?
+
+@4458 レイ
+ja: 可能性は否定できないわ。でも、その人物には……
+en: It can't be ruled out. But the person you're thinking of...
+
+@4527 レイ
+ja: 碇司令にはアリバイがある
+en: Commander Ikari has an alibi.
+
+@4586 シンジ
+ja: アリバイ……
+en: An alibi...
+
+@4623
+ja: ゲンドウ：執務室で仕事。外出の記録ナシ
+en: Gendo: Working in his office. No record of leaving.
+
+@4654
+ja: 冬月：ゼーレにてキール、渚カヲルの事情聴取を受けていた
+en: Fuyutsuki: At SEELE, being questioned by Keel and Kaworu Nagisa.
+
+@4693
+ja: リツコ：ラボにてダミーシステムの検証。監視映像あり
+en: Ritsuko: Testing the Dummy System in her lab. Security footage on file.
+
+@4730
+ja: 日向：青葉、マヤらと発令所にて待機
+en: Hyuga: On standby in the Command Center with Aoba, Maya, and others.
+
+@4795 シンジ
+ja: …………ダメだ
+en: ...No. It's not enough.
+
+@4848 レイ
+ja: 碇君？
+en: Ikari?
+
+@4899 シンジ
+ja: 父さんのアリバイは……完全じゃない……
+en: Father's alibi... isn't airtight...
+
+@4965 アスカ
+ja: どういうコトよ？
+en: What do you mean?
+
+@5020 シンジ
+ja: 父さんは、昨日の犯行時刻、部屋で仕事をしていた。そして、執務室の出入りの記録もない
+en: At the time of the murder, Father was working in his office. And there's no record of anyone going in or out.
+
+@5108 アスカ
+ja: だったら問題ないじゃないの
+en: So what's the problem?
+
+@5173 日向
+ja: いや、碇司令は誰にも目撃されていないし、執務室には監視カメラもない
+en: The thing is, nobody saw Commander Ikari, and there are no security cameras in his office.
+
+@5258 青葉
+ja: 司令がリツコさんに頼んでＭＡＧＩのログを改ざんしたのなら、執務室のドアの記録なんて簡単に……変えられる
+en: And if the Commander asked Ritsuko to tamper with the MAGI's logs, then the door records for his office... could easily have been changed.
+
+@5357 シンジ
+ja: ウソだ……ボクは信じない！
+en: It's not true... I won't believe it!
+
+@5417 アスカ
+ja: シンジ……
+en: Shinji...
+
+@5499 アスカ
+ja: どこに行くのよ！？
+en: Where are you going?!
+
+@5558 シンジ
+ja: 父さんに会って、直接確かめる！
+en: To see Father and ask him myself!
+
+@5667 アスカ
+ja: シンジ！
+en: Shinji!
+
+@5735 レイ
+ja: 碇君！
+en: Ikari!
+
+@6008 シンジ
+ja: 父さん……！
+en: Father...!
+
+@6099 シンジ
+ja: カヲル君……ここで一体何を？
+en: Kaworu... What are you doing here?
+
+@6183 カヲル
+ja: たった今、加持リョウジ殺害犯人、そして最初の死徒……碇ゲンドウを逮捕した
+en: I've just arrested Ryoji Kaji's murderer, who is also the first Angel... Gendo Ikari.
+
+@6266 シンジ
+ja: えっ……
+en: What...?
+
+@6346 碇
+ja: シンジ……
+en: Shinji...
+
+@6399 シンジ
+ja: ちょ、ちょっと待って、カヲル君？　どうして父さんを？
+en: W-wait a minute, Kaworu. Why Father?
+
+@6472 カヲル
+ja: キミたちが教えてくれたんじゃないか
+en: But you're the ones who told us.
+
+@6541 レイ
+ja: 私たちが？　まさか、碇君の部屋を盗聴していたの？
+en: We did? Then... you had Ikari's room bugged?
+
+@6597 カヲル
+ja: すべては、彼女の立案さ……
+en: It was all her idea...
+
+@6750 アスカ
+ja: ミサト！　ホントにミサトが盗聴しろって言ったの？
+en: Misato! Did you really tell them to bug us?
+
+@6806 ミサト
+ja: ええ、そうよ
+en: Yes, I did.
+
+@6859 アスカ
+ja: あんた、正気なの？
+en: Are you out of your mind?
+
+@6900 ミサト
+ja: 言ったでしょう？　あたしはあなたたちの敵になるって……
+en: I told you, didn't I? From now on, I'm your enemy...
+
+@6974 アスカ
+ja: あんたって、とことんサイテーね！
+en: You are the absolute worst!
+
+@7022 ミサト
+ja: なんとでも言いなさい
+en: Call me whatever you like.
+
+@7130 シンジ
+ja: 父さん……
+en: Father...
+
+@7165 碇
+ja: おまえが私を犯人だと考えたのか？
+en: So you are the one who decided I was the killer?
+
+@7229 シンジ
+ja: 信じたくないけど……信じたくないけど、現時点で最も疑わしい人物、それは……父さんだよ……
+en: I don't want to believe it... I don't, but... right now, our prime suspect is... you, Father...
+
+@7350 碇
+ja: そうか
+en: I see.
+
+@7385 シンジ
+ja: 証拠は、証拠は何もないんだよ。ただ、状況は父さんを指してる。だから……間違ってるかもしれないし……ボクは、間違ってて欲しいと思う。だから、父さんに聞きたいんだ。父さんは加持さんを……殺したの？
+en: There's no proof, none at all. It just... all points to you. So I could be wrong... and I hope I'm wrong. That's why I want to ask you, Father. Did you... kill Kaji?
+
+@7511 碇
+ja: お前はどう思う？
+en: What do you think?
+
+@7567 シンジ
+ja: 質問に質問で返さないでよ！　そんなのわかんないよ
+en: Don't answer a question with a question! I don't know what to think.
+
+@7636 碇
+ja: レイ、アスカ、おまえたちも同じ考えなのか？
+en: Rei, Asuka. Do you suspect me as well?
+
+@7704 アスカ
+ja: シンジには悪いけど……
+en: Sorry, Shinji, but...
+
+@7761 レイ
+ja: 否定できる材料がありません
+en: I have nothing that would rule it out.
+
+@7821 シンジ
+ja: どうなの、父さん？
+en: Well? Did you, Father?
+
+@7860 碇
+ja: やっていない
+en: I did not.
+
+@7914 シンジ
+ja: 父さん……
+en: Father...
+
+@7968 カヲル
+ja: 申し訳ないが、話はここまでです。後はゼーレ本部で……
+en: My apologies, but this conversation ends here. The rest will have to wait until SEELE HQ...
+
+@8045 碇
+ja: ゼーレも思い切ったな
+en: A bold move by SEELE.
+
+@8102 カヲル
+ja: ご同行、願えますか？
+en: May I ask you to come with me?
+
+@8142 碇
+ja: いいだろう
+en: Very well.
+
+@8214 シンジ
+ja: カヲル君！　異議を申し立てる！
+en: Kaworu! I formally contest this arrest!
+
+@8261 カヲル
+ja: ……だろうね。シンジ君、審問会は明日の正午、ゼーレ第九法廷で行われる。また明日……じゃあ
+en: ...I thought you would. Shinji, the hearing will be held at noon tomorrow in SEELE's Ninth Courtroom. Until tomorrow, then...
+
+@8403 シンジ
+ja: 父さん……
+en: Father...
+
+@8533 碇
+ja: 問題ない。シンジ
+en: There is no problem. Shinji.
+
+@8603 シンジ
+ja: な、何？
+en: Wh-what?
+
+@8649 碇
+ja: おまえを信じている
+en: I believe in you.
+
+@8690 シンジ
+ja: 父さん……！
+en: Father...!
+
+@8726 碇
+ja: …………
+en: ......
+
+@8862 アスカ
+ja: 捜査の結果は、碇司令が犯人だってことになったけど……ホントウに司令が犯人なの？
+en: So everything we dug up says Commander Ikari did it... but did he really?
+
+@8954 シンジ
+ja: ……やる
+en: ...I'm going to do this.
+
+@8990 アスカ
+ja: えっ？
+en: Huh?
+
+@9041 シンジ
+ja: ……ボクはやる。父さんの無実を絶対に証明してみせる！
+en: ...I'm going to do this. I'll prove Father's innocence, no matter what!
+
+@9119 レイ
+ja: 碇君……
+en: Ikari...
+
+@9155 シンジ
+ja: 父さんがボクを信じてるって言ったんだ……父さんが初めてボクを認めてくれたんだ……！　だからボクはやる……
+en: Father said he believes in me... It's the first time he's ever treated me like I was worth something...! So I'm going to do this...
+
+@9255 シンジ
+ja: やるしかないんだ！
+en: I HAVE to do this!

@@ -1,0 +1,63 @@
+@781 徳さん
+ja: ああ、学校のほうへ駆けて行ったよ
+en: Ah, yes. She went running off toward the school.
+
+@914 徳さん
+ja: なにか用ですか？
+en: Something I can do for you?
+
+@989 シンジ
+ja: （写真を見てもらおう。あの子がここに来ていれば、なにかわかるはずだ）
+en: (I'll show him the photo. If that girl came by here, he should be able to tell me something.)
+
+@1117 シンジ
+ja: （話しかけられそうな人は……いないな）
+en: (Anyone I could talk to...? Nope, nobody.)
+
+@1228 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+en: (Nobody here I can talk to... That guy I talked to earlier must go to my school, too.)
+
+@1334 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+en: (I'll stop people going by and show them the photo.)
+
+@1385
+ja: 会話
+en: Talk
+
+@1533 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+en: (That's weird... She can't have gotten very far.)
+
+@1647 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+en: (Maybe if I show people the photo I just got, I'll come up with a lead.)
+
+@1750 シンジ
+ja: （今は聞き込みの方が優先だ）
+en: (I should ask around first.)
+
+@1840 シンジ
+ja: （この人……どこかで……気のせいかな？）
+en: (This man... I've seen him somewhere... Or am I imagining it?)
+
+@1897
+ja: 調べる
+en: Examine
+
+@2121 徳さん
+ja: ああ、学校のほうへ駆けて行ったよ
+en: Ah, yes. She went running off toward the school.
+
+@2219 シンジ
+ja: すみません、この子、見かけませんでしたか？
+en: Excuse me, have you seen this girl?
+
+@2454 徳さん
+ja: ああ、学校のほうへ駆けてったよ
+en: Ah, yes. She went running off toward the school.
+
+@2525 シンジ
+ja: 学校？　急がないと大変なことになる……！
+en: The school? If I don't hurry, this is going to get really bad...!

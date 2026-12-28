@@ -1,0 +1,27 @@
+@2603 [subtitle]
+ja: カヲル君……カヲル君！
+en: Kaworu... Kaworu!
+
+@2777 [subtitle]
+ja: くっ……
+en: Ngh...
+
+@2870 [subtitle]
+ja: 自らの死、それが唯一ボクの絶対的自由なんだよ
+en: My own death is the one absolute freedom I have.
+
+@2973 [subtitle]
+ja: カヲル君……
+en: Kaworu...
+
+@3042 [subtitle]
+ja: シンジ君、キミに逢えてよかった……
+en: Shinji, I'm glad I met you...
+
+@3239 [subtitle]
+ja: ありがとう
+en: Thank you.
+
+@3308 [subtitle]
+ja: カヲル君……カヲル君！！
+en: Kaworu... Kaworu!!

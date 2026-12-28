@@ -1,0 +1,47 @@
+@34 シンジ
+ja: まあ、いいか。先にアオイさんに話を聞かないと
+en: Oh, well. I need to talk to Aoi first.
+
+@104 青葉
+ja: 家庭科室前の廊下です！
+en: The hallway outside the home economics room!
+
+@166 レイ
+ja: ええ、確認はしてないけど、被害者は１年Ａ組の香椎ユキさんだと思う
+en: Yes. I haven't confirmed it, but I think the victim was Yuki Kashii of class 1-A.
+
+@253 ヒカリ
+ja: また、ここで間違えちゃった……どうして、いつも間違えちゃうのかしら。もう一度最初からやってみようかな……
+en: I got it wrong here again... Why do I always make a mistake? Maybe I'll try once more from the beginning...
+
+@373 青葉
+ja: パターン青！　学校全域に死徒の反応出てます
+en: Pattern Blue! Angel readings from every part of the school!
+
+@432 日向
+ja: 大気中におびただしい粒子状エネルギー反応を感知。渦を巻くようにして校庭に集結を始めてます！
+en: Detecting a mass of energy particles in the atmosphere. They're swirling together over the schoolyard!
+
+@498 レイ
+ja: まずいわ、街の方へ逃げるつもりよ
+en: This is bad. It means to escape into the city.
+
+@536 ミサト
+ja: よりによって街へ逃げるなんて……
+en: Of all the places to run, it had to be the city...
+
+@596 レイ
+ja: きゃああああああっ！！
+en: Kyaaaaaaaah!!
+
+@638 トウジの声
+ja: うわぁぁぁぁぁぁぁぁぁぁ！
+en: Waaaaaaaaaaah!
+
+@675 トウジの声
+ja: ぎゃぁぁぁぁぁぁぁぁぁ！
+en: Gyaaaaaaaaah!
+
+@716 リツコ
+ja: ……見つかっちゃったわね……
+en: ...So you've found me...

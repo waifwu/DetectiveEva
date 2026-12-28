@@ -1,0 +1,675 @@
+@169 青葉
+ja: さて、現場はここだな。キミたちは場内を調べるんだろ？　俺たちはここで現場保存に協力するよ
+en: So this is where it happened, huh? You guys'll check out the rest of the place, right? We'll stay here and help secure the scene.
+
+@295 シンジ
+ja: あ、お願いします。他のお客さんが入ってきちゃうと困るので
+en: Oh, yes, please. We can't have other customers coming in here.
+
+@377 青葉
+ja: ああ。まかせてくれよ。留守番は得意だからな
+en: You got it. Holding down the fort is what we're good at.
+
+@457 アスカ
+ja: 自慢するほどのことじゃないでしょうに……ま、いいわ。場内を調べてみましょう
+en: That's nothing to brag about... Oh, well. Let's look around the place.
+
+@684 カヲル
+ja: この種の事件においては、初動捜査の遅れは悲劇の拡大につながる……
+en: In cases of this sort, a slow start to the investigation only lets the tragedy spread...
+
+@792 カヲル
+ja: みんなの楽しみを奪うまいとするシンジくんの優しさが、裏目に出てしまったようだね
+en: You were too kind to spoil everyone's fun, Shinji. And now that kindness seems to have backfired.
+
+@938 シンジ
+ja: カヲルくん！？
+en: Kaworu?!
+
+@981 カヲル
+ja: シンジくん。話は聞いたよ。このボウリング場は明らかに怪しい。封鎖して調べるべきだね
+en: I've heard all about it, Shinji. There is clearly something strange about this bowling alley. It ought to be sealed off and searched.
+
+@1102 アスカ
+ja: ちょっと！　脇から急に出てきて、勝手に仕切らないでくれる？　これは私のヤマよ！
+en: Hey! Don't just pop up out of nowhere and start giving orders! This is MY case!
+
+@1177 カヲル
+ja: キミは、惣流・アスカ・ラングレーだね？　キミも捜査官の端くれなら、ゼーレの査察官がネルフの捜査官より上位の権限を持っていることはわかっているはずだろう？
+en: You would be Asuka Langley Soryu, yes? If you call yourself an investigator, surely you know that a SEELE inspector has greater authority than a NERV investigator?
+
+@1336 アスカ
+ja: 権限が何よ！　その権限とやらを振りかざして、手柄を横取りしようっての！？　いい度胸じゃないの！
+en: So what if you've got authority?! You think you can just throw it around and steal the credit, is that it?! You've got some nerve!
+
+@1436 カヲル
+ja: やれやれ……新人捜査官は、縄張り意識だけは一人前のようだね。でも、安心してくれ。手柄を横取りするつもりはないよ。ただ、これ以上の被害を防ぎたいだけさ
+en: Dear, dear... A rookie investigator, but quite the veteran at guarding her territory. Don't worry, though. I've no intention of stealing the credit. I only want to prevent any further harm.
+
+@1568 レイ
+ja: 当然ね
+en: As it should be.
+
+@1624 シンジ
+ja: アスカ、いずれにしても、このボウリング場はもう一度調べ直さなきゃならないんだ。カヲルくんと協力しようよ
+en: Asuka, either way, we have to search this bowling alley all over again. Let's work with Kaworu.
+
+@1728 アスカ
+ja: ……気に入らないけど……いいわ、封鎖でもなんでも好きにしなさい。でも、調べるのはこの私よ！
+en: ...I don't like it... Fine, seal it off or do whatever you want. But I'M the one doing the searching!
+
+@1826 カヲル
+ja: 了解した。しっかりやってくれ
+en: Understood. Do a thorough job of it.
+
+@1893 アスカ
+ja: 当たり前よ！　まずは、消えた連中を探すわよ！　２人とも！　ついてきなさい！
+en: Of course I will! First off, we're finding the people who vanished! You two! Follow me!
+
+@2023 カヲル
+ja: 惣流・アスカ・ラングレー……その鼻息も、いつまで続くのかな？
+en: Asuka Langley Soryu... Just how long will all that bluster last?
+
+@2359 レイ
+ja: 碇君、どこへ行くの？
+en: Where are you going, Ikari?
+
+@2412 アスカ
+ja: そうよ。まだ調査中よ
+en: Yeah. We're still investigating.
+
+@2616 シンジ
+ja: （レーンや近くにあるものを調べて見よう）
+en: (I should examine the lane and the things around it.)
+
+@2654 シンジ
+ja: （トウジたちの行方が分かるかもしれない）
+en: (Maybe I'll find out where Toji and the others went.)
+
+@2735
+ja: セリフ追加待ち
+en: (line to be added)
+
+@2786
+ja: セリフ追加待ち
+en: (line to be added)
+
+@2837
+ja: セリフ追加待ち
+en: (line to be added)
+
+@2917 シンジ
+ja: トウジたちに続いて青葉さんたちまで……
+en: First Toji and the others, and now Aoba's group...
+
+@2954 シンジ
+ja: いったい、どうなってるんだ……？
+en: What on earth is going on...?
+
+@3010 レイ
+ja: わからない。でも、ただごとじゃないわ
+en: I don't know. But this isn't normal.
+
+@3069 アスカ
+ja: 早速調査に入るわよ。私の邪魔だけはしないでよ
+en: Let's get this search started. Just stay out of my way.
+
+@3177 シンジ
+ja: （ここにはいないみたいだ……）
+en: (The manager doesn't seem to be here...)
+
+@3210 シンジ
+ja: （さっきまでいたのに、どこいったんだろう？）
+en: (He was around just a minute ago. Where did he go?)
+
+@3274
+ja: 会話
+en: Talk
+
+@3479
+ja: セリフ追加待ち
+en: (line to be added)
+
+@3530
+ja: セリフ追加待ち
+en: (line to be added)
+
+@3581
+ja: セリフ追加待ち
+en: (line to be added)
+
+@3760 シンジ
+ja: （特に変わったところもないみたいだ）
+en: (Nothing much seems to have changed here.)
+
+@3796 シンジ
+ja: （変化は店長がいなくなっただけ、か……）
+en: (The only difference is that the manager's gone...)
+
+@3858
+ja: 調べる
+en: Examine
+
+@4404 シンジ
+ja: ここにはお客さんを入れずに、開けておいてくれたんですね？
+en: So you've been keeping customers off this lane for us?
+
+@4468 国分寺
+ja: ええ。まあ一応。混雑がひどいんで、早くここも使えるようにしてほしいんですけどねえ……
+en: Yes, well, for now. But we're awfully busy, so I'd really like to have this one back soon...
+
+@4639 シンジ
+ja: やっぱり、変わったところはないみたいだね
+en: I really don't see anything unusual here.
+
+@4742 アスカ
+ja: そんなはずないでしょ！　もっとしっかり調べなさいよ！
+en: There has to be something! Look harder!
+
+@4821 シンジ
+ja: 他の場所を探したほうがいいんじゃないかな？
+en: Maybe we should try looking somewhere else?
+
+@4900 レイ
+ja: これ以上は、無駄だと思うわ
+en: I doubt there's any point in going on.
+
+@4949 アスカ
+ja: 仕方ないわね！
+en: Oh, fine!
+
+@5100 シンジ
+ja: ……おかしいな？　使った形跡がほとんどない。実際に遊んだんなら、ジュースの空き缶ぐらいは残ってるものなんだけど
+en: ...That's weird. There's hardly any sign it's been used. If they'd really been playing, there'd at least be some empty soda cans lying around.
+
+@5214 アスカ
+ja: ３人の私物は残ってないの？
+en: Didn't those three leave any of their stuff?
+
+@5308 レイ
+ja: 残っていないわ
+en: No. Nothing.
+
+@5374 シンジ
+ja: それに、ボールも置いてないよ？　ボールを用意する前に消えたって言うことなのかな？
+en: And there aren't any balls here, either. Does that mean they vanished before they got them?
+
+@5467 アスカ
+ja: 私が知るわけないじゃない！
+en: How should I know?!
+
+@5680 シンジ
+ja: （ベンチを使った形跡がない。３人はいつ消えたんだろう？）
+en: (No sign that the bench was used. When did the three of them vanish?)
+
+@5843 シンジ
+ja: これは、点数を自動的に計算してくれる機械だな。トウジ、ケンスケ、ヒカリ、と名前が残ってるけど……点数は記録されてない
+en: This is the machine that adds up your score for you. Toji, Kensuke, Hikari... Their names are still on it, but there aren't any scores.
+
+@5983 アスカ
+ja: 少なくとも、ここに来たのは確かね
+en: Well, at least we know for sure they came here.
+
+@6180 シンジ
+ja: （スコアラーに３人の名前があるけど、本人たちはいない。どうゆうことだろう？）
+en: (The scoring machine has their three names on it, but they aren't here. What does that mean?)
+
+@6350 アスカ
+ja: とりあえず、鈴原たちはここにはいないみたいね。外に探しに行くわよ！
+en: Looks like Suzuhara and the others aren't here, anyway. Let's go look outside!
+
+@6456 青葉
+ja: ちょっといいかい？　一応、このレーンは監視しておく必要があるんじゃないか？
+en: Got a second? Shouldn't somebody keep an eye on this lane, just in case?
+
+@6546 シンジ
+ja: どういうことですか？
+en: What do you mean?
+
+@6587 青葉
+ja: だって、鈴原君たちが、ここに戻ってくるかも知れないだろ？
+en: I mean, Suzuhara and the others might come back here, right?
+
+@6662 シンジ
+ja: は、はあ……
+en: Uh, right...
+
+@6715 青葉
+ja: だから、オレたちが続けてここで留守番してるよ。君たちは安心して捜査に行ってくれ
+en: So we'll stay right here and keep holding down the fort. You guys go do your investigating, and don't worry about a thing.
+
+@6802 アスカ
+ja: はぁ！？……つまり、あんたら、どさくさにまぎれてボウリングがしたいのね
+en: What?! ...In other words, you people are just using this as an excuse to go bowling.
+
+@6868 青葉
+ja: いやいや、実際にボウリングをしてみることで、何かがつかめるかもしれないし
+en: No, no. We might pick up on something if we actually try bowling here.
+
+@6956 レイ
+ja: そうね
+en: True.
+
+@6991 シンジ
+ja: わ、わかりました。それじゃ、お願いします……
+en: O-okay. We'll leave it to you, then...
+
+@7060 青葉
+ja: ああ！　まかせてくれよ。それじゃ、店長さん、すみませんが、ここは引き続き閉鎖という事で！
+en: Sure! We've got it covered. And sorry, sir, but this lane's going to stay closed for now!
+
+@7413 シンジ
+ja: ここはさっきも調べたけど……手がかりはないよね
+en: We already checked here earlier... There aren't any clues, are there?
+
+@7518 アスカ
+ja: そんなことないって！　現場百遍っていうでしょ！　何かを見落としてるはずよ！
+en: Sure there are! Haven't you heard? Real detectives go back to the scene a hundred times! We must've missed something!
+
+@7609 シンジ
+ja: このレーンのどこに隠れるの？　隠れ場所はないと思うけど
+en: But where would anybody hide on this lane? I just don't see a spot.
+
+@7690 アスカ
+ja: う……
+en: Urk...
+
+@7747 シンジ
+ja: 他をあたろう
+en: Let's try somewhere else.
+
+@7861 シンジ
+ja: 時間の無駄だね。他をさがそう
+en: It's a waste of time. Let's look somewhere else.
+
+@7933 レイ
+ja: そうね
+en: Agreed.
+
+@7991 アスカ
+ja: そこ！　２人で勝手に捜査を進めない！
+en: Hey! No running the investigation without me, you two!
+
+@8151 シンジ
+ja: トウジたちの時もそうだったけど……あまりボウリングで遊んだ感じじゃないなあ
+en: It's just like with Toji and the others... It doesn't look like anybody did much bowling here.
+
+@8269 レイ
+ja: そうね。ボールは置いてあるけど、２つしかない
+en: No. There are balls here, but only two.
+
+@8327 シンジ
+ja: そう。誰かが、まだボールを選んでいなかった、つまり、ゲームを始める前だった、ということだと思うんだ
+en: Right. So somebody hadn't picked a ball yet. I think that means it happened before they started their game.
+
+@8435 アスカ
+ja: でも、荷物はあるわね。そういえば、３人は仕事帰りだから、バッグとか持ってたわ
+en: But their stuff's here. Oh, right, they came straight from work, so they had their bags with them.
+
+@8508 レイ
+ja: 置いてあるということは、すぐに戻るつもりなのかしら？
+en: They left them here. Did they mean to come right back?
+
+@8587 シンジ
+ja: 戻って来れるところにいるといいけど……
+en: I hope they're somewhere they can come back from...
+
+@8798 シンジ
+ja: トウジたちも青葉さんたちも、ゲームを開始する前に姿を消してしまった……
+en: Toji's group and Aoba's group both vanished before they even started a game...
+
+@8873 レイ
+ja: そうゆうことになるわね
+en: It looks that way.
+
+@8925 アスカ
+ja: 他も見て回るわよ。どんな細かいことも見逃さないようにしなさいよね！
+en: We're checking the rest, too. Don't overlook anything, no matter how small!
+
+@9089 シンジ
+ja: 悪いけど、バッグの中を見せてもらおう
+en: I feel bad about it, but let's take a look in their bags.
+
+@9305 レイ
+ja: 筆記用具に、ノートパソコン、雑誌……
+en: Pens, a laptop, a magazine...
+
+@9376 シンジ
+ja: あまり手がかりになりそうなものはないなあ……
+en: Nothing that looks like much of a clue...
+
+@9457 アスカ
+ja: 一応、鑑識に回すわよ
+en: We'll send it all to Forensics, just in case.
+
+@9680 シンジ
+ja: マヤさんはノートパソコン。青葉さんは筆記用具とミュージックプレイヤー。日向さんは雑誌……
+en: Maya's laptop. Aoba's pens and a music player. Hyuga's magazine...
+
+@9765 アスカ
+ja: 特に事件との関連性は見出せないわね
+en: I don't see anything that ties in with the case.
+
+@9913 シンジ
+ja: そうだ、機械に名前は入ってるかな？
+en: Oh, right. Did they enter their names in the machine?
+
+@10011 レイ
+ja: あるわ
+en: They did.
+
+@10073 アスカ
+ja: って、何よ。この名前！　『ロンゲアオバ』はともかく、『ヒュウガミサト』と『アカギマヤ』って……
+en: Wait, what's with these names?! "Longhair Aoba" is one thing, but "Misato Hyuga" and "Maya Akagi"...?
+
+@10173 シンジ
+ja: ん！？
+en: Huh?!
+
+@10271 シンジ
+ja: あー……なるほど。そういうことか
+en: Ohhh... Okay, now I get it.
+
+@10361 アスカ
+ja: なによ！　あんた、何ひとりで納得してんのよ！
+en: What?! Get WHAT? Don't keep it to yourself!
+
+@10436 シンジ
+ja: いや、ほら、さっき青葉さんが言ってただろ？　日向さんは、ミサトさんのことが好きだって
+en: Well, remember what Aoba said earlier? That Hyuga likes Misato.
+
+@10531 アスカ
+ja: それが何よ？
+en: So what?
+
+@10573 シンジ
+ja: それだから、この名前なんだよ。ほら、小学生の男子とかがＲＰＧをやるとき、自分のキャラに気になる女の子の名前を入れてみたりすることあるじゃない……
+en: That's where these names come from. You know, like when a boy in grade school plays an RPG and names his character after a girl he likes...
+
+@10715 アスカ
+ja: それでこんな名前入れたっての？　バッカみたい！
+en: And that's why they put in names like these? How dumb can you get!
+
+@10792 シンジ
+ja: そ、そう？
+en: Y-you think so?
+
+@10833 アスカ
+ja: ナニうろたえてんのよ。あんた、やったことあるの？
+en: What are you so flustered about? Don't tell me you've done that yourself!
+
+@10911 シンジ
+ja: いや、ボクはないけど……アスカ、そういうことってないの？
+en: No, not me... Haven't you ever done anything like that, Asuka?
+
+@10992 アスカ
+ja: あるわけないでしょ！　私は、ゲームはいつでも正々堂々、本名プレイよ！
+en: Of course not! I always play fair and square, under my real name!
+
+@11079 シンジ
+ja: そ、そうなんだ……でも、これで３人が確実にここに来たってことはわかったね
+en: O-oh, okay... Well, at least now we know for sure that those three came here.
+
+@11175 レイ
+ja: …………
+en: ......
+
+@11233 シンジ
+ja: どうしたの、綾波さん？
+en: What's wrong, Ayanami?
+
+@11279 レイ
+ja: 赤木博士やミサトの名前も……入っているのね
+en: Dr. Akagi and Misato... Their names are in there, too.
+
+@11353 シンジ
+ja: あっ！
+en: Oh!
+
+@11409 アスカ
+ja: 何よ。それがどうしたっていうの？
+en: What? What about it?
+
+@11478 シンジ
+ja: ……いや、２人がいなくなったっていうのと、トウジたちとの失踪は関連があるのかな、と思って
+en: ...Well, I was just wondering if those two going missing has something to do with Toji's group disappearing.
+
+@11575 アスカ
+ja: そんなこと、いなくなった連中を見つければすぐにわかるわ！　ホラ、他の場所を探すわよ！
+en: We'll know that soon enough, once we find everybody who's missing! Come on, let's search somewhere else!
+
+@11689 シンジ
+ja: あ、待ってよ、アスカ～！
+en: Hey, Asuka, wait up!
+
+@11921 シンジ
+ja: 青葉さんたちがスコアラーに入れた名前は、『ヒュウガミサト』『アカギマヤ』『ロンゲアオバ』……名前だけなら５人分だ
+en: The names Aoba's group put in the scoring machine are "Misato Hyuga," "Maya Akagi" and "Longhair Aoba"... Going by names alone, that's five people.
+
+@12017 レイ
+ja: 鈴原たちも名前を入れたはずだわ
+en: As I recall, Suzuhara's group entered theirs, too.
+
+@12073 アスカ
+ja: それで８人。ボウリングのピンと数が合うけど、それだけで関係性があるなんていえないわね
+en: That makes eight. Same number as those pins, but that alone doesn't prove there's a connection.
+
+@12156 シンジ
+ja: うん。もうちょっと色々調べてみよう
+en: Yeah. Let's look around a little more.
+
+@12301 シンジ
+ja: レーンの後ろには、何かあるんですか？
+en: Is there anything behind the lane?
+
+@12387 国分寺
+ja: はい。ピンを並べるための機械やなんかが並んでるんですが……
+en: Yes. There's a row of pinsetters and such back there...
+
+@12474 レイ
+ja: 見せて
+en: Show us.
+
+@12513 国分寺
+ja: わかりました。こちらです
+en: Certainly. This way, please.
+
+@12654 国分寺
+ja: 狭いから、気をつけてくださいね？
+en: It's a tight squeeze back here, so please be careful, all right?
+
+@12723 シンジ
+ja: へえ……レーンの中ってこうなってたんだ。これがピンを並べる機械なんだね
+en: Wow... So this is what it's like back here. And this is the machine that sets up the pins, huh?
+
+@12817 アスカ
+ja: 感心してないで仕事仕事っ！
+en: Quit gawking and get to work!
+
+@12882 レイ
+ja: この狭さでは、３人が隠れるのは無理ね
+en: It's too cramped in here. Three people couldn't possibly hide.
+
+@12953 シンジ
+ja: やっぱり、他のところか
+en: So it's got to be somewhere else.
+
+@13082 アスカ
+ja: 自分で無理って言っておいてまだ探すわけ？
+en: You said yourself it was impossible, and now you're searching here again?
+
+@13143 シンジ
+ja: 無理って言ったのは綾波さんだよ
+en: Ayanami's the one who said that.
+
+@13199 アスカ
+ja: 細かいことグジグジ言ってんじゃないわよ！
+en: Oh, quit nitpicking over every little thing!
+
+@13260 シンジ
+ja: な、なんだよ、自分が間違ったくせに……
+en: Wh-what? You're the one who got it wrong...
+
+@13320 シンジ
+ja: まあ、確かに別のところを調べた方がいいな
+en: Well, I guess that's a fair point. We'd be better off checking somewhere else.
+
+@13430 シンジ
+ja: ここはもう十分だ。他を回ろう
+en: We've seen enough here. Let's check the rest.
+
+@13584 シンジ
+ja: アスカ、いくらなんでもこの裏に隠れるのは無理だよ
+en: Asuka, there's just no way anybody could hide behind this.
+
+@13690 アスカ
+ja: うるさいわね！　わかってるわよ！
+en: Oh, shut up! I know that!
+
+@13764 レイ
+ja: 他を探しましょう
+en: Let's look elsewhere.
+
+@13886 シンジ
+ja: ここはさすがにないよ……
+en: There's really no way they'd be here...
+
+@14071 シンジ
+ja: トウジと、青葉さんの名前は確かにあるけど……
+en: Toji's and Aoba's names are in here, all right...
+
+@14174 レイ
+ja: これといって怪しい名前はないわね
+en: None of the names look especially suspicious.
+
+@14226 シンジ
+ja: そうだね。名前だけじゃ、なんとも言えないよ……
+en: Yeah. Names alone don't tell us anything...
+
+@14451 シンジ
+ja: 代表の１人が名前を書いたんだね
+en: I guess one person signed in for each group.
+
+@14506 レイ
+ja: そうね。日向さんや委員長の名前はないもの
+en: Yes. Hyuga's name isn't here. Neither is Class Rep's.
+
+@14683 アスカ
+ja: どうなってんのよ！　ここまで調べて、なんの手がかりもないってどういうこと！？
+en: What is going on?! We've looked everywhere and there's not one single clue?!
+
+@14795 シンジ
+ja: ボクにそんなこと言われても……
+en: Don't ask me...
+
+@14857 アスカ
+ja: ……こうなったら、このレーンで、ボウリングをしてみるしかないわね！　ちょっと！　店長さん、こっちに来て！
+en: ...In that case, there's only one thing left to do: try bowling on this lane! Hey! Manager! Get over here!
+
+@14989 国分寺
+ja: は、はい！？
+en: Y-yes?!
+
+@15027 アスカ
+ja: この碇捜査官が、今からボールを投げてみるわ！　ピンを並べて！
+en: Investigator Ikari here is now going to bowl! Set up the pins!
+
+@15118 シンジ
+ja: え！？　ボ、ボクなの！？
+en: What?! M-me?!
+
+@15177 アスカ
+ja: そうよ？　何か問題？
+en: Yes, you. Is that a problem?
+
+@15234 シンジ
+ja: い、いや……でも、ちょっと心配だな。トウジたちみたいに消えちゃうかも知れないし……
+en: N-no... But I'm kind of worried. I might vanish like Toji and the others...
+
+@15322 アスカ
+ja: あんたバカぁ？　消えるかどうかを確かめるために投げるんでしょうが！
+en: What are you, stupid? The whole point is to find out whether you vanish!
+
+@15402 シンジ
+ja: でも……それだったらボクじゃなくアスカでもいいじゃないか
+en: But... then it doesn't have to be me. You could do it, Asuka.
+
+@15477 アスカ
+ja: 言ったでしょ？　このヤマを仕切るのは私。トップの私が消えちゃったら、捜査が混乱をきたすじゃないの！
+en: I already told you, I'M running this case! If the boss vanishes, it'll throw the whole investigation into chaos!
+
+@15558 シンジ
+ja: アスカは捜査をひっかき回してるだけじゃないか
+en: All you've done is throw it into chaos, Asuka.
+
+@15627 アスカ
+ja: ゴチャゴチャ言ってんじゃないの！　これも任務よ！　早くボール持ってきなさい！
+en: Quit yammering! This is part of the job! Now go get a ball!
+
+@15697 シンジ
+ja: い、いやだよそんなの……
+en: N-no way, I don't want to...
+
+@15761 レイ
+ja: ……私がやる？
+en: ...Should I do it?
+
+@15833 シンジ
+ja: え？
+en: Huh?
+
+@15866 レイ
+ja: 私がやる？
+en: Should I do it?
+
+@15919 シンジ
+ja: え、えと……それは……いや、いい。やっぱりボクがやるよ
+en: Uh, um... That's... No, it's okay. I'll do it.
+
+@16012 アスカ
+ja: 何よアンタ。私の時とえらく態度が違うじゃないの
+en: What's with you? You sure didn't act like that with ME.
+
+@16067 シンジ
+ja: そ、そういうわけじゃないよ。でも、やっぱり女の子を危険な目にあわせられないと思ってさ……
+en: I-it's not like that. I just can't let a girl put herself in danger...
+
+@16158 アスカ
+ja: だったら早くやんなさいよ。ほら！　準備する！
+en: Then hurry up and do it. Come on! Get ready!
+
+@16227 シンジ
+ja: わ、わかったよ……
+en: O-okay...
+
+@16301 アスカ
+ja: 店長！　あんたもピンを用意して！
+en: You, too, mister! Get those pins ready!
+
+@16365 国分寺
+ja: は、はい……わかりました
+en: Y-yes... Right away.
+
+@16543 国分寺
+ja: 準備できましたよ
+en: They're all set.
+
+@16598 アスカ
+ja: ごくろーさま！　それじゃ、シンジ！　やりなさい！
+en: Nice work! All right, Shinji! Do it!
+
+@16669 シンジ
+ja: ボウリングは自信ないんだけどなぁ……
+en: I'm really not much of a bowler...
+
+@16734 アスカ
+ja: いいから！　やってみなさい！
+en: Never mind that! Just try it!
+
+@16902 シンジ
+ja: 投げなきゃだめだ……投げなきゃだめだ、投げなきゃだめだっ！
+en: I mustn't back out... I mustn't back out, I mustn't back out!
+
+@16986 シンジ
+ja: や、やるぞ！
+en: O-okay, here goes!

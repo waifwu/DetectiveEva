@@ -1,0 +1,627 @@
+@125 キール
+ja: ネルフの捜査官、碇シンジよ……私を死徒だと言うのか？
+en: Shinji Ikari, investigator of NERV... You call ME an Angel?
+
+@224 シンジ
+ja: そうです。これまで積み重ねてきた証言のすべての条件を満たすのは、あなたしかいない！
+en: I do. Go over all the testimony we've heard, and only one person fits every last bit of it. You!
+
+@339 アスカ
+ja: そうよ！　大体、今まで誰も突っ込まなかったのが不思議だけど、あんたの付けてるそのゴーグル、一体何なのよ？
+en: That's right! I can't believe nobody's ever brought it up before, but what the heck is up with those goggles you're wearing?
+
+@446 レイ
+ja: 怪しすぎる
+en: Extremely suspicious.
+
+@483 アスカ
+ja: それを外すと死徒のバケモノの目が出てくるから、隠してるんでしょう！
+en: Take them off, and out pop your monster Angel eyes! That's what you're hiding, isn't it?!
+
+@565 キール
+ja: おのれ……言うに事欠いて！　私は断じて死徒ではない！
+en: Why, you... Of all the things to say! I am most certainly NOT an Angel!
+
+@643 アスカ
+ja: だったら、それ外して
+en: Then take them off.
+
+@704 キール
+ja: 何？
+en: What?
+
+@756 アスカ
+ja: その変なゴーグルを外して、あなたの目を見せてと言っているのよ！
+en: I'm telling you to take off those weird goggles and show us your eyes!
+
+@836 キール
+ja: それはできない相談だ
+en: That is out of the question.
+
+@896 アスカ
+ja: やっぱり、あんたが死徒なのね！
+en: So you ARE an Angel!
+
+@962 キール
+ja: 違う！
+en: I am not!
+
+@1015 アスカ
+ja: じゃあ、外せるでしょ？
+en: Then you can take them off, can't you?
+
+@1075 キール
+ja: 死徒ではないが、これは外せん！
+en: I am no Angel, but these I cannot take off!
+
+@1140 アスカ
+ja: そんなので委員長が勤まるワケ？
+en: And you call yourself a chairman?
+
+@1231 ミサト
+ja: は・ず・せ……は・ず・せ……
+en: Take. Them. Off... Take. Them. Off...
+
+@1346 一同
+ja: 外せ！　外せ！　外せ！
+en: Take 'em off! Take 'em off! Take 'em off!
+
+@1424 キール
+ja: 私は死徒ではない。目も普通だ
+en: I am not an Angel. And my eyes are perfectly ordinary.
+
+@1487 シンジ
+ja: それなら、ゴーグルを外しても問題はありませんよね？
+en: Then taking off the goggles shouldn't be a problem, should it?
+
+@1561 キール
+ja: ネルフは死徒審判を強引に捻じ曲げようとしている！　渚カヲルよ、反証するのだ！
+en: NERV is trying to bend this Angel Trial to its will! Kaworu Nagisa, refute them!
+
+@1672 カヲル
+ja: キール委員長……お言葉ですが……もう、ゴーグルを外す以外に、あなたが生き残る道はないようです。他の審判員の皆さんも……
+en: Chairman Keel... with all due respect... I'm afraid the only way you'll get out of this alive is to take off the goggles. Even the other judges are...
+
+@1879 キール
+ja: 碇シンジよ……とどまるなら今だ
+en: Shinji Ikari... If you mean to turn back, now is the time.
+
+@1926 キール
+ja: 私の素顔を見るか、私の話を聞くか……道は２つに１つだ。もし、私が死徒でないとわかれば『人類補完計画』という、絵空事の話はすべて無効とする。それでも良いのだな？
+en: See my true face, or heed my words... It is one or the other. If it turns out that I am no Angel, then all this fanciful talk of a "Human Instrumentality Project" is void. Is that acceptable?
+
+@2061 シンジ
+ja: ……かまいません
+en: ...That's fine.
+
+@2118 シンジ
+ja: キール委員長、ゴーグルを外してください！
+en: Chairman Keel, please take off your goggles!
+
+@2187 キール
+ja: うぬぅ……もはやここまでか。仕方あるまい。とくと見よ、我が素顔を……！
+en: Grrr... So it has come to this. I have no choice. Behold, my true face...!
+
+@2390 シンジ
+ja: …………！
+en: ......!
+
+@2578 キール
+ja: 許さん……許さんぞぉぉぉぉ！
+en: You will pay for this... You will ALL pay!
+
+@2726 キール
+ja: いい加減、静かにせんか！
+en: Enough! Will you be QUIET!
+
+@2893 シンジ
+ja: あ、あの……すみませんでした……
+en: U-um... I'm very sorry...
+
+@2958 キール
+ja: すみませんで済んだら、警察はいらんわ！　『人類補完計画』に関する証言は、ここまでだ
+en: If "sorry" fixed everything, we would have no need of the police! There will be no more testimony about the "Human Instrumentality Project."
+
+@3073 ミサト
+ja: ちょっと待って！　あんたが死徒じゃなかったからと言って、加持君のデータはウソじゃないわ！
+en: Wait a minute! So you're not an Angel. That doesn't make Kaji's data a lie!
+
+@3166 キール
+ja: 先に確認したはずだ。汝らに残された道は、ただひとつ。本当の死徒を見つけ出し、倒すことだけ。そして、その答えは、汝らの目の前にいる……
+en: We settled this beforehand. Only one path is left to you: find the real Angel and defeat it. And the answer is right before your eyes...
+
+@3282 ミサト
+ja: 違う！　お父さんは死徒じゃない！　ヒトよ！
+en: No! Dad's not an Angel! He's human!
+
+@3352 キール
+ja: ならば証明してみせろ
+en: Then prove it.
+
+@3494 ミサト
+ja: シンジ君……どうしたら……
+en: Shinji... What do I do...?
+
+@3556 シンジ
+ja: ……葛城博士がヒトなのか、葛城博士に擬態した死徒なのか、それを見分けるしかありません。そのポイントとなるのは『記憶』です
+en: ...Is this the human Dr. Katsuragi, or an Angel that's taken his form? We just have to find a way to tell. And the key to that is his memory.
+
+@3665 ミサト
+ja: 記憶……
+en: His memory...
+
+@3718 シンジ
+ja: ここにいる葛城博士がＤＮＡクローンの死徒ならば、記憶がないはずです
+en: If the Dr. Katsuragi we have here is an Angel cloned from his DNA, he shouldn't have any memories.
+
+@3800 ミサト
+ja: それなら、ここまでの審判の過程で、お父さんに記憶があることは証明されてるはずよ？
+en: But hasn't this trial already proved that Dad has memories?
+
+@3889 カヲル
+ja: それはどうでしょう？　葛城博士の記憶は非常にあいまいで、自分に都合の悪いことは一切答えていない。そして、彼が答えたことは、すべてボクたちが調べてわかった情報と一致している。それが何を意味するか？
+en: Has it? Dr. Katsuragi's memory is extremely vague, and he hasn't answered a single question that might count against him. And every answer he did give matches what we had already found out for ourselves. What does that tell you?
+
+@4035 ミサト
+ja: …………
+en: ......
+
+@4088 カヲル
+ja: 学習です
+en: He studied.
+
+@4141 シンジ
+ja: 学習……？
+en: Studied...?
+
+@4195 カヲル
+ja: 死徒は、葛城博士になりきるために、情報を仕入れ、自分の記憶としたんだよ。だから、都合の悪いことは答えられないし、答えたことはボクたちの情報以上のものではない
+en: To play the part of Dr. Katsuragi, the Angel gathered information and passed it off as its own memories. That's why it can't answer questions that might count against it, and why its answers never go beyond what we already know.
+
+@4358 葛城博士
+ja: ……違う。私は死徒じゃない！　確かに、私の記憶はあいまいだ。だが、娘を見たときに湧き上がった感情……あれは、間違いなく、人間の心だ！
+en: ...No. I'm not an Angel! It's true, my memory is vague. But the feeling that welled up in me when I saw my daughter... Only a human heart could feel that. I have no doubt of it!
+
+@4473 カヲル
+ja: 口ではなんとでも言えますよ。情に訴えても意味はありません。あなたが記憶を取り戻して、それがボクたちの知りえない情報だと証明しない限り、この状況は変わりませんよ
+en: Anyone can say that. Appealing to our emotions won't help you. Unless you recover your memories, and prove that they hold something we couldn't possibly know, nothing is going to change.
+
+@4603 葛城博士
+ja: くっ……記憶……
+en: Ngh... My memories...
+
+@4660 カヲル
+ja: そう。例えば、ミサトさんとあなただけが知っている思い出話とか……
+en: Yes. For example, a memory that only you and Misato share...
+
+@4743 葛城博士
+ja: 私とミサトの……思い出……
+en: A memory... Misato and I share...
+
+@4805 ミサト
+ja: お父さんとあたしの……
+en: That Dad and I share...
+
+@4844 葛城親子
+ja: ！！！
+en: !!!
+
+@4898 葛城博士
+ja: オルゴール……オルゴールだ！
+en: A music box... The music box!
+
+@4961 シンジ
+ja: オルゴール……？
+en: A music box...?
+
+@5020 葛城博士
+ja: 南極調査に出発する前日、私はミサトにペンダント型のオルゴールを贈った。そうだ、まちがいない……
+en: The day before we left for Antarctica, I gave Misato a music-box pendant. Yes, I'm sure of it...
+
+@5116 カヲル
+ja: 残念ですが、それはミサトさんの１５年前のカウンセリングのカルテに、記載されています。２ページ目……
+en: I'm afraid that's in Misato's medical record, from her counseling 15 years ago. On page 2...
+
+@5214 カヲル
+ja: 読みます……カプセルの扉を閉める時、私はお父さんにもらったペンダントを見せた。オルゴール付きのペンダントなんて、いまどき流行らないけど、嬉しかったから……それを伝えたかった……
+en: I'll read it out... "As the capsule door was closing, I showed Dad the pendant he gave me. Pendants with music boxes are so out of style, but I was happy... I wanted to tell him that..."
+
+@5353 葛城博士
+ja: ……知らない。私はそんなカルテは読んでない。絶対に読んでない！
+en: ...I know nothing about that. I never read any such record. I swear I didn't!
+
+@5433 カヲル
+ja: たいした演技ですね
+en: That's quite a performance.
+
+@5516 アスカ
+ja: 葛城博士がカルテを読んだっていう証拠でもあるわけ？
+en: What, so you've got proof that Dr. Katsuragi read that record?
+
+@5590 カヲル
+ja: では、証明してあげるよ
+en: Then let me prove it to you.
+
+@5651 アスカ
+ja: えっ……
+en: Huh...?
+
+@5704 カヲル
+ja: 皆さん、静かに聴いていてください。まず、１曲目……
+en: I ask you all to listen in silence. First, tune number 1...
+
+@6023 カヲル
+ja: 続いて２曲目……
+en: Next, number 2...
+
+@6200 カヲル
+ja: そして、最後の曲……
+en: And the last one...
+
+@6403 カヲル
+ja: お答えください、葛城博士……あなたが娘さんに贈ったオルゴールの曲はどれですか？
+en: Your answer, please, Dr. Katsuragi... Which of these is the tune of the music box you gave your daughter?
+
+@6493 葛城博士
+ja: …………
+en: ......
+
+@6546 ミサト
+ja: お父さん……
+en: Dad...
+
+@6603 葛城博士
+ja: 私が、私が贈ったオルゴールの曲は……わからない……
+en: The music box I... that I gave her... Its tune... I don't know...
+
+@6677 シンジ
+ja: ！！！
+en: !!!
+
+@6747 カヲル
+ja: ……これで証明されたようだね。ここにいる葛城博士の記憶が、カルテの文章を元にしたものだということが
+en: ...Then I believe that proves it. This Dr. Katsuragi's memories are based on what's written in the medical record.
+
+@6846 アスカ
+ja: どうしてよ？
+en: How does it prove that?
+
+@6901 カヲル
+ja: カルテには、字は書けても、音を記録することはできない
+en: A medical record can hold words, but it can't hold sounds.
+
+@6977 アスカ
+ja: あっ……！
+en: Oh...!
+
+@7031 カヲル
+ja: ちなみに、正解は１番の『残酷な天使のテーゼ』だよ
+en: The correct answer, by the way, is number 1, "A Cruel Angel's Thesis."
+
+@7106 葛城博士
+ja: ……確かに、私はその曲を知らない。だが、知らなくて当然なんだ
+en: ...It's true, I don't know that tune. But of course I wouldn't.
+
+@7185 カヲル
+ja: 死徒ですからね
+en: Because you're an Angel.
+
+@7243 葛城博士
+ja: 違う。私はそのオルゴール付ペンダントを、出発の前日、閉店時間ギリギリで買った。値段も、曲も確かめずに……ただ、目に入った形だけで選んだ。そして、そのままミサトに贈った。だから、どんな曲なのか、１度も聴いたことがないんだ
+en: No. I bought that music-box pendant the day before we left, just before the shop closed. I didn't check the price or the tune... The shape caught my eye, that's all. And I gave it to Misato just as it was. So I've never heard what it plays, not even once.
+
+@7401 シンジ
+ja: それが本当なら、オルゴールの曲を知らないことが、博士が本物である証拠になります！
+en: If that's true, then not knowing the tune is evidence that he's the real Dr. Katsuragi!
+
+@7490 カヲル
+ja: ならば、証明してもらおう
+en: In that case, let him prove it.
+
+@7649 カヲル
+ja: 音と同様、ペンダントの形は、カルテには記載されていません。葛城博士、あなたが本物であるならば、この中にある本物のペンダントを見つけられるはずです
+en: Like the tune, the pendant's shape isn't in the record. Dr. Katsuragi, if you are the real one, you should be able to find the real pendant among these.
+
+@7754 葛城博士
+ja: ……ペンダントは……私がミサトに贈ったのは……これです！
+en: ...The pendant... The one I gave Misato is... this one!
+
+@7893 キール
+ja: 葛城ミサト、そのペンダントに覚えはあるか？
+en: Misato Katsuragi, do you recognize that pendant?
+
+@7976 ミサト
+ja: それは……そのペンダントは……
+en: That's... That pendant is...
+
+@8056 ミサト
+ja: そのペンダントは……同じよ！　お父さんがあたしにくれたペンダントと同じよ！
+en: That pendant... It's the same! It's the same as the one Dad gave me!
+
+@8142 シンジ
+ja: じゃあ、ここにいる葛城博士は……
+en: Then this Dr. Katsuragi is...
+
+@8207 ミサト
+ja: 死徒なんかじゃない！　本物のお父さんよ……あたしのお父さんよ……！
+en: He's no Angel! He's my real father... He's my dad...!
+
+@8291 葛城博士
+ja: ミサト……！
+en: Misato...!
+
+@8329 ミサト
+ja: お父さん……！
+en: Dad...!
+
+@8509 キール
+ja: ……ネルフの主張に合理性があることはわかった。だが、合点が行かないことがある
+en: ...I grant that NERV's argument is reasonable. There is, however, something that does not add up.
+
+@8596 シンジ
+ja: なんでしょうか？
+en: What is it?
+
+@8653 キール
+ja: セカンドインパクトが、死徒の爆発と核爆発の複合災害であるならば、被告・葛城博士が生存できた可能性はゼロに等しい
+en: If Second Impact was an Angel's explosion and a nuclear explosion combined, then the chance that the defendant, Dr. Katsuragi, survived it is as good as zero.
+
+@8758 アスカ
+ja: 運良く、別のシェルターに入れたんじゃないの？
+en: Couldn't he have gotten lucky and made it into another shelter?
+
+@8829 カヲル
+ja: それなら、とっくに居場所が判明しているはずだ。数々の証言から考えても、葛城博士がミサトさんをシェルターに入れた直後に爆発が起こっている。博士が爆発に巻き込まれたのは間違いない
+en: In that case, he would have been found long ago. Besides, judging by all the testimony, the explosion came right after he put Misato in the shelter. There's no doubt that he was caught up in it.
+
+@8965 シンジ
+ja: ……それなんですが、セカンドインパクトの爆発後から現在にいたるまで、南極周辺の海は『ＬＣＬ』で満たされています。そして、その原料はヒトです
+en: ...About that. Ever since Second Impact, the sea around Antarctica has been full of LCL. And LCL is made from human beings.
+
+@9083 キール
+ja: 海の原料がヒトとは、どういうことか？
+en: A sea made from human beings? What do you mean by that?
+
+@9150 シンジ
+ja: ＡＴフィールドを失い、個としての自我境界線を失い、原始の状態……すなわち、生命のスープとなったもの。それが、あの海の正体なんです
+en: When people lose their A.T. Fields, they lose the ego boundaries that make them individuals, and return to a primordial state... They dissolve into the soup of life. That's what that sea really is.
+
+@9263 キール
+ja: 待て。そのことをどこで知った？
+en: Wait. Where did you learn of this?
+
+@9327 シンジ
+ja: それは、ボク自身が昨日、同じ状態になったからですよ。エヴァ初号機の中で
+en: I know because the same thing happened to me, yesterday. Inside Eva Unit-01.
+
+@9411 キール
+ja: …………
+en: ......
+
+@9464 シンジ
+ja: さて、この審判の中で、葛城博士はこう証言しています
+en: Now, please think back to what Dr. Katsuragi told this court.
+
+@9542 葛城博士
+ja: ……覚えているのは……ただ、とても温かいところにいた……心安らかな場所に。そう、母親に抱かれて眠っていた、そんな感じがする……
+en: ...What I do remember... is just being somewhere very warm... Somewhere I felt at peace. Yes, it was like sleeping in my mother's arms...
+
+@9654 シンジ
+ja: これと同じことをボクも感じました。昨日、エヴァに取り込まれ、生命のスープになった時に……
+en: I felt the very same thing. Yesterday, when the Eva absorbed me and I dissolved into the soup of life...
+
+@9747 キール
+ja: …………
+en: ......
+
+@9800 シンジ
+ja: おそらく、セカンドインパクトの直後、葛城博士は生命のスープと化し、海に漂っていたのです。今回の事件の犯人は、その生命のスープを集め、もとの人間の形に戻した
+en: Right after Second Impact, Dr. Katsuragi most likely dissolved into the soup of life and was left drifting in the sea. The killer in this case collected that soup of life and restored him to his original human form.
+
+@9926 キール
+ja: そんなことが可能なのか？
+en: Is such a thing possible?
+
+@9987 シンジ
+ja: 生命のスープの中には、ヒトを構成していたすべての物質と、魂というべきものもすべて保存されています。再構成した肉体に、失われた自我境界線を再生し精神を安定させれば可能です！
+en: Everything that made up a person is preserved in the soup of life, even what you might call the soul. If you rebuild the body, restore the lost ego boundary, and stabilize the mind, it can be done!
+
+@10121 カヲル
+ja: サルベージか……
+en: Salvage, you mean...
+
+@10178 キール
+ja: それが本当だとして……なぜ、何のためにそんなことを？
+en: Supposing that is true... why would anyone do it? To what end?
+
+@10253 シンジ
+ja: 父さん……碇ゲンドウへの復讐のためです
+en: For revenge on Father... on Gendo Ikari.
+
+@10387 シンジ
+ja: 碇ゲンドウを殺害し、その罪をなすり付けるのに、葛城博士以上に扱いやすいヒトはいなかった。犯人にとっては……
+en: Whoever did this wanted to murder Gendo Ikari and pin the crime on someone else. And nobody was easier to frame than Dr. Katsuragi...
+
+@10472 シンジ
+ja: １度は死んだ人間が甦ったとなれば、誰でも死徒だと疑いを抱くし、死徒なら不可能犯罪も可能になる
+en: If a dead man comes back to life, everyone's going to suspect he's an Angel. And for an Angel, even an impossible crime becomes possible.
+
+@10550 シンジ
+ja: 動くはずのないエヴァを動かすことができると、誰もが考える
+en: Everyone's going to believe he can get an Eva to move, even one that shouldn't be able to.
+
+@10627 シンジ
+ja: そして、葛城博士が死徒として処分されてしまえば、自分の犯罪の証拠は完璧に消えてしまう
+en: And once Dr. Katsuragi is disposed of as an Angel, every bit of evidence against the real killer disappears.
+
+@10718 シンジ
+ja: これは、死徒の考えることじゃない。ヒトの考えた、恐るべき完全犯罪なんです！
+en: No Angel thinks like this. It's a terrifying crime, a perfect crime, and a human being came up with it!
+
+@10871 キール
+ja: ならば、この事件の犯人とは、一体誰なのか……？
+en: Then who is it? Who is the culprit in this case...?
+
+@10943 シンジ
+ja: 父さんに恨みを持つ人物。パイロット抜きでエヴァを操縦できる人物。操縦したログをＭＡＧＩから抹消できる人物。葛城博士を生命のスープからサルベージできる人物。ミサトさんの身近にいる人物。それは……
+en: Someone with a grudge against Father. Someone who can operate an Eva without a pilot. Someone who can erase the operation log from the MAGI. Someone who can salvage Dr. Katsuragi from the soup of life. Someone close to Misato. And that is...
+
+@11451 キール
+ja: ネルフの捜査官。それは真実か？
+en: NERV investigator. Is that the truth?
+
+@11501 シンジ
+ja: え、えーっと……
+en: Oh, um, well...
+
+@11554 アスカ
+ja: あ、すみませんっ！　今の無しで！！
+en: Oh, sorry! Forget he said that!!
+
+@11592 シンジ
+ja: あ、アスカ……
+en: A-Asuka...
+
+@11643 レイ
+ja: 碇君、しっかりして。犯人は、エヴァを操れる人間、もしくはその可能性がある人間
+en: Ikari, pull yourself together. The killer is someone who can control an Eva. Or someone who might be able to.
+
+@11701 レイ
+ja: それを頭に入れていれば、自然と見えてくるはずよ
+en: Keep that in mind, and the answer should come to you on its own.
+
+@11745 シンジ
+ja: うん、わかったよ
+en: Okay. I've got it.
+
+@11798 アスカ
+ja: ったく、驚かせないでよ
+en: Sheesh, don't scare us like that.
+
+@11850 シンジ
+ja: 犯人は……
+en: The killer is...
+
+@11975 カヲル
+ja: ……この場面で失態とはね……シンジ君
+en: ...To blunder at a moment like this, Shinji...
+
+@12033 シンジ
+ja: カヲル君……何を……
+en: Kaworu... What do you...?
+
+@12083 カヲル
+ja: 何を……？　そこまでいわないとわからないのかい？　じゃあ、教えてあげるよ
+en: What do I mean? Do I really have to spell it out for you? Then let me tell you.
+
+@12153 カヲル
+ja: 君が指した人物は、絶対に犯人ではない、ということだよ
+en: The person you named is not the killer. That much is certain.
+
+@12219 キール
+ja: うむ、ネルフ側の提示した人物が一連の殺人を犯したとは思えん。ネルフ捜査官。何か根拠があってのことなのかね？
+en: Indeed. I cannot believe that the person named by NERV is behind this series of murders. NERV investigator, have you any grounds for this?
+
+@12312 シンジ
+ja: そ、それは……
+en: W-well, that's...
+
+@12354 シンジ
+ja: ふ、２人とも、何か……
+en: C-can't either of you think of something...?
+
+@12410 アスカ
+ja: ……ミサトとミサトパパには悪いけど、もう無理ね
+en: ...I feel bad for Misato and her dad, but it's hopeless now.
+
+@12453 レイ
+ja: ……碇君の発言、無責任すぎる
+en: ...That was a very irresponsible thing to say, Ikari.
+
+@12507 キール
+ja: ネルフ捜査官、碇シンジ。何かいうことはあるか？
+en: NERV investigator, Shinji Ikari. Have you anything to say?
+
+@12570 シンジ
+ja: あっ……いえ……あの……
+en: Oh... No... Um...
+
+@12622 カヲル
+ja: シンジ君。僕はそんな君の姿を見たくはなかった……
+en: Shinji. I didn't want to see you like this...
+
+@12693 キールキール
+ja: これ以上は無駄な時間のようだな。葛城ヒデアキに判決をいい渡す！
+en: It seems that any more of this would be a waste of time. I shall now pass judgment on Hideaki Katsuragi!
+
+@12776 シンジ
+ja: （葛城博士……葛城ヒデアキは、有罪となった。僕の無責任な発言が、一組の親子を引き裂いてしまったんだ）
+en: (Dr. Katsuragi... Hideaki Katsuragi was found guilty. I said something irresponsible, and it tore a father and daughter apart.)
+
+@12847 シンジ
+ja: （それから、ネルフシーバーは鳴らなくなった。ネルフは、僕を必要のない人間だと決めたんだと思う）
+en: (After that, my transceiver stopped ringing. I guess NERV decided that they don't need me.)
+
+@12915 シンジ
+ja: （アスカや綾波さんは、忙しそうに走り回ってる。僕がいなくても全然関係なく、毎日が続いていくんだ）
+en: (Asuka and Ayanami look so busy, always running around. The days just go on, with or without me.)
+
+@12984 シンジ
+ja: （僕なんて必要なかったんだ）
+en: (They never needed me at all.)
+
+@13019 シンジ
+ja: （きっと、最初から……）
+en: (Not even at the start, I bet...)
+
+@13177 シンジ
+ja: この事件の真犯人は……赤木リツコ博士、あなた以外にあり得ません！
+en: The real culprit in this case... is you, Dr. Ritsuko Akagi. It can't be anyone else!
+
+@13317 リツコ
+ja: ……シンジ君……本気で言ってるの……？
+en: ...Shinji... Are you serious...?
+
+@13409 シンジ
+ja: こんな重大な局面で、冗談なんて言えませんよ。リツコさん、答えてください。父さんを殺した犯人は……あなたなんですか？
+en: I wouldn't joke at a time like this. Please answer me, Ritsuko. Are you the one... who killed Father?
+
+@13532 リツコ
+ja: 私は……私は……
+en: I... I...
+
+@13606 シンジ
+ja: （ま、まぶしい！　閃光弾……？）
+en: (I-it's so bright! A flashbang...?)
+
+@13797 シンジ
+ja: しまった、逃げられた！
+en: Damn, she got away!
+
+@13877 カヲル
+ja: ゼーレ及び、ネルフ全隊員に告げる。碇ゲンドウ殺害の容疑者、赤木リツコが逃亡した！総力を挙げて、容疑者を確保せよ！
+en: Attention, all SEELE and NERV personnel. Ritsuko Akagi, suspected of the murder of Gendo Ikari, has escaped! Use every available resource to take her into custody!
+
+@14026 ミサト
+ja: シンジ君、アスカ、レイ、あなたたちもリツコを探して！
+en: Shinji, Asuka, Rei, you go look for Ritsuko, too!
+
+@14172 ３人
+ja: 了解！
+en: Roger!
+
+@14292 ミサト
+ja: シンジ君……
+en: Shinji...
+
+@14330 シンジ
+ja: はい……
+en: Yes...?
+
+@14366 ミサト
+ja: リツコを……殺さないで……
+en: Don't kill... Ritsuko...
+
+@14411 シンジ
+ja: ……はい
+en: ...I won't.

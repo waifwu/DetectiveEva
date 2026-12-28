@@ -1,0 +1,75 @@
+@212 シンジ
+ja: 父さん……
+en: Father...
+
+@276 碇の声
+ja: 必要だから呼んだまでだ
+en: I called you because I have a use for you.
+
+@321 碇の声
+ja: やるなら早くしろ。でなければ、帰れ
+en: If you are going to do it, do it now. If not, leave.
+
+@372 碇の声
+ja: ……キレイごとだけでは、ヒトは生きては行けんよ
+en: ...Man cannot live by lofty ideals alone.
+
+@429 碇の声
+ja: 問題ない
+en: There is no problem.
+
+@467 碇の声
+ja: おまえには失望した……
+en: Shinji... I am disappointed in you.
+
+@539 碇の声
+ja: おまえを信じている
+en: I believe in you.
+
+@582 シンジ
+ja: ズルイよ……
+en: That's not fair...
+
+@620 碇
+ja: よくやったな、シンジ
+en: Well done, Shinji.
+
+@664 シンジ
+ja: 最後にそんなこと言うなんて……嫌いになれないよ……
+en: Saying something like that at the very end... Now I can't even hate you...
+
+@723 シンジ
+ja: やっと、エヴァに乗る理由がわかったのに……もっと父さんと一緒にいたかったのに……どうして……
+en: Just when I'd finally figured out why I pilot the Eva... And I wanted more time with you, Father... Why...?
+
+@803 シンジ
+ja: セカンドインパクトって何なの……？　人類補完計画って何なの……？　エヴァって何なんだよ……エヴァって……
+en: What is Second Impact...? What is the Human Instrumentality Project...? And the Eva... What is the Eva, anyway...?
+
+@889 シンジ
+ja: ボクが乗ってないのに……どうしてエヴァが動くんだよ……それとも、無意識のうちにボクが……だから、あんな夢を……
+en: I wasn't in the Eva... so how could it move...? Or did I do it without knowing it...? Is that why I had that dream...?
+
+@1001 シンジ
+ja: ボクは、ホントウにエヴァに乗らなかったのかな……確かめなきゃ……父さん、また後で……
+en: Did I really not get in the Eva...? I have to find out... I'll be back later, Father...
+
+@1392 シンジ
+ja: 答えてよ……父さん。僕が父さんを殺したの……？
+en: Answer me... Father. Did I kill you...?
+
+@1457
+ja: 会話
+en: Talk
+
+@1586 シンジ
+ja: （室内はひんやりとしている）
+en: (It's chilly in here.)
+
+@1618 シンジ
+ja: （狭く、寒く、苦しい）
+en: (Cramped and cold. I can hardly breathe.)
+
+@1671
+ja: 調べる
+en: Examine

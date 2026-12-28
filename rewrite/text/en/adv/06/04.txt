@@ -1,0 +1,23 @@
+@128 シンジ
+ja: こうして、ボクたちはボウリング場のスコアラーに化けた死徒を倒した
+en: And so we defeated the Angel that had disguised itself as the bowling alley's scoring machine.
+
+@192 シンジ
+ja: だけど、いなくなった人たち。トウジやケンスケ、委員長、それに青葉さんたちは、２度と帰ってこなかった
+en: But the people who had vanished... Toji, Kensuke, Class Rep, Aoba and the others... They never came back.
+
+@273 シンジ
+ja: ミサトさんやリツコさんも……
+en: Neither did Misato or Ritsuko...
+
+@319 シンジ
+ja: ボクが、何かを間違えていたのだろうか。それとも、仕方のないことだったのだろうか
+en: Did I get something wrong? Or was there nothing anyone could have done?
+
+@390 シンジ
+ja: 今となっては、真相はもうわからない……
+en: There's no way to know the truth anymore...
+
+@441 シンジ
+ja: そして、ボクの大事な仲間たちは……帰って来ない
+en: And the friends who meant so much to me... aren't coming back.

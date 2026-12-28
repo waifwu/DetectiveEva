@@ -1,0 +1,227 @@
+@516 店員
+ja: ああ、君か。この前は悪かったね。制服のお代はネルフってとこからもらったよ
+en: Oh, it's you. Sorry about last time. Some organization called NERV paid me for the uniform.
+
+@599 シンジ
+ja: そうですか。よかった
+en: They did? That's a relief.
+
+@747 店員
+ja: ん？
+en: Hm?
+
+@795 レイ
+ja: ……何？
+en: ...What?
+
+@821 店員
+ja: 君は……どこかで……
+en: You... Haven't I seen you somewhere...?
+
+@878 シンジ
+ja: あ～！　そ、そうだ、何か面白い話ってないですか？
+en: Aaah! S-so, um, heard anything interesting lately?
+
+@956 店員
+ja: んん、よくわからんが、面白い話ね……
+en: Hmm? Not sure where that came from, but... something interesting, let me think...
+
+@1028 店員
+ja: そういえば、最近入ったバイトがオカルト好きでね。妙なことを言ってたよ
+en: Come to think of it, the kid we just hired is into the occult. Been saying some strange things.
+
+@1109 シンジ
+ja: そ、それはどんな？
+en: L-like what?
+
+@1140 店員
+ja: １５年前に南極で大爆発があった事件。あれをもう一回起こそうとしている宗教団体があるんだ、とか
+en: You know that huge explosion in Antarctica 15 years ago? Supposedly there's some religious group trying to make it happen again.
+
+@1233 シンジ
+ja: え？
+en: What?
+
+@1282 アスカ
+ja: 作り話に驚いてどうすんのよ
+en: Why are you getting all worked up over a made-up story?
+
+@1349 店員
+ja: まったく、本当に人の力で隕石を落とせると思っているのかね？
+en: Good grief. Do they really think people can just call down another meteor?
+
+@1499 店員
+ja: 他にも、コックリさんの親戚にモッサリさんがいるとか……
+en: Oh, and apparently Bloody Mary has a cousin named Cruddy Mary...
+
+@1573 シンジ
+ja: モッサリ？
+en: Cruddy?
+
+@1632 店員
+ja: どれも他愛もないものばかりだよ
+en: It's all silly stuff like that.
+
+@1714
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1810 アスカ
+ja: 街中探すなんて気が遠くなるわ……ったく、あの３人は何考えてんのかしら！？
+en: Search the whole town? That'll take forever... Sheesh, what are those three thinking?!
+
+@1888 シンジ
+ja: トウジとケンスケは何も考えてないかも……
+en: Toji and Kensuke might not be thinking at all...
+
+@1949 レイ
+ja: 委員長はそんなことないと思う
+en: I don't think that's true of Class Rep.
+
+@2005 シンジ
+ja: うん、それは僕も思うよ
+en: Yeah, me neither.
+
+@2058 アスカ
+ja: ま、いいわ。街を歩いてテキトーに探してみましょう
+en: Oh, well. Let's just walk around town and see what turns up.
+
+@2166 アスカ
+ja: 街を歩いてテキトーに探してみましょう
+en: Let's just walk around town and see what turns up.
+
+@2225 レイ
+ja: 今はそれしかないと思うわ
+en: I think that's all we can do for now.
+
+@2386 店員
+ja: まったく、最近の若いやつは仕事中に私語が多すぎる！
+en: Honestly, young people these days yak way too much on the job!
+
+@2458 シンジ
+ja: は、はぁ……そうなんですか？
+en: Oh... Do they?
+
+@2526 店員
+ja: いや、普通にテレビなんかの話をするくらいならいいんだ。でも、神様がどうだとか、そんなお客が寄ってこなそうな話をされちゃ困るってもんだよ
+en: Look, if it were just TV and whatnot, I wouldn't mind. But going on about gods and stuff? I can't have that. It'll keep the customers away.
+
+@2640 アスカ
+ja: 神様？　何それ？
+en: Gods? What's that about?
+
+@2694 レイ
+ja: たしかに、お客が逃げそうね
+en: True. That would drive the customers away.
+
+@2761 店員
+ja: そうだろう？　神様になるにはアダムとイヴがどうとかって、ホント、勘弁してほしいよ
+en: Wouldn't it, though? Something about Adam and Eve and how to become a god... I mean, give me a break.
+
+@2898 店員
+ja: 今日も説教で１日が終わりそうだ……
+en: Looks like I'll be lecturing the staff all day again...
+
+@2962 シンジ
+ja: ご、ごくろうさまです
+en: W-well, hang in there.
+
+@3084 アスカ
+ja: ったく、何よこんな時に！
+en: Argh, now of all times!
+
+@3138 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+en: What can we do? It's not like Angels are going to work around our schedule.
+
+@3210 アスカ
+ja: わかってるわよ、んなこと！
+en: I know that!
+
+@3307 アスカ
+ja: こっちよ！
+en: This way!
+
+@3354 シンジ
+ja: アスカに任せよう
+en: We should let Asuka take the lead.
+
+@3474 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+en: What are Misato and Ritsuko up to at a time like this?!
+
+@3538 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+en: I'm worried about Misato, sure, but what really surprises me is Ritsuko being gone.
+
+@3617 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+en: Dr. Akagi is often at HQ even on her days off.
+
+@3677 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+en: Those two are pushing middle age! They've got no business getting lost like little kids!
+
+@3752 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+en: If you said that to their faces, they'd kill you, Asuka.
+
+@3855 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+en: Misato and Ritsuko can wait. Let's go tell Aoba and the others to get back to HQ before we do anything else.
+
+@3933 レイ
+ja: 場所はボウリング場よ
+en: They're at the bowling alley.
+
+@4010
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4061
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4093
+ja: 会話
+en: Talk
+
+@4244 シンジ
+ja: （あ！？　あの店員さんは……）
+en: (Ah! That clerk... Isn't he...?)
+
+@4343 シンジ
+ja: （やっぱり、あの時の店員さんだったか）
+en: (I thought so. It's the clerk from last time.)
+
+@4429
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4508 シンジ
+ja: （巨大ボウリングピンが見える……いったい、あれは何なんだろう？）
+en: (There they are, those giant bowling pins... What in the world could they be?)
+
+@4629 シンジ
+ja: （あの店員さん……ずっと外で立っていて疲れないのかな？）
+en: (That clerk... Doesn't he get tired, standing out here all day?)
+
+@4746 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+en: (There are a lot of people on the streets. If an Angel went on a rampage here, it'd be a disaster...)
+
+@4875 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+en: (None of these people know an Angel's shown up. I hope we can take care of it before there's a panic...)
+
+@4977
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5028
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5060
+ja: 調べる
+en: Examine

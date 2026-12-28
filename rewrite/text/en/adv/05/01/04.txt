@@ -1,0 +1,351 @@
+@416 レイ
+ja: 第２の事件、香椎エリカ殺害現場よ
+en: The second case. The scene of Erika Kashii's murder.
+
+@485 シンジ
+ja: 昨日は調べられなかったから、じっくり見てみよう
+en: We couldn't examine it yesterday, so let's take a good look.
+
+@543 レイ
+ja: どこを見るの？
+en: Where do you want to look?
+
+@1073 シンジ
+ja: 香椎さんは、那智先生と同じく首の骨を折られていた……
+en: Ms. Kashii's neck was broken, just like Ms. Nachi's...
+
+@1157 レイ
+ja: 死因は同じ。もしかしたら、殺された状況も同じだったかも
+en: The cause of death is the same. Perhaps the circumstances were, too.
+
+@1244 シンジ
+ja: どういうこと？
+en: What do you mean?
+
+@1290 レイ
+ja: 那智先生は、ピアノを弾いていた。香椎さんは、映像を解析していた……
+en: Ms. Nachi was playing the piano. Ms. Kashii was analyzing footage...
+
+@1382 シンジ
+ja: ２人とも何かに集中していたってこと？　犯人はその隙に彼女たちの首の骨を……
+en: You mean they were both concentrating on something? So the killer caught them off guard and broke their necks...
+
+@1477 レイ
+ja: そうね
+en: Yes.
+
+@1648 シンジ
+ja: 気配を消して、背後から……か
+en: So it snuck up behind them, and they never sensed a thing...?
+
+@1700 レイ
+ja: 姿を消すことが出来る死徒かもしれない
+en: It may be an Angel that can make itself invisible.
+
+@1757 シンジ
+ja: ……厄介だな
+en: ...That'd be a real problem.
+
+@1802 シンジ
+ja: でも、それなら集中していて周りに目がいかない人を狙う必要はないと思う
+en: But if it can do that, I don't see why it'd have to pick people who are too focused to notice.
+
+@1856 シンジ
+ja: 今、こうしている僕らも簡単に殺すことが出来るんだから
+en: It could just as easily kill us, right here and now.
+
+@1920 レイ
+ja: 被害者２人の共通点を見つけることが重要そうね
+en: The key may be what the two victims had in common.
+
+@2099 シンジ
+ja: ２人の共通点……
+en: What the two of them had in common...
+
+@2145 レイ
+ja: まだ情報が少ないわ。考えるのは捜査の後でも遅くない
+en: We don't have enough information yet. There will be time to think after we investigate.
+
+@2209 シンジ
+ja: ……そうだね
+en: ...You're right.
+
+@2425 シンジ
+ja: 壊されたものが散らばって、グチャグチャだ……
+en: Smashed stuff scattered all over the place. What a mess...
+
+@2505 レイ
+ja: そうでもないわ
+en: Not really.
+
+@2572 シンジ
+ja: え？
+en: Huh?
+
+@2613 レイ
+ja: 壊れているのは香椎さんが使用していた映像装置とデータレコーダー、そして、この部屋の監視カメラだけよ
+en: The only things broken are the video equipment and data recorder Ms. Kashii was using, and this room's security camera.
+
+@2721 シンジ
+ja: 確かに、他のものは何も壊されてない……
+en: You're right, nothing else is broken...
+
+@2779 レイ
+ja: つまり、目的は証拠隠滅
+en: In other words, the goal was to destroy evidence.
+
+@2849 シンジ
+ja: 映像装置の一部は遺体の上に覆い被さってる。犯人は香椎さんを殺した後で、それらを壊したのかな
+en: Some of the video equipment is lying on top of the body. So the killer murdered Ms. Kashii first, and then smashed the equipment?
+
+@2933 レイ
+ja: そう考えるのが妥当ね。彼女が抵抗したにしては、破損範囲が小さすぎるもの
+en: That is the logical conclusion. If she had been fighting back, the damage would not be this limited.
+
+@3027 シンジ
+ja: そういえば、教室のカギは開いてたって言ってたね
+en: Come to think of it, they said the room was unlocked.
+
+@3108 レイ
+ja: そうよ
+en: Yes.
+
+@3170 シンジ
+ja: それも那智先生のときと同じだね。もっとも、教室にカギをかけるのは未使用のときだけだから、誰かが使っているときにカギを閉めてある方が不自然か
+en: Same as with Ms. Nachi. Then again, they only lock the rooms when nobody's using them. It'd be weirder to find one locked with somebody in it.
+
+@3422 シンジ
+ja: 殺人を行った後に証拠隠滅。冷静だね
+en: Destroying the evidence after the murder... It really kept a cool head.
+
+@3477 レイ
+ja: 死徒は殺人に長けた生物。人間以上の能力は持っているけど不死身ではないわ
+en: Angels are creatures with a talent for killing people. They can do more than humans can, but they aren't immortal.
+
+@3550 レイ
+ja: それを、自分たちでも理解している。だから、自信の身を守るために知恵を絞る
+en: They know that, too. So they use their wits to protect themselves.
+
+@3625 シンジ
+ja: ……まるで人間だ
+en: ...They're just like humans.
+
+@3671 レイ
+ja: 人間よ。ほとんど、だけど……
+en: They are human. Almost...
+
+@3842 シンジ
+ja: 凶器は……素手かな？
+en: The murder weapon... bare hands, maybe?
+
+@3890 レイ
+ja: たぶん……でも、死徒の形状がわからないから一概にそうとは言えないと思う
+en: Probably... But we don't know what form the Angel takes, so we can't say for certain.
+
+@3964 シンジ
+ja: それもそうか
+en: Good point.
+
+@4188 シンジ
+ja: 音楽室の映像データが壊されただけじゃなく、この教室の監視カメラもか……
+en: So it wasn't just the footage from the music room. This room's security camera got destroyed, too...
+
+@4281 レイ
+ja: 映像データは残ってないみたい。カメラは先に壊されたのね
+en: It seems no footage survived. The camera must have been destroyed first.
+
+@4367 シンジ
+ja: 死角からカメラを先に狙ったってことか。映像が見られれば、死徒の正体も判ったはずなのに……
+en: So it went for the camera first, from a blind spot. If we could've seen the footage, we'd know what the Angel really is...
+
+@4469 レイ
+ja: ないものは仕方がないわ
+en: What's gone is gone.
+
+@4539 シンジ
+ja: わかってるさ
+en: I know that.
+
+@4713 シンジ
+ja: 校舎の構造とカメラの位置を知らないと出来ない犯行……普通では考えるんだろうけど
+en: Normally, you'd figure whoever did this had to know the layout of the school and where the cameras are...
+
+@4790 レイ
+ja: そう、相手は死徒。人の法則は通用しない
+en: Yes. But this is an Angel. Human rules don't apply.
+
+@4848 シンジ
+ja: 死徒の法則を見つけないといけないのか
+en: So we have to figure out the Angel's rules...
+
+@5001 シンジ
+ja: （なにかルールがあるはずだ。死徒のルールが……）
+en: (There must be some set of rules at work here. The Angel's own rules...)
+
+@5243 シンジ
+ja: ……粉々だね……
+en: ...It's all smashed to bits...
+
+@5309 レイ
+ja: モニター、プレイヤー、レコーダー、ディスク……すべてが徹底的に砕かれているわ。これじゃ復元も不可能ね
+en: The monitor, the player, the recorder, the disc... All of it has been pulverized. It can't be restored.
+
+@5418 シンジ
+ja: どうやって壊したんだろう。犯行に使った凶器も不明だけど、これだけの機械を砕くのに、まさか素手じゃムリだろ？
+en: How did it do this? We still don't know what the murder weapon was, but nobody could smash this much equipment with their bare hands, right?
+
+@5510 レイ
+ja: 碇君。相手は死徒よ
+en: Ikari. This is an Angel.
+
+@5579 シンジ
+ja: なんでもアリってことか……くそっ……
+en: So anything goes, huh... Damn it...
+
+@6235 レイ
+ja: 碇君。まずは教室の現場検証が必要だわ
+en: Ikari. We need to examine the classroom first.
+
+@6289 シンジ
+ja: ……そうだね、ごめん
+en: ...You're right, sorry.
+
+@6555 レイ
+ja: 第２の事件、香椎エリカ殺害現場よ
+en: The second case. The scene of Erika Kashii's murder.
+
+@6624 シンジ
+ja: もう１度、じっくり見てみよう
+en: Let's take another good, careful look.
+
+@6673 レイ
+ja: そうね。どこを見るの？
+en: Yes. Where do you want to look?
+
+@6986 シンジ
+ja: 破壊されたデータディスクには、第１の事件が起こった音楽室の監視カメラのデータが入っていた……
+en: That data disc that got destroyed... It had the security camera footage from the music room, where the first murder happened...
+
+@7067 レイ
+ja: これが見られれば、死徒の正体もわかったんでしょうけど
+en: If we could see it, we would probably know what the Angel really is.
+
+@7146 シンジ
+ja: 被害者の香椎さんは、１人で解析作業をしていたんだよね。死ぬ前に、その瞬間を見たのかな？
+en: The victim, Ms. Kashii, was doing the analysis alone, right? I wonder if she saw it happen on the footage before she died.
+
+@7224 レイ
+ja: わからないわ
+en: I don't know.
+
+@7266 シンジ
+ja: 解析作業はどこまで進んでたんだろう……
+en: How far had she gotten with the analysis...?
+
+@7320 レイ
+ja: 真相は闇の中ね
+en: The truth died with her.
+
+@7989
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@8131 シンジ
+ja: くそっ……絶対に見つけてやる
+en: Damn it... I swear I'll find that Angel.
+
+@8161 レイ
+ja: 意気込むのはいいけれど、冷静さを失ってはダメよ
+en: It's good that you're determined. But you have to stay calm.
+
+@8224 シンジ
+ja: ……わかってる
+en: ...I know.
+
+@8362 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@8421 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@8476 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@8550 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@8613 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@8663 シンジ
+ja: ………………
+en: ......
+
+@8753 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@8802 レイ
+ja: うん
+en: Yes.
+
+@8916 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+en: Sorry, Ayanami, but is it okay if I go check on Class Rep?
+
+@8984 レイ
+ja: 構わないわ
+en: I don't mind.
+
+@9029 シンジ
+ja: ありがとう
+en: Thanks.
+
+@9122 レイ
+ja: 時間がないわ。早く他の現場も見て回りましょう
+en: There's no time to lose. Let's go look over the other scenes, too.
+
+@9184 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@9235
+ja: 会話
+en: Talk
+
+@9360
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@9510 シンジ
+ja: （ここはもう調べたよ。もう１つの殺害現場、音楽室に向かおう）
+en: (We've already gone over this place. Let's head for the other murder scene, the music room.)
+
+@9663 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@9734 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@9780 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@9927 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+en: (There's nothing left to look into. We've already examined the scene...)
+
+@10046 シンジ
+ja: （ここはもう調べ尽くしたかな。残りの殺害現場をもう１度調べてみよう）
+en: (I think we've covered everything here. Let's take another look at the remaining murder scenes.)
+
+@10122
+ja: 調べる
+en: Examine

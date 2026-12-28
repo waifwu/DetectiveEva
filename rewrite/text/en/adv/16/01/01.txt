@@ -1,0 +1,199 @@
+@294
+ja: 会話
+en: Talk
+
+@718 シンジ
+ja: リツコさん！
+en: Ritsuko!
+
+@864 シンジ
+ja: リツコさん……やっぱりリツコさんが犯人なんですね
+en: Ritsuko... So it really was you.
+
+@920 リツコ
+ja: そうよ……でも、よくわかったわね……
+en: That's right... I'm impressed you worked it out...
+
+@990 シンジ
+ja: リツコさん、どうして……
+en: Ritsuko, why...?
+
+@1034 リツコ
+ja: あなたが法廷で言った通りよ。私は、碇司令に復讐したかった。あの人は、自分の目的のために赤木ナオコ、赤木リツコ、２人の女を利用した。利用されてるだけだってことは、わかってた……それでも、私たち親子は……あの人を愛さずにはいられなかった……
+en: It's just as you said in court. I wanted revenge on Commander Ikari. That man used two women for his own ends: Naoko Akagi and Ritsuko Akagi. My mother and me. I knew we were only being used... And still, neither of us... could help loving him...
+
+@1226 レイ
+ja: ……それなら殺すことはなかったはずよ
+en: ...Then there should have been no need to kill him.
+
+@1276 リツコ
+ja: ……何も知らなければ、あるいはそうだったかもしれない
+en: ...Perhaps not, if I'd never found out.
+
+@1353 アスカ
+ja: 何も知らなければ？
+en: Found out what?
+
+@1394 リツコ
+ja: とある実験の最中、誤って私と碇司令の心の壁が崩れてしまったことがあったの。その時、私には碇司令の心がすべて見えてしまった……あの人の心の中には、私たち親子の居場所も、レイ、あなたの居場所さえもどこにもなかった……
+en: Once, during an experiment, there was an accident, and the walls around our hearts came down, Commander Ikari's and mine. In that moment, I saw everything in his heart... There was no place in it for my mother or me. Not even for you, Rei...
+
+@1532 レイ
+ja: …………
+en: ......
+
+@1643 リツコ
+ja: あの人の中にあったのは……フフフ……
+en: What I found there, inside that man... Heh heh heh...
+
+@1742 シンジ
+ja: リツコさん！
+en: Ritsuko!
+
+@1780 リツコ
+ja: だから、私は悪魔に魂を売った……あの人を殺し、すべてを葛城博士になすりつけ、そして、あの人の求めていた人類補完計画を無にしてやろうと考えた
+en: So I sold my soul to the devil... I'd kill him and pin it all on Dr. Katsuragi. And the Human Instrumentality Project that man longed for would come to nothing. That was the idea...
+
+@1905 アスカ
+ja: 加持さんを殺したのは、あなたなの！？
+en: Were you the one who killed Kaji?!
+
+@1955 リツコ
+ja: ええ……加持君はとてもカンのいい人だったから……私の計画に気づいてしまったの。どうしようか迷ったけど、加持君には協力してもらうことにしたの……
+en: Yes... Kaji always did have good instincts... He caught on to my plan. I wondered what to do about it, but in the end I decided to have him help me...
+
+@2058 アスカ
+ja: 協力……？
+en: Help you...?
+
+@2095 シンジ
+ja: 加持さんを殺したのは、父さんを追い込むためですね……？
+en: You killed Kaji to corner Father... didn't you?
+
+@2177 レイ
+ja: 碇司令を追い込むため……？
+en: To corner Commander Ikari...?
+
+@2222 リツコ
+ja: ……わかってたの、シンジ君……
+en: ...So you knew, Shinji...
+
+@2269 シンジ
+ja: セカンドインパクトのことを調べた時、あまりにもボクたちに都合の良い情報だけが見つかるのは変だと思ったんです
+en: When we looked into Second Impact, everything we found was just a little too convenient for us. I thought something was off.
+
+@2354 リツコ
+ja: さすがね……
+en: Sharp as ever...
+
+@2392 シンジ
+ja: 加持さんを殺し、すべての状況証拠が父さんが犯人であると仕向け、ゼーレの法廷に立たせ、何をさせたかったんですか！？
+en: You killed Kaji, made all the circumstantial evidence point to Father, and put him in SEELE's courtroom. What did you want him to do there?!
+
+@2480 リツコ
+ja: あれは、私の最後の賭けだったの……
+en: That was my last gamble...
+
+@2529 シンジ
+ja: 賭け……？
+en: Your gamble...?
+
+@2566 リツコ
+ja: あの人の心の中に、私がいないことはわかってた。それでも、みんなの前で、一言でもいい、ウソでもいいから……あの人が言ってくれたら……私は計画を捨てるつもりだった……でも、あの人は……
+en: I knew that I wasn't in his heart. Even so, just one word, in front of everyone, even if it was a lie... If he'd only said it... I would've given up the plan... But he...
+
+@2688 シンジ
+ja: …………
+en: ......
+
+@2724 リツコ
+ja: こんな風にも考えたことがあるわ……サードインパクトが起こってしまえばいい。そうすれば、私もあの人も生命のスープとなって、身も心もひとつになれるって……
+en: There were even times I thought... let Third Impact come. Then he and I would melt into the soup of life, and be one, body and soul...
+
+@2831 アスカ
+ja: リツコ……
+en: Ritsuko...
+
+@2868 リツコ
+ja: ふふっ……女ってバカね……
+en: Heh... Women are such fools...
+
+@2967 シンジ
+ja: リツコさん！　やめてください！　ミサトさんは、ミサトさんはリツコさんを殺さないでって……
+en: Ritsuko! Please don't! Misato... Misato asked me not to kill you...
+
+@3043 リツコ
+ja: ……あなたたちはそれでガマンできるの……？
+en: ...And could the three of you stand it... letting me live...?
+
+@3080 ３人
+ja: …………
+en: ......
+
+@3138 リツコ
+ja: ごめんなさいね、アスカ……あなたの大好きな加持君を殺しちゃって……
+en: I'm sorry, Asuka... for killing your beloved Kaji...
+
+@3203 リツコ
+ja: ごめんなさいね、レイ……碇司令を殺しちゃって
+en: I'm sorry, Rei... for killing Commander Ikari.
+
+@3257 リツコ
+ja: ごめんなさいね、シンジ君……
+en: I'm sorry, Shinji...
+
+@3303 シンジ
+ja: リツコさん……
+en: Ritsuko...
+
+@3342 リツコ
+ja: あなたの大好きなお父さんを奪って……
+en: For taking away the father you loved so much...
+
+@3392 リツコ
+ja: ミサトに伝えて……バカねって……
+en: Tell Misato... she's a fool...
+
+@3440 シンジ
+ja: えっ……？
+en: Huh...?
+
+@3477 リツコ
+ja: それから、ごめんなさいって……
+en: And... that I'm sorry...
+
+@3655 シンジ
+ja: リツコさん！！
+en: Ritsuko!!
+
+@3849 シンジ
+ja: リツコさん……どうして、どうしてこんなことに……
+en: Ritsuko... Why? Why did it have to end like this...?
+
+@3926 レイ
+ja: 碇君、赤木博士の最後の言葉、気になる……
+en: Ikari. Dr. Akagi's last words... They bother me...
+
+@3978 アスカ
+ja: 私もよ。バカね……ごめんなさいって……どういう意味かしら？
+en: Me, too. "She's a fool..." "I'm sorry..." What do you think she meant?
+
+@4039 シンジ
+ja: ……まさか……
+en: ...Don't tell me...
+
+@4077 レイ
+ja: どうしたの？
+en: What is it?
+
+@4115 シンジ
+ja: あなたの大好きなお父さんを奪って……が、ボクにじゃなくて、ミサトさんに対して言ったことだとしたら？
+en: "For taking away the father you loved so much..." What if she wasn't saying that to me, but to Misato?
+
+@4196 アスカ
+ja: えっ？　何よ、何が起きるって言うのよ！？
+en: Huh? What is it? What do you think is going to happen?!
+
+@4248 シンジ
+ja: ミサトさんのところに急ごう！
+en: We have to get to Misato, fast!

@@ -1,0 +1,83 @@
+@172 リツコ
+ja: 目標、完全に沈黙
+en: The target has gone completely silent.
+
+@236 シンジ
+ja: はぁ……はぁ……はぁ……
+en: Huff... huff... huff...
+
+@279 マヤ
+ja: 参号機、シンクロ率低下。パイロット、気絶しましたが命に別状はありません
+en: Unit-03's sync rate is dropping. The pilot has passed out, but he's in no danger.
+
+@416 アスカ
+ja: やったわね、シンジ！
+en: You did it, Shinji!
+
+@458 シンジ
+ja: …………ふう
+en: ...Phew.
+
+@545 カヲル
+ja: シンジ君。キミの前には不可能犯罪などという言葉は意味をなさないようだね。キミはまさに人類の希望だよ。そして、ボクの……
+en: Shinji, it seems the words "impossible crime" lose all meaning in your presence. You truly are the hope of humanity. And my...
+
+@795 シンジ
+ja: トウジ……ごめん
+en: Toji... I'm sorry.
+
+@890 ミサト
+ja: シンジ君。あなたは友達を守ったのよ。胸を張っていいわ
+en: You protected your friend, Shinji. You can hold your head high.
+
+@972 アスカ
+ja: あんた、やるときはやるじゃない！　今回は、誉めてあげるわ
+en: You really do come through when it counts! Just this once, I'll give you some credit.
+
+@1032 シンジ
+ja: アスカ……ミサトさん……
+en: Asuka... Misato...
+
+@1076 ミサト
+ja: でもね、これだけは覚えておいて。自分の歯は、自分で守らなきゃならないの。そのために……
+en: But I want you to remember one thing. Only YOU can protect your teeth. And that's why...
+
+@1169 シンジ
+ja: そのために？
+en: That's why...?
+
+@1207 ミサト
+ja: これよりエヴァ可動全機を対象に、臨時歯科検診を行います！　各搭乗員は、エントリープラグ内へ！
+en: All operational Evas will now undergo an emergency dental checkup! All pilots, into your Entry Plugs!
+
+@1284 シンジ・アスカ
+ja: えええええええ～っ！？
+en: WHAAAAAT?!
+
+@1412 レイ
+ja: 名推理は、健康な歯から
+en: Great deductions start with healthy teeth.
+
+@1550 キール
+ja: 事態は深刻と言えよう
+en: I would call the situation grave.
+
+@1623 委員Ｂ
+ja: 左様。多数のエヴァ量産機が大破し、参号機も碇の手に落ちた。被害は甚大だよ
+en: Indeed. A great many mass-production Evas were wrecked, and Unit-03 has fallen into Ikari's hands. The damage is immense.
+
+@1722 委員Ａ
+ja: 我々が、どれだけ失ったのか見当もつかん
+en: We cannot even begin to calculate how much we have lost.
+
+@1804 委員Ｃ
+ja: これも碇の首に鈴を付けておかないからだ
+en: This is what comes of not putting a bell around Ikari's neck.
+
+@1886 委員Ｄ
+ja: 鈴は付いている。ただ鳴らなかっただけだ
+en: The bell is there. It simply did not ring.
+
+@1937 キール
+ja: 鳴らない鈴に、意味はない。今度は、鈴に動いてもらおう
+en: A bell that does not ring serves no purpose. This time, we shall put the bell to work.

@@ -1,0 +1,351 @@
+@480 リツコ
+ja: シンジ君、死徒についての分析結果が出たわ。美術室前の現場で採取されたレイの細胞の中に、面白いものが見つかったの
+en: Shinji, the analysis of the Angel is in. Rei's cells were collected at the scene outside the art room, and we found something interesting among them.
+
+@620 シンジ
+ja: 面白いもの？
+en: Something interesting?
+
+@663 リツコ
+ja: レイの体細胞から、第１の被害者・香椎ユキのＤＮＡを持つ細胞が見つかったのよ
+en: Some of Rei's cells turned out to have the DNA of Yuki Kashii, the first victim.
+
+@737 シンジ
+ja: 取り込んだ細胞が見つかった、ってことですか？
+en: You mean you found cells the Angel had absorbed?
+
+@796 リツコ
+ja: いいえ、簡単に言えば、身体の一部が、途中から別人の身体に変化していたってことなの
+en: No. Put simply, somewhere along the way, part of its body had changed into another person's.
+
+@891 シンジ
+ja: ……変化？　もしかして……
+en: ...Changed? You don't mean...
+
+@941 リツコ
+ja: そう、死徒はヒトのＤＮＡをコピーし、自分の体内で再生することで、完璧なクローンとなることができるのよ。シンジ君の推測通りだったというわけね
+en: I do. Angels copy human DNA and reproduce it inside their own bodies. That's how they can become perfect clones. Your guess was correct, Shinji.
+
+@1047 シンジ
+ja: やっぱり……でも、これでますます捜査は難しくなりましたね。どうやって、別人だってことを証明すればいいんだろ……
+en: I knew it... But that makes this investigation even harder. How am I supposed to prove it wasn't really Ayanami...?
+
+@1139 リツコ
+ja: レイにはアリバイもないし、殺害時の目撃証言もある。ただ、ＤＮＡをコピーしたと言っても、性格や行動までコピーできるわけじゃないわ。もっと目撃証言を集めて、その違いを探すしかないんじゃないかしら？
+en: Rei has no alibi, and there are eyewitnesses to the murder. But even if the Angel has copied her DNA, it can't copy her personality or behavior. I'd say your only option is to gather more testimony and look for the differences.
+
+@1290 シンジ
+ja: ……そうですね。目撃者を探してみます
+en: ...You're right. I'll look for witnesses.
+
+@1678 シンジ
+ja: リツコさん、昨日の午後３時前後の監視カメラの映像はありませんか？
+en: Ritsuko, is there any security camera footage from around 3 p.m. yesterday?
+
+@1749 リツコ
+ja: 残念だけど、ここには何もないわ。死徒の波長に影響されて、すべての監視カメラが狂ってしまったの。唯一残っているのは、事件発生直後に私たちが見た、殺害現場の画像だけよ
+en: Unfortunately, we have nothing here. The Angel's waves scrambled every security camera. The only thing left is that one picture of the murder scene, the one we saw right after it happened.
+
+@1958 シンジ
+ja: これだけですか……
+en: Is this all there is...?
+
+@2006 リツコ
+ja: ごめんなさい。力になれなくて……
+en: I'm sorry. I wish I could be more help...
+
+@2080 シンジ
+ja: いいえ。念のため、この画像をもらって行きます
+en: No, it's fine. I'll take this picture with me, just in case.
+
+@2141 リツコ
+ja: ええ。シンジ君、がんばって
+en: Go ahead. Good luck, Shinji.
+
+@2193 シンジ
+ja: はい。引き続き、目撃者や情報を探してみます
+en: Thanks. I'll keep looking for witnesses and information.
+
+@2485 マヤ
+ja: 負傷した隊員は第四武州病院に入院しています。行けば、話を聞けるはずよ
+en: The injured guard is at Fourth Bushu Hospital. If you go there, you should be able to talk to him.
+
+@2587 シンジ
+ja: （第四武州病院か……行ってみよう）
+en: (Fourth Bushu Hospital... I'll head over there.)
+
+@3269 シンジ
+ja: （殺害現場のリツコさんの所へ行こう）
+en: (I should go to the murder scene. Ritsuko's there.)
+
+@3377 ミサト
+ja: どう、シンジ君。レイや死徒の手がかりは見つかった？
+en: How's it going, Shinji? Any leads on Rei or the Angel?
+
+@3443 シンジ
+ja: いえ、まだ……
+en: No, not yet...
+
+@3491 シンジ
+ja: ミサトさんの方では何か情報が入ってきたりしていないんですか？
+en: How about on your end, Misato? Has anything come in?
+
+@3562 ミサト
+ja: 全然、全くね……
+en: Nope. Not a thing...
+
+@3611 シンジ
+ja: そうですか……
+en: Oh...
+
+@3659 ミサト
+ja: 何かあったらネルフシーバーで伝えるわ
+en: If anything turns up, I'll let you know on the transceiver.
+
+@3694 ミサト
+ja: シンジ君も、何かあれば連絡してね。どんな小さなことでも構わないから
+en: You do the same, Shinji. Call in if you find anything, no matter how small.
+
+@3768 シンジ
+ja: はい
+en: I will.
+
+@3835 ミサト
+ja: まだ見ていない場所があるでしょう？
+en: There are still places you haven't checked, right?
+
+@3869 ミサト
+ja: そこへ行ってみなさい。何か見つかるかもしれないわ
+en: Go take a look. You might just find something.
+
+@3988 ミサト
+ja: 行き詰っているみたいね、シンジ君
+en: Looks like you're stuck, Shinji.
+
+@4045 シンジ
+ja: え……わかりますか？
+en: Huh...? Is it that obvious?
+
+@4096 ミサト
+ja: 顔に書いてあるわよ、わからないって
+en: It's written all over your face: "I haven't got a clue."
+
+@4154 ミサト
+ja: まぁ、仕方ないことだけど、頼みの綱は君しかいないの
+en: Not that anybody could blame you, but you're the only hope we've got.
+
+@4220 ミサト
+ja: お願いね
+en: Please, Shinji.
+
+@4265 シンジ
+ja: ……はい
+en: ...Okay.
+
+@4334 シンジ
+ja: バックアップ、よろしくお願いします
+en: I'm counting on you for backup.
+
+@4392 ミサト
+ja: オーケー、任せなさいって
+en: Okay! I've got your back!
+
+@4533 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@4637 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I can't be messing around here! I have to get to the science lab!)
+
+@4756 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+en: (10 o'clock... Damn. Can I really pull this off by then?)
+
+@4853 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+en: (No. I can't think like that. Ayanami's life depends on this.)
+
+@4960 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+en: (I'm going to get my hands on some proof, no matter what.)
+
+@5039 シンジ
+ja: （誰かから話を聞こう。それが１番の情報になる）
+en: (I should talk to somebody. That'll tell me more than anything else.)
+
+@5136 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@5257 リツコ
+ja: 死徒の波長は電波とも磁力ともとれない特殊なものなの。それだけに、未だにはっきりしたことはわかっていないわ。でも、機械に悪影響があることだけは、今回はっきりしたわ
+en: The Angel's waves are unique, neither radio nor magnetic. That's why we still know so little about them for certain. But this did make one thing clear: they're hard on machines.
+
+@5378 シンジ
+ja: はぁ……ＭＡＧＩでしたっけ？　あれが壊れなくて良かったですね
+en: Uh-huh... What were they called... the MAGI? It's a good thing they didn't break down.
+
+@5449 リツコ
+ja: まったくね
+en: It certainly is.
+
+@5521 リツコ
+ja: 油を売っている暇があって？　シンジ君
+en: Do you really have time to stand around chatting, Shinji?
+
+@5637 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@5763 マヤ
+ja: 負傷した隊員は第四武州病院に入院しています。行けば、話を聞けるはずよ
+en: The injured guard is at Fourth Bushu Hospital. If you go there, you should be able to talk to him.
+
+@5821
+ja: 会話
+en: Talk
+
+@5983 シンジ
+ja: （ネルフ……見たこともない機材と巨大なスクリーン……死徒を倒すための組織だって言ってたけど……本当なんだ。進んでじゃないにしろ僕は、その一員になった。自覚しなくちゃ……）
+en: (NERV... All these machines I've never seen before, and that gigantic screen... They said it was created to defeat Angels... and it's really true. Now I'm part of it, even if I didn't exactly volunteer. I have to start acting like it...)
+
+@6133 シンジ
+ja: （ぼぉっとしてる暇なんてない。早く死徒を見つけ出さないと！）
+en: (I can't just stand here spacing out. I have to find that Angel, and fast!)
+
+@6269 シンジ
+ja: （新しい情報は無いみたいだ……ゆっくりしている場合じゃない、捜査を再開しよう）
+en: (Doesn't look like there's any new information... I can't hang around here. Back to the investigation.)
+
+@6373 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+en: (More people will die... No. I won't let that happen!)
+
+@6474 シンジ
+ja: （特に何もない。今はリツコさんがいる現場に急ごう）
+en: (Nothing much here. I'd better hurry and join Ritsuko at the scene.)
+
+@6585 シンジ
+ja: （さすがに綾波さんがここにいるわけないよな）
+en: (Right... There's no way Ayanami would be in here.)
+
+@6624 シンジ
+ja: （もしいたら、隊員の人が見つけてるもんな……）
+en: (If she were, the guards would have found her already...)
+
+@6710 シンジ
+ja: （ここで調べるものはないよ。別の場所に行ってみよう）
+en: (There's nothing to examine here. I'll try somewhere else.)
+
+@6810 シンジ
+ja: （学校内を探そう。ネルフの基地に手がかりがあるとは思えないよ）
+en: (I'll search the school. I doubt there are any clues in NERV's own base.)
+
+@6967 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@7071 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I don't have time to look around! I have to get to the science lab!)
+
+@7194 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+en: (Checking things one by one will take forever. I'll ask somebody about the case.)
+
+@7296 シンジ
+ja: （今は聴取に専念した方がいいよ）
+en: (I'd better stick to questioning people right now.)
+
+@7386 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@7489 シンジ
+ja: （みんな、すごい勢いでキーボードを叩いてる……）
+en: (Everyone's typing away like crazy...)
+
+@7554 シンジ
+ja: （僕も頑張らなくちゃ）
+en: (I have to do my part, too.)
+
+@7632 シンジ
+ja: （僕も頑張ろう）
+en: (I'm going to do my part, too.)
+
+@7714 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@7812 シンジ
+ja: （あっ、もう１０時を過ぎてる！　もたもたしてられないぞ……）
+en: (Oh no, it's already past 10 o'clock! I can't waste any more time...)
+
+@7866
+ja: 調べる
+en: Examine
+
+@8091 ミサト
+ja: 対死徒捜査用の特殊装備品一式よ。どれから説明すればいいかしら？
+en: This is your special gear for investigating Angels. Which do you want to hear about first?
+
+@8225 ミサト
+ja: ネルフ手帳。これは、あなたが対死徒特別捜査官であることを証明する身分証明書よ。いわゆる警察手帳みたいなものね。こういう者ですが……と見せれば、どこにでも入れるわよ
+en: The NERV ID. It proves you're a Special Anti-Angel Investigator, kind of like a police badge. Just flash it and say who you are, and you can get in anywhere.
+
+@8396 ミサト
+ja: 捜査ファイル。これは、捜査でつかんだ情報を整理するためのデジタルファイルよ。有効に使ってね
+en: The Case File. It's digital, and it keeps everything you dig up nice and organized. Put it to good use, okay?
+
+@8531 ミサト
+ja: ネルフシーバー。これは、いつでもネルフ本部と連絡が取れる通信機能と、死徒レーダー機能が備わっているわ
+en: The NERV transceiver. It lets you contact NERV HQ at any time, and it has a built-in Angel radar.
+
+@8617 ミサト
+ja: ネルフのスーパーコンピューターＭＡＧＩが、死徒出現のブルーパターンを感知すると、即座にこのネルフシーバーに伝わり、警告音を発するわ
+en: When the MAGI, NERV's supercomputers, detect an Angel's Pattern Blue, word goes straight to this transceiver, and it sounds an alarm.
+
+@8763 ミサト
+ja: こんな風にね。死徒との距離によって、音量も変化するわよ
+en: Like this. And the volume tells you how close the Angel is.
+
+@8860 シンジ
+ja: どうして、わざわざこんな形に？
+en: But why did you have to make it look like this?
+
+@8925 ミサト
+ja: それがロマンってもんでしょ？
+en: Come on, where's your sense of adventure?
+
+@8988 シンジ
+ja: はぁ……
+en: Uh, okay...
+
+@9621 ミサト
+ja: 他に聞いておきたいことは？
+en: Is there anything else you want to ask?
+
+@9873 日向
+ja: 死徒、東校舎の２階に移動しました！
+en: The Angel has moved to the second floor of the East Building!
+
+@9944 ミサト
+ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
+en: There's no time to lose. We'll track the Angel from HQ. Your first priority is keeping the survivors safe.
+
+@10043 日向
+ja: ミサトさん！　パターン青の反応が弱まっています！
+en: Misato! The Pattern Blue signal is getting weaker!
+
+@10121 ミサト
+ja: シンジ君、急いで！
+en: Hurry, Shinji!
+
+@10207 ミサト
+ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
+en: There's no time to lose. We'll track the Angel from HQ. Your first priority is keeping the survivors safe.
+
+@10336 ミサト
+ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
+en: There's no time to lose. We'll track the Angel from HQ. Your first priority is keeping the survivors safe.

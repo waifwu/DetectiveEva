@@ -1,0 +1,235 @@
+@190 シンジ
+ja: 誰かいませんか？　あっ
+en: Is anybody here? Oh...
+
+@304 ？？？
+ja: あ……
+en: Ah...
+
+@386 シンジ
+ja: あの、ここは危険ですよ。早く避難したほうが……
+en: Um, it's dangerous here. You'd better get to safety, quick...
+
+@447 ？？？
+ja: ……
+en: ......
+
+@554 シンジ
+ja: ご、ご協力どうも……気をつけて……
+en: Th-thanks for your cooperation... Take care...
+
+@661 シンジ
+ja: なんなんだろう、あの子……
+en: What's with that girl...?
+
+@820 リツコ
+ja: シンジ君、さっきアオイが目を覚ましたとの報告があったわ
+en: Shinji, I'm told Aoi regained consciousness a little while ago.
+
+@890 シンジ
+ja: 本当ですか？！
+en: Really?!
+
+@920 リツコ
+ja: ええ、今は保健室にいるはずよ。何か聞けるかもしれないわ、すぐに向かって
+en: Yes. She should be in the infirmary now. She may be able to tell us something, so get over there right away.
+
+@978 シンジ
+ja: 了解です
+en: Will do.
+
+@1191 シンジ
+ja: （なんか妙にオドオドしている女子がいるな。ひょっとして昨日のことで何か知っているかも）
+en: (That girl over there seems oddly jumpy. Maybe she knows something about yesterday.)
+
+@1989 シンジ
+ja: （静かだ……誰もいない）
+en: (It's so quiet... Nobody's here.)
+
+@2071 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+en: Shinji, the Angel can wait. Right now, finding survivors comes first.
+
+@2114 シンジ
+ja: わかりました
+en: All right.
+
+@2190 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+en: (Maybe I should go back to where I found Aoi.)
+
+@2279 シンジ
+ja: （話すって言っても、さっきの子はもう行っちゃったし……）
+en: (Talk to who? That girl's already gone...)
+
+@2377 シンジ
+ja: （静かだ……人の気配もない）
+en: (It's so quiet... Not a soul around.)
+
+@2517 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@2622 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I can't be messing around here! I have to get to the science lab!)
+
+@2871 シンジ
+ja: （３時２５分……確かに僕が死体を確認した後の時間だ……でも、幽霊なんかいるのか？いや、主観に惑わされちゃダメだ。話にあった事実だけを見るんだ）
+en: (3:25... That's definitely after I saw the body... But are ghosts even real? No, I can't get hung up on what I believe. I have to stick to the facts in her story.)
+
+@3030 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@3131 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+en: (I've talked to just about everybody. Now I just need something to back up what they told me.)
+
+@3251 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@3351 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@3452 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@3539 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@3636 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@3688
+ja: 会話
+en: Talk
+
+@3832 シンジ
+ja: （特に目に付くものはないなぁ）
+en: (Nothing here really catches my eye.)
+
+@3936 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+en: (...Doesn't look like anyone's here. I have to find the survivors soon, or the Angel's going to...)
+
+@4032 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+en: (More people will die... No. I won't let that happen!)
+
+@4134 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+en: (Nothing much here. I should go back to where I found Aoi.)
+
+@4250 シンジ
+ja: （さっきの子、ネルフの関係者だったのかな？）
+en: (That girl earlier... I wonder if she was with NERV.)
+
+@4338 シンジ
+ja: （頭の中で何かが引っかかってる。なんだろう……）
+en: (Something's nagging at the back of my mind. What is it...?)
+
+@4437 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+en: (I wonder if Aoi's okay... She's supposed to be resting in the infirmary...)
+
+@4602 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@4707 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I can't be messing around here! I have to get to the science lab!)
+
+@4829 シンジ
+ja: （あの女の子に話を聞いてみよう）
+en: (I'll see what that girl can tell me.)
+
+@4899 シンジ
+ja: （冷静に話をまとめていこう）
+en: (I should stay calm and sort through what I've heard.)
+
+@4988 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@5090 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+en: (...This whole school seems to be full of security cameras.)
+
+@5162 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+en: (There's one hanging here, too. It's like a black eyeball with a piercing red light...)
+
+@5231 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+en: (...That's it! If one of the cameras caught Natsuko Kako...!)
+
+@5322 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+en: (Where do they keep the footage, though? I doubt it's in the AV room...)
+
+@5400 シンジ
+ja: （やっぱり、あそこになるのかな？）
+en: (I guess there's only one place it could be...)
+
+@5511 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@5611 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@5712 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@5799 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@5896 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@5948
+ja: 調べる
+en: Examine
+
+@6153 マリモ
+ja: 昨日、綾波さん……見なかった……でも
+en: Yesterday... I didn't see... Ayanami... but...
+
+@6224 シンジ
+ja: でも？
+en: But?
+
+@6259 マリモ
+ja: 学校の子が殺されたんでしょう……
+en: A girl from our school was killed, wasn't she...?
+
+@6307 シンジ
+ja: ええ、この子なんですけど、見てもらえますか？
+en: Yes, this is her picture. Could you take a look?
+
+@6391 マリモ
+ja: ええ、この子が……？　昨日見かけた気がする……皆が逃げているのと逆の方向に、無表情で何も考えてない感じで。印象的だったからたぶん間違いないと思うわ……でも写真と違って……肌は真っ白だったような？
+en: Sure... This is her...? I think I saw her yesterday... Everybody was running away, and she was going against the crowd with this blank, zoned-out look. It stuck with me, so I'm pretty sure... But unlike in the photo... her skin was pure white, I think...?
+
+@6535 シンジ
+ja: ……場所と時刻を覚えてますか？
+en: ...Do you remember when and where that was?
+
+@6582 マリモ
+ja: ごめんなさい良く覚えてないけど……場所は保健室前だったと思うわ
+en: I'm sorry, I don't remember very well... but I think it was outside the infirmary.
+
+@6630 シンジ
+ja: （みんなが逃げていた時って言うと……ボクが来る少し前だから、３時２０分から３０分の間くらいかな）
+en: (When everybody was running away... That was a little before I came over here, so somewhere between 3:20 and 3:30, I guess.)

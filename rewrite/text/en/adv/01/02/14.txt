@@ -1,0 +1,259 @@
+@553 シンジ
+ja: （静かだ……誰もいない）
+en: (It's so quiet... Nobody's here.)
+
+@663 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+en: Shinji, the Angel can wait. Right now, finding survivors comes first.
+
+@706 シンジ
+ja: わかりました
+en: All right.
+
+@782 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+en: (Maybe I should go back to where I found Aoi.)
+
+@871 シンジ
+ja: 誰かいませんか！
+en: Is anybody here?!
+
+@917 シンジ
+ja: （……反応なしっと）
+en: (...Nope. No answer.)
+
+@997 シンジ
+ja: （静かだ……人の気配もない）
+en: (It's so quiet... Not a soul around.)
+
+@1100 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+en: (10 o'clock... Damn. Can I really pull this off by then?)
+
+@1198 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+en: (No. I can't think like that. Ayanami's life depends on this.)
+
+@1306 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+en: (I'm going to get my hands on some proof, no matter what.)
+
+@1386 シンジ
+ja: （誰かから話を聞こう。それが１番の情報になる）
+en: (I should talk to somebody. That'll tell me more than anything else.)
+
+@1484 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@1585 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+en: (I've talked to just about everybody. Now I just need something to back up what they told me.)
+
+@1705 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@1805 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@1906 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@2013 アオイ
+ja: …………
+en: ......
+
+@2076 シンジ
+ja: （これ以上、アオイさんに話を聞くのはやめたほうが良さそうだな……急いで、死徒の情報を集めなきゃ……）
+en: (I probably shouldn't bother Aoi with any more questions... I have to find out more about the Angel, and fast...)
+
+@2303 アオイ
+ja: …………
+en: ......
+
+@2375 シンジ
+ja: （これ以上、アオイさんに話を聞くのはやめたほうが良さそうだな……急いで、死徒の情報を集めなきゃ……）
+en: (I probably shouldn't bother Aoi with any more questions... I have to find out more about the Angel, and fast...)
+
+@2513 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@2565
+ja: 会話
+en: Talk
+
+@2709 シンジ
+ja: （特に目に付くものはないなぁ）
+en: (Nothing here really catches my eye.)
+
+@2813 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+en: (...Doesn't look like anyone's here. I have to find the survivors soon, or the Angel's going to...)
+
+@2909 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+en: (More people will die... No. I won't let that happen!)
+
+@3011 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+en: (Nothing much here. I should go back to where I found Aoi.)
+
+@3108 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
+en: (I don't see any leads on Ayanami or the Angel here... It might be faster to just ask somebody.)
+
+@3229 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+en: (I wonder if Aoi's okay... She's supposed to be resting in the infirmary...)
+
+@3357 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+en: (Checking things one by one will take forever. I'll ask somebody about the case.)
+
+@3460 シンジ
+ja: （今は聴取に専念した方がいいよ）
+en: (I'd better stick to questioning people right now.)
+
+@3551 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@3653 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+en: (...This whole school seems to be full of security cameras.)
+
+@3725 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+en: (There's one hanging here, too. It's like a black eyeball with a piercing red light...)
+
+@3794 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+en: (...That's it! If one of the cameras caught Natsuko Kako...!)
+
+@3885 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+en: (Where do they keep the footage, though? I doubt it's in the AV room...)
+
+@3963 シンジ
+ja: （やっぱり、あそこになるのかな？）
+en: (I guess there's only one place it could be...)
+
+@4074 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@4174 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@4275 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@4365 シンジ
+ja: （昨日の状態から特に変わったところはない。昨日見たとおりの理科準備室だ）
+en: (Nothing's really changed since yesterday. The science prep room looks just like it did then.)
+
+@4474 シンジ
+ja: （変わったところはない。昨日見たとおりの理科準備室だ）
+en: (Nothing's changed. The science prep room looks just like it did yesterday.)
+
+@4571 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@4623
+ja: 調べる
+en: Examine
+
+@4986 シンジ
+ja: あの……
+en: Um...
+
+@5054 アオイ
+ja: …………
+en: ......
+
+@5105 シンジ
+ja: あの、さっきはすみませんでした……その、ぶつかった時、胸を……触ってしまって……
+en: Um, I'm really sorry about before... I mean, when I bumped into you, and I... touched... your chest...
+
+@5177 アオイ
+ja: …………
+en: ......
+
+@5213 シンジ
+ja: わざとじゃなかったんです。すみませんでした……それとメガネ、落としましたよ……
+en: I didn't do it on purpose. I'm sorry... And here, you dropped your glasses...
+
+@5385 シンジ
+ja: ……あの、メガネ……なくても見えるんですか？
+en: ...Um... Can you see okay without your glasses?
+
+@5439 アオイ
+ja: …………
+en: ......
+
+@5460 シンジ
+ja: （ん～見えてるみたいだけど……なんで声を出さないんだろう？）
+en: (Hmm, it looks like she can see... But why won't she say anything?)
+
+@5522 シンジ
+ja: もしかして、昨日のショックで、まだしゃべれないんですか？
+en: Is it the shock from yesterday? Is that why you still can't talk?
+
+@5582 アオイ
+ja: …………
+en: ......
+
+@5603 シンジ
+ja: （うなずいている。やっぱり……でも話は聞かないと）
+en: (She's nodding. I thought so... But I still have to question her.)
+
+@5675 シンジ
+ja: しゃべれないのは承知の上で、聞かせてください。ボクが質問しますから、イエスかノーで、答えてもらえますか？
+en: I know you can't talk, but I need to ask you a few things. If I stick to yes-or-no questions, could you answer those?
+
+@5759 アオイ
+ja: …………
+en: ......
+
+@5780 シンジ
+ja: （うん、受け答えは大丈夫みたいだ）
+en: (Good. It looks like she can answer.)
+
+@5829 シンジ
+ja: 昨日、午後３時前後、アオイさんが保健室からここに戻る間に、殺された加古ナツコを見ませんでしたか？
+en: When you were on your way back here from the infirmary yesterday, around 3 in the afternoon, did you see Natsuko Kako? The girl who was killed?
+
+@5909 アオイ
+ja: …………
+en: ......
+
+@5930 シンジ
+ja: （見てない……ってことか）
+en: (So she didn't see her...)
+
+@5975 シンジ
+ja: ……じゃあ、加古ナツコに似た、色白の子は……？
+en: ...Then what about a pale girl who looked like Natsuko Kako...?
+
+@6030 アオイ
+ja: …………
+en: ......
+
+@6051 シンジ
+ja: （さっきと同じように首を振ってる……これも見てない、か）
+en: (She's shaking her head again... So she didn't see that girl, either.)
+
+@6126 シンジ
+ja: そうですか……わかりました。質問は以上です。アオイさん、早く元気になってくださいね
+en: Oh... All right. That's all I wanted to ask. I hope you feel better soon, Aoi.
+
+@6199 アオイ
+ja: …………
+en: ......

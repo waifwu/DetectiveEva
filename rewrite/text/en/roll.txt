@@ -1,0 +1,499 @@
+# The staff roll. Names that also stand in words.txt are taken from there.
+
+ja: 緒方　恵美
+en: Megumi Ogata
+
+ja: 林原　めぐみ
+en: Megumi Hayashibara
+
+ja: 宮村　優子
+en: Yuko Miyamura
+
+ja: 三石　琴乃
+en: Kotono Mitsuishi
+
+ja: 立木　文彦
+en: Fumihiko Tachiki
+
+ja: 清川　元夢
+en: Motomu Kiyokawa
+
+ja: 山寺　宏一
+en: Koichi Yamadera
+
+ja: 山口　由里子
+en: Yuriko Yamaguchi
+
+ja: 長沢　美樹
+en: Miki Nagasawa
+
+ja: 子安　武人
+en: Takehito Koyasu
+
+ja: 結城　比呂
+en: Hiro Yuki
+
+ja: 岩永　哲哉
+en: Tetsuya Iwanaga
+
+ja: 関　智一
+en: Tomokazu Seki
+
+ja: 岩男　潤子
+en: Junko Iwao
+
+ja: 麦人
+en: Mugihito
+
+ja: 石田　彰
+en: Akira Ishida
+
+ja: 小川　真司
+en: Shinji Ogawa
+
+ja: 山本　麻里安
+en: Maria Yamamoto
+
+ja: 清水　愛
+en: Ai Shimizu
+
+ja: 飯島　肇
+en: Hajime Iijima
+
+ja: 明石　香織
+en: Kaori Akashi
+
+ja: 光野　貴子
+en: Takako Mitsuno
+
+ja: 桐井　大介
+en: Daisuke Kirii
+
+ja: 咲乃　藍里
+en: Airi Sakuno
+
+ja: 碇シンジ
+en: Shinji Ikari
+
+ja: 惣流・アスカ・ラングレー
+en: Asuka Langley Soryu
+
+ja: 碇ゲンドウ
+en: Gendo Ikari
+
+ja: 加持リョウジ
+en: Ryoji Kaji
+
+ja: 伊吹マヤ
+en: Maya Ibuki
+
+ja: 青葉シゲル
+en: Shigeru Aoba
+
+ja: 相田ケンスケ
+en: Kensuke Aida
+
+ja: 鈴原トウジ
+en: Toji Suzuhara
+
+ja: 洞木ヒカリ
+en: Hikari Horaki
+
+ja: 渚カヲル
+en: Kaworu Nagisa
+
+ja: 葛城ヒデアキ
+en: Hideaki Katsuragi
+
+ja: 北斗マリモ
+en: Marimo Hokuto
+
+ja: 大垣ナガラ
+en: Nagara Ogaki
+
+ja: 岸田ゴウ
+en: Gou Kishida
+
+ja: アナウンサー
+en: Announcer
+
+ja: Ｃａｓｔ
+en: Cast
+
+ja: ＳＴＡＦＦ
+en: STAFF
+
+ja: プロデューサー
+en: Producer
+
+ja: 平光　良介
+en: Ryosuke Hiramitsu
+
+ja: 開発
+en: Development
+
+ja: アドバイザー
+en: Advisor
+
+ja: モンティー平山
+en: Monty Hirayama
+
+ja: ディレクター
+en: Director
+
+ja: 高屋敷　哲
+en: Tetsu Takayashiki
+
+ja: シナリオ
+en: Scenario
+
+ja: 平松　正樹
+en: Masaki Hiramatsu
+
+ja: 持田　康之
+en: Yasuyuki Mochida
+
+ja: いわた　志信
+en: Shinobu Iwata
+
+ja: 企画
+en: Planning
+
+ja: 時田　健司
+en: Kenji Tokita
+
+ja: 甲斐　聖現
+en: Seigen Kai
+
+ja: 柳田　人志
+en: Hitoshi Yanagida
+
+ja: 泉　健太郎
+en: Kentaro Izumi
+
+ja: 黒木　崇
+en: Takashi Kuroki
+
+ja: 中村　俊夫
+en: Toshio Nakamura
+
+ja: プログラム
+en: Programming
+
+ja: 大串　輝騎
+en: Teruki Ogushi
+
+ja: 西村　夏樹
+en: Natsuki Nishimura
+
+ja: 亀井　尚久
+en: Naohisa Kamei
+
+ja: 吉野　省吾
+en: Shogo Yoshino
+
+ja: 山下　省吾
+en: Shogo Yamashita
+
+ja: 中野　句美子
+en: Kumiko Nakano
+
+ja: 松居　直
+en: Nao Matsui
+
+ja: 板花　健
+en: Ken Itahana
+
+ja: デザイン
+en: Design
+
+ja: 久保　貴美
+en: Takami Kubo
+
+ja: 秋本　康洋
+en: Yasuhiro Akimoto
+
+ja: 竹内　章二
+en: Shoji Takeuchi
+
+ja: 小西　浩
+en: Hiroshi Konishi
+
+ja: 小牧　真也
+en: Shinya Komaki
+
+ja: フランキ　プン
+en: Frankie Pun
+
+ja: 工藤　厚
+en: Atsushi Kudo
+
+ja: ン　チイ　ワイ
+en: Ng Chi Wai
+
+ja: 太田　恵子
+en: Keiko Ota
+
+ja: 細川　勇気
+en: Yuki Hosokawa
+
+ja: ベ　ハンミン
+en: Bae Han-min
+
+ja: 丸藤　明子
+en: Akiko Marufuji
+
+ja: 中林　信弥
+en: Shinya Nakabayashi
+
+ja: 角屋　靖子
+en: Yasuko Kadoya
+
+ja: 西井　香織
+en: Kaori Nishii
+
+ja: 小林　佳那子
+en: Kanako Kobayashi
+
+ja: 古谷　幸央
+en: Yukio Furuya
+
+ja: 齋藤　太一
+en: Taichi Saito
+
+ja: 三浦　典子
+en: Noriko Miura
+
+ja: 大場　慎吾
+en: Shingo Oba
+
+ja: 田中　真博
+en: Masahiro Tanaka
+
+ja: 奥野　友洋
+en: Tomohiro Okuno
+
+ja: 立田　陽敏
+en: Harutoshi Tatsuta
+
+ja: 孫　ウィヒョック
+en: Son Wi-hyeok
+
+ja: 佐藤　高志
+en: Takashi Sato
+
+ja: 木村　仙里
+en: Senri Kimura
+
+ja: イラスト
+en: Illustration
+
+ja: 作画監督
+en: Animation Director
+
+ja: 田中　穣
+en: Minoru Tanaka
+
+ja: 原画
+en: Original Art
+
+ja: 森川　均
+en: Hitoshi Morikawa
+
+ja: 樋口　拓也
+en: Takuya Higuchi
+
+ja: 原画トレス
+en: Original Art Tracing
+
+ja: ウォンバット
+en: Wombat
+
+ja: スタジオ雲雀
+en: Studio Hibari
+
+ja: 原画スキャン
+en: Original Art Scanning
+
+ja: 鈴木康伍長
+en: Corporal Yasushi Suzuki
+
+ja: ＣＧ着彩
+en: CG Coloring
+
+ja: （有）アプサラス
+en: Apsaras Ltd.
+
+ja: ＭＩＫＥ
+en: MIKE
+
+ja: 闇焔龍
+en: Anenryu
+
+ja: ジャングルおかべえ
+en: Jungle Okabee
+
+ja: Ｋａｚ
+en: Kaz
+
+ja: よねむし
+en: Yonemushi
+
+ja: 華織
+en: Kaori
+
+ja: 美術背景
+en: Background Art
+
+ja: Ｊ．Ｃ．ＳＴＡＦＦ美術部
+en: J.C.STAFF Art Department
+
+ja: 篠田　邦宏
+en: Kunihiro Shinoda
+
+ja: 込山　明日香
+en: Asuka Komiyama
+
+ja: イベント絵担当制作
+en: Event CG Production
+
+ja: 渡辺　和紀
+en: Kazunori Watanabe
+
+ja: 須甲　和彦
+en: Kazuhiko Suko
+
+ja: 音楽
+en: Music
+
+ja: 主題歌
+en: Theme Song
+
+ja: 「残酷な天使のテーゼ」
+en: "A Cruel Angel's Thesis"
+
+ja: 作曲　　　佐藤　英敏
+en: Music: Hidetoshi Sato
+
+ja: 作詞　　　及川　眠子
+en: Lyrics: Neko Oikawa
+
+ja: 編曲　　　大森　俊之
+en: Arrangement: Toshiyuki Omori
+
+ja: 唄　　　　高橋　洋子
+en: Vocals: Yoko Takahashi
+
+ja: 有限会社サウンドテック
+en: Sound Tech Ltd.
+
+ja: ＢＧＭ
+en: Background Music
+
+ja: 別部　佑介
+en: Yusuke Beppu
+
+ja: ＳＥ
+en: Sound Effects
+
+ja: 星野　英和
+en: Hidekazu Hoshino
+
+ja: 益子　吉美
+en: Yoshimi Mashiko
+
+ja: ボイス
+en: Voices
+
+ja: オーディオ演出
+en: Audio Director
+
+ja: 田中　英行
+en: Hideyuki Tanaka
+
+ja: 調整
+en: Mixing
+
+ja: 神保　直史
+en: Naofumi Jinbo
+
+ja: （ＡＵＤＩＯ・タナカ）
+en: (Audio Tanaka)
+
+ja: 国分　政嗣
+en: Masatsugu Kokubun
+
+ja: 録音スタジオ
+en: Recording Studio
+
+ja: ａＳｐｒｏｎｇ　Ｓｔｕｄｉｏ
+en: aSprong Studio
+
+ja: キャスティング協力
+en: Casting Assistance
+
+ja: 遠山　恵
+en: Megumi Toyama
+
+ja: （大沢事務所）
+en: (Osawa Office)
+
+ja: 音響制作
+en: Sound Production
+
+ja: 株式会社ＡＵＤＩＯ・タナカ
+en: Audio Tanaka Co., Ltd.
+
+ja: パッケージイラスト
+en: Package Art
+
+ja: 山口　恭史
+en: Yasushi Yamaguchi
+
+ja: デバッグ
+en: Debugging
+
+ja: 松田　卓郎
+en: Takuro Matsuda
+
+ja: 鈴木　寿樹
+en: Toshiki Suzuki
+
+ja: スペシャルサンクス
+en: Special Thanks
+
+ja: 神村　靖弘
+en: Yasuhiro Kamimura
+
+ja: （株式会社ガイナックス）
+en: (GAINAX Co., Ltd.)
+
+ja: 小林　信彦
+en: Nobuhiko Kobayashi
+
+ja: 大高　寛之
+en: Hiroyuki Otaka
+
+ja: （有限会社大高）
+en: (Otaka Ltd.)
+
+ja: 関連会社
+en: In Association With
+
+ja: 企画・原作
+en: Original Concept and Story
+
+ja: ガイナックス
+en: GAINAX
+
+ja: ヘッドロック
+en: Headlock
+
+ja: 制作
+en: Production
+
+ja: ブロッコリー
+en: BROCCOLI
+
+ja: ＴＯ　ＢＥ　ＣＯＮＴＩＮＵＥＤ
+en: TO BE CONTINUED

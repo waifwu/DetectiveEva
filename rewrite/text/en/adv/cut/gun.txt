@@ -1,0 +1,23 @@
+@50 ミサト
+ja: 死徒から身を守るための個人武装よ。気休め程度の効果しかないかもしれないけど、通常兵器よりははるかにまし
+en: Your personal weapon, for protection against Angels. It may only be good for your peace of mind, but it still beats any conventional weapon.
+
+@159 シンジ
+ja: いきなり渡されても……
+en: You can't just hand me something like that...
+
+@195 ミサト
+ja: 言ったでしょ？　気休めだって。お守り代わりに持ってなさい
+en: Peace of mind, like I said. Think of it as a lucky charm.
+
+@248 シンジ
+ja: はぁ……
+en: Uh, okay...
+
+@277 ミサト
+ja: あなたの本当の武器はこんなものじゃないわ。本当の武器はその灰色の脳細胞！　それをフルに使って、危険を回避するのよ
+en: Besides, this isn't your real weapon. Your real weapon is those little gray cells! Use them to the fullest and stay out of danger.
+
+@358 シンジ
+ja: わ、わかりました……
+en: A-all right...

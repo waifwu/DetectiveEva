@@ -1,0 +1,91 @@
+@978 アスカ
+ja: バカシンジ……
+en: Stupid Shinji...
+
+@1072 レイ
+ja: アスカ……
+en: Asuka...
+
+@1109 アスカ
+ja: ファースト？　何よ。何の用！？
+en: First? What is it? What do you want?!
+
+@1140 レイ
+ja: 碇君のこと、心配？
+en: Are you worried about Ikari?
+
+@1177 アスカ
+ja: 何よ！　いきなり何言うのよ！　知らないわよ！　あんなバカシンジのことなんか！
+en: What?! Where did THAT come from?! I couldn't care less about Stupid Shinji!
+
+@1247 レイ
+ja: …………
+en: ......
+
+@1268 アスカ
+ja: そ、そりゃ……心配じゃないこともないわよ……だけど……でも、あいつ何日も部屋に閉じこもったままで、出てくる気配もないなんて……何考えてるのよ！
+en: W-well, sure, it's not like I'm NOT worried... But I mean, he's been holed up in his room for days, and it sure doesn't look like he's coming out... What is he thinking?!
+
+@1418 ケンスケ
+ja: 少しは私の気持ちもわかってよね……私が、どんなにこの胸を痛めているか……んもう！知らないっ！　バカシンジ！　
+en: Think about MY feelings for once... If you only knew how my poor heart aches... Oh, I don't care anymore! Stupid Shinji!
+
+@1531 トウジ
+ja: おおっ！　ええで、ケンスケ！　アスカの揺れる乙女心が、よーあらわれとる！　グッジョブや！
+en: Whoa! Nice one, Kensuke! You really captured that flutterin' girlish heart of Asuka's! Good job!
+
+@1607 アスカ
+ja: ちょ……ちょっと！　何よアンタたち！　変なセリフで勝手にアフレコしないでよ！
+en: H-hey! What do you guys think you're doing?! Who said you could dub your weird lines over me?!
+
+@1686 ヒカリ
+ja: アスカ。そんなに心配しなくても大丈夫よ。碇君、きっとすぐに元気になるわ
+en: Asuka, you don't have to worry so much. I'm sure Ikari will be back to his old self in no time.
+
+@1738 トウジ
+ja: せやな。ああ見えて、碇は強いからな。なんたって、ワシらを何度も救ってくれた、名探偵や
+en: Yeah. He don't look it, but Shinji's tough. I mean, he's the great detective who saved our butts over and over.
+
+@1797 アスカ
+ja: 名探偵……か
+en: Great detective, huh...
+
+@1820 ヒカリ
+ja: そうよ。きっと今にも、あの教室のドアをガラッと開けて碇君が……
+en: That's right. Any second now, that classroom door will slide open, and Ikari will...
+
+@1930 シンジ
+ja: …………し、失礼します
+en: ...M-may I come in...?
+
+@2024 シンジ
+ja: …………
+en: ......
+
+@2115 トウジ
+ja: おう！　センセ！　遅かったやないか！
+en: Hey, Professor! Took you long enough!
+
+@2166 ケンスケ
+ja: おっす！　碇！
+en: Yo! Shinji!
+
+@2205 ヒカリ
+ja: 碇君、おはよう！
+en: Good morning, Ikari!
+
+@2255 レイ
+ja: ……おはよう
+en: ...Good morning.
+
+@2293 アスカ
+ja: グーテンモーゲン！　バカシンジ！
+en: Guten Morgen, Stupid Shinji!
+
+@2354 シンジ
+ja: みんな……
+en: You guys...
+
+@2480 シンジ
+ja: おはよう！
+en: Good morning!

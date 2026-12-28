@@ -1,0 +1,7 @@
+@136 日向
+ja: 死徒の反応、消失しました
+en: The Angel's signal has disappeared.
+
+@198 ミサト
+ja: 消えた……？　まさか、また人間に化けたっていうの？
+en: Disappeared...? Don't tell me it's disguised itself as a human again.

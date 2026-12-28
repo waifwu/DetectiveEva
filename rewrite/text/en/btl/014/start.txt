@@ -1,0 +1,11 @@
+@2060 [help]
+ja: ペンペンが油断してゆっくりと歩いて/いるときに、そっと背後から近づいて/歩きながらＬ２ボタン・Ｒ２ボタンで/ペンペンに飛びかかってつかまえろ！
+en: When Penpen drops his guard/and walks slowly, sneak up behind him./Press L2 or R2 while you're walking/to pounce and catch him!
+
+@2399 [radio]
+ja: 警戒してるな
+en: He's on his guard.
+
+@2425 [radio]
+ja: 驚かせないようにゆっくり近づかないと……
+en: I have to move in slowly so I don't scare him...

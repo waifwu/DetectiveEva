@@ -1,0 +1,55 @@
+@1595 [subtitle]
+ja: あーあ。こんなことやってたって
+en: Man. We can sit here all we want,
+
+@1708 [subtitle]
+ja: ぶっ壊れた死徒が動き出すわけないじゃない
+en: but a smashed-up Angel's not gonna start moving again.
+
+@1757 [subtitle]
+ja: バッカみたい！
+en: This is so stupid!
+
+@1795 [subtitle]
+ja: でも、仕事だから
+en: But it's our job.
+
+@1893 [subtitle]
+ja: 火はいいね。一瞬たりとも同じ形を留めることがなく
+en: Fire is a wonderful thing. Never the same shape for even a moment,
+
+@2030 [subtitle]
+ja: 常に移ろいつづける。見ていて飽きないよ
+en: forever changing. One never tires of watching it.
+
+@2078 [subtitle]
+ja: そう思わないかい？　シンジ君
+en: Don't you think so, Shinji?
+
+@2123 [subtitle]
+ja: そ、そうだね……
+en: Y-yeah, I guess...
+
+@2266 [subtitle]
+ja: みんな、聞こえる？
+en: Everyone, can you hear me?
+
+@2368 [subtitle]
+ja: 現時点を持って、警備任務は中止よ！
+en: As of right now, you're off guard duty!
+
+@2416 [subtitle]
+ja: 何かあったのかしら？
+en: Did something happen?
+
+@2492 [subtitle]
+ja: さあ？
+en: I don't know.
+
+@2552 [subtitle]
+ja: とにかく、行ってみよう。シンジ君
+en: Well, let's go and find out, Shinji.
+
+@2640 [subtitle]
+ja: うん！
+en: Right!

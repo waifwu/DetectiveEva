@@ -1,0 +1,215 @@
+@202 シンジ
+ja: ……やっぱり、加持さんが何を調べてたかが気になるな……
+en: I just can't stop wondering what Kaji was looking into.
+
+@294 レイ
+ja: あいまいな証言をした３人に何か共通点はない？
+en: Do the three who gave vague answers have anything in common?
+
+@369 アスカ
+ja: せめて、ＭＡＧＩで調べることができれば……
+en: If only we could look it up on the MAGI...
+
+@496 シンジ
+ja: はい？
+en: Who is it?
+
+@621 シンジ
+ja: みなさん……どうしてここに？
+en: What are you all doing here...?
+
+@700 日向
+ja: ……オレたちも、何か捜査の手伝いができればと思って……
+en: ...We thought maybe we could help out with the investigation somehow...
+
+@792 アスカ
+ja: ちょうど良かったわ！　ＭＡＧＩで調べてほしいことがあるの
+en: Perfect timing! There's something we need you to look up on the MAGI!
+
+@872 マヤ
+ja: ＭＡＧＩで？
+en: On the MAGI?
+
+@930 レイ
+ja: そう
+en: Yes.
+
+@984 マヤ
+ja: でも、勝手にＭＡＧＩのメインフレームにアクセスするわけには……
+en: But we can't just go accessing the MAGI mainframe without permission...
+
+@1064 アスカ
+ja: なに？　その程度のこともできないっての！？　あのねえ！　こっちは命がけで捜査をやってんのよ！　ハンパな気持ちで手伝うなんて言わないでくれる？
+en: Excuse me? You can't even do THAT?! Listen! We're putting our lives on the line for this investigation! If you're not going to go all in, then don't offer to help!
+
+@1181 シンジ
+ja: アスカ、それは言い過ぎだよ……
+en: Asuka, that's a little harsh...
+
+@1248 青葉
+ja: いや、アスカの言うとおりだ。シンジ君、何を調べたいか言ってくれ
+en: No, Asuka's right. Shinji, tell us what you want to look up.
+
+@1326 シンジ
+ja: 青葉さん……
+en: Aoba...
+
+@1363 青葉
+ja: シンジ君たちもオレたちも死徒と戦うために働いてるんだ。そのための捜査にＭＡＧＩを使って何が悪い？　始末書ならオレが書く
+en: You guys and us, we're all here to fight the Angels. So what's wrong with using the MAGI for the investigation? If anybody gets written up for this, it'll be me.
+
+@1469 日向
+ja: オレも手伝うよ。命令無視は上司たるミサトさんの十八番だしね
+en: I'll help too. We work for Misato, after all, and ignoring orders is her specialty.
+
+@1545 シンジ
+ja: 青葉さん……日向さん……
+en: Aoba... Hyuga...
+
+@1588 マヤ
+ja: わ、私もやります
+en: I-I'll do it too.
+
+@1643 シンジ
+ja: ……ありがとうございます
+en: ...Thank you.
+
+@1686 日向
+ja: さあ、シンジ君、何から調べる？
+en: So, Shinji, where do we start?
+
+@1854 シンジ
+ja: （せっかく日向さんたちが来てくれたんだ。ＭＡＧＩでイロイロ調べてもらおう）
+en: (Hyuga and the others came all this way. I'll have them look some things up on the MAGI.)
+
+@2019 日向
+ja: さぁ、シンジ君、何でも聞いてくれ。スーパーコンピュータＭＡＧＩにかかれば、ほとんどの情報は引き出せるからね
+en: Go ahead, Shinji, ask us anything. The MAGI supercomputers can pull up just about any information there is.
+
+@2150 マヤ
+ja: 何を調べればいいの？
+en: What should we look up?
+
+@2200 青葉
+ja: 情報収集なら、俺たちの専売特許ってなもんだ
+en: When it comes to digging up info, we've got the market cornered.
+
+@2873 シンジ
+ja: ……“セカンドインパクトの前日、南極を離れた貨物船栄光丸号の船員・徳さんは『南極調査団の碇さんと冬月さんの帰国が突然決まり、船は南極を離れた。おかげで俺は命拾いしたけど……』と語り、声を詰まらせた”……
+en: "Toku, a sailor on the freighter Eiko Maru, which left Antarctica the day before Second Impact, choked up as he spoke: 'Word suddenly came that Mr. Ikari and Mr. Fuyutsuki from the expedition were going home, so we set sail. That saved my life, but...'"
+
+@3029 シンジ
+ja: 父さんと冬月副司令も、一緒に南極から脱出したんだ……
+en: So Father and Deputy Commander Fuyutsuki got out of Antarctica on that ship too...
+
+@3111 アスカ
+ja: しっかし、悪運の強いヒトたちね……
+en: Man, those two have the luck of the devil...
+
+@3397 マヤ
+ja: 出ました……でも何かしらコレ……？
+en: Here it is... But what IS this...?
+
+@3524 レイ
+ja: 新聞記事みたいね
+en: It looks like a newspaper article.
+
+@3596 シンジ
+ja: ……“セカンドインパクトの前日、南極を離れた貨物船栄光丸号の船員・徳さんは『南極調査団の碇さんと冬月さんの帰国が突然決まり、船は南極を離れた。おかげで俺は命拾いしたけど……』と語り、声を詰まらせた”……
+en: "Toku, a sailor on the freighter Eiko Maru, which left Antarctica the day before Second Impact, choked up as he spoke: 'Word suddenly came that Mr. Ikari and Mr. Fuyutsuki from the expedition were going home, so we set sail. That saved my life, but...'"
+
+@3765 アスカ
+ja: ……徳さんって、昔は船員だったの？
+en: ...So Toku used to be a sailor?
+
+@3864 シンジ
+ja: 父さんと冬月副司令も、一緒に南極から脱出したんだ……
+en: So Father and Deputy Commander Fuyutsuki got out of Antarctica on that ship too...
+
+@3953 アスカ
+ja: しっかし、悪運の強いヒトたちね……
+en: Man, those two have the luck of the devil...
+
+@4218 日向
+ja: ゲルヒンというのは、『Ｅ計画』の推進を目的に、セカンドインパクトの後に作られた組織さ。それが、発展解消してネルフになったんだ
+en: Gehirn was an organization set up after Second Impact to push "Project E" forward. Later it was reorganized and became NERV.
+
+@4335 アスカ
+ja: 市長は、ゲルヒンに出入りしてたってワケね……
+en: So the mayor used to work at Gehirn...
+
+@4607 日向
+ja: １件のデータにマッチ。スキャン画像のようです。出します
+en: One match. Looks like a scanned image. Bringing it up.
+
+@4747 アスカ
+ja: 昔の身分証明書みたいね……
+en: Looks like some old ID card.
+
+@4824 シンジ
+ja: ……清掃係・白瀬タロウ……入館許可書……
+en: ...Cleaning staff, Taro Shirase... Entry permit...
+
+@4946 シンジ
+ja: ゲルヒン所長、碇ゲンドウ……父さんの名前だ！
+en: Director of Gehirn, Gendo Ikari... That's Father's name!
+
+@5036 アスカ
+ja: なに、ゲルヒンって？
+en: What's Gehirn?
+
+@5110 日向
+ja: ゲルヒンというのは、『Ｅ計画』の推進を目的に、セカンドインパクトの後に作られた組織さ。それが、発展解消してネルフになったんだ
+en: Gehirn was an organization set up after Second Impact to push "Project E" forward. Later it was reorganized and became NERV.
+
+@5234 アスカ
+ja: 市長は、ゲルヒンに出入りしてたってワケね……
+en: So the mayor used to work at Gehirn...
+
+@5505 アスカ
+ja: ……“地獄からの生還、奇跡の少女の悲劇……南極調査隊に参加し、セカンドインパクトの瞬間に現場にいながら、奇蹟の生還を遂げた少女・葛城ミサトさん（１５）は、父親の葛城博士を亡くしたショックもあり、完全に心を閉ざしている。ミサトさんの学校の担任教師は……”
+en: "Back from Hell: Miracle Girl's Tragedy... Misato Katsuragi, 15, was with the Antarctic expedition when Second Impact hit, yet miraculously survived. With the added shock of losing her father, Dr. Katsuragi, she has shut out the world. Her homeroom teacher..."
+
+@5685 レイ
+ja: これ、私たちのクラスの先生ね
+en: That is our homeroom teacher.
+
+@5772 シンジ
+ja: 先生が、ミサトさんの昔の担任だったなんて……知らなかったよ
+en: Our teacher used to be Misato's homeroom teacher... I had no idea.
+
+@6071 青葉
+ja: 新聞記事が１件ヒット……
+en: One newspaper article found.
+
+@6151 アスカ
+ja: 新聞記事ねえ……ああっ、コレ！
+en: A newspaper article, huh... Whoa! Look at this!
+
+@6269 アスカ
+ja: ……“地獄からの生還、奇跡の少女の悲劇……南極調査隊に参加し、セカンドインパクトの瞬間に現場にいながら、奇蹟の生還を遂げた少女・葛城ミサトさん（１５）は、父親の葛城博士を亡くしたショックもあり、完全に心を閉ざしている。ミサトさんの学校の担任教師は……”
+en: "Back from Hell: Miracle Girl's Tragedy... Misato Katsuragi, 15, was with the Antarctic expedition when Second Impact hit, yet miraculously survived. With the added shock of losing her father, Dr. Katsuragi, she has shut out the world. Her homeroom teacher..."
+
+@6458 レイ
+ja: これ、私たちのクラスの先生ね
+en: That is our homeroom teacher.
+
+@6554 シンジ
+ja: 先生が、ミサトさんの昔の担任だったなんて……知らなかったよ
+en: Our teacher used to be Misato's homeroom teacher... I had no idea.
+
+@6801 シンジ
+ja: ……これをお願いします
+en: ...This one, please.
+
+@6894 マヤ
+ja: 了解。データベースにアクセスします
+en: Roger. Accessing the database.
+
+@6999 青葉
+ja: 了解。ＭＡＧＩシステムにアクセスします
+en: Roger. Accessing the MAGI System.
+
+@7106 日向
+ja: 了解。検索及び照合、開始します
+en: Roger. Starting search and cross-check.

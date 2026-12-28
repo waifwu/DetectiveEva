@@ -1,0 +1,139 @@
+@186 アスカ
+ja: どう、シンジ？
+en: Well, Shinji?
+
+@246 シンジ
+ja: ……アスカと綾波さんの情報で、この事件の裏に、何かの力が働いてることはわかった……でも、まだ情報が足りない……
+en: ...From what you and Ayanami found out, I can tell there's some kind of force at work behind this case. But we still don't have enough to go on...
+
+@348 アスカ
+ja: あ～ん、何か思い出せそうで出てこないわ……！
+en: Aaargh, I can almost remember something, but it just won't come to me...!
+
+@422 レイ
+ja: ……もう１度、話を聞いて……
+en: ...Ask us about it again.
+
+@696 シンジ
+ja: （せっかく２人が調査してきてくれたんだ。話を聞かなくちゃ）
+en: (They went out and did all this investigating for me. I'd better hear what they've got to say.)
+
+@952 アスカ
+ja: ちょっとちょっと、せっかく情報持ってきてあげたんだから、私たちの話を聞いてよ
+en: Hey! We went to all this trouble to bring you information. The least you can do is listen!
+
+@1050 シンジ
+ja: あ、ごめん。ちゃんと聞くよ
+en: Oh, sorry. I'm listening.
+
+@1142 レイ
+ja: 碇君、何をしているの？
+en: Ikari, what are you doing?
+
+@1212 シンジ
+ja: う、うん……ちょっと緊張しちゃって。話はちゃんと聞くよ
+en: Uh, well... I'm just a little nervous. I'll listen, I promise.
+
+@1825 シンジ
+ja: 徳さん、白瀬市長、先生……３人の話はあいまいだったって言ってたけど……どうあいまいだったの？
+en: You said Toku, Mayor Shirase, and our teacher were all vague... Vague how?
+
+@1927 アスカ
+ja: うーん、思い出して来たわ……徳さんは……
+en: Hmm, okay, now it's coming back to me... Toku was like...
+
+@2042 徳さん
+ja: えっとね、それは……その……えっと……ま、まあ……あの時の天気の話とか、船の話とか……たいした話じゃなかったよ
+en: Er, you know, that's... uh... let me see... W-well... we talked about the weather back then, and ships, that sort of thing... Nothing worth mentioning, really.
+
+@2205 アスカ
+ja: ……って感じで、あからさまにボカしてる感じ。で、白瀬市長は……
+en: ...Like that. He was so obviously dodging the question. And Mayor Shirase was like...
+
+@2332 白瀬市長
+ja: まあ、そのなんだね……記憶にないと言うか、たいして面白くもない、私の経歴についてとか……まあ、その……
+en: Well, now, how shall I put this... I have no recollection, or rather, it concerned my own career, hardly a subject of interest... So, well, you see...
+
+@2468 アスカ
+ja: ……そんな感じ。政治家っぽいって言うか。先生は……
+en: ...Like that. Such a politician. And our teacher was like...
+
+@2577 先生
+ja: 思い出話に花が咲いたと言いますか……キミたちが生まれる前の話ですけどね……
+en: We got to reminiscing, you might say... It was all from before you children were born, though...
+
+@2726 アスカ
+ja: ……ざっと、こんな感じ……
+en: So that's pretty much it.
+
+@2773 シンジ
+ja: どれも……昔のことを聞いてるっぽいな……
+en: It sounds like Kaji was asking all of them about the old days...
+
+@2827 アスカ
+ja: そう言われればそうね……
+en: Yeah, I guess he was...
+
+@2889 シンジ
+ja: ボクたちが生まれる前に、何があったんだ……
+en: What happened before we were born...?
+
+@3091 シンジ
+ja: さっきのアリバイの一覧だけど……もう１度確かめてみよう
+en: Let's go over that list of alibis one more time.
+
+@3149
+ja: ゲンドウ：執務室で仕事。外出の記録ナシ
+en: Gendo: Working in his office. No record of leaving.
+
+@3181
+ja: 冬月：ゼーレにてキール、渚カヲルの事情聴取を受けていた
+en: Fuyutsuki: At SEELE, being questioned by Keel and Kaworu Nagisa.
+
+@3221
+ja: リツコ：ラボにてダミーシステムの検証。監視映像あり
+en: Ritsuko: Testing the Dummy System in her lab. Security footage on file.
+
+@3259
+ja: 日向：青葉、マヤらと発令所にて待機
+en: Hyuga: On standby in the Command Center with Aoba, Maya, and others.
+
+@3558 シンジ
+ja: 冬月副司令のアリバイは完璧だな……
+en: Deputy Commander Fuyutsuki's alibi is airtight.
+
+@3648 レイ
+ja: キールがウソの証言をするとは思えない
+en: I don't think Keel would lie about that.
+
+@3779 シンジ
+ja: リツコさんは１人か……
+en: Ritsuko was alone, huh...
+
+@3848 レイ
+ja: でも、監視カメラの映像があるわ
+en: But there is security camera footage.
+
+@3899 シンジ
+ja: だよね……
+en: Yeah, true...
+
+@4016 シンジ
+ja: 日向さんたちは、発令所にいたんだから、これはもうゴマかしようがないよね……
+en: Hyuga and the others were in the Command Center, so there's no way they could fake that.
+
+@4167 シンジ
+ja: 父さんは執務室で仕事か……外出の記録がないって、どういうことかな？
+en: Father was working in his office... What does "no record of leaving" mean, exactly?
+
+@4258 レイ
+ja: 執務室のドアが開閉した記録がないそうよ
+en: I was told there is no record of his office door opening or closing.
+
+@4331 シンジ
+ja: ……監視カメラの画像とかはないの？
+en: ...Isn't there any security camera footage?
+
+@4383 レイ
+ja: 司令の部屋は、重要機密ばかりだから、監視カメラはないって……
+en: They said there are no security cameras, because the Commander's office is full of top-secret material.

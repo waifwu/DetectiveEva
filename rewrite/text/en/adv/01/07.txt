@@ -1,0 +1,55 @@
+@2706 碇
+ja: 死徒審判の申し立てが認められた
+en: The petition for an Angel Trial has been granted.
+
+@2773 ミサト
+ja: 本当ですか？
+en: Really, sir?
+
+@2808 碇
+ja: 本日、午前１０時開始だ
+en: It begins at 10 a.m. today.
+
+@2897 シンジ
+ja: ええっ……！？
+en: Huh...?!
+
+@2935 ミサト
+ja: なんですって！？
+en: What?!
+
+@3133 シンジ
+ja: まだ、何も調べてないのに……間に合わないよ
+en: But I haven't looked into anything yet... We'll never be ready in time.
+
+@3183 碇
+ja: 間に合わせろ
+en: Be ready.
+
+@3220 シンジ
+ja: そんなのムリだよ！
+en: That's impossible!
+
+@3258 碇
+ja: そうやって泣き言をいうヒマがあるなら、捜査しろ
+en: If you have time to whine, you have time to investigate.
+
+@3312 シンジ
+ja: 父さん……！
+en: Father...!
+
+@3370 ミサト
+ja: シンジ君、残念だけど、司令の言うとおりよ。今は、１分１秒でもムダにするべきじゃないわ
+en: I'm sorry, Shinji, but the Commander's right. We can't afford to waste a single second now.
+
+@3458 シンジ
+ja: ……わかりました……できる限りやってみます
+en: ...All right... I'll do everything I can.
+
+@3530 冬月
+ja: 死徒の分析結果が出たそうだ。赤木君から詳しいことを聞いて欲しい
+en: I'm told the analysis of the Angel is in. I'd like you to get the details from Dr. Akagi.
+
+@3592 シンジ
+ja: はい
+en: Yes, sir.

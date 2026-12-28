@@ -1,0 +1,447 @@
+@29 シンジ
+ja: ２０１５年、第３新東京市に死徒が現れた
+en: In 2015, Angels appeared in Tokyo-3.
+
+@80 シンジ
+ja: ボクはエヴァに乗って、死徒と戦うことになった
+en: I ended up piloting an Eva and fighting them.
+
+@134 シンジ
+ja: ボクをエヴァに乗せたのは父さんだった
+en: It was Father who put me in the Eva.
+
+@184 シンジ
+ja: 綾波さん、アスカ、ミサトさん、リツコさん、加持さん……ボクには大勢の仲間と呼べる人たちができた
+en: Ayanami, Asuka, Misato, Ritsuko, Kaji... Now I had so many people I could call my friends.
+
+@263 シンジ
+ja: でも、加持さんが殺された
+en: But Kaji was killed.
+
+@307 シンジ
+ja: 父さんも殺された
+en: Father was killed, too.
+
+@347 シンジ
+ja: そして、死んだはずのミサトさんのお父さんがその犯人として、死徒として逮捕された……
+en: And then Misato's father, who was supposed to be dead, was arrested as the killer. As an Angel...
+
+@420 シンジ
+ja: みんな傷ついた。みんな涙を流した
+en: Everyone got hurt. Everyone cried.
+
+@468 シンジ
+ja: 死徒のせいだ。死徒が殺したんだ。死徒がみんなを傷つけたんだ。でも……
+en: It's the Angels' fault. The Angels killed them. The Angels hurt us all. But...
+
+@534 シンジ
+ja: どうして死徒はボクたちを襲うんだろう
+en: Why do the Angels attack us?
+
+@584 シンジ
+ja: 死徒とヒトは、どうして戦わなくちゃいけないんだろう。どうして？　どうして？
+en: Why do Angels and humans have to fight each other? Why? Why?
+
+@651 シンジ
+ja: その謎を解くすべてのカギは……セカンドインパクト、そして……人類補完計画
+en: The key to the whole mystery... is Second Impact, and... the Human Instrumentality Project.
+
+@719 シンジ
+ja: ボクは……ボクたちは今、その謎に挑む……
+en: Now I... now we take on that mystery...
+
+@1173 カヲル
+ja: …………
+en: ......
+
+@1266 シンジ
+ja: …………
+en: ......
+
+@1401 キール
+ja: それではこれより、葛城ヒデアキ、死徒審判を開廷する
+en: Court is now in session for the Angel Trial of Hideaki Katsuragi.
+
+@1585 カヲル
+ja: 被告、葛城ヒデアキ、５７歳は死徒である
+en: The defendant, Hideaki Katsuragi, age 57, is an Angel.
+
+@1636 カヲル
+ja: 昨日１０月３１日０時９分頃、ネルフ本部において、本件被害者、碇ゲンドウを殺害した
+en: At approximately 12:09 a.m. yesterday, October 31, at NERV HQ, he murdered the victim in this case, Gendo Ikari.
+
+@1708 カヲル
+ja: その際、被告人はエヴァンゲリオン初号機を使用し、ネルフ本部の建物ごと被害者を圧殺した
+en: The defendant used Evangelion Unit-01 to crush the NERV HQ building, and the victim along with it.
+
+@1782 カヲル
+ja: エヴァは特定のパイロットにしか操縦できないが、被告は死徒であるため、その特殊能力によって操縦が可能だった
+en: An Eva can be operated only by specific pilots. But the defendant is an Angel, and his special abilities allowed him to control one.
+
+@1866 カヲル
+ja: ネルフ隊員だった加持リョウジも、同様の手口で殺害した。連続殺人もまた、被告が死徒だということを裏付けている
+en: He also murdered Ryoji Kaji, a member of NERV, by the same method. The serial nature of these murders likewise confirms that the defendant is an Angel.
+
+@1951 カヲル
+ja: 以上です
+en: That is all.
+
+@2133 キール
+ja: それではこれから事件に対する審理に入るが、その前に被告人に注意しておきたいことがある。汝には、黙秘権がある。審理中、汝は様々な質問を受けるが、答えたいことに答え、そうでないことには答えなくてもかまわない。また、汝自らが話したいことがあれば、いつでも私の許可を受けて話すことができる。ただし、汝がこの法廷で述べたことは、その内容が汝にとって有利不利を問わず、この事件の証拠となることを忘れないように。良いか？
+en: Before we hear the case, a caution. You have the right to remain silent. Of the many questions put to you, answer only those you wish. With my leave, you may speak at any time. But remember: all you say here becomes evidence, for or against you. Is that clear?
+
+@2421 葛城博士
+ja: わかりました
+en: I understand.
+
+@2560 キール
+ja: 被告人、葛城ヒデアキ。起訴状の内容に誤りはないか？　汝に異議あるか？
+en: Defendant Hideaki Katsuragi. Is there any error in the indictment? Do you object to any part of it?
+
+@2679 葛城博士
+ja: ……わかりません
+en: ...I don't know.
+
+@2736 キール
+ja: どういうことかね？
+en: What do you mean by that?
+
+@2796 葛城博士
+ja: 碇司令と会った直後から、逮捕されるまでの記憶が定かではないからです
+en: My memory is hazy from right after I met with Commander Ikari until I was arrested.
+
+@2878 キール
+ja: では、ネルフの捜査官に尋ねる。碇シンジ、汝はいかがか？
+en: Then I put the question to NERV's investigator. Shinji Ikari, how do you plead?
+
+@2978 シンジ
+ja: 無罪を主張します。詳細は、後ほどの証人尋問で明らかにしたいと思います
+en: We plead not guilty. I'd like to go into the details later, when we examine the witnesses.
+
+@3071 キール
+ja: よかろう。ならば、ゼーレより始めたまえ
+en: Very well. Then SEELE may begin.
+
+@3139 カヲル
+ja: はい。では、被告への証人尋問を行いたいと思います
+en: Thank you. I would like to examine the defendant as a witness.
+
+@3296 キール
+ja: 証人は、氏名と職業を述べたまえ
+en: The witness will state his name and occupation.
+
+@3396 葛城博士
+ja: 葛城ヒデアキ。職業は、南極調査隊のクルー、各種博士号を持っています
+en: Hideaki Katsuragi. I'm with the Antarctic expedition. I have doctorates in several fields.
+
+@3502 カヲル
+ja: 葛城博士、あなたは事件直前、被害者の碇ゲンドウ氏と会っていましたか？
+en: Dr. Katsuragi, did you meet with the victim, Mr. Gendo Ikari, right before the incident?
+
+@3587 葛城博士
+ja: はい、会っていました
+en: Yes, I did.
+
+@3646 カヲル
+ja: 被害者とは、どういった要件で会っていたのですか？
+en: What was the purpose of that meeting?
+
+@3721 葛城博士
+ja: それが……先ほども言いましたが、事件の前後のことはよく思い出せないんです
+en: Well... as I said before, I can't really remember what happened around the time of the incident.
+
+@3806 カヲル
+ja: 何も覚えていないんですか？
+en: You don't remember anything?
+
+@3870 葛城博士
+ja: 何か重要な用事があって、碇さんのところへ行きました。そして、話をしていると……突然、天井が崩れ始めたんです。気づくと吉祥寺の街なかを歩いていました。そこにあなたが来て……それ以降はあなたも知っての通りです
+en: I had some important business, so I went to see Mr. Ikari. And while we were talking... the ceiling suddenly started coming down. The next thing I knew, I was walking the streets of Kichijoji. Then you came along... and the rest you know.
+
+@4021 カヲル
+ja: あなたは、被害者と会うことを誰かに話しましたか？
+en: Did you tell anyone you were going to meet the victim?
+
+@4096 葛城博士
+ja: ……いえ、話してないと思います
+en: ...No, I don't think I did.
+
+@4160 カヲル
+ja: つまり、事件当時、被害者が司令執務室に確実にいることを知っていたのは、あなただけ、ということになりますね
+en: So that would make you the only one who knew for certain that the victim was in the Commander's office at the time of the incident.
+
+@4263 葛城博士
+ja: どういう意味ですか？
+en: What do you mean by that?
+
+@4322 カヲル
+ja: 被害者を司令執務室に引き止め、エヴァを遠隔操作し、外からオシリで潰すことができたのはあなただけ、ということです
+en: I mean that only you could have kept the victim in the Commander's office, controlled the Eva remotely, and crushed him from outside with its posterior.
+
+@4452 シンジ
+ja: 異議あり！　偶然、巻き込まれただけかもしれません！
+en: Objection! He may just have been in the wrong place at the wrong time!
+
+@4526 キール
+ja: 異議を認める
+en: Sustained.
+
+@4581 カヲル
+ja: 質問を変えます。動機に関わる話です。そもそも、あなたと被害者とは、どういう関係だったのですか？
+en: Then let me move on, to the matter of motive. What exactly was your relationship to the victim?
+
+@4679 葛城博士
+ja: 私も、碇さんも、それから傍聴席にいる冬月さんも、南極調査隊のメンバーでした。私の娘も同行していました
+en: Mr. Ikari, Mr. Fuyutsuki over there in the gallery, and I were all members of the Antarctic expedition. My daughter came along, too.
+
+@4778 カヲル
+ja: なかなかしっかりした記憶ですね。その記憶にあると良いのですが……あなたは、被害者に対して、何か恨みを持っていましたか？
+en: You remember that quite clearly. Let us hope you remember this as well... Did you hold any grudge against the victim?
+
+@4888 葛城博士
+ja: ……いいえ
+en: ...No.
+
+@4942 カヲル
+ja: 何か、トラブルのようなものはありませんでしたか？
+en: Was there any sort of trouble between you?
+
+@5036 葛城博士
+ja: ……いいえ、なかったと思います
+en: ...No, I don't think there was.
+
+@5100 カヲル
+ja: セカンドインパクトの前日に、被害者と冬月氏が南極を離れたのは覚えていますか？
+en: Do you remember that the victim and Mr. Fuyutsuki left Antarctica the day before Second Impact?
+
+@5189 葛城博士
+ja: ええ、確か、急用だとか何とかで……
+en: Yes. Some urgent business, if I recall...
+
+@5255 カヲル
+ja: その話を聞いたとき、何か変だと思いませんでしたか？
+en: When you heard about it, didn't it strike you as odd?
+
+@5331 葛城博士
+ja: ……いえ、特にそういうことは
+en: ...No, not particularly.
+
+@5394 カヲル
+ja: では、セカンドインパクトが発生すると判ったときは、いかがでしたか？
+en: Then what about when you realized that Second Impact was about to occur?
+
+@5478 葛城博士
+ja: どういうことでしょう？
+en: What do you mean?
+
+@5538 カヲル
+ja: 調査隊の重要人物が２人そろって南極を離れた翌日に、大事故が起こった。何か因果関係を感じたのではありませんか？
+en: Two key members of the expedition left Antarctica together, and the very next day there was a terrible accident. Didn't you sense some connection?
+
+@5643 葛城博士
+ja: 因果関係？
+en: A connection?
+
+@5697 カヲル
+ja: 例えば、２人はセカンドインパクトが起こるのを知っていた。あるいは、２人が起こした。もしそうだとすれば、あなたはその２人を許せますか？
+en: For example, that the two of them knew Second Impact was coming. Or that they caused it. If that were so, could you forgive them?
+
+@5814 葛城博士
+ja: ……それは……
+en: ...Well... that's...
+
+@5872 シンジ
+ja: 異議あり！　誘導です！
+en: Objection! He's leading the witness!
+
+@5956 キール
+ja: 異議を認める
+en: Sustained.
+
+@6035 カヲル
+ja: では、セカンドインパクトが発生した時の状況を教えていただけませんか？
+en: Then could you describe what was happening when Second Impact occurred?
+
+@6118 キール
+ja: 渚カヲル、その質問に何か意味はあるのか？
+en: Kaworu Nagisa, is there any point to that question?
+
+@6187 カヲル
+ja: あります。セカンドインパクト発生の理由は、本件に大きく関わっていると考えられます
+en: There is. The cause of Second Impact appears to have a great deal to do with this case.
+
+@6276 キール
+ja: …………
+en: ......
+
+@6329 カヲル
+ja: 続けてもよろしいでしょうか？
+en: May I continue?
+
+@6392 キール
+ja: よかろう
+en: Very well.
+
+@6445 カヲル
+ja: あたらめてお聞きします。葛城博士、セカンドインパクトが発生した時の状況を教えてください
+en: Let me ask you again. Dr. Katsuragi, please describe what was happening when Second Impact occurred.
+
+@6562 葛城博士
+ja: ……ううっ……すいません、思い出せません……
+en: ...Ngh... I'm sorry, I can't remember...
+
+@6633 カヲル
+ja: ずいぶん都合のいい記憶ですね
+en: What a convenient memory you have.
+
+@6698 葛城博士
+ja: ……ほ、本当に思い出せないんだ……ううっ……頭が痛い……
+en: ...I... I really can't remember... Ngh... My head hurts...
+
+@6775 キール
+ja: 被告がウソを言っているようには思えん。質問を変えたまえ。これ以上続けて、被告が話せなくなれば、尋問はそこまでとする
+en: The defendant does not appear to be lying. Move on to another question. If you press him until he can no longer speak, this examination is over.
+
+@6881 カヲル
+ja: ……ツイていましたね。被告も、あなたも
+en: ...That was lucky. For the defendant, and for you.
+
+@6949 キール
+ja: ……どういう意味だ……
+en: ...What is that supposed to mean...?
+
+@7009 カヲル
+ja: フッ……質問を変えます。根本的な質問です。葛城博士、そもそもあなたは、セカンドインパクトで死んだと思われていた。娘さんの話によれば、最初の死徒に殺されたと。そのあなたが、どうやって南極から生還し、この１５年間、どこで何をしていたのでしょうか？
+en: Heh... Then a more fundamental question. Dr. Katsuragi, you were presumed dead in Second Impact. Killed by the first Angel, your daughter says. How did you return from Antarctica alive? And where have you been these past 15 years, and what have you been doing?
+
+@7181 葛城博士
+ja: ……わからない。ただ、セカンドインパクトで、私は死んだ記憶がない……
+en: ...I don't know. It's just... I don't remember dying in Second Impact...
+
+@7264 カヲル
+ja: 死んだ記憶がない？　それは、あなたがすでに死んだ人物だからではありませんか？　今ここにいるあなたは葛城博士本人ではなく、博士のＤＮＡをコピーして擬態した死徒なのではありませんか？
+en: You don't remember dying? Could that be because Dr. Katsuragi is already dead, and the one before us now is not the doctor himself, but an Angel that copied his DNA and took his form?
+
+@7404 シンジ
+ja: 異議アリ！
+en: Objection!
+
+@7458 カヲル
+ja: では、どうやって生還したのか教えてください。ＤＮＡをコピーした死徒には記憶はありません。あなたが本物のヒトなら、記憶があるはずです
+en: Then please tell us how you made it back alive. An Angel that has copied someone's DNA doesn't have their memories. If you are really human, you should have yours.
+
+@7574 葛城博士
+ja: ……それは……思い出せないんです
+en: ...That's... I can't remember.
+
+@7639 カヲル
+ja: 思い出せないのではなく、記憶がないのではありませんか？
+en: It isn't that you can't remember, is it? It's that you have no memories at all.
+
+@7717 シンジ
+ja: 異議あり！
+en: Objection!
+
+@7773 葛城博士
+ja: ……覚えているのは……ただ、とても温かいところにいた……心安らかな場所に。そう、母親に抱かれて眠っていた、そんな感じがする……
+en: ...What I do remember... is just being somewhere very warm... Somewhere I felt at peace. Yes, it was like sleeping in my mother's arms...
+
+@7885 シンジ
+ja: …………
+en: ......
+
+@7938 カヲル
+ja: ……では、いつあなたは目覚め、被害者に会おうと思ったのですか？
+en: ...Then when did you wake up and decide to meet the victim?
+
+@8020 葛城博士
+ja: ……それは……ううっ……あ、ああっ……アタマが……割れるように痛い……
+en: ...That's... Ngh... Aagh... My head... It's splitting...
+
+@8104 カヲル
+ja: 本当にアタマが痛いんですか……？
+en: Does your head really hurt...?
+
+@8171 シンジ
+ja: 異議アリ！　キール委員長！　被告へのこれ以上の尋問は危険です
+en: Objection! Chairman Keel! It's too dangerous to keep questioning the defendant!
+
+@8252 カヲル
+ja: これは仮病です！
+en: He's only pretending to be ill!
+
+@8343 キール
+ja: 異議を認める。被告には黙秘権がある。いざとなれば黙秘すればよいだけのこと。わざわざ仮病を使うまでもない
+en: Sustained. The defendant has the right to remain silent. If it came to that, he could simply invoke it. He would hardly need to feign illness.
+
+@8443 カヲル
+ja: …………
+en: ......
+
+@8496 キール
+ja: 被告の尋問はここまでとするが、その場合、ネルフの反対尋問もできない。それでも良いか？
+en: The examination of the defendant ends here. That means, however, that NERV may not cross-examine him, either. Is that acceptable?
+
+@8587 シンジ
+ja: ……かまいません
+en: ...That's fine.
+
+@8644 キール
+ja: では、これで被告の証人尋問を終わる。被告は自分の席に戻ってよろしい
+en: That concludes the examination of the defendant. The defendant may return to his seat.
+
+@8728 葛城博士
+ja: ……すみません
+en: ...I'm sorry.
+
+@8798 カヲル
+ja: ……うちでの小槌を振ると、いくらでもすばらしい言葉が出るようですね。被告人に、それを貸してあげたらいかがですか？
+en: ...That must be a magic gavel you have there. One swing, and out come all the fine words you could wish for. Why not lend it to the defendant?
+
+@8903 キール
+ja: ……渚カヲル。これ以上、無礼なことを口走れば、汝を法廷侮辱罪で逮捕する
+en: ...Kaworu Nagisa. One more insolent word, and I shall have you arrested for contempt of court.
+
+@9026 アスカ
+ja: ねえ、ちょっと渚カヲルは何を考えてんの？あいつは、ゼーレの手先なんじゃないの？
+en: Hey, what's Kaworu Nagisa thinking? Isn't he supposed to be SEELE's stooge?
+
+@9119 シンジ
+ja: ……カヲル君は、真実を暴こうとしているんだ。ボクたちと、目的は同じはずだ
+en: ...Kaworu is trying to expose the truth. I'm sure he's after the same thing we are.
+
+@9187 アスカ
+ja: …………
+en: ......
+
+@9234 キール
+ja: では、次の証人を
+en: The next witness, then.
+
+@9291 カヲル
+ja: ありません
+en: I have none.
+
+@9345 キール
+ja: では、ネルフ、証人の申請を
+en: Then NERV may call a witness.
+
+@9407 シンジ
+ja: ネルフは、葛城ミサトを証人として申請します
+en: NERV calls Misato Katsuragi as a witness.
+
+@9477 キール
+ja: ゼーレの査察官、よろしいか？
+en: Is that acceptable to the SEELE inspector?
+
+@9540 カヲル
+ja: 異議はありません
+en: I have no objection.
+
+@9597 キール
+ja: 葛城ミサトを証人として認める。葛城証人は、証言台へ
+en: The court accepts Misato Katsuragi as a witness. Let the witness take the stand.
+
+@9696 ミサト
+ja: はい……
+en: All right...

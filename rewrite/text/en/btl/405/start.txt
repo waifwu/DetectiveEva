@@ -1,0 +1,39 @@
+@2885 [subtitle]
+ja: 量産型エヴァ？
+en: Mass-production Evas?
+
+@3683 [subtitle]
+ja: 何！？　一体何なの？
+en: What?! What in the world is this?!
+
+@4755 [subtitle]
+ja: ゼーレの連中が首を突っ込んできたな
+en: So SEELE's people have come to stick their noses in.
+
+@4960 [subtitle]
+ja: いつものことだ。問題ない
+en: As always. There is no problem.
+
+@7056 [subtitle]
+ja: あーもう！またあの査察官がジャマしにきた～っ！
+en: Argh! That inspector's here to get in our way AGAIN!
+
+@7440 [subtitle]
+ja: 仕方ないわ。仕事だもの
+en: You can't blame him. It's his job.
+
+@8490 [subtitle]
+ja: ゼーレ査察官の権限において
+en: By my authority as a SEELE inspector,
+
+@8602 [subtitle]
+ja: エヴァ参号機とそのパイロット
+en: I am detaining Eva Unit-03 and its pilot,
+
+@8758 [subtitle]
+ja: 鈴原トウジを死徒の疑いで拘束する
+en: Toji Suzuhara, on suspicion of being Angels.
+
+@8830 [subtitle]
+ja: 何だって！？
+en: What?!

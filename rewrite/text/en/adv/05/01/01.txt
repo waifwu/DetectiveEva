@@ -1,0 +1,239 @@
+@314 シンジ
+ja: とにかく、死徒を探さなきゃ……
+en: Anyway, I've got to find the Angel...
+
+@670 シンジ
+ja: あ……
+en: Oh...
+
+@752 レイ
+ja: あっちは保健室ね
+en: The infirmary is that way.
+
+@817 シンジ
+ja: 委員長か……誰に聞いたんだろ……
+en: Toji must be going to see Class Rep... I wonder who told him.
+
+@1129 ケンスケ
+ja: あっ、碇！
+en: Hey, Ikari!
+
+@1172 シンジ
+ja: ２人とも……まだ残ってたの？　早く帰った方がいいよ
+en: You guys... You're still here? You should get home.
+
+@1255 トウジ
+ja: 言われんでも帰る
+en: I was goin' anyway. Didn't need you tellin' me.
+
+@1323 ケンスケ
+ja: まーたそういうこと言って。素直じゃないねぇ
+en: There you go again. Would it kill you to drop the tough-guy act for once?
+
+@1401 トウジ
+ja: やかましい！
+en: Shut your trap!
+
+@1446 ケンスケ
+ja: 委員長が連れて行かれずに済んで、思わず涙ぐんでたくせに
+en: Big talk from the guy who got all teary-eyed with relief when they didn't take Class Rep away.
+
+@1511 トウジ
+ja: 誰がじゃ！　ちっと目から鼻水出ただけやっ
+en: Like hell I did! That was just a little snot comin' outta my eyes!
+
+@1588 レイ
+ja: ……汚い
+en: ...Filthy.
+
+@1630 トウジ
+ja: 何やと！？
+en: What'd you say?!
+
+@1694 シンジ
+ja: 綾波さん！　いいから、行こう
+en: Ayanami! Come on, let's just go.
+
+@1768 ケンスケ
+ja: トウジもその辺にしときなよ。碇、頑張ってくれよな
+en: That's enough out of you too, Toji. Good luck out there, Ikari.
+
+@1848 シンジ
+ja: う、うん。ありがとう……
+en: Y-yeah. Thanks...
+
+@2432 シンジ
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@2543 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+en: Two people dead yesterday alone... Damn it, I swear I'll find that Angel.
+
+@2614 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+en: Ikari, don't rush. It's good that you're determined, but there are things we have to do first.
+
+@2696 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+en: ...You're right. Okay, let's start with the two murder scenes from yesterday.
+
+@2829 シンジ
+ja: 綾波さん、急ごう！また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@2887 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@2942 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@3016 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@3079 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@3129 シンジ
+ja: ………………
+en: ......
+
+@3219 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@3268 レイ
+ja: うん
+en: Yes.
+
+@3387 レイ
+ja: 現場検証に行きましょう
+en: Let's go examine the scene.
+
+@3415 シンジ
+ja: ２－Ａの教室だったね
+en: Class 2-A, right?
+
+@3514 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+en: Sorry, Ayanami, but is it okay if I go check on Class Rep?
+
+@3582 レイ
+ja: 構わないわ
+en: I don't mind.
+
+@3627 シンジ
+ja: ありがとう
+en: Thanks.
+
+@3720 レイ
+ja: 外に出ている時間はないわ。早く現場を見て回りましょう
+en: There's no time to go outside. Let's hurry and check the scenes.
+
+@3786 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@3837
+ja: 会話
+en: Talk
+
+@3969 シンジ
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@4085 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+en: (This isn't one of yesterday's murder scenes. Looking around here can wait.)
+
+@4206 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@4277 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@4323 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@4457 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+en: (Right now, I should be looking into the new victim.)
+
+@4568 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+en: (There's nothing left to look into. We've already examined the scene...)
+
+@4687 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう一度全部見てみよう）
+en: (There's no time to look around here. We should go over all the murder scenes again.)
+
+@4765
+ja: 調べる
+en: Examine
+
+@5055 レイ
+ja: 碇君、何か見つかった？
+en: Ikari, did you find anything?
+
+@5120 シンジ
+ja: ううん、何も……綾波さんは？
+en: No, nothing... How about you, Ayanami?
+
+@5169 レイ
+ja: こっちも、特に異常は見つからなかったわ
+en: I found nothing unusual, either.
+
+@5241 シンジ
+ja: …………
+en: ......
+
+@5297 レイ
+ja: 何？
+en: What is it?
+
+@5353 シンジ
+ja: あ、あのさ……綾波さんは、どうして死徒と戦ってるの？
+en: U-um... Ayanami, why do you fight the Angels?
+
+@5414 レイ
+ja: どうしてそんなこと訊くの？
+en: Why do you ask?
+
+@5480 シンジ
+ja: ……ごめん。なんでもない……
+en: ...Sorry. It's nothing...
+
+@5547 レイ
+ja: …………
+en: ......
+
+@5869 シンジ
+ja: あ、西校舎の様子はどう？　綾波さん
+en: Oh, Ayanami. How's the West Building looking?
+
+@5908 レイ
+ja: 今のところ異常は見つからないわ。私はもう少し西校舎を調べるから、碇君は東校舎をお願い
+en: Nothing unusual so far. I'll search here a little longer. You take the East Building, Ikari.
+
+@5997 シンジ
+ja: うん。でも、反応だけあって死徒が姿を見せていないということは、どこかに隠れているのかな？
+en: Okay. But if there's a signal and nobody's seen the Angel itself, does that mean it's hiding somewhere?
+
+@6087 レイ
+ja: そうね。普段あまり人のいない理科室や、家庭科室があやしいわね
+en: Yes. The science lab or the home ec room seems likely. They're usually deserted.
+
+@6164 シンジ
+ja: わかった。綾波さんも気をつけて
+en: Got it. Be careful, Ayanami.
+
+@6357 シンジ
+ja: （西校舎は綾波さんにまかせて、東校舎をもう少し調べてみよう）
+en: (I'll leave the West Building to Ayanami and look around the East Building a little more.)

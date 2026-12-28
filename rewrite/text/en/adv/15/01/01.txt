@@ -1,0 +1,319 @@
+@462 日向
+ja: 司令……お父さんのこと、残念に思うよ
+en: I'm sorry about the Commander... about your father.
+
+@522 日向
+ja: 厳しい人だったけど、すごく優秀な人でもあった……
+en: He was a hard man, but a brilliant one, too...
+
+@588 日向
+ja: シンジ君、犯人を必ず捕まえてくれよ
+en: Shinji, make sure you catch whoever did it.
+
+@624 シンジ
+ja: ええ、大丈夫です。わかっていますよ
+en: I know. Don't worry.
+
+@750 青葉
+ja: 現場に行くのか？
+en: Off to the crime scene?
+
+@777 シンジ
+ja: はい
+en: Yes.
+
+@821 青葉
+ja: ２日間くらい休ませてもいいだろうに……何考えてるんだ、博士は
+en: What is Dr. Akagi thinking? She could've at least given you a couple of days off...
+
+@870 シンジ
+ja: いえ、仕事ですから
+en: It's all right. This is my job.
+
+@921 青葉
+ja: でもな！
+en: Yeah, but still!
+
+@944 シンジ
+ja: 僕は大丈夫ですから、気にしないでください
+en: I'm fine, so please don't worry about me.
+
+@1006 青葉
+ja: シンジ君……
+en: Shinji...
+
+@1168 日向
+ja: 現場、行ったのかい？
+en: Have you been to the crime scene?
+
+@1197 シンジ
+ja: はい。だいたい凶器の目星が付きましたよ
+en: Yes. I have a pretty good idea what the murder weapon was.
+
+@1258 日向
+ja: ……ごめん
+en: ...I'm sorry.
+
+@1281 日向
+ja: 本当は、君に担当させるべきじゃないんだけど……
+en: We really shouldn't be putting you on this case...
+
+@1323 シンジ
+ja: 気にしないでください。日向さんが謝ることじゃありませんよ
+en: Please don't worry about it. You have nothing to apologize for.
+
+@1369 日向
+ja: 僕らがもっとしっかりしていれば、こんなことにはならなかったのかもしれない
+en: If the rest of us had done a better job, maybe it would never have come to this.
+
+@1424 シンジ
+ja: それも違います
+en: No, that's not true.
+
+@1450 シンジ
+ja: 死徒の反応もなかった。ＭＡＧＩも正常だった
+en: There was no Angel signal. The MAGI were working normally, too.
+
+@1490 シンジ
+ja: セキュリティは完璧だったんです
+en: Security was perfect.
+
+@1524 シンジ
+ja: その中で殺されてしまったのだから、仕方ないんですよ、きっと……
+en: He was killed in spite of all that, so there was nothing anyone could have done... I'm sure...
+
+@1664 青葉
+ja: シンジ君、大丈夫か？　顔色が悪いぞ
+en: Shinji, are you okay? You look pale.
+
+@1700 シンジ
+ja: 大丈夫ですよ。問題ありません
+en: I'm fine. There's no problem.
+
+@1756 青葉
+ja: 無理するなよ
+en: Don't push yourself too hard.
+
+@1781 シンジ
+ja: 無理なんてしてませんよ。ただ、普通に仕事をしているだけです
+en: I'm not pushing myself. I'm just doing my job, like normal.
+
+@1852 青葉
+ja: 普通にって……お前、この事件は……
+en: Like normal...? Come on, this case is...
+
+@1888 シンジ
+ja: すみません、急いでいるんです。ケイジに行かなくちゃ
+en: Sorry, I'm in a hurry. I have to get to the Cage.
+
+@1955 青葉
+ja: あ、ああ……
+en: Y-yeah... okay...
+
+@2092 シンジ
+ja: （病院へ行って父さんと会おう……）
+en: (I'll go to the hospital and see Father...)
+
+@2229 日向
+ja: ゼーレが本格的に動き始めたようだけど、大丈夫なのかい、シンジ君
+en: It looks like SEELE's really on the move now. Are you going to be all right, Shinji?
+
+@2280 シンジ
+ja: ミサトさんのお父さんが犯人……
+en: Misato's father as the killer...
+
+@2315 シンジ
+ja: まだ、何とも言えませんよ。情報が少なすぎます
+en: I can't say yet. There's too little to go on.
+
+@2357 シンジ
+ja: 碇ゲンドウを殺す理由を持っている人間は、多方面に多く存在するみたいですから……
+en: After all, plenty of people on all sides seem to have had a reason to kill Gendo Ikari...
+
+@2441 冬月
+ja: それは君の父が優秀すぎたからだよ
+en: That is because your father was too brilliant for his own good.
+
+@2526 日向
+ja: 副司令！
+en: Deputy Commander!
+
+@2549 冬月
+ja: 任務以外で話すのは始めてだったか、碇シンジ君？
+en: Is this the first time we've talked about anything but duty, Shinji Ikari?
+
+@2617 シンジ
+ja: そうかもしれません
+en: I think it might be.
+
+@2670 冬月
+ja: 天才は敵を作る。碇はその言葉に当てはまる男だった
+en: They say genius makes enemies. Ikari was a case in point.
+
+@2713 冬月
+ja: それだけに組織の内、もちろん外にも敵は多かった
+en: So he had plenty of them, inside the organization and, of course, outside it.
+
+@2780 冬月
+ja: 今までこうならなかったのが不思議なくらいだ
+en: Frankly, it's a wonder it didn't come to this sooner.
+
+@2821 シンジ
+ja: 大勢から恨みを買っていた、と言うことですか
+en: You mean a lot of people held a grudge against him?
+
+@2886 冬月
+ja: 恨みではない
+en: Not a grudge.
+
+@2911 冬月
+ja: 近いもので言えば、妬みや羨み。そこから派生する敵視
+en: Something more like jealousy, or envy. And the hostility that grows out of it.
+
+@2980 冬月
+ja: 人間、何か攻撃対象があった方が生きやすいからな
+en: People find life easier when they have something to attack.
+
+@3047 冬月
+ja: 碇は、その恰好の的だったわけだ
+en: And Ikari made the perfect target.
+
+@3082 シンジ
+ja: 損な役回りですね
+en: He got stuck with a thankless role, didn't he?
+
+@3134 冬月
+ja: どう考えてもな
+en: Any way you look at it.
+
+@3160 冬月
+ja: だが、それがあいつの仕事だった。日本……いや、世界の憎まれ役だな
+en: But that was his job. To be the man all Japan... no, all the world loves to hate.
+
+@3236 冬月
+ja: 君は、碇のことが嫌いだったかね？
+en: And you? Did you dislike him?
+
+@3297 シンジ
+ja: ……わかりません
+en: ...I don't know.
+
+@3349 冬月
+ja: 眠ったあいつと会えば、何か分かるかもしれん
+en: Perhaps you'll know more once you've seen him, now that he's at rest.
+
+@3414 冬月
+ja: 碇に、会ってやってくれ。あいつも、それを望んでいるだろう
+en: Do go and see Ikari. I'm sure he would want that, too.
+
+@3462 シンジ
+ja: ……はい
+en: ...I will.
+
+@3596 青葉
+ja: ん、なんだ、綾波から連絡は行かなかったのか？
+en: Hm? What, didn't you get the call from Ayanami?
+
+@3638 シンジ
+ja: きました。父さんの検視が終わったって
+en: I did. She said they're done with Father's autopsy.
+
+@3700 青葉
+ja: まさか、行かないつもりじゃないだろうな
+en: Don't tell me you're not going.
+
+@3764 シンジ
+ja: いえ……
+en: No, I am...
+
+@3812 青葉
+ja: なら早く行ってこい。きっと、待ってるだろうさ
+en: Then get over there. I'm sure he's waiting for you.
+
+@3854 シンジ
+ja: はい
+en: Okay.
+
+@3993 日向
+ja: エヴァに乗りたいだって？
+en: You want to get in the Eva?
+
+@4048 シンジ
+ja: はい
+en: Yes.
+
+@4092 日向
+ja: いやぁ、それは僕の一存じゃ決められないよ
+en: Well, that's not something I can decide on my own.
+
+@4130 日向
+ja: 赤木博士が許可してくれれば大丈夫だけど
+en: Now, if Dr. Akagi gave the okay, that'd be different.
+
+@4192 シンジ
+ja: リツコさんは、今どこにいますか？
+en: Where is Ritsuko right now?
+
+@4250 日向
+ja: さっき、上層の偉い人と電話をしていたけど、その後はわからないなぁ……
+en: She was on the phone with one of the higher-ups a little while ago, but after that, no idea...
+
+@4302 日向
+ja: 青葉に聞いてみたらどうかな？
+en: Why don't you ask Aoba?
+
+@4403 シンジ
+ja: 青葉さん、リツコさんって今どこにいますか？
+en: Aoba, do you know where Ritsuko is right now?
+
+@4466 青葉
+ja: え？　たぶんケイジじゃないかな？　初号機がどうとかって言ってたから
+en: Huh? The Cage, probably. She was saying something about Unit-01.
+
+@4518 シンジ
+ja: ありがとうございます
+en: Thank you.
+
+@4576
+ja: 会話
+en: Talk
+
+@4724 シンジ
+ja: （発令所の空気が軽い……）
+en: (The air in the Command Center feels too light...)
+
+@4756 シンジ
+ja: （何かが足りない……）
+en: (Something's missing...)
+
+@4852 シンジ
+ja: （何かが……足りない）
+en: (Something... is missing.)
+
+@4957 シンジ
+ja: （調べるべきは、ここじゃない。ケイジのエヴァだ……）
+en: (This isn't where I should be looking. I need to examine the Evas in the Cage...)
+
+@5071 シンジ
+ja: （巨大モニターに病院の廊下が映ってる）
+en: (The giant monitor is showing the hospital corridor.)
+
+@5108 シンジ
+ja: （その中には、うろうろするアスカと静かに佇んでいる綾波さんがいる）
+en: (I can see Asuka pacing around, and Ayanami just standing there quietly.)
+
+@5159 シンジ
+ja: （はやく行かなくちゃ……）
+en: (I have to hurry...)
+
+@5260 シンジ
+ja: （リツコさんとマヤさんがいない）
+en: (Ritsuko and Maya aren't here.)
+
+@5294 シンジ
+ja: （どこへ行ったんだろう？）
+en: (Where did they go?)
+
+@5349
+ja: 調べる
+en: Examine

@@ -1,0 +1,99 @@
+@222 ミサト
+ja: …………
+en: ......
+
+@279 シンジ
+ja: あの……ミサトさん？　どうしたんですか？
+en: Um... Misato? Is something wrong?
+
+@362 ミサト
+ja: え？　あ、ああ……なんでもないわ
+en: Huh? O-oh... It's nothing.
+
+@431 リツコ
+ja: ミサト。あなたから話しづらいようなら……
+en: Misato. If it's hard for you to tell them yourself...
+
+@516 ミサト
+ja: みんな。現場検証の感触はどう？
+en: So, everyone. What did you make of the scene?
+
+@584 アスカ
+ja: こっちは特に収穫なしね。遺留品らしい遺留品は見つからないわ。ファーストはどう？
+en: I pretty much came up empty. Couldn't find anything you'd call evidence. How about you, First?
+
+@675 レイ
+ja: これといって、手がかりは見つからないわ
+en: I found no real clues.
+
+@741 ミサト
+ja: シンジくんは？
+en: And you, Shinji?
+
+@796 シンジ
+ja: そうですね……現時点では、参号機が限りなく怪しいと思いますが、いくつか気になる点もあります
+en: Well... Right now, I'd say Unit-03 looks extremely suspicious, but there are a few things that bother me.
+
+@873 ミサト
+ja: ……そう。例えば？
+en: ...I see. Such as?
+
+@929 シンジ
+ja: 気になるっていうか、まず教えてもらいたいんですが、操縦者が乗っていたのは参号機だけなんですよね？
+en: Actually, there's something I'd like to ask first. The only one with a pilot on board was Unit-03, right?
+
+@1024 ミサト
+ja: そうよ
+en: That's right.
+
+@1059 シンジ
+ja: それなのに、なぜ四号機と伍号機が動けたんですか？
+en: But then how could Unit-04 and Unit-05 move?
+
+@1154 リツコ
+ja: それについては、私から説明するわ。四号機と伍号機がパイロットなしで動けたのは……
+en: I'll explain that part. The reason Unit-04 and Unit-05 could move without pilots...
+
+@1369 リツコ
+ja: このダミープラグを使っていたからよ
+en: ...is that they were using this Dummy Plug.
+
+@1448 アスカ
+ja: 何これ？　エントリープラグみたいね
+en: What's that? It looks like an Entry Plug.
+
+@1497 リツコ
+ja: ある意味ではその通りよ。これは、あなたたちチルドレンの代わりをするプラグ。つまり『ダミー』なのよ
+en: In a sense, that's what it is. This plug takes the place of you Children. In other words, it's a "dummy."
+
+@1607 シンジ
+ja: え！？　じゃ、じゃあ、これさえあれば、ボクらが乗らなくてもエヴァが動かせるっていうことですか？
+en: What?! S-so you're saying that with one of these, an Eva can move even without us in it?
+
+@1686 リツコ
+ja: そうよ。昨夜は参号機のシンクロテストと並行して、ダミープラグのテストも行われるはずだったの。だから、四号機と伍号機には、このダミープラグが入っていたわ
+en: Yes. Last night, alongside Unit-03's sync test, we were also going to test the Dummy Plugs. That's why Unit-04 and Unit-05 had them inserted.
+
+@1831 アスカ
+ja: そのダミープラグとやらが、実は死徒だったなんてオチじゃないでしょうね？
+en: Don't tell me the twist is that this Dummy Plug thing was the Angel all along.
+
+@1898 リツコ
+ja: 可能性は排除できないわね。だから、四号機と伍号機に使われたプラグは、運用を停止しているわ
+en: We can't rule it out. That's why the plugs from Unit-04 and Unit-05 have been taken out of service.
+
+@2004 シンジ
+ja: 中の解析はできないんですか？
+en: Can't you analyze what's inside them?
+
+@2074 リツコ
+ja: ……許してくれないでしょうね。ゼーレが
+en: ...I doubt they'd allow it. SEELE, I mean.
+
+@2125 シンジ
+ja: ダミープラグを見せてもらえますか？
+en: Could you show us the Dummy Plugs?
+
+@2174 リツコ
+ja: 今、ケイジに置いてあるわ
+en: We have them in the Cage right now.

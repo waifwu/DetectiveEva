@@ -1,0 +1,127 @@
+@221 アスカ
+ja: ナニこれ～！　ざっと５０ｍはあるじゃない。こんなのがいきなり現れたってのに、死徒以外の可能性なんてあるわけ？
+en: What ARE these things?! They've got to be a good 50 meters tall! They just popped up out of nowhere, and you're telling me this might NOT be an Angel?
+
+@340 シンジ
+ja: 死徒の反応がないんだから、調べるしかないよ
+en: There's no Angel signal, so all we can do is investigate.
+
+@416 アスカ
+ja: そんな悠長なこと言ってる間に、パワーを蓄えてたらどうすんの？　ぶっ壊しちゃえばいいのよ！
+en: And what if it's storing up power while we take our sweet time? Let's just smash it!
+
+@524 レイ
+ja: そう思うなら、あなたがゼーレの審議会の承認を取ったら？
+en: If that's what you think, why don't you get approval from the SEELE council?
+
+@585 アスカ
+ja: ファースト、あんたケンカ売ってんの？
+en: Are you trying to pick a fight with me, First?
+
+@636 レイ
+ja: 手順を説明しただけ
+en: I was only explaining the procedure.
+
+@679 シンジ
+ja: アスカ、綾波さんはいつもこうだから
+en: Asuka, that's just how Ayanami is.
+
+@751 アスカ
+ja: へぇ、ファーストをかばうんだ。あんたたち、そういう関係なわけ？
+en: Ohhh, sticking up for First, huh? So that's how it is with you two?
+
+@837 シンジ
+ja: ち、違うよ！　何もないよ！
+en: N-no! There's nothing going on!
+
+@883 レイ
+ja: もしこれが死徒なら、早いうちに手を打たないと。調査しましょう
+en: If this is an Angel, we have to act fast. Let's look into it.
+
+@947 アスカ
+ja: あ、あんた、わかってるじゃないの。さあ、調査開始よ！
+en: O-oh. So you DO get it! All right, let the investigation begin!
+
+@1483 アスカ
+ja: ……わかったわ
+en: ...I've got it!
+
+@1572 シンジ
+ja: 何が？
+en: Got what?
+
+@1611 アスカ
+ja: ボウリング場よ！　事件のヒントは、きっとボウリング場にある！
+en: The bowling alley! I just know the key to this case is at the bowling alley!
+
+@1699 レイ
+ja: ……ボウリングのピンみたいだから？
+en: ...Because the towers look like bowling pins?
+
+@1770 シンジ
+ja: まあ、ボウリングのピンだからねえ……
+en: Well, they ARE bowling pins, so...
+
+@1841 アスカ
+ja: 何！　あんたたち、文句でもあんの！？
+en: What?! You two got a problem with that?!
+
+@1912 シンジ
+ja: い、いや、別にそういうわけじゃ……
+en: N-no, not really...
+
+@1964 レイ
+ja: 行くわ。他に手がかりもないし
+en: I'll go. We have no other leads.
+
+@2031 アスカ
+ja: なんか引っかかる言い方だけど、まあいいわ。行くわよ！　ついて来なさい！
+en: I don't like the way you put that, but fine. Let's go! Follow me!
+
+@2139 シンジ
+ja: アスカ、ボウリング場はこっちだよ
+en: Asuka, the bowling alley's this way.
+
+@2233 アスカ
+ja: うっさい！
+en: Shut up!
+
+@2514 アスカ
+ja: 結局、何もわからずじまいか……つまんないの！
+en: So after all that, we still don't know a thing... What a drag!
+
+@2669 シンジ
+ja: ねえ、死徒って何なのかな？
+en: Hey, what do you think the Angels are?
+
+@2718 アスカ
+ja: 何よ、それ？
+en: What's that supposed to mean?
+
+@2760 シンジ
+ja: 死徒、死神の使い。ヒトを次々に殺す、ボクたちの敵……なんで戦うんだろ？
+en: Angels. Messengers of death. They're our enemy, killing one person after another... But why do we even fight them?
+
+@2831 アスカ
+ja: はぁ？
+en: Huh?
+
+@2870 シンジ
+ja: ねえ、アスカはなんでエヴァに乗ってるの？
+en: Hey, Asuka, why do you pilot the Eva?
+
+@2926 アスカ
+ja: あんたバカぁ？　ワケわかんない連中が攻めて来てんのよ。降りかかる火の粉は取り除くのが、あったりまえじゃない
+en: What are you, stupid? We've got a bunch of who-knows-what attacking us! So we fight them off! Obviously!
+
+@3015 シンジ
+ja: …………
+en: ......
+
+@3086 レイ
+ja: まだ調査を続けるの？
+en: Are we going to keep investigating?
+
+@3132 アスカ
+ja: ちょっと、仕切らないでくれる？　一旦、本部へ戻って報告よ！
+en: Excuse me, who put you in charge? For now, we're going back to HQ to report!

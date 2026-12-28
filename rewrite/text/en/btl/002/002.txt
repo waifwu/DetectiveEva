@@ -1,0 +1,15 @@
+@80 [radio]
+ja: 次はジャンプ
+en: Next, try a jump.
+
+@162 [radio]
+ja: ついでだから言っちゃうけど
+en: And I might as well tell you this now:
+
+@228 [radio]
+ja: つかむはＬ２ボタンとＲ２ボタンに設定してあるわ
+en: the L2 and R2 buttons are for grabbing.
+
+@318 [radio]
+ja: △ボタンでジャンプ/Ｌ２ボタン・Ｒ２ボタンでつかむ
+en: △ to jump/L2 or R2 to grab

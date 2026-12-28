@@ -1,0 +1,23 @@
+@80 シンジ
+ja: しまった……！！
+en: Damn it...!!
+
+@179 アスカ
+ja: 何やってんのよ、バカシンジ！！　もう１回よ！
+en: What are you doing, Stupid Shinji?! One more time!
+
+@256 加持
+ja: ダメだ、アスカ！　それ以上投げれば、君も弐号機もバラバラになるぞ！
+en: No, Asuka! One more throw, and you and Unit-02 will both be torn apart!
+
+@321 アスカ
+ja: じゃあ、どうすればいいの！？
+en: Then what are we supposed to do?!
+
+@391 カヲル
+ja: シンジ君、どいて！
+en: Shinji, stand aside!
+
+@431 シンジ・アスカ
+ja: えっ？
+en: Huh?

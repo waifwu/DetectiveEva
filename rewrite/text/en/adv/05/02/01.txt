@@ -1,0 +1,75 @@
+@171 レイ
+ja: 碇君……どうしたの？
+en: Ikari... What's wrong?
+
+@928 シンジ
+ja: ……綾波さんは……どうして、死徒と戦ってるの？　どうして、エヴァに乗ってるの……
+en: ...Ayanami... why do you fight the Angels? Why do you pilot the Eva...?
+
+@986 レイ
+ja: …………
+en: ......
+
+@1051 レイ
+ja: 絆だから……
+en: Because it's a bond...
+
+@1091 シンジ
+ja: 絆？
+en: A bond?
+
+@1142 レイ
+ja: そう……絆
+en: Yes... a bond.
+
+@1181 シンジ
+ja: 父さんとの？
+en: With my father?
+
+@1220 レイ
+ja: ……みんなとの
+en: ...With everyone.
+
+@1277 シンジ
+ja: 強いんだな……綾波さんは
+en: You're strong, Ayanami...
+
+@1322 レイ
+ja: 私には他になにもないもの……
+en: I have nothing else...
+
+@1386 シンジ
+ja: 他に何もないって……
+en: Nothing else...?
+
+@1429 レイ
+ja: じゃあ、あなたはどうしてエヴァに乗るの？
+en: Then what about you? Why do you pilot the Eva?
+
+@1500 シンジ
+ja: それは……
+en: I...
+
+@1632 碇
+ja: …………
+en: ......
+
+@1747 シンジ
+ja: 父さん……
+en: Father...
+
+@1784 碇
+ja: こんなところにいたのか。葛城一尉が呼んでいる。ケイジに行け
+en: So this is where you have been. Captain Katsuragi wants you. Go to the Cage.
+
+@1896 シンジ
+ja: あの……父さん……ボク、勝手なことして……
+en: Um... Father... I acted on my own, and I...
+
+@2002 碇
+ja: 聞こえなかったのか。ケイジへ行け
+en: Did you not hear me? Go to the Cage.
+
+@2115 シンジ
+ja: …………
+en: ......

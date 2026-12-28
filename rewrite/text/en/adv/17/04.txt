@@ -1,0 +1,299 @@
+@200 カヲル
+ja: エヴァシリーズ。アダムより生まれし、人間にとって、忌むべき存在。それを利用してまで生きようとするリリン。ボクにはわからないよ
+en: The Eva series. Born of Adam, and abhorred by humankind. And yet the Lilin would even use them to go on living. I don't understand it.
+
+@424 シンジ
+ja: カヲル君！　やめてよ！　どうしてだよ！
+en: Kaworu! Stop it! Why are you doing this?!
+
+@499 カヲル
+ja: 運命（さだめ）か。人の希望は、悲しみで綴られているね
+en: Fate, I suppose. Human hope is written in sorrow.
+
+@648 アナウンス男
+ja: エヴァ両機、最下層に到達
+en: Both Evas have reached the lowest level.
+
+@695 アナウンス女
+ja: 目標、ターミナルドグマまであと、２０
+en: Target closing on Terminal Dogma. 20 to go.
+
+@1036 青葉
+ja: 目標ロスト！
+en: Target lost!
+
+@1094 日向
+ja: そんなバカな……この至近距離ではありえないぞ！
+en: That's crazy... There's no way we could lose him at such close range!
+
+@1169 マヤ
+ja: いえ、初号機、弐号機共に反応が消えてます
+en: But the signals from Unit-01 and Unit-02 are gone, too.
+
+@1242 ミサト
+ja: まずい！　最後の結界を張ったんだわ！
+en: Damn! He's put up his final barrier!
+
+@1291 マヤ
+ja: ダメです！　パイロットとの連絡も取れません！
+en: It's no use! We can't reach the pilot, either!
+
+@1556 シンジ
+ja: カヲル君！
+en: Kaworu!
+
+@1708 青葉
+ja: 最終安全装置解除！
+en: Final safety lock released!
+
+@1769 日向
+ja: ヘヴンズドアが開いていきます！
+en: Heaven's Door is opening!
+
+@1837 ミサト
+ja: ついにたどり着いたのね、死徒が……
+en: So the Angel finally got there...
+
+@2095 カヲル
+ja: ありがとう、シンジ君
+en: Thank you, Shinji.
+
+@2209 シンジ
+ja: カヲル君……キミは本当に死徒なんだな……
+en: Kaworu... So you really are an Angel...
+
+@2261 カヲル
+ja: …………
+en: ......
+
+@2297 シンジ
+ja: 零号機や弐号機を操ったように、初号機を操って、加持さんや……父さんを殺したのは……キミなんだな！
+en: The same way you controlled Unit-00 and Unit-02, you controlled Unit-01, too... You killed Kaji... and my father... It was you!
+
+@2377 カヲル
+ja: …………
+en: ......
+
+@2413 シンジ
+ja: 教えてよ、カヲル君……どうして、キミは父さんや加持さんを……
+en: Tell me, Kaworu... Why did you... Why my father? Why Kaji...?
+
+@2475 カヲル
+ja: ボクが生き続けることが、ボクの運命だからだよ。結果、人が滅びてもね
+en: Because it is my fate to go on living. Even if it means the end of humankind.
+
+@2540 シンジ
+ja: ……だったら、どうしてボクを助けたりしたんだよ……！
+en: ...Then why did you even save me...?!
+
+@2598 カヲル
+ja: …………
+en: ......
+
+@2634 シンジ
+ja: ボクがエヴァに取り込まれた時、心の世界にカヲル君、キミが現れた
+en: When the Eva absorbed me, you came to me, Kaworu... inside my mind.
+
+@2697 シンジ
+ja: ボクは、自分の願望を夢に見たんだと思った。でも、そうじゃなかった
+en: I thought it was just a dream, something I'd wished for. But it wasn't.
+
+@2761 シンジ
+ja: キミはエヴァ初号機に入り込み、シンクロ率を極限まで高めることで、生命のスープとなり、初号機と同化した
+en: You got inside Eva Unit-01, pushed your sync rate to the limit, dissolved into the soup of life, and merged with Unit-01.
+
+@2843 シンジ
+ja: そして、今度はシンクロ率を操作して、生命のスープとなったボクを、元の人間に戻してくれた
+en: Then you adjusted my sync rate, and even though I'd dissolved into the soup of life, you turned me back into a human being.
+
+@2918 カヲル
+ja: そのとおりだよ……
+en: That's right...
+
+@2959 シンジ
+ja: どうしてなんだよ、カヲル君！
+en: Why, Kaworu?!
+
+@3005 カヲル
+ja: キミと出会ったからさ……
+en: Because I met you...
+
+@3049 シンジ
+ja: そんなこと言ったって、ヒトと死徒は敵同士じゃないか！　殺しあわなくちゃならないのに……どちらかが死ななきゃならないのに……だったら、助けないほうがいいじゃないか！
+en: What difference does that make?! Humans and Angels are enemies! We have to kill each other... One side or the other has to die... So you never should've saved me!
+
+@3162 カヲル
+ja: ……死……そう。理由は、そこにある
+en: ...Death... Yes. That is the reason.
+
+@3211 シンジ
+ja: えっ……
+en: What...?
+
+@3247 カヲル
+ja: ボクはこのまま死ぬこともできる。生と死は等価値なんだ。自らの死、それが唯一ボクの絶対的自由なんだよ
+en: I could just as well die, here and now. Life and death are of equal value. My own death is the one absolute freedom I have.
+
+@3328 シンジ
+ja: 何を……カヲル君？　キミが何を言ってるのかわかんないよ……カヲル君！
+en: What do you mean... Kaworu? I don't understand what you're saying... Kaworu!
+
+@3392 カヲル
+ja: 遺言だよ
+en: These are my last words.
+
+@3428 シンジ
+ja: …………
+en: ......
+
+@3464 カヲル
+ja: さあ、ボクを消してくれ。そうしなければキミらが消えることになる。滅びの時を免れ、未来を与えられる生命体はひとつつしか、選ばれないんだ
+en: Now, destroy me. If you don't, you will all be destroyed. One form of life will escape the hour of ruin and be given a future. Only one can be chosen.
+
+@3562 シンジ
+ja: …………
+en: ......
+
+@3598 カヲル
+ja: そして、キミは死すべき存在ではない
+en: And you are not the one who should die.
+
+@3647 カヲル
+ja: キミたちには、未来が必要だ
+en: Your people need a future.
+
+@3692 シンジ
+ja: …………
+en: ......
+
+@3728 カヲル
+ja: ありがとう。キミに逢えて、うれしかったよ
+en: Thank you. I'm glad I met you.
+
+@4061 カヲル
+ja: ……なぜだ、シンジ君？
+en: ...Why, Shinji?
+
+@4104 シンジ
+ja: ……できないよ……キミを殺すなんて、ボクにはできないよ！
+en: ...I can't do it... I can't bring myself to kill you!
+
+@4163 カヲル
+ja: ボクを殺さなければ、キミたちが死ぬ。それでいいのかい？
+en: If you don't kill me, you will all die. Is that what you want?
+
+@4222 シンジ
+ja: ……わかんないよ！　どうして一緒に生きて行けないんだよ！　友だちを殺して、自分たちが生き残ったからって、そんなの全然うれしくないよ！
+en: ...I don't know! Why can't we both just go on living, together?! If I have to kill a friend so the rest of us can survive, how am I supposed to be happy about that?!
+
+@4320 カヲル
+ja: シンジ君……
+en: Shinji...
+
+@4358 シンジ
+ja: 好きなんだよ、カヲル君……キミが父さんや加持さんを殺した犯人だとしても……人類を滅ぼす死徒だったとしても……ボクはキミが好きなんだ！　ボクたちは、友だちじゃないか！
+en: I love you, Kaworu... Even if you're the one who killed my father and Kaji... Even if you're an Angel who'll wipe out the human race... I love you! We're friends, aren't we?!
+
+@4472 カヲル
+ja: ボクはキミに逢うために生まれて来たのかもしれない
+en: Perhaps I was born to meet you.
+
+@4528 シンジ
+ja: カヲル君……
+en: Kaworu...
+
+@4566 カヲル
+ja: やはり、ボクは死ななくてはならない。ボクもキミが好きだ……大切な友だちを死なせたくない。早く殺してくれ
+en: So I really do have to die. I love you, too... You're a dear friend, and I don't want you to die. Please, kill me. Hurry.
+
+@4649 シンジ
+ja: いやだよ！
+en: I won't!
+
+@4686 カヲル
+ja: 時間がないんだ……これはボクの、友だちとしての、心からのお願いだ……
+en: There's no time... I'm asking you this as your friend, with all my heart...
+
+@4752 カヲル
+ja: ボクを殺してくれ、シンジ君……
+en: Kill me, Shinji...
+
+@4799 シンジ
+ja: いやだ……絶対にいやだ！　一緒に生きようよ、カヲル君！
+en: No... Never! We can live, Kaworu! Together!
+
+@4858 カヲル
+ja: ……シンジ君……
+en: ...Shinji...
+
+@5057 シンジ
+ja: エヴァ乙型！！
+en: It's the Type-B!!
+
+@5165 シンジ
+ja: カヲル君！！
+en: Kaworu!!
+
+@5587 日向
+ja: エヴァ出現！！　初号機とゼーレの乙型です！
+en: Evas sighted!! It's Unit-01 and SEELE's Type-B!
+
+@5661 ミサト
+ja: いつの間に乙型が！？　反応はなかったわよ！
+en: When did the Type-B get here?! We never picked up a signal!
+
+@5734 冬月
+ja: 零号機と弐号機はどうなっている？
+en: What's the status of Unit-00 and Unit-02?
+
+@5802 青葉
+ja: レイとアスカ搭乗しました。共に損傷率４０％を超えていますが、動きます！
+en: Rei and Asuka are aboard. Both Evas are over 40% damaged, but they can still move!
+
+@5868 冬月
+ja: 出せ。総力戦だ！
+en: Send them out. Hold nothing back!
+
+@6032 アスカ
+ja: シンジ！
+en: Shinji!
+
+@6091 レイ
+ja: 碇君
+en: Ikari.
+
+@6154 カヲルの声
+ja: もうすぐボクの心は消える……シンジ君、頼む……ボクが出来ることは、もう死ぬことだけなんだ……
+en: Soon my mind will be gone... Shinji, please... All I can do now is die...
+
+@6234 エヴァ乙型
+ja: グオオオオオオオオッ！！（叫び）
+en: GRROOOOOOOOAAAR!!
+
+@6290 シンジ
+ja: カヲル君！！
+en: Kaworu!!
+
+@6413 シンジ
+ja: アスカ、綾波さん……絶対に手を出さないで……
+en: Asuka, Ayanami... Stay out of this, no matter what...
+
+@6491 アスカ
+ja: でも！
+en: But...!
+
+@6526 シンジ
+ja: 手を出すなって言ってるんだ！
+en: I said stay out of it!
+
+@6595 レイ
+ja: 碇君……
+en: Ikari...
+
+@6628 シンジ
+ja: この戦いは……この死徒だけは、ボクが倒す！
+en: This fight... I'll be the one to beat this Angel!
+
+@6753 シンジ
+ja: カヲル君……行くよ！
+en: Kaworu... I'm coming!

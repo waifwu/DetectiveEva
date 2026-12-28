@@ -1,0 +1,19 @@
+@65 ケンスケ
+ja: それと、キミは噂の転校生だろ？　この街に明るくないだろうから、地図を買ったほうがいいね
+en: By the way, you're that transfer student, right? You can't know your way around yet, so you'd better buy a map.
+
+@150 シンジ
+ja: 地図……
+en: A map...
+
+@184 ケンスケ
+ja: 捜査の必需品だぜ。本屋に行けば手に入るはずだよ
+en: No investigation without one! They should have them at the bookstore.
+
+@249 シンジ
+ja: うん。色々ありがとう！
+en: Okay. Thanks for everything!
+
+@354 本屋の店員
+ja: 第３新東京市の地図？　ごめんなさい……あいにく売り切れてるの。明日には入荷すると思うけど
+en: A map of Tokyo-3? I'm sorry... We've just sold out. We should have more in tomorrow, though.

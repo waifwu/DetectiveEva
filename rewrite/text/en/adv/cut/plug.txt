@@ -1,0 +1,131 @@
+@150 シンジ
+ja: ああっ！！
+en: Aaah!!
+
+@231 ミサト
+ja: どうして、この２人がこんなところにいるのよ！
+en: What are those two doing out here?!
+
+@304 シンジ
+ja: ミサトさん、このまま戦ったら巻き込んじゃいます！
+en: Misato, if I keep fighting, they'll get caught up in it!
+
+@399 碇
+ja: かまわん。戦闘を続けろ
+en: I do not care. Continue the battle.
+
+@432 シンジ
+ja: でも死んじゃうよ！
+en: But they'll die!
+
+@461 碇
+ja: 避難勧告は出ている。我々に責任はない
+en: An evacuation advisory is in effect. We bear no responsibility.
+
+@501 シンジ
+ja: ボクたちは何のために戦ってるんだよ？　ヒトを守るためじゃないの！？
+en: What are we even fighting for? Isn't it to protect people?!
+
+@554 碇
+ja: そうだ。２人の命を救うためにエヴァを失うわけにはいかん
+en: It is. And we cannot afford to lose an Eva to save two lives.
+
+@603 シンジ
+ja: できないよ！　何か手はないの、ミサトさん！？
+en: I can't do it! Isn't there some other way, Misato?!
+
+@647 ミサト
+ja: ……戦いなさい、シンジ君！
+en: ...Fight, Shinji!
+
+@682 シンジ
+ja: ミサトさんまでそんなこと！
+en: Not you too, Misato!
+
+@717 ミサト
+ja: 甘えないで！　あなたはそういう仕事をしてるのよ！
+en: Don't be a child! This is the job you do!
+
+@763 シンジ
+ja: ……うわぁぁぁぁぁ……！
+en: ...Aaaaaaaah...!
+
+@1009 レイ
+ja: 危ない！
+en: Look out!
+
+@1056 レイ
+ja: くっ！！　ＡＴフィールド、全開！
+en: Ngh!! A.T. Field at full power!
+
+@1156 シンジ
+ja: 綾波さん！！
+en: Ayanami!!
+
+@1183 レイ
+ja: 早く２人を！
+en: Hurry, get those two!
+
+@1251 シンジ
+ja: ２人とも、早く乗って！
+en: You two, get in, quick!
+
+@1310 トウジ
+ja: て、転校生！
+en: N-new kid!
+
+@1338 シンジ
+ja: 早く！！
+en: Hurry!!
+
+@1471 マヤ
+ja: エヴァ初号機、神経系統に異常発生！
+en: Malfunction in Unit-01's nervous system!
+
+@1526 リツコ
+ja: 異物を２つも挿入したからよ。神経パルスにノイズが混じってるんだわ
+en: It's because he let two foreign bodies into the plug. They're causing noise in the nerve pulses.
+
+@1596 青葉
+ja: シンクロ率低下！
+en: Sync rate dropping!
+
+@1642 日向
+ja: 零号機のＡＴフィールド、これ以上はもちません！
+en: Unit-00's A.T. Field can't hold out any longer!
+
+@1703 ミサト
+ja: 何を考えてるの！？
+en: What is he thinking?!
+
+@1820 ケンスケ
+ja: これが……これがエヴァの中！
+en: So this... this is the inside of an Eva!
+
+@1882 トウジ
+ja: すまん、転校生……！
+en: Sorry, new kid...!
+
+@1939 シンジ
+ja: 黙ってて！！
+en: Be quiet!!
+
+@2016 ミサト
+ja: シンジ君、これ以上は戦えないわ！　撤退しなさい！
+en: Shinji, you can't go on fighting! Fall back!
+
+@2062 シンジ
+ja: …………
+en: ......
+
+@2111 シンジ
+ja: うぅ……うわぁぁぁぁぁぁぁ！！
+en: Ngh... Waaaaaaaaah!!
+
+@2260 シンジ
+ja: 綾波さん、今だ！
+en: Ayanami, now!
+
+@2314 レイ
+ja: 了解
+en: Understood.

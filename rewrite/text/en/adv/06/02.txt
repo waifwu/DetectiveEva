@@ -1,0 +1,223 @@
+@845 シンジ
+ja: ……よかった。ボク、消えてないみたいだ
+en: ...Thank goodness. I guess I didn't vanish.
+
+@895 レイ
+ja: そうね
+en: No, you didn't.
+
+@951 アスカ
+ja: ちぇっ……このレーンが死徒だっていう線はハズレみたいね
+en: Darn... Looks like this lane isn't the Angel after all.
+
+@1025 シンジ
+ja: 『ちぇっ』って……ひどいよ、アスカ……
+en: "Darn"...? That's mean, Asuka...
+
+@1222 国分寺
+ja: えと……捜査は終わりですか？　このレーン、異常なしですか？
+en: Um... Are you done investigating? There's nothing wrong with the lane, then?
+
+@1298 アスカ
+ja: 異常ないとは言い切れないけど、とりあえずの調査は終了よ。後片付けよろしく
+en: I wouldn't go that far, but we're through checking it for now. Clean up here, will you?
+
+@1366 国分寺
+ja: ……はい
+en: ...All right.
+
+@1438 アスカ
+ja: いったん、ロビーに行くわ。仕切り直しよ
+en: Let's head back to the lobby for now. We need a new plan.
+
+@1527 レイ
+ja: どう仕切り直すの？
+en: What's the new plan?
+
+@1583 アスカ
+ja: それをこれから考えるんでしょう！？　行くわよ！
+en: That's what we're about to figure out! Let's go!
+
+@1846 レイ
+ja: ……で、どう仕切り直すの？
+en: ...So. What's the new plan?
+
+@1912 アスカ
+ja: うるさいわね！　今、考えてるんだから……
+en: Oh, shut up! I'm thinking...
+
+@1985 シンジ
+ja: でも、問題の第１０レーンでボウリングをしてみても、何も起こらなかったわけだし
+en: Well, we even tried bowling on Lane 10, and nothing happened, so...
+
+@2141 アスカ
+ja: 何！？
+en: Now what?!
+
+@2191 シンジ
+ja: ネルフシーバーが反応してる！？
+en: The transceiver's picking up a signal?!
+
+@2252 レイ
+ja: 近いわね……というか、死徒の反応は……まさに今ここで出ている
+en: It's close... No. The Angel's signal is coming from right here, right now.
+
+@2314 アスカ
+ja: なんですってぇ！？
+en: You're kidding! Here?!
+
+@2438 アスカ
+ja: 何！？　死徒が出たの！？
+en: Whoa! What was that?! Is it the Angel?!
+
+@2496 レイ
+ja: 違うわ。外
+en: No. That came from outside.
+
+@2548 アスカ
+ja: え？
+en: Huh?
+
+@3910 アスカ
+ja: 塔が１本増えてる！？
+en: There's another tower?!
+
+@3994 シンジ
+ja: ホントだ……
+en: You're right...
+
+@4074 カヲル
+ja: この９本目の『塔』はさっきここでパターン青が検出されたのとほぼ同時に現れた。今回の一連の事件と、この『新吉祥寺ボウル』が関係あるという、何よりの証拠だと思わないかい？　シンジくん？　いや、もっとはっきり言えば、このボウリング場自体が死徒なんだ
+en: This ninth "Tower" appeared just now, at nearly the same moment Pattern Blue was detected here. What better proof could there be, Shinji, that these incidents are tied to New Kichijoji Bowl? In fact, let me be blunt: this bowling alley itself is the Angel.
+
+@4276 シンジ
+ja: い、いや、それは……どうかな
+en: W-well, I... don't know about that.
+
+@4343 カヲル
+ja: 死徒と戦うには、常に迅速な対応が必要とされる。これ以上無用な犠牲を出さないためには、このボウリング場を破壊するのが１番早い
+en: Against Angels, one must always act swiftly. And the quickest way to prevent any more needless casualties is to destroy this bowling alley.
+
+@4457 シンジ
+ja: 破壊！？
+en: Destroy it?!
+
+@4514 カヲル
+ja: シンジくん、君ならわかってくれるよね？
+en: Surely you of all people understand, Shinji?
+
+@4586 シンジ
+ja: わからない！　ボクにはわからないよ！　カヲルくん！　このボウリング場の中には、トウジたちがいるかもしれないんだよ！？
+en: No, I don't! I don't understand at all, Kaworu! Toji and the others might be inside this bowling alley!
+
+@4697 アスカ
+ja: そ、そうよ！　無用な犠牲を避けるっていうんなら、まず行方不明になった連中を見つけてからにしなさい！
+en: Th-that's right! If you're so worried about needless casualties, then start by finding the people who've gone missing!
+
+@4799 シンジ
+ja: アスカの言うとおりだと思う。それに……いくらなんでも、このボウリング場そのものが死徒、っていうことはないんじゃないかな
+en: I think Asuka's right. And besides... isn't it kind of a stretch to say the bowling alley itself is the Angel?
+
+@4911 カヲル
+ja: へえ？　それじゃ、シンジくん。君には、死徒の正体がわかってるのかい？
+en: Oh? Then tell me, Shinji. Do you know what the Angel really is?
+
+@4998 シンジ
+ja: そ、それは……た、たぶん、わかってると思う……
+en: W-well... P-probably. I think I do...
+
+@5095 アスカ
+ja: ちょっと、バカシンジ！　ホントにわかってるの？
+en: Psst! Stupid Shinji! Do you actually know?
+
+@5178 シンジ
+ja: じ、実は、まだ、はっきりとは……
+en: T-to be honest... I'm not sure yet...
+
+@5254 アスカ
+ja: アンタ、ほんとにバカぁ！？
+en: What are you, seriously stupid?!
+
+@5320 カヲル
+ja: 何をもめているのかな？　死徒はどこにいるんだい？　シンジくん？
+en: What are you two squabbling about? Where is the Angel hiding, Shinji?
+
+@5425 シンジ
+ja: え？　え、えーと……い、今までの手がかりを考えると……死徒はたぶん……
+en: Huh? Um, uh... G-going by the clues we have so far... the Angel is probably...
+
+@5492 カヲル
+ja: たぶん？
+en: Probably?
+
+@5685 シンジ
+ja: ここの店長が……死徒なのかも知れない
+en: The manager here... might be the Angel.
+
+@5780 レイ
+ja: あの国分寺とかいう人？
+en: That man called Kokubunji?
+
+@5847 アスカ
+ja: そっか！　あいつ、最初から怪しいと思ってたのよね！
+en: Of course! I knew there was something fishy about him from the start!
+
+@5928 カヲル
+ja: なるほど。彼ならば、最初の失踪事件のときから、ずっとここにいたわけだからね
+en: I see. He has indeed been here ever since the first disappearance.
+
+@6043 シンジ
+ja: そういうことなんだ。死徒でないにしても、彼は何かを隠しているかも知れない。とにかく、もう１度国分寺さんに話を聞いてみたいんだ。いいだろう？　カヲルくん
+en: Exactly. And even if he's not the Angel, he might be hiding something. Anyway, I want to talk to Mr. Kokubunji one more time. That's okay, isn't it, Kaworu?
+
+@6174 カヲル
+ja: わかったよ。だけど、手短にお願いしたいね
+en: Very well. But do keep it short.
+
+@6250 アスカ
+ja: あいつは店の中にいるはずよ！　今度こそしょっ引いてやる！
+en: He should be inside! This time I'm hauling him in for sure!
+
+@6403 シンジ
+ja: 死徒はボールに化けてるんじゃ……ないかな？
+en: Maybe the Angel's disguised as... a bowling ball?
+
+@6502 カヲル
+ja: ボールが死徒だって？　シンジくんの発想はユニークだね
+en: The Angel, a bowling ball? What a unique mind you have, Shinji.
+
+@6583 レイ
+ja: でも、ボールなら、失踪事件のどの現場にもあったはずよ
+en: Still, every time someone disappeared, there would have been a ball nearby.
+
+@6665 カヲル
+ja: ふむ……
+en: Hmm...
+
+@6724 レイ
+ja: もっとも、失踪した人たちが同じボールをつかったのかどうか、そもそもボールを使ったのかどうかはわからないけど
+en: But we don't know if the people who vanished all used the same ball. Or if they used one at all.
+
+@6833 シンジ
+ja: ……それもそうだね
+en: ...Good point.
+
+@6898 アスカ
+ja: 何をぐちゃぐちゃ言ってんのよ！　ボールが死徒のはずないじゃない！　怪しいのは、あの国分寺って店長よ！
+en: What are you guys babbling about?! There's no way the Angel's a ball! If anybody's fishy, it's that manager, Kokubunji!
+
+@7026 カヲル
+ja: ほぉ……
+en: Oh...?
+
+@7086 アスカ
+ja: バカシンジは放っておいて、この私があいつをとっ捕まえて正体を暴いてやるわ！　それでどう、査察官さん！？
+en: Forget Stupid Shinji. I'll nab that guy myself and expose him for what he really is! How's that sound, Mr. Inspector?!
+
+@7171 カヲル
+ja: ……いいだろう。多少の時間はある。その間にできるものなら、やってみたまえ
+en: ...Very well. We do have a little time. If you can manage it in that time, by all means, try.
+
+@7263 アスカ
+ja: やってやるわよ！　ファースト！　バカシンジ！　私について来なさい！
+en: Oh, I'll do it, all right! First! Stupid Shinji! Follow me!

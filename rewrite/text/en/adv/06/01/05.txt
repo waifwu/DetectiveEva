@@ -1,0 +1,91 @@
+@611 客Ａ
+ja: 中学生の３人連れ？　……そういえば、いたような気もするけど……覚えてないなあ
+en: Three junior high kids? ...Come to think of it, I might've seen them... but I don't really remember.
+
+@732 アスカ
+ja: どうみても宣伝効果あるじゃない！　張り紙無いのは忘れただけで、やっぱりあの店長の仕業よ！
+en: Anyone can see those pins are great advertising! I knew that manager was behind this! He just forgot to put a sign on them, that's all!
+
+@846 レイ
+ja: じゃあ、取調べする？　無駄だと思うけど
+en: Should we interrogate him, then? I think it would be pointless.
+
+@954 アスカ
+ja: ファースト、あんたケンカ売ってるわけ？！
+en: Are you trying to pick a fight with me, First?!
+
+@1065 シンジ
+ja: まあまあ、今は店長よりもトウジ達を探すのが先だよ
+en: Come on, you two. The manager can wait. Right now, we need to find Toji and the others.
+
+@1156
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1207
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1258
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1338 シンジ
+ja: とりあえず、青葉さんたちに報告しなくちゃ
+en: Anyway, we've got to report to Aoba and the others.
+
+@1398 レイ
+ja: そうね。第１０レーンにいるはずよ
+en: Yes. They should be at Lane 10.
+
+@1475
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1553 シンジ
+ja: （店長さん、ここにはいないみたいだ……）
+en: (Looks like the manager's not here...)
+
+@1591 シンジ
+ja: （さっきまでいたのに、どこいったんだろう？）
+en: (He was around just a minute ago. Where did he go?)
+
+@1655
+ja: 会話
+en: Talk
+
+@1783 シンジ
+ja: （大勢の人が楽しそうにボウリングをしているのが見える……アスカの言う通り宣伝効果あったのかな）
+en: (Look at all these people having a great time bowling... Maybe those pins really were good advertising, like Asuka said.)
+
+@1891
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1942
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1993
+ja: セリフ追加待ち
+en: (line to be added)
+
+@2071 シンジ
+ja: （お客が減った様子はないな……）
+en: (It's still just as packed as before...)
+
+@2126 シンジ
+ja: （っていうか、さらに増えてる気が……）
+en: (If anything, I think there are even more people now...)
+
+@2206
+ja: セリフ追加待ち
+en: (line to be added)
+
+@2283 シンジ
+ja: （店長さんは……いないな。トイレにでも行ってるのかな？）
+en: (The manager's... not here. Maybe he went to the bathroom or something?)
+
+@2353
+ja: 調べる
+en: Examine

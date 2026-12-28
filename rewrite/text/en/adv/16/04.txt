@@ -1,0 +1,179 @@
+@105 シンジ
+ja: （いたっ、ミサトさんと葛城博士だ）
+en: (There they are! Misato and Dr. Katsuragi.)
+
+@204 シンジ
+ja: ミサトさん、葛城博士！　無事でよかった……
+en: Misato, Dr. Katsuragi! Thank goodness you're safe...
+
+@304 ミサト
+ja: シンジ君、リツコは……？
+en: Shinji, what about Ritsuko...?
+
+@368 アスカ
+ja: 死んだわ……自分の銃で……
+en: She's dead... She used her own gun...
+
+@433 ミサト
+ja: ……そう……それで、どうしたの、３人ともあたしに用があったみたいだけど？
+en: ...I see... But there's something else, isn't there? All three of you came to find me...
+
+@519 レイ
+ja: 赤木博士が死ぬ間際、気になることを言ったから……
+en: Just before she died, Dr. Akagi said something that bothers us...
+
+@594 ミサト
+ja: 気になること……？
+en: Something that bothers you...?
+
+@647 リツコの声
+ja: ミサトに伝えて……バカねって……
+en: Tell Misato... she's a fool...
+
+@692 リツコの声
+ja: それから、ごめんなさいって……
+en: And... that I'm sorry...
+
+@758 ミサト
+ja: ……リツコが……？
+en: ...Ritsuko said that...?
+
+@837 シンジ
+ja: それで、心配になって、２人を探してたんです
+en: So we got worried and came looking for the two of you.
+
+@910 ミサト
+ja: 大丈夫よ、リツコは素直じゃないだけだから
+en: It's all right. Ritsuko never could just say what she really felt, that's all.
+
+@981 アスカ
+ja: そうかしら？　あれはもう、私たちの知ってるリツコじゃなかったわ……
+en: You think so? That wasn't the Ritsuko we knew anymore...
+
+@1046 ミサト
+ja: 付き合いはあたしのほうがずっと長いのよ。まあ、とにかくここで考えても始まらないわ。とにかく、一旦本部に戻りましょう
+en: I've known her a lot longer than you have. Anyway, standing around here thinking won't get us anywhere. Let's head back to HQ for now.
+
+@1183 葛城博士
+ja: ううう……
+en: Uuugh...
+
+@1219 一同
+ja: ！！？
+en: ?!
+
+@1302 ミサト
+ja: お父さん！？　どうしたの？
+en: Dad?! What's wrong?
+
+@1395 葛城博士
+ja: ううう……ううううっ！！！
+en: Uuugh... Uuuuuugh!!!
+
+@1509 シンジ
+ja: 死徒の反応だ！　まさか……！
+en: An Angel signal! It can't be...!
+
+@1613 葛城博士
+ja: うがあああああああああああッ！！
+en: GAAAAAAAAAAAGH!!
+
+@1797 シンジ
+ja: これは、Ｓ２機関！　まさか、サルベージの確率を上げるために！？
+en: That's an S2 Engine! She used it to give the salvage a better chance?!
+
+@1881 レイ
+ja: 赤木博士の最後の言葉、このことを言っていたのね
+en: So this is what Dr. Akagi's last words meant.
+
+@1958 アスカ
+ja: あの女、最低じゃないの！
+en: How low can that woman GET?!
+
+@2044 葛城博士
+ja: ぐあああああああああああ……！
+en: Graaaaaaaaaagh...!
+
+@2113 ミサト
+ja: お父さん……！
+en: Dad...!
+
+@2152 シンジ
+ja: ミサトさん、お父さんを止める方法はないんですか！
+en: Misato, isn't there any way to stop him?!
+
+@2208 ミサト
+ja: ……ない！　あったとしても、リツコが死んだ今、もうどうにもならない！
+en: ...There isn't! And even if there were, Ritsuko's dead! It's hopeless now!
+
+@2274 アスカ
+ja: どうなっちゃうのよ！
+en: What's going to happen to him?!
+
+@2316 ミサト
+ja: 決まってるでしょ！　Ｓ２機関に取り込まれたヒトは……死徒になるのよ！
+en: What do you think?! A human absorbed by an S2 Engine... becomes an Angel!
+
+@2430 シンジ
+ja: やめてよ、ミサトさん！
+en: Don't do it, Misato!
+
+@2473 ミサト
+ja: 止めないで、シンジ君！　こうなった以上、もうお父さんを元に戻す方法はないわ！　せめて、ヒトに被害を及ぼす前に……！
+en: Don't stop me, Shinji! It's too late, there's no way to turn Dad back! At least let me do it before he hurts anyone...!
+
+@2562 シンジ
+ja: でも！　ダメだよ！　お父さんを殺すなんて、そんなの辛すぎるよ！
+en: But you can't! Killing your own father... How could anyone bear that?!
+
+@2625 ミサト
+ja: それがあたしの仕事なのよ！　どきなさい、シンジ君！
+en: That's my job! Get out of the way, Shinji!
+
+@2682 シンジ
+ja: イヤだ！　絶対にイヤだ！
+en: No! I won't! I'll never let you!
+
+@2727 葛城博士
+ja: ミ、ミサト……私を……殺してくれ……頼む……
+en: M-Misato... Kill... me... I beg you...
+
+@2781 ミサト
+ja: お父さん……
+en: Dad...
+
+@2820 葛城博士
+ja: 私は、もう……ううっ……うがあああああああああ！
+en: I'm already... Ngh... Gaaaaaaaaaagh!
+
+@2876 ミサト
+ja: お父さん！！
+en: DAD!!
+
+@3051 ミサト
+ja: ……撃てない……私には……撃てないよっ！お父さん！
+en: ...I can't shoot... I can't... I can't shoot you, Dad!
+
+@3109 葛城博士
+ja: うおおおおおおおおおおお……！！
+en: Raaaaaaaaaaaagh...!!
+
+@3222 ミサト
+ja: お父さぁぁぁぁぁぁぁぁぁん！！
+en: DAAAAAAAAAD!!
+
+@3558 ミサト
+ja: シンジ君……アスカ、レイ……死徒を……お父さんを倒して……エヴァンゲリオンで！
+en: Shinji... Asuka, Rei... Take the Evangelions and bring down the Angel... Bring down my dad!
+
+@3665 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@3721 ミサト
+ja: これは……命令よ！！
+en: That's... an order!!
+
+@3904 ミサト
+ja: エヴァンゲリオン……発進！
+en: Evangelions... launch!

@@ -1,0 +1,211 @@
+@221 ヒカリ
+ja: あら碇君、まだ帰ってなかったの？
+en: Oh, Ikari. You haven't gone home yet?
+
+@291 シンジ
+ja: 委員長こそ、ずっとピアノの練習を？
+en: Neither have you, Class Rep. Have you been practicing the piano this whole time?
+
+@362 ヒカリ
+ja: うん、夢中になっちゃって
+en: Yeah, I kind of got carried away.
+
+@410 シンジ
+ja: でも、ここ、理科準備室だけど？
+en: But isn't this the science prep room?
+
+@461 ヒカリ
+ja: 明日の授業でやる実験の準備を手伝うように先生に言われてたんだけど……もう帰っちゃったみたい。怒られちゃうかな
+en: I was supposed to help a teacher set up an experiment for tomorrow's class, but... I guess they went home already. Think I'll get in trouble?
+
+@568 シンジ
+ja: 大丈夫だよ。委員長はいつもちゃんとしてるから。ところで、怪しい人を見たり、妙な物音を聞いたりしなかった？
+en: You'll be fine. You're always so responsible. Listen, have you seen anyone suspicious, or heard any strange noises?
+
+@674 ヒカリ
+ja: えっ……特に何もなかったけど、まさか……また事件？
+en: Huh...? No, not really. Wait... don't tell me it's happening again?
+
+@752 シンジ
+ja: 死徒が学校に潜入したみたいなんだ。だから、気をつけて
+en: It looks like an Angel's gotten into the school. So be careful, okay?
+
+@832 ヒカリ
+ja: う、うん……
+en: O-okay...
+
+@1427 シンジ
+ja: あれ……委員長。こんなとこで何してるの？
+en: Huh...? Class Rep. What are you doing in here?
+
+@1503 ヒカリ
+ja: あ、碇君。あの……お花をね、ちょっと……
+en: Oh, Ikari. I was just, um... the flowers...
+
+@1559 シンジ
+ja: 花？
+en: Flowers?
+
+@1615 レイ
+ja: 那智先生のためね
+en: For Ms. Nachi.
+
+@1659 ヒカリ
+ja: ……ええ。キョウコ先生、担任は持ってなかったし、音楽室にはまだ近寄れないでしょ？　だから……
+en: ...Yes. Ms. Kyoko didn't have her own homeroom, and we can't go near the music room yet, right? So...
+
+@1760 シンジ
+ja: 委員長……大丈夫？
+en: Class Rep... are you okay?
+
+@1805 ヒカリ
+ja: うん……
+en: Yeah...
+
+@2532 シンジ
+ja: もし不審な人とか物とか見つけたら絶対に近づかないようにね
+en: If you see anyone or anything suspicious, stay away, no matter what, okay?
+
+@2600 ヒカリ
+ja: うん、わかったわ
+en: Okay, I will.
+
+@2697 ヒカリ
+ja: 私、事件解決の役に立つならなんでも協力する……それが先生のためになると思うの
+en: If there's any way I can help solve the case, I'll do it... I think that's the best thing I can do for Ms. Kyoko.
+
+@2775 シンジ
+ja: ありがとう
+en: Thank you.
+
+@2886 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@2945 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@3000 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@3074 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@3137 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@3187 シンジ
+ja: ………………
+en: ......
+
+@3277 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@3326 レイ
+ja: うん
+en: Yes.
+
+@3422 レイ
+ja: 現場検証に行きましょう
+en: Let's go examine the scene.
+
+@3473 シンジ
+ja: ２－Ａの教室だったね
+en: Class 2-A, right?
+
+@3572 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+en: Sorry, Ayanami, but is it okay if I go check on Class Rep?
+
+@3640 レイ
+ja: 構わないわ
+en: I don't mind.
+
+@3685 シンジ
+ja: ありがとう
+en: Thanks.
+
+@3778 レイ
+ja: 時間がないわ。早く現場を見て回りましょう
+en: There's no time to lose. Let's go look over the scenes.
+
+@3838 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@3889
+ja: 会話
+en: Talk
+
+@4038 シンジ
+ja: （……部屋に怪しい所はない。委員長もいつもどおり。問題なさそうだ……）
+en: (...Nothing suspicious in the room. Class Rep's the same as ever, too. No problems here, I guess...)
+
+@4159 シンジ
+ja: （特に問題なさそうだな）
+en: (Doesn't look like there's any problem here.)
+
+@4285 シンジ
+ja: （名前はわからないけど、綺麗な花が花瓶に活けられ、亡き先生の机を飾っている）
+en: (There's a vase of pretty flowers on the late Ms. Nachi's desk. I don't know what they're called, though.)
+
+@4364 レイ
+ja: あれはカンガルーアイビーという花よ
+en: Those are called kangaroo ivy.
+
+@4423 シンジ
+ja: カンガルー？
+en: Kangaroo?
+
+@4470 レイ
+ja: 信頼、永遠の愛、友情が花言葉
+en: In the language of flowers, it means trust, eternal love, and friendship.
+
+@4526 シンジ
+ja: ……委員長、顔には出さないけど本当は泣きたいくらい辛いんだろうな
+en: ...Class Rep doesn't let it show, but she must be hurting. I bet she really just wants to cry.
+
+@4599 レイ
+ja: …………
+en: ......
+
+@4689 シンジ
+ja: 早く死徒を見つけないと
+en: I have to find the Angel, and fast.
+
+@4741 レイ
+ja: 行きましょう
+en: Let's go.
+
+@4844 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@4915 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@4961 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@5095 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+en: (Right now, I should be looking into the new victim.)
+
+@5206 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+en: (There's nothing left to look into. We've already examined the scene...)
+
+@5325 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう１度全部見てみよう）
+en: (There's no time to look around here. We should go over all the murder scenes again.)
+
+@5403
+ja: 調べる
+en: Examine

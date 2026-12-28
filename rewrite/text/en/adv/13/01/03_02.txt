@@ -1,0 +1,63 @@
+@97 アスカ
+ja: どう、シンジ？　何か気になることはあった？
+en: Well, Shinji? Anything seem off to you?
+
+@171 シンジ
+ja: あった、っていうか、気になることだらけだけど……特に気になるのは……
+en: Anything? More like everything... But what bothers me most is...
+
+@423
+ja: （せっかく２人が調査してきてくれたんだ。話を聞かなくちゃ）
+en: (They went out and did all this investigating for me. I'd better hear what they've got to say.)
+
+@723 アスカ
+ja: ちょっとちょっと、せっかく情報持ってきてあげたんだから、私たちの話を聞いてよ
+en: Hey! We went to all this trouble to bring you information. The least you can do is listen!
+
+@821 シンジ
+ja: あ、ごめん。ちゃんと聞くよ
+en: Oh, sorry. I'm listening.
+
+@914 レイ
+ja: 碇君、何をしているの？
+en: Ikari, what are you doing?
+
+@984 シンジ
+ja: う、うん……ちょっと緊張しちゃって。話はちゃんと聞くよ
+en: Uh, well... I'm just a little nervous. I'll listen, I promise.
+
+@1654 シンジ
+ja: 加持さんがスパイだって話……これについて、もう少し詳しく聞きたいところだな……
+en: The story about Kaji being a spy... I'd like to hear a little more about that...
+
+@1749 アスカ
+ja: 今、わかってるのはここまでよ。あの短時間でこれだけの情報を集めるのは、大変だったんだからね！
+en: That's all we know so far. Do you have any idea how hard it was to dig up this much in so little time?!
+
+@1959 シンジ
+ja: ミサトさんのことが気になる……態度が急に変わったのは、留守電のどの部分を聞いたときだったか、わかるかな？
+en: I'm wondering about Misato... Her whole attitude suddenly changed. Could you tell which part of the voicemail she was listening to when it happened?
+
+@2066 レイ
+ja: ……あの人、ああ見えて、なかなか顔に本心を出さないから。加持さんの留守番メッセージがあるって伝えたときには驚いた顔をしたけど、聞き始めてからは無表情だった
+en: ...She is not as easy to read as she seems. When I told her there was a message from Kaji, she looked surprised. But once she started listening, her face went blank.
+
+@2310 シンジ
+ja: やっぱり、加持さんの残した留守電かな……これがカギになってるような気がする
+en: I keep coming back to the voicemail Kaji left... I have a feeling that's the key.
+
+@2403 アスカ
+ja: でも、聞いた限りじゃ、特別な何かがあるとは思えなかったけど？
+en: But I listened to it too, and nothing special jumped out at me.
+
+@2467 シンジ
+ja: 確かにそうだけど……でも、何もないのが逆に気になるって言うか……０時２分ってことは、事件直前だよ。わざわざ、こんなメッセージを残すために、電話するかな？
+en: True... But that's sort of what bothers me. I mean, 12:02 a.m. must've been right before the murder. Would he really go out of his way to call just to leave a message like this?
+
+@2593 アスカ
+ja: そういわれれば……
+en: Now that you mention it...
+
+@2657 レイ
+ja: もう１度、このメッセージを聞いて、考えてみましょう
+en: Let's listen to the message again and think it over.

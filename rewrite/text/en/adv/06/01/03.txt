@@ -1,0 +1,283 @@
+@233 国分寺
+ja: えーと、私が店長の国分寺ですけど……え？でっかいボウリングピン？　ああ、今、ニュースで見てましたよ
+en: Um, I'm Kokubunji, the manager... Huh? Giant bowling pins? Oh, yes, I was just watching that on the news.
+
+@341 アスカ
+ja: そう。だったら話が早いわ。あれは、あんたの店が宣伝用にしかけたことなんでしょ？　白状しなさい！
+en: Good. That makes this easy. You rigged those things up to advertise this place, didn't you? Confess!
+
+@468 国分寺
+ja: え？　えええええ～！？　ちょっと待ってくださいよ！　そんなこと、できるわけないでしょ！　あんなでっかい看板を作れるほど、ウチは儲かってませんって！
+en: Huh? Whaaaaat?! Now wait just a minute! How could I possibly do that?! We don't make nearly enough here to build a sign that huge!
+
+@599 レイ
+ja: そうね。ここ数ヶ月間の帳簿を見たわ。この稼ぎでは、とても無理
+en: True. I looked at the books for the past few months. With these earnings, he could never afford it.
+
+@688 シンジ
+ja: そっか。そういえば、ケンスケもここはいつも空いてるって言ってたし
+en: Oh, yeah. Kensuke did say this place is always empty.
+
+@756 国分寺
+ja: ……そ、そう！　認めたくはないけど、とても無理です～！
+en: ...Th-that's right! I hate to admit it, but I could never afford it!
+
+@837 シンジ
+ja: それに、あのピンには店の名前なんかどこにも入ってなかったよ？　そんな看板を立てたって、ムダじゃない
+en: Besides, those pins didn't have the name of this place on them anywhere. What good is a sign like that?
+
+@945 アスカ
+ja: う……
+en: Urk...
+
+@1029 レイ
+ja: 結論は出たみたいね。帰りましょう
+en: We seem to have our answer. Let's go back.
+
+@1101 シンジ
+ja: そうだよ。アスカ、帰ろう
+en: She's right. Let's go, Asuka.
+
+@1186 アスカ
+ja: こ、この次は、必ず白状させてみせるわよ！覚えときなさい！
+en: N-next time, I WILL make you confess! Don't you forget it!
+
+@1526 国分寺
+ja: ま、またあんたですか！？　私の疑いは晴れたんでしょ？
+en: Y-you again?! I thought I'd been cleared!
+
+@1646 アスカ
+ja: ずいぶん繁盛してるじゃない。やっぱりあのピン、あんたが作ったんでしょ？
+en: Business is booming, I see. So you DID make those pins, didn't you?
+
+@1717 国分寺
+ja: そ、そんな！　偶然ですって！　そりゃ、あんなでっかいピンをみたら、みんなボウリングしたくなりますって！
+en: N-no! It's a coincidence, I swear! I mean, of course people feel like bowling when they see pins that big!
+
+@1821 アスカ
+ja: ほら！　宣伝効果バツグンじゃない！
+en: See! It's fantastic advertising!
+
+@1897 シンジ
+ja: アスカ、その話はもういいよ。あの、すみません。中学生３人のグループが来ませんでしたか？　男が２人に、女の子が１人の……
+en: Asuka, drop it already. Um, excuse me. Did a group of three junior high students come in? Two boys and a girl...
+
+@2010 国分寺
+ja: 中学生３人連れ？　ああ、来たよ。来ましたよ！　第１０レーンに入るように言ったんだけど、気づいたらいなかったんだ
+en: Three junior high kids? Oh, they were here. They sure were! I told them to take Lane 10, but the next thing I knew, they were gone.
+
+@2119 シンジ
+ja: 消えたんですか？
+en: They vanished?
+
+@2163 国分寺
+ja: ああ、消えたも消えた。金を払わずにトンズラですよ！　あんたたち、知り合いですか？悪いけど、払ってくれないかな？
+en: Oh, they vanished, all right. Skipped out without paying! Do you know them? I hate to ask, but could you cover their bill?
+
+@2271 シンジ
+ja: す、すみません……おいくらですか？
+en: S-sorry... How much is it?
+
+@2341 アスカ
+ja: あんたバカァ？　払う必要ないわよ！　こちとら、捜査中なのよ！　調べさせてもらいますからね！　タダで！
+en: What are you, stupid? You don't have to pay! Listen, you, we're on a case here! We're going to search this place! For free!
+
+@2445 国分寺
+ja: そ、そんなぁ！
+en: Oh, c-come on!
+
+@2510 青葉
+ja: まあまあ……行方不明者がみつかったら、ちゃんと払いますから
+en: Take it easy... Once we find the missing kids, we'll make sure you get paid.
+
+@2593 国分寺
+ja: お願いしますよ、ホント
+en: Please do. I mean it.
+
+@2803 国分寺
+ja: ……あの、またお客さんが消えたんですけど？　お金を払わずに
+en: ...Um, some more customers have vanished. Without paying.
+
+@2914 シンジ
+ja: えっ？
+en: What?
+
+@2953 国分寺
+ja: さっきのロンゲの男の人と、メガネの男の人と、地味な女の子の３人組
+en: Those three who were here earlier: the long-haired guy, the one with glasses, and the plain-looking girl.
+
+@3038 シンジ
+ja: 青葉さんたちだ……！
+en: That's Aoba and the others...!
+
+@3084 国分寺
+ja: もうかんべんしてよ……
+en: I can't take much more of this...
+
+@3148 シンジ
+ja: 失踪者は、これで６人ってこと？
+en: So that makes six people missing?
+
+@3221 レイ
+ja: 赤木博士とミサトの件が無関係だとすれば、そういうことね
+en: If Dr. Akagi and Misato have nothing to do with it, yes.
+
+@3307 アスカ
+ja: そっちの関係は調べてみないとわからないけど、青葉たちの料金のことは私たちには関係ないわ。お金は払わないからね
+en: We won't know that until we look into it. But what Aoba's bunch owes has nothing to do with US. We're not paying.
+
+@3420 国分寺
+ja: わかってます……それより、待ち合わせで来たってお客さんが、第１０レーンで待ってますよ
+en: I know, I know... Anyway, there's a customer waiting at Lane 10. Said something about meeting someone here.
+
+@3518 シンジ
+ja: 待ち合わせのお客さん？
+en: Meeting someone?
+
+@4072 アスカ
+ja: ちょっと、どこいくつもりよ！
+en: Hey, where do you think you're going?!
+
+@4198 レイ
+ja: 碇君、どこへ行くの？
+en: Where are you going, Ikari?
+
+@4251 アスカ
+ja: そうよ。まだ調査中よ
+en: Yeah. We're still investigating.
+
+@4479 アスカ
+ja: くぅ、腹立つわね！
+en: Argh, this really ticks me off!
+
+@4531 シンジ
+ja: 自分がテキトーなこと言うからじゃないか
+en: It's your own fault for making stuff up.
+
+@4592 レイ
+ja: 自業自得ね
+en: You brought it on yourself.
+
+@4640 アスカ
+ja: ふ、ふんっ！　言っときなさい
+en: H-hmph! Say what you like.
+
+@4697 アスカ
+ja: 犯人は絶対ゼッタイぜ～ったい私が捕まえてやるんだから！
+en: I'm the one who's gonna catch whoever did this! Absolutely, positively, one hundred percent!
+
+@4833 アスカ
+ja: とりあえず、ボウリング場に用はないわ
+en: Anyway, we're done with the bowling alley.
+
+@4870 アスカ
+ja: もう一度ピンの傍まで行ってみましょう
+en: Let's go back and take another look at those pins.
+
+@5012 国分寺
+ja: 本当にお金払ってくれるんでしょうね？
+en: You really are going to pay me, aren't you?
+
+@5073 シンジ
+ja: あ、はい……本人たちが払うと思います……
+en: Uh, yes... I mean, I think my friends will pay you themselves...
+
+@5136 国分寺
+ja: ホント、頼みますよ……
+en: Please make sure they do. I mean it...
+
+@5234 シンジ
+ja: まったく、３人ともどこ行っちゃったんだよ……
+en: Jeez, where'd those three go...?
+
+@5298 レイ
+ja: 見える範囲にはいないわね
+en: They're nowhere in sight.
+
+@5353 アスカ
+ja: みんなお子様なんだから
+en: They're all such children.
+
+@5431
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5482
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5533
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5613 シンジ
+ja: いったいどうして……青葉さんたちまで？
+en: But why...? Now Aoba and the others, too?
+
+@5673 アスカ
+ja: まさか迷子なんて考えられないし、お金がなくて逃げた、なんてこともないでしょうし……
+en: They can't have gotten lost, and I doubt they ran off because they were broke...
+
+@5754 レイ
+ja: とにかく調べてみましょう
+en: Either way, let's look around.
+
+@5827
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5905 シンジ
+ja: （とりあえず、店長さんを探して見よう）
+en: (I guess I'd better look for the manager first.)
+
+@5942 シンジ
+ja: （カウンターにはいないみたいだけど……）
+en: (He doesn't seem to be at the front desk, though...)
+
+@6004
+ja: 会話
+en: Talk
+
+@6132 シンジ
+ja: （平日だからだろうか？　あまりお客さんはいない）
+en: (There aren't many customers. Maybe because it's a weekday?)
+
+@6244 シンジ
+ja: （たくさんのお客さんで全レーン使用中だ）
+en: (It's packed. Every single lane's in use.)
+
+@6279
+ja: （巨大ピンがいい宣伝になったらしい）
+en: (Those giant pins must have been good advertising.)
+
+@6358
+ja: セリフ追加待ち
+en: (line to be added)
+
+@6409
+ja: セリフ追加待ち
+en: (line to be added)
+
+@6460
+ja: セリフ追加待ち
+en: (line to be added)
+
+@6538 シンジ
+ja: （青葉さんたちまで……いったいどこへ？）
+en: (Now Aoba and the others, too... Where could they have gone?)
+
+@6619
+ja: セリフ追加待ち
+en: (line to be added)
+
+@6694 シンジ
+ja: （特に変わったところもないみたいだ）
+en: (Nothing much seems to have changed here.)
+
+@6729 シンジ
+ja: （ん～、店長さんはいないな）
+en: (Hmm, no manager here.)
+
+@6785
+ja: 調べる
+en: Examine

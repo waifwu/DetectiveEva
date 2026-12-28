@@ -1,0 +1,223 @@
+@311 ヒカリ証言１
+ja: あたし、帰り際に、音楽室に忘れ物をしてたのを思い出して、それを取りに行ったの
+en: I was about to go home when I remembered I'd left something in the music room, so I went to get it.
+
+@381 シンジ
+ja: 忘れ物？
+en: Left something?
+
+@437 ヒカリ証言２
+ja: ええ、楽譜なんだけど……放課後に少し練習したときに、そのまま置き忘れちゃったの
+en: It was some sheet music... I practiced for a bit after school, and ended up leaving it there.
+
+@508 ミサト
+ja: ずいぶん練習熱心なのね
+en: You sure take your practice seriously.
+
+@571 ヒカリ証言３
+ja: そんな……いつも同じところで間違えちゃって
+en: Not really... I always mess up in the same spot.
+
+@624 シンジ
+ja: そういえば、確かに放課後、ピアノが聞こえてたな……
+en: Now that you mention it, I did hear a piano after school...
+
+@701 ヒカリ証言４
+ja: ごめんね、下手だったでしょ。鈴原なんかあたしがミスする度にからかうのよ。わざわざ練習中に見にきたりして
+en: Sorry, I was awful, wasn't I? Suzuhara makes fun of me every time I slip up. He even goes out of his way to come watch me practice.
+
+@784 ミサト
+ja: ほ～お……青春じゃな～い
+en: Ooooh... Ain't young love grand!
+
+@828 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@866 レイ
+ja: ……それで、音楽室に着いたときには、もう？
+en: ...And by the time you got to the music room, it was already too late?
+
+@939 ヒカリ証言５
+ja: ええ……すごくやさしい先生だったのに……
+en: Yes... Ms. Kyoko was such a kind teacher...
+
+@1080 ヒカリ証言１
+ja: あたし、帰り際に、音楽室に忘れ物をしてたのを思い出して、それを取りに行ったの
+en: I was about to go home when I remembered I'd left something in the music room, so I went to get it.
+
+@1175 シンジ
+ja: それって、何時ごろ？
+en: About what time was that?
+
+@1219 ヒカリ
+ja: しっかり時計を見てたわけじゃないけど……ほら、理科準備室の前で碇君に会ったじゃない？　あの後すぐに帰り支度をしてて、気づいたから……
+en: I wasn't really watching the clock, but... You know how we ran into each other outside the science prep room? I was getting ready to go home right after that when I realized I'd forgotten it, so...
+
+@1319 シンジ
+ja: 大体、１７時３０分ころかな……
+en: So, around 17:30...
+
+@1368 ヒカリ
+ja: たぶん、それくらいだと思う
+en: I think that's about right.
+
+@1486 ヒカリ証言２
+ja: ええ、楽譜なんだけど……放課後に少し練習したときに、そのまま置き忘れちゃったの
+en: It was some sheet music... I practiced for a bit after school, and ended up leaving it there.
+
+@1582 シンジ
+ja: そういえば、あんまり聞いたことのない曲だったけど……何ていう曲なの？
+en: Come to think of it, I didn't recognize that piece... What's it called?
+
+@1650 ヒカリ
+ja: さあ……あの楽譜は、たまたま古本屋で見つけたものなの。かなり古ぼけてるし、無名の作曲家のものじゃないかしら？
+en: I have no idea... I just happened to find that sheet music in a used bookstore. It's pretty old and worn, too. Maybe it's by some unknown composer?
+
+@1808 ヒカリ証言３
+ja: そんな……いつも同じところで間違えちゃって
+en: Not really... I always mess up in the same spot.
+
+@1886 シンジ
+ja: そんなに難しい曲なの？
+en: Is the piece that hard?
+
+@1931 ヒカリ
+ja: ううん、あたしが下手なだけ。ちょうど曲が転調する手前のところで、止まっちゃうのよね。だから、いつもそこで終わり
+en: No, I'm just bad at it. I always get stuck right before the key change. So that's where it always ends.
+
+@2020 シンジ
+ja: じゃ、曲の最後までは弾けたことないんだ？
+en: So you've never managed to play it all the way to the end?
+
+@2074 ヒカリ
+ja: ええ……練習はしてるんだけど……
+en: No... I do practice, but...
+
+@2194 ヒカリ証言４
+ja: ごめんね、下手だったでしょ。鈴原なんかあたしがミスする度にからかうのよ。わざわざ練習中に見にきたりして
+en: Sorry, I was awful, wasn't I? Suzuhara makes fun of me every time I slip up. He even goes out of his way to come watch me practice.
+
+@2302 シンジ
+ja: え？　いや、そんな、下手だなんて……
+en: Huh? No, come on, you weren't awful...
+
+@2377 ミサト
+ja: んーなことよりっ、わざわざ練習を見に来るなんて、やっぱあなたたち、デキてるワケ？
+en: Oh, never mind THAT! If he goes out of his way to come watch you practice, then you two really are an item, huh?
+
+@2451 ヒカリ
+ja: ち、違いますっ！　鈴原は単に、あたしのことをからかってるだけで！
+en: N-no, we're not! Suzuhara only does it to make fun of me!
+
+@2517 ミサト
+ja: んふふふ……若い、若い
+en: Heh heh heh... Ah, to be young.
+
+@2562 シンジ
+ja: …………
+en: ......
+
+@2670 ヒカリ証言５
+ja: ええ……すごくやさしい先生だったのに……
+en: Yes... Ms. Kyoko was such a kind teacher...
+
+@2747 シンジ
+ja: 那智先生って、理科の先生だろ？　どうして音楽室に？
+en: Ms. Nachi was a science teacher, right? So what was she doing in the music room?
+
+@2806 ヒカリ
+ja: キョウコ先生も趣味でピアノを弾いてたの。放課後たまに音楽室を使ってて、あたしも練習中によく会ったわ
+en: Ms. Kyoko played the piano too, as a hobby. She'd use the music room after school now and then, and we'd often run into each other when I was practicing.
+
+@2889 シンジ
+ja: そうだったんだ……
+en: Oh, I didn't know that...
+
+@2932 ヒカリ
+ja: あたしよりずっと上手だった。時間のあるときは、何曲か聴かせてもらったりもしてたの……
+en: She was so much better than me. When she had time, she'd even play me a few pieces...
+
+@3145 ミサト
+ja: こんなところかしらね。シンジ君、まだ聞きたいことはある？
+en: I guess that about covers it. Shinji, is there anything else you want to ask?
+
+@3313 シンジ
+ja: すみません、もう少しだけ……
+en: Sorry, just a little more...
+
+@3361 ミサト
+ja: なるべく手短にね
+en: Keep it as short as you can, okay?
+
+@3482 シンジ
+ja: とりあえず、こんなところで……
+en: I think that's all for now...
+
+@3551 ミサト
+ja: そうね……じゃ、とりあえず彼女の身柄はこちらで預かりましょ。他にも何か出てくるかもしれないし
+en: Okay... Then we'll keep her with us for the time being. Something else might turn up.
+
+@3652 ヒカリ
+ja: えっ……あの、家に帰れないんですか？
+en: Huh...? Um, you mean I can't go home?
+
+@3702 ミサト
+ja: んー、悪いけど、そういうことになるわね。大丈夫よ、別に取って食おうってワケじゃないから
+en: Mmm, sorry, I'm afraid that's how it is. Don't worry, we don't bite.
+
+@3790 ヒカリ
+ja: …………
+en: ......
+
+@3849 トウジ
+ja: ちょお、待ってください、姉さん。どうもキナ臭い話やないか
+en: Hold on a sec, ma'am. Somethin' about this smells fishy.
+
+@3909 シンジ
+ja: あの……黙ってた方がいいと思うよ……？
+en: Um... I think maybe you should keep quiet...?
+
+@3960 トウジ
+ja: やかまし、お前が黙っとれ。大体、いいんちょは死体を発見しただけやろが。証言っちゅーものは今取った。それやったら、もうお役ゴメンになるはずやないか！
+en: Shut up, YOU keep quiet. Look, all Class Rep did was find a body. And you just got her testimony. So she oughta be free to go now!
+
+@4065 ミサト
+ja: そう簡単にはいかないのよ。お役所事情ってのがあってね
+en: It's not that simple. There's this little thing called bureaucracy.
+
+@4123 トウジ
+ja: ……まさか、疑っとるんやないやろな、いいんちょのことを！？
+en: ...Don't tell me you suspect her! Class Rep?!
+
+@4184 ヒカリ
+ja: あ、あたし……何もしてません！！
+en: I-I... I didn't do anything!!
+
+@4232 ミサト
+ja: あのねぇ……
+en: Now, look...
+
+@4270 トウジ
+ja: いいんちょは潔白や！　人殺しなんかするようなヤツやない！　なんなら俺が証明したる
+en: Class Rep's innocent! She ain't the kind to go around killin' people! I'll prove it myself if I gotta!
+
+@4342 ヒカリ
+ja: 鈴原……
+en: Suzuhara...
+
+@4393 ミサト
+ja: ……青春もいいけど、時と場合を考えてほしいのよね……
+en: ...Young love's great and all, but there's a time and a place...
+
+@4451 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@4490 ミサト
+ja: しょうがないわ。一応、カレの証言も聞きましょう。それで気が済むんならね
+en: Oh, fine. Let's hear the boyfriend's testimony too, if that'll make him happy.
+
+@4557 トウジ
+ja: おう、やったるわ！
+en: Damn right! Bring it on!

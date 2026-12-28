@@ -1,0 +1,287 @@
+@177 シンジ
+ja: （熱心に写真をとってる女子がいる……事件のことについて何か知っているかな）
+en: (There's a girl over there, snapping away with a camera... I wonder if she knows anything about the case.)
+
+@406 カエデ
+ja: キャァァ～～～ッ！
+en: Eeeeeeek!
+
+@512 カエデ
+ja: キャァァッ……
+en: Aaah... ah...
+
+@580 カエデ
+ja: あなたは？　誰？
+en: Wait... Who are you?
+
+@657 シンジ
+ja: 対死徒捜査官、碇シンジといいます
+en: I'm Shinji Ikari, Anti-Angel Investigator.
+
+@732 シンジ
+ja: 対死徒捜査官……だったかな……とにかく、ボクは碇シンジといいます
+en: I'm, um, an Anti-Angel Investigator... I think that's what it's called... Anyway, my name's Shinji Ikari.
+
+@821 カエデ
+ja: 私は阿賀野カエデ
+en: I'm Kaede Agano.
+
+@998 カエデ
+ja: やっぱりあれは死徒なのね
+en: So that thing really was an Angel.
+
+@1044 シンジ
+ja: もうこの付近にはいません。安心してください
+en: Don't worry. It's nowhere near here anymore.
+
+@1118 カエデ
+ja: ごめんなさい……何もできなくて
+en: I'm sorry... I couldn't do anything.
+
+@1290 ミサト
+ja: シンジ君？
+en: Shinji?
+
+@1329 シンジ
+ja: カエデさんという女性を無事保護しました
+en: I've found a woman named Kaede. She's safe.
+
+@1382 ミサト
+ja: 了解。すぐに救護班を回すわ
+en: Roger. I'll send a medical team right away.
+
+@1429 シンジ
+ja: 了解。カエデさん、すぐに救護の方が来ますので、隠れていてください
+en: Got it. Kaede, the medical team will be here soon. Please stay hidden until then.
+
+@1908 ミサト
+ja: シンジ君、東校舎は後回しよ。現場のリツコのところへ向かって
+en: Shinji, the East Building can wait. Go join Ritsuko at the scene.
+
+@1987 シンジ
+ja: わかりました
+en: All right.
+
+@2161 ミサト
+ja: シンジ君、死徒の反応は西校舎に移動したわ
+en: Shinji, the Angel's signal has moved to the West Building.
+
+@2231 シンジ
+ja: 了解です
+en: Got it.
+
+@2260 シンジ
+ja: （死徒は西校舎か……）
+en: (The Angel's in the West Building...)
+
+@2380 シンジ
+ja: （死徒は西校舎か……）
+en: (The Angel's in the West Building...)
+
+@2641 シンジ
+ja: すぐに人が来てくれますから、ここで待っていてください
+en: Help will be along any minute, so please wait here.
+
+@2718 カエデ
+ja: ……はい
+en: ...Okay.
+
+@2788 シンジ
+ja: （カエデさんは別の人に任せよう。ネルフの関係者みたいだし……心配要らないだろう）
+en: (I'll let somebody else take care of Kaede. It sounds like she's with NERV... so I don't think I need to worry.)
+
+@2903 シンジ
+ja: （今はリツコさんがいる現場に急ごう）
+en: (I'd better hurry and join Ritsuko at the scene.)
+
+@2991 シンジ
+ja: 誰かいませんか！
+en: Is anybody here?!
+
+@3037 シンジ
+ja: （……反応なしっと）
+en: (...Nope. No answer.)
+
+@3117 シンジ
+ja: （静かだ……人の気配もない）
+en: (It's so quiet... Not a soul around.)
+
+@3257 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@3362 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I can't be messing around here! I have to get to the science lab!)
+
+@3608 シンジ
+ja: （白い肌……？　発見された加古ナツコは小麦色の肌だった……ただの見間違いか、それとも……）
+en: (Pale skin...? But the Natsuko Kako we found was tanned... Was it just a case of mistaken identity, or...?)
+
+@3741 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@3842 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+en: (I've talked to just about everybody. Now I just need something to back up what they told me.)
+
+@3962 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@4062 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@4163 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@4250 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@4347 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@4399
+ja: 会話
+en: Talk
+
+@4543 シンジ
+ja: （他に異常は見受けられない）
+en: (Nothing else seems out of the ordinary.)
+
+@4627 シンジ
+ja: （特に何もない。今はリツコさんがいる現場に急ごう）
+en: (Nothing much here. I'd better hurry and join Ritsuko at the scene.)
+
+@4722 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
+en: (I don't see any leads on Ayanami or the Angel here... It might be faster to just ask somebody.)
+
+@4844 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+en: (I wonder if Aoi's okay... She's supposed to be resting in the infirmary...)
+
+@5009 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@5114 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I don't have time to look around! I have to get to the science lab!)
+
+@5240 シンジ
+ja: （あの人に話を聞いてみよう）
+en: (I'll see what she can tell me.)
+
+@5308 シンジ
+ja: （加古ナツコの幽霊、か。何か掴めそうだな……）
+en: (Natsuko Kako's ghost, huh? I think I might be onto something...)
+
+@5371 シンジ
+ja: （っと……考えるのは後回し。今は聴取聴取）
+en: (No, not now... Thinking can wait. I've got people to question.)
+
+@5467 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@5569 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+en: (...This whole school seems to be full of security cameras.)
+
+@5641 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+en: (There's one hanging here, too. It's like a black eyeball with a piercing red light...)
+
+@5710 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+en: (...That's it! If one of the cameras caught Natsuko Kako...!)
+
+@5801 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+en: (Where do they keep the footage, though? I doubt it's in the AV room...)
+
+@5879 シンジ
+ja: （やっぱり、あそこになるのかな？）
+en: (I guess there's only one place it could be...)
+
+@5990 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@6090 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@6191 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@6278 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@6375 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@6427
+ja: 調べる
+en: Examine
+
+@6630 ナガラ
+ja: 綾波さん？　知らな～い。あ、でもでも事件の捜査してるんでしょ？　気になってること教えてあげる！
+en: Ayanami? Nooo idea. Oh, but hey! You're investigating what happened, right? Lemme tell you this one thing that's been bugging me!
+
+@6730 シンジ
+ja: 事件……って、みんな知ってるの？
+en: You mean... Wait, everybody knows about that?
+
+@6778 ナガラ
+ja: 学校中その話題で持ちっきりよ！　それより加古ナツコ！　彼女は疑われてるの？
+en: It's all anybody at school is talking about! But never mind that. Natsuko Kako! Is she a suspect?
+
+@6847 シンジ
+ja: え？
+en: Huh?
+
+@6881 ナガラ
+ja: 昨日、事件のあとすぐに帰りなさいって言われたけど、面白そうだからしばらく校内の探検してたの
+en: After it happened yesterday, they told us to go straight home. But it looked like fun, so I stuck around and went exploring for a while.
+
+@6973 シンジ
+ja: ……
+en: ......
+
+@7007 ナガラ
+ja: そのとき見かけたのが加古ナツコなの……たぶん
+en: And that's when I saw Natsuko Kako... I think.
+
+@7077 シンジ
+ja: たぶん？
+en: You're not sure?
+
+@7113 ナガラ
+ja: 彼女すっごく焼いてるでしょう。いまどき。でも昨日急に真っ白になっちゃって……しかも私が声かけても無視するし。あ～や～し～でしょ～
+en: She's got this crazy tan, right? I mean, who even tans anymore? But yesterday, all of a sudden, she was totally pale... And when I said hi, she just ignored me! Suuuper sketchy, right?
+
+@7225 シンジ
+ja: え？　あ、ああ……そうだね。それよりも、その子に会った、場所と時間覚えてるかな？
+en: Huh? Oh, y-yeah... I guess so. Anyway, do you remember where and when you ran into her?
+
+@7297 ナガラ
+ja: 場所はこの辺、時間は３時３３分だったと思う
+en: It was right around here. And I'm pretty sure it was 3:33.
+
+@7365 シンジ
+ja: ずいぶん正確に覚えてるんだね
+en: You remember it right down to the minute, huh?
+
+@7411 ナガラ
+ja: あー、あたし、新聞部だから。あとで記事にしなきゃいけないじゃん？　それで正確な時間が必要だと思って、すぐに時計見たの。なんつ－か、記者魂ってやつ？
+en: Oh, I'm on the school paper. I'd have to write it up later, y'know? I figured I'd need the exact time, so I checked my watch right away. It's, like, a reporter's instinct?

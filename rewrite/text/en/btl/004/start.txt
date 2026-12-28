@@ -1,0 +1,3 @@
+@2353 [help]
+ja: メロディにのって流れてくる矢印に従い、/右スティックを左右に入力し演奏します。/演奏は方向さえあっていれば成功となり、/グリーンの矢印は浅く、オレンジの矢印は/深く倒すことで、より高評価となります。
+en: To play, tilt the right stick left or right,/following the arrows in time to the melody./Any tilt in the correct direction counts./For a better rating, tilt slightly on green/arrows and all the way on orange ones.

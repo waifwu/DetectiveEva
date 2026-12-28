@@ -1,0 +1,107 @@
+@218 ミサト
+ja: じゃあ、早速捜査開始と行くわよ。サードチルドレンの実力を見せてちょうだい
+en: All right, let's get this investigation started. Show us what the Third Child can do.
+
+@327 シンジ
+ja: サードチルドレンって何ですか？
+en: What exactly is the Third Child?
+
+@375 ミサト
+ja: チルドレンというのは、死徒を捜査し、死徒と戦う能力を持った選ばれし者。適任者ってことよ
+en: The Children are the chosen ones. They have what it takes to track down Angels and fight them. The right people for the job, basically.
+
+@464 シンジ
+ja: ……サードってことは、ボクの他にも……
+en: ...If I'm the third, does that mean there are others...?
+
+@529 ミサト
+ja: ええ、いるわ。レイも選ばれし者の１人よ。今はあれこれ考えずに、捜査のことだけ考えればいいわ
+en: There are. Rei's one of the chosen, too. But don't worry about any of that now. Just focus on the investigation.
+
+@607 シンジ
+ja: はい
+en: Okay.
+
+@655 ミサト
+ja: いい返事ね。じゃあ、まずはこれよ
+en: That's what I like to hear. Now, let's start with these.
+
+@904 ミサト
+ja: 対死徒捜査用の特殊装備品一式よ。どれから説明すればいいかしら？
+en: This is your special gear for investigating Angels. Which do you want to hear about first?
+
+@1042 ミサト
+ja: ネルフ手帳。これは、あなたが対死徒特別捜査官であることを証明する身分証明書よ。いわゆる警察手帳みたいなものね。こういう者ですが……と見せれば、どこでも入れるわよ
+en: The NERV ID. It proves you're a Special Anti-Angel Investigator, kind of like a police badge. Just flash it and say who you are, and you can get in anywhere.
+
+@1212 ミサト
+ja: 捜査ファイル。これは、捜査でつかんだ情報を整理するためのデジタルファイルよ。有効に使ってね
+en: The Case File. It's digital, and it keeps everything you dig up nice and organized. Put it to good use, okay?
+
+@1347 ミサト
+ja: ネルフシーバー。これは、いつでもネルフ本部と連絡が取れる通信機能と、死徒レーダー機能が備わっているわ
+en: The NERV transceiver. It lets you contact NERV HQ at any time, and it has a built-in Angel radar.
+
+@1433 ミサト
+ja: ネルフのスーパーコンピューターＭＡＧＩが、死徒出現のブルーパターンを感知すると、即座にこのネルフシーバーに伝わり、警告音を発するわ
+en: When the MAGI, NERV's supercomputers, detect an Angel's Pattern Blue, word goes straight to this transceiver, and it sounds an alarm.
+
+@1579 ミサト
+ja: こんな風にね。死徒との距離によって、音量も変化するわよ
+en: Like this. And the volume tells you how close the Angel is.
+
+@1676 シンジ
+ja: どうして、わざわざこんな形に？
+en: But why did you have to make it look like this?
+
+@1741 ミサト
+ja: それがロマンってもんでしょ？
+en: Come on, where's your sense of adventure?
+
+@1804 シンジ
+ja: はぁ……
+en: Uh, okay...
+
+@2438 ミサト
+ja: 他に聞いておきたいことは？
+en: Is there anything else you want to ask?
+
+@2625 シンジ
+ja: ありません
+en: No, nothing else.
+
+@2663 ミサト
+ja: シンジ君、プレッシャーをかけるつもりはないけど、すべてはあなたにかかってるわ……あたしたち人類が生きるのも、滅ぶのも……
+en: Shinji, I don't mean to pressure you, but it's all up to you... Whether the human race lives or dies...
+
+@2756 シンジ
+ja: …………
+en: ......
+
+@2793 ミサト
+ja: 気休めにしかならないかもしれないけど、あなたには人を生かす力がある。自分を信じて
+en: This may not be much comfort, but you have the power to keep people alive. Believe in yourself.
+
+@2864 シンジ
+ja: 人を生かす力……
+en: The power to keep people alive...
+
+@2948 ミサト
+ja: （顔つきが変わった……行ける……）
+en: (The look on his face just changed... We can do this...)
+
+@2998 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@3069 ミサト
+ja: うん、サードチルドレン・碇シンジの初出動ね！
+en: Okay! Third Child Shinji Ikari, off on his very first mission!
+
+@3125 シンジ
+ja: ……行ってきます
+en: ...All right. I'm going.
+
+@3197 ミサト
+ja: （死なないでね、シンジ君……）
+en: (Don't die on me, Shinji...)

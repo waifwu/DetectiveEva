@@ -1,0 +1,259 @@
+@175 シンジ
+ja: 死徒の反応が消えた？
+en: The Angel's signal disappeared?
+
+@217 ミサト
+ja: ええ……そっちは、何か見つかった？
+en: Yeah... Did you find anything on your end?
+
+@281 シンジ
+ja: いえ、特に何も。死体も……今のところ見つかってません
+en: No, nothing much. No body, either... so far, at least.
+
+@339 ミサト
+ja: そう……一旦、本部に戻って
+en: Okay... Come back to HQ for now.
+
+@399 シンジ
+ja: 了解
+en: Got it.
+
+@572 シンジ
+ja: ……姿もない、反応もない、事件もない……本当に死徒なんですか？
+en: ...No sightings, no signal, no crime... Was it really an Angel?
+
+@652 リツコ
+ja: ＭＡＧＩに異常は見られないわ
+en: There's nothing wrong with the MAGI.
+
+@715 ミサト
+ja: とにかく、第二種警戒態勢を維持のまま、死徒の襲撃に備えるしかないわね……
+en: Anyway, all we can do is stay on Level Two alert and be ready for the Angel to attack...
+
+@800 シンジ
+ja: はい
+en: Right.
+
+@834 ミサト
+ja: シンジ君、悪いけど今晩は自宅待機ってことで……
+en: Sorry, Shinji, but tonight I need you on standby at home...
+
+@1010 ヒカリ
+ja: キャーッ！！
+en: Aaaaaah!!
+
+@1103 シンジ
+ja: 悲鳴！？
+en: Was that a scream?!
+
+@1176 ミサト
+ja: どうしたの、シンジ君？
+en: What is it, Shinji?
+
+@1234 シンジ
+ja: 今、誰かの悲鳴が……ボク、行ってみます！
+en: I just heard somebody scream... I'm going to check it out!
+
+@1301 ミサト
+ja: わかった。レイ、あなたもお願い
+en: Got it. Rei, you go too.
+
+@1364 レイ
+ja: 了解
+en: Understood.
+
+@1662 シンジ
+ja: これは……！！
+en: Oh, no...!!
+
+@1760 ヒカリ
+ja: 碇君、あたし、あたし……！
+en: Ikari, I... I...!
+
+@1898 シンジ
+ja: 委員長、しっかりして！
+en: Class Rep! Stay with me!
+
+@1982 レイ
+ja: 大丈夫、気を失っただけ。委員長は私が保健室へ連れて行くわ。あなたは本部に連絡を
+en: It's all right. She only fainted. I'll take her to the infirmary. You contact HQ.
+
+@2068 シンジ
+ja: あ、うん
+en: Oh, okay.
+
+@2229 シンジ
+ja: ミサトさん、死体です。今、映像をそちらに転送します
+en: Misato, there's a body. I'm sending you the video now.
+
+@2353 ミサト
+ja: 理科の那智先生……！　とにかく、すぐに現場を封鎖しなきゃ。他の捜査官が着くまで、シンジ君はその場で待機よ
+en: That's Ms. Nachi, the science teacher...! We need to seal off the scene right away. Shinji, stay put until the other investigators get there.
+
+@2437 シンジ
+ja: はい
+en: Okay.
+
+@2508 シンジ
+ja: 第１発見者は、委員長……被害者は、理科の那智キョウコ先生……室内は、特に荒らされた形跡はなし。先生の遺体がなかったら、いつもの音楽室と変わらない……不自然なくらいに
+en: Class Rep was the one who found the body... The victim is Ms. Kyoko Nachi, the science teacher... No sign the room's been disturbed. If it weren't for her body, the music room would look just like it always does... It's almost unnatural.
+
+@2662 シンジ
+ja: 遺体は、検死待ちだ。たぶん、首の骨を折られてる……苦しまずに逝けたのかな
+en: We'll have to wait for the autopsy, but it looks like her neck was broken... I hope she didn't suffer...
+
+@2780 シンジ
+ja: そうだ！　監視カメラの映像を調べれば、犯行現場が映ってるはず……
+en: That's it! If we check the security camera footage, the crime should be on it...
+
+@2867 ミサト
+ja: シンジ君、今着いたわ。現場は彼らに任せて、あなたは保健室に来て
+en: Shinji, we just got to the school. Leave the scene to the others and come to the infirmary.
+
+@2930 シンジ
+ja: あ、はい。あの、ミサトさん。監視カメラの映像を……
+en: Oh, okay. Um, Misato, the security camera footage...
+
+@2987 ミサト
+ja: 既に視聴覚室で解析作業に入ってるわ
+en: They're already analyzing it in the AV room.
+
+@3088 ミサト
+ja: 来たみたいね……シンジ君
+en: Sounds like the others just got there. ...All right, Shinji?
+
+@3132 シンジ
+ja: はい。すぐにそっちに行きます
+en: Okay. I'll be right there.
+
+@3346 トウジ
+ja: あ……
+en: Ah...
+
+@3398 シンジ
+ja: どうして……！？
+en: What are you doing here...?!
+
+@3454 トウジ
+ja: こっちのセリフじゃ。まあええ、どけ。ジャマじゃ
+en: I oughta be askin' you that. Ah, forget it. Move. You're in the way.
+
+@3524 シンジ
+ja: あ、待って！　そっちには入れないよ
+en: Oh, wait! You can't go in there!
+
+@3573 トウジ
+ja: 知るか、おまえの指図は受けん！
+en: Like I care! I don't take orders from you!
+
+@3620 シンジ
+ja: そうじゃなくて……人が、死んでるから
+en: No, I mean... somebody's dead in there.
+
+@3686 トウジ
+ja: はぁ！？　なんやそれ、どーいうこっちゃ！
+en: Huh?! What the hell are you talkin' about?!
+
+@3753 シンジ
+ja: ごめん、急いでるんだ。とにかくもう帰った方がいい。もしかしたら死徒がウロついてるかもしれないから……じゃ
+en: Sorry, I'm in a hurry. Look, you should just go home. There might be an Angel prowling around... I've gotta go.
+
+@3904 トウジ
+ja: お、おいっ、コラ！
+en: H-hey! Get back here!
+
+@4210 シンジ
+ja: すいません、遅れました
+en: Sorry I'm late.
+
+@4271 トウジ
+ja: いいんちょ！　無事なんか！？
+en: Class Rep! You okay?!
+
+@4364 ミサト
+ja: ……シンジ君？
+en: ...Shinji?
+
+@4421 シンジ
+ja: すいません……帰れって言ったんですけど……
+en: Sorry... I told him to go home, but...
+
+@4567 トウジ
+ja: おい！　どうなんや、いいんちょ、無事なんやろ！？
+en: Hey! How is she?! Class Rep's okay, right?!
+
+@4639 レイ
+ja: ……大丈夫。外傷はないし、すぐに目を覚ますわ
+en: ...She's fine. No external injuries. She will wake up soon.
+
+@4711 トウジ
+ja: ホンマか？　ホンマやろな、フカシこいたらしばくでワレ！
+en: For real? You better mean that! If you're lyin', I'll pound ya!
+
+@4788 シンジ
+ja: ちょ、ちょっと……寝てる人の耳元で騒いだりしたら……
+en: H-hey... She's asleep. You can't go yelling right in her ear...
+
+@4965 トウジ
+ja: やかましわ！　これが落ち着いてられるかっちゅーねんッ！
+en: Shut up! How the hell am I s'posed to calm down?!
+
+@5042 シンジ
+ja: わ、わかったから……
+en: O-okay, I get it...
+
+@5122 ヒカリ
+ja: ん……
+en: Mm...
+
+@5254 ミサト
+ja: 気がついた？
+en: You awake?
+
+@5311 ヒカリ
+ja: ……あたし……？
+en: ...Did I...?
+
+@5350 レイ
+ja: 音楽室で倒れたの……ショックだったのね
+en: You collapsed in the music room... It must have been a shock.
+
+@5483 ヒカリ
+ja: あ……私……先生……！
+en: Ah... I... Ms. Kyoko...!
+
+@5549 トウジ
+ja: いいんちょ！　気ィしっかり持て、オレがついとる！
+en: Class Rep! Hang in there! I'm right here with ya!
+
+@5605 ヒカリ
+ja: 鈴原……？
+en: Suzuhara...?
+
+@5669 トウジ
+ja: 心配すな、大丈夫や。どっか痛いトコないか、ケガは……
+en: Don't worry, you're okay. You hurtin' anywhere? Did ya bang yourself up, or--
+
+@5796 トウジ
+ja: っっっ！！
+en: Gah!!
+
+@5901 ミサト
+ja: これ以上騒いだら、張っ倒すわよ
+en: Make any more noise and I'll knock you flat.
+
+@5970 シンジ
+ja: もう殴ってるじゃないですか……
+en: You already did...
+
+@6056 ミサト
+ja: ごめんなさいね。怖かったとは思うけど……話してほしいの。那智先生を殺したヤツを捕まえるためなのよ
+en: Sorry about that. I know it must have been scary, but... I need you to talk to us, so we can catch whoever killed Ms. Nachi.
+
+@6159 ヒカリ
+ja: …………
+en: ......
+
+@6215 ヒカリ
+ja: はい……
+en: Okay...

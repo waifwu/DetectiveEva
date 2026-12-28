@@ -1,0 +1,363 @@
+@571 レイ
+ja: 第一の事件、那智キョウコ殺害現場よ
+en: The first case. The scene of Kyoko Nachi's murder.
+
+@624 シンジ
+ja: 昨日、大体は見たんだけど……
+en: We pretty much went over it yesterday, but...
+
+@673 レイ
+ja: どこか気になるところはある？
+en: Does anything here stand out to you?
+
+@1001 シンジ
+ja: 那智先生は、殺されたときもピアノを弾いてたのかな？
+en: I wonder if Ms. Nachi was still playing the piano when she was killed.
+
+@1086 レイ
+ja: 弾いていた可能性が高いとは思うわ
+en: I think it's highly likely.
+
+@1161 シンジ
+ja: そうだよな……ピアノの蓋は開いていたし、遺体が倒れていた位置を考えると、先生はピアノの前に座っていたようだし
+en: Yeah... The lid was open, and going by where the body was lying, it looks like she was sitting at the piano.
+
+@1254 レイ
+ja: 遺体のすぐ側にあるのに、ピアノには傷ひとつないもの
+en: The body was right beside the piano. But the piano doesn't have a scratch on it.
+
+@1319 シンジ
+ja: そうだね。普通、殺されそうになったら抵抗くらいするものなのに。暴れた形跡もないってことは……相手に気づく前に殺されたか
+en: Right. You'd think anyone about to be killed would at least put up a fight. But there's no sign of a struggle... So either she was killed before she noticed anyone...
+
+@1417 レイ
+ja: あるいは、顔見知りの犯行
+en: Or the killer was someone she knew.
+
+@1489 シンジ
+ja: 綾波さん……委員長を疑ってるの？
+en: Ayanami... Do you suspect Class Rep?
+
+@1563 レイ
+ja: 一般論よ
+en: I'm speaking in general terms.
+
+@1881 シンジ
+ja: もし委員長が犯人だとしても、首を折るなんてことできるとは思えない
+en: Let's say it was Class Rep. I still don't see how she could break somebody's neck.
+
+@1953 レイ
+ja: 確かにそうね。女子中学生の力じゃとても無理だわ
+en: That's true. No junior high girl would be strong enough.
+
+@1995 レイ
+ja: 彼女が死徒なら、話は別だけど
+en: If she's an Angel, that's another matter.
+
+@2049 シンジ
+ja: 委員長が死徒……
+en: Class Rep, an Angel...
+
+@2191 レイ
+ja: 考えていても仕方ないわ。推理する段階ではないもの
+en: There's no use thinking about it. It's too early to draw conclusions.
+
+@2256 シンジ
+ja: ……うん
+en: ...Yeah.
+
+@2484 シンジ
+ja: 委員長が置き忘れた楽譜、ピアノの譜面台の上にあったんだ。わざわざ開いた形で
+en: The sheet music Class Rep left behind was on the piano's music stand. Somebody had even opened it up.
+
+@2579 レイ
+ja: それがどうかしたの？
+en: What about it?
+
+@2648 シンジ
+ja: うん……どう、ってわけじゃないんだけど……もしかしたら、那智先生はあの楽譜の曲を弾いてたのかもって
+en: Well... it's not like it means anything... I was just thinking, maybe Ms. Nachi was playing the piece on that sheet music.
+
+@2736 レイ
+ja: それが事件と関係あるの？
+en: Does that have something to do with the case?
+
+@2808 シンジ
+ja: いや……別に……
+en: No... not really...
+
+@2874 レイ
+ja: ……そう
+en: ...I see.
+
+@2937 シンジ
+ja: ……この楽譜、いつ委員長に返してあげられるのかな？
+en: ...I wonder when we'll be able to give this sheet music back to Class Rep.
+
+@3020 レイ
+ja: 事件が解決すれば、すぐにでも
+en: As soon as the case is solved.
+
+@3074 シンジ
+ja: そうだよな……
+en: Yeah, you're right...
+
+@3483 シンジ
+ja: 早く委員長に楽譜を返してあげたいよ
+en: I want to get Class Rep's sheet music back to her soon.
+
+@3540 レイ
+ja: 彼女、きっと喜ぶわ
+en: I'm sure she will be happy.
+
+@3943 レイ
+ja: 碇君。まずは教室の現場検証が必要だわ
+en: Ikari. We need to examine the classroom first.
+
+@3997 シンジ
+ja: ……そうだね、ごめん
+en: ...You're right, sorry.
+
+@4332 レイ
+ja: 第１の事件、那智キョウコ殺害現場よ
+en: The first case. The scene of Kyoko Nachi's murder.
+
+@4402 シンジ
+ja: もう１度、じっくり見てみよう
+en: Let's take another good, careful look.
+
+@4451 レイ
+ja: どこか気になるところはある？
+en: Does anything here stand out to you?
+
+@4854 シンジ
+ja: ごく普通の、ピアノなんだよな……
+en: It's a perfectly ordinary piano, isn't it...?
+
+@4928 レイ
+ja: そうね。念のため調べたそうだけど、特に音も狂ってないし、どこにも異常はないそうよ
+en: Yes. I'm told it was checked, just in case. It isn't out of tune, and there's nothing wrong with it.
+
+@5028 シンジ
+ja: 音楽室のピアノは、先生の許可があれば誰でも弾かせてもらえるんだっけ？
+en: Anyone can play the music room piano if a teacher gives them permission, right?
+
+@5101 レイ
+ja: そうね。もっとも、わざわざ許可をもらう人はあまりいないみたい
+en: Yes. Although it seems not many people bother to ask.
+
+@5171 シンジ
+ja: そうなんだ？
+en: Really?
+
+@5216 レイ
+ja: たぶん、これからはますます弾く人が減るでしょうね
+en: And even fewer people will probably play it from now on.
+
+@5299 シンジ
+ja: そうだね。殺された人が弾いていたピアノなんて、誰も触れたがらないだろうし
+en: Yeah. Nobody's going to want to touch a piano after the person playing it got murdered.
+
+@5414 シンジ
+ja: ……なんだか、悲しいね……
+en: ...It's kind of sad, isn't it...?
+
+@5730 シンジ
+ja: （特に気になる点はないな……音も狂っていないらしいし）
+en: (Nothing really stands out... They said it isn't out of tune, either.)
+
+@5948 シンジ
+ja: この楽譜って、一体どれくらい前のものなんだろう……端の方は黄ばんでるし、タイトルもなければ、作曲者の名前もない
+en: I wonder how old this sheet music is... The edges are yellowed, and there's no title and no composer's name.
+
+@6042 レイ
+ja: 気になるの？
+en: Is something about it bothering you?
+
+@6107 シンジ
+ja: 気になるっていうか……ちょっと不思議な感じがする。一体誰が何のために書いた曲なんだろうって
+en: Not bothering me, exactly... It just feels kind of mysterious. Like, who wrote this piece, and what for?
+
+@6204 レイ
+ja: それは、書いた本人にしかわからないわね
+en: Only the person who wrote it knows that.
+
+@6282 シンジ
+ja: まぁ、そうなんだけどね。委員長には悪いけど、今度はちゃんとした演奏で終わりまで聴いてみたいな
+en: Well, yeah. No offense to Class Rep, but next time I'd like to hear it played properly, all the way to the end.
+
+@6600 シンジ
+ja: この楽譜の曲、途中で曲調が変わるんだ。そういう曲って、演奏するのが難しいんだよ
+en: In this piece, the mood changes partway through. Pieces like that are hard to play.
+
+@6679 レイ
+ja: 碇君もピアノを弾くの？
+en: Do you play the piano too, Ikari?
+
+@6730 シンジ
+ja: いや、僕は別の楽器を……少しだけだけど
+en: No, I play a different instrument... Just a little, though.
+
+@6787 レイ
+ja: その曲調が事件に関係あるの？
+en: Does the mood of the piece have something to do with the case?
+
+@6841 シンジ
+ja: いや、それはないと思うけど……
+en: No, I don't think so, but...
+
+@6991 レイ
+ja: 楽譜は十分調べたわ
+en: We've spent enough time on the sheet music.
+
+@7020 シンジ
+ja: うん、そうだね
+en: Yeah, you're right.
+
+@7768
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@7874 ネルフ隊員
+ja: ここは私に任せてください
+en: I've got this room covered.
+
+@7928 シンジ
+ja: お願いします
+en: Thank you.
+
+@8010 ネルフ隊員
+ja: しかし、夜の音楽室は不気味ですね。ベートーベンやバッハたちがこちらを見ているようで……
+en: Still, the music room sure is creepy at night. It's like Beethoven and Bach and all those guys on the wall are staring at me...
+
+@8073 ネルフ隊員
+ja: ……だ、誰かと交代してもらおうかな
+en: ...M-maybe I'll ask somebody to trade places with me.
+
+@8132 シンジ
+ja: む、無理しないで下さいね
+en: Y-you don't have to tough it out, okay?
+
+@8208 ネルフ隊員
+ja: に、逃げていいですか？
+en: C-can I just make a run for it?
+
+@8261 シンジ
+ja: それはダメです
+en: No, you can't.
+
+@8288 ネルフ隊員
+ja: ……ですよね
+en: ...I figured.
+
+@8454 シンジ
+ja: ここはもう捜査したから大丈夫かな
+en: We've already investigated this place, so I guess we're done here.
+
+@8516 レイ
+ja: そうね、もう１つの殺害現場に向かいましょう
+en: Yes. Let's head for the other murder scene.
+
+@8676 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@8735 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@8790 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@8864 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@8927 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@8977 シンジ
+ja: ………………
+en: ......
+
+@9094 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@9143 レイ
+ja: うん
+en: Yes.
+
+@9264 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+en: Sorry, Ayanami, but is it okay if I go check on Class Rep?
+
+@9332 レイ
+ja: 構わないわ
+en: I don't mind.
+
+@9377 シンジ
+ja: ありがとう
+en: Thanks.
+
+@9480 レイ
+ja: 時間がないわ。早く他の現場も見て回りましょう
+en: There's no time to lose. Let's go look over the other scenes, too.
+
+@9542 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@9606
+ja: 会話
+en: Talk
+
+@9743
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@9902 シンジ
+ja: （ピアノの他には大太鼓とシンバル、あと木琴がある。準備室にはもっとたくさんの楽器があるんだろうな）
+en: (Besides the piano, there's a bass drum, cymbals, and a xylophone. The prep room must have a lot more instruments.)
+
+@9993 シンジ
+ja: （……チェロ、ずいぶん弾いてないな）
+en: (...I haven't played the cello in ages.)
+
+@10124 シンジ
+ja: 早く死徒を見つけないと
+en: I have to find the Angel, and fast.
+
+@10153 シンジ
+ja: とにかく、ここから出て、他の教室を見てみよう
+en: Anyway, let's get out of here and check the other rooms.
+
+@10317 シンジ
+ja: （ここはもう調べたよ。もう１つの殺害現場に向かおう）
+en: (We've already gone over this place. Let's head for the other murder scene.)
+
+@10466 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@10537 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@10583 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@10742 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+en: (There's nothing left to look into. We've already examined the scene...)
+
+@10886 シンジ
+ja: （ここはもう調べつくしたかな。残りのまだ調べてない殺害現場に急ごう）
+en: (I think we've covered everything here. Let's hurry to the murder scenes we haven't checked yet.)
+
+@10975
+ja: 調べる
+en: Examine

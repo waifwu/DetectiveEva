@@ -1,0 +1,627 @@
+@127 キール
+ja: 証人は氏名と職業を
+en: The witness will state her name and occupation.
+
+@210 ミサト
+ja: 葛城ミサト。国連直属、対死徒特務機関ネルフ。作戦部所属。階級は一尉
+en: Misato Katsuragi. Operations Department, special anti-Angel agency NERV, directly under the UN. Rank: Captain.
+
+@316 シンジ
+ja: 被告人と区別しやすいよう、ミサトさんとお呼びします。まず最初に、あなたの考える今回の事件の犯人を教えてください
+en: I'll call you Misato, so that nobody confuses you with the defendant. First of all, please tell us: who do you believe committed these murders?
+
+@421 ミサト
+ja: 加持君を殺し、碇司令を殺した犯人は……死徒。１５年前、あたしと父を襲った最初の死徒よ。父ではないわ
+en: The one who killed Kaji, and killed Commander Ikari... is an Angel. The first Angel, the one that attacked my father and me 15 years ago. Not my father.
+
+@519 シンジ
+ja: それはなぜですか？
+en: Why is that?
+
+@578 ミサト
+ja: もし、そこにいる父が本物なら、父には２人を殺す動機がないからよ
+en: Because if the man sitting there really is my father, he had no motive to kill either of them.
+
+@682 カヲル
+ja: 異議あり！　セカンドインパクトの発生に被害者や冬月氏が関わっていたのなら、葛城博士にとって、それは十分な動機になりえるのではありませんか？
+en: Objection! If Mr. Ikari and Mr. Fuyutsuki had a hand in causing Second Impact, couldn't that be motive enough for Dr. Katsuragi?
+
+@801 ミサト
+ja: それは、父がそのことを知っていれば、という前提だわ。碇司令や冬月副司令は、そんな簡単に悪巧みのシッポを出すようなヒトたちじゃないわ
+en: That's assuming my father knew about it. And Commander Ikari and Deputy Commander Fuyutsuki aren't the type to let their dirty little schemes show that easily.
+
+@952 冬月
+ja: ……エライ言われようだな
+en: ...Well, that's a fine way to speak of us.
+
+@1029 カヲル
+ja: 証拠があっても、ですか？
+en: And if there is evidence?
+
+@1093 ミサト
+ja: えっ？
+en: What?
+
+@1145 カヲル
+ja: キール委員長、ゼーレは葛城博士の動機を裏付ける証拠を提出します
+en: Chairman Keel, SEELE submits evidence that supports Dr. Katsuragi's motive.
+
+@1225 キール
+ja: ……それは何かね？
+en: ...And what might that be?
+
+@1332 アスカ
+ja: シンジ！　あれって、この前の取引のテープよ？　ここで出されて大丈夫なの？
+en: Shinji! Isn't that the recording we traded him the other day? Are we gonna be okay if he plays it in here?
+
+@1400 シンジ
+ja: ……いつかは出さなきゃならないものだから
+en: ...It had to come out sooner or later.
+
+@1451 レイ
+ja: 様子を見ましょう
+en: Let's wait and see.
+
+@1508 カヲル
+ja: お聞きください
+en: Please listen.
+
+@1632
+ja: ガフの扉が開くと同時に熱滅却処理を開始
+en: Begin thermal annihilation the moment the Door of Guf opens.
+
+@1680
+ja: 表面の発光を止めろ！予定限界値を超えている！
+en: Suppress that surface glow! It's past the projected limit!
+
+@1732
+ja: 槍だ、槍を引き戻せ！
+en: The Lance! Pull back the Lance!
+
+@1771
+ja: ＡＴフィールドが、全て解放されていきます
+en: The A.T. Fields are being released! All of them!
+
+@1820
+ja: コンマ１秒でいい！　やつ自身にアンチＡＴフィールドに干渉可能な、エネルギーを絞り出させるんだ！
+en: Even a tenth of a second will do! Force that thing to put out enough energy of its own to disrupt the Anti-A.T. Field!
+
+@1896
+ja: ダメだ……セカンドインパクトはもう止められない……そうか、これはすべて……人類補完計画は……始まっていたのか！
+en: It's no use... There's no stopping Second Impact now... So that's what all this is... The Human Instrumentality Project... it's already begun!
+
+@2084 ミサト
+ja: これは……！
+en: This is...!
+
+@2139 カヲル
+ja: そう、セカンドインパクト発生時の現場の音声記録です。殺された加持リョウジが、あなたのペットであるペンペンの首輪に隠しておいたマイクロチップに収録されていました。便宜上、ペンペンファイルと呼びましょう
+en: Yes. This is an audio recording from the scene, made as Second Impact occurred. It was on a microchip that the murdered Ryoji Kaji had hidden in the collar of your pet, Penpen. For convenience, let's call it the Penpen File.
+
+@2288 ミサト
+ja: 加持君が……
+en: Kaji did...
+
+@2343 カヲル
+ja: このペンペンファイルが本物であるかどうかは、キール委員長がよくご存知のはずです
+en: As for whether this Penpen File is genuine, I'm sure Chairman Keel knows better than anyone.
+
+@2431 キール
+ja: …………
+en: ......
+
+@2484 カヲル
+ja: 注目すべきは、最後の１人がしゃべっている部分です
+en: Please pay close attention to the last voice.
+
+@2593
+ja: ダメだ……セカンドインパクトはもう止められない……そうか、これはすべて……人類補完計画は……始まっていたのか！
+en: It's no use... There's no stopping Second Impact now... So that's what all this is... The Human Instrumentality Project... it's already begun!
+
+@2727 カヲル
+ja: この声に、聞き覚えはありませんか？
+en: Do you recognize this voice?
+
+@2794 ミサト
+ja: ……あるわ
+en: ...I do.
+
+@2848 カヲル
+ja: それは、誰ですか？
+en: Whose is it?
+
+@2907 ミサト
+ja: 葛城ヒデアキ……あたしの父よ
+en: Hideaki Katsuragi's... My father's.
+
+@2970 カヲル
+ja: そう、被告人です。そして、この音声記録では、被告がセカンドインパクトが人為的に引き起こされたことに気づいています。それは同時に、被告が被害者への憎しみを抱く動機となっているのです
+en: Yes, the defendant's. In this recording, the defendant realizes that Second Impact was brought about by human hands. And that, in turn, gave him a motive: hatred for the victim.
+
+@3110 シンジ
+ja: 異議あり！　セカンドインパクトを起こしたのが被害者なのかどうかは、このファイルでは証明できません！
+en: Objection! This file doesn't prove that the victim was the one who caused Second Impact!
+
+@3208 キール
+ja: 異議を認める
+en: Sustained.
+
+@3263 カヲル
+ja: しかし、関わっていないという証拠もない
+en: But there's no evidence that the victim wasn't involved, either.
+
+@3332 ミサト
+ja: ……その可能性は否定できないわね。でも、それなら、ますます、父が犯人である可能性は低くなるわ
+en: ...I can't rule out that he was. But if so, that makes it even less likely that my father is the killer.
+
+@3427 シンジ
+ja: それはなぜですか？
+en: Why is that?
+
+@3486 ミサト
+ja: 碇司令への復讐心はあっても、加持君を殺す理由がないからよ
+en: Because even if he wanted revenge on Commander Ikari, he had no reason to kill Kaji.
+
+@3563 シンジ
+ja: なぜそう言いきれるのですか？
+en: How can you be so sure?
+
+@3627 ミサト
+ja: 碇司令への復讐を果たしたいのであれば、加持君の協力が……加持君がつかんだ秘密が絶対に必要だからよ
+en: Because to get his revenge on Commander Ikari, he would've needed Kaji's help... He couldn't have done it without the secret Kaji had gotten hold of.
+
+@3724 シンジ
+ja: 秘密……？　ペンペンファイルのことですか？
+en: Secret...? You mean the Penpen File?
+
+@3795 ミサト
+ja: それだけじゃないわ
+en: That's only part of it.
+
+@3853 シンジ
+ja: （……来た、これだ……）
+en: (...Here it comes. This is it...)
+
+@3914 シンジ
+ja: それだけじゃない？　その秘密を、ここで提示していただけますか？
+en: Only part of it? Then would you please share the rest of the secret with this court?
+
+@3995 ミサト
+ja: ええ、もちろん……加持君は殺される直前、あたしに『あるもの』を託した
+en: Yes, of course... Right before he was murdered, Kaji left something with me.
+
+@4078 シンジ
+ja: 殺される直前？　もしかして……
+en: Right before he was murdered? You don't mean...
+
+@4191 ミサトの声
+ja: うげっ！！　やだ、ヘンなもの入れないでよ。こんなときにもう。何……
+en: Ugh!! Hey, don't go sticking weird things in there. Now, of all times? What is...
+
+@4257 加持の声
+ja: プレゼントさ。８年ぶりの
+en: A present. First one in eight years.
+
+@4303 ミサトの声
+ja: えっ……
+en: Huh...?
+
+@4340 加持の声
+ja: 最後かも知れないがな……
+en: Might be the last one, though...
+
+@4431 シンジ
+ja: 『あるもの』というのは、このファイルのなかで、加持さんが『プレゼント』と言っているものですか？
+en: That "something"... Is it what Kaji calls a "present" on this recording?
+
+@4528 ミサト
+ja: そうよ。あの時に加持君から渡されたカプセルのなかには『マイクロチップ』が隠されてたわ。そして、その中には……
+en: That's right. There was a microchip hidden in the capsule Kaji gave me that night. And on it...
+
+@4644 シンジ
+ja: その中には？
+en: And on it?
+
+@4700 ミサト
+ja: 信じられないようなモノが詰まってた……
+en: It was packed with things I could hardly believe...
+
+@4768 シンジ
+ja: ……それは何ですか？
+en: ...What things?
+
+@4828 ミサト
+ja: 人類補完計画の秘密よ……！
+en: The secrets of the Human Instrumentality Project...!
+
+@5010 キール
+ja: そこまでだ。人類補完計画？　まるでＳＦ映画に出てきそうな話を、この神聖なる法廷に持ち出されてはかなわん
+en: That will do. The Human Instrumentality Project? I will not have tales straight out of a science fiction film brought into this sacred courtroom.
+
+@5110 カヲル
+ja: いえ、最後まで聞いてみましょう。作り話なら、メッキはすぐに剥がれますよ
+en: No, let's hear her out. If the story is made up, the cracks will show soon enough.
+
+@5194 キール
+ja: むうう……よかろう
+en: Hrrm... Very well.
+
+@5252 カヲル
+ja: 聞かせてください
+en: Please, tell us.
+
+@5328 ミサト
+ja: 『人類補完計画』は、『死海文書』に基づき、人類補完委員会と呼ばれる組織によって進められている『禁断の計画』よ
+en: The Human Instrumentality Project is a forbidden plan, based on the Dead Sea Scrolls and carried out by an organization called the Human Instrumentality Committee.
+
+@5431 シンジ
+ja: 人類補完委員会……死海文書……
+en: The Human Instrumentality Committee... The Dead Sea Scrolls...
+
+@5496 ミサト
+ja: 死海文書とは、１９４７年、イスラエルとヨルダンの国境沿いにある湖で発見された、世界最古のものとされる聖書のことよ
+en: The Scrolls are believed to be the oldest Bible manuscripts in the world. They were discovered in 1947 near the Dead Sea, the lake on the border of Israel and Jordan.
+
+@5601 シンジ
+ja: 死海文書……それには何がかかれているのですか？
+en: And what's written in these Scrolls?
+
+@5674 ミサト
+ja: この地球を作り、ヒトを作りしもの。あたしたちが神と呼ぶものの言葉……そして、その中に、それは書かれている。できそこないの群体として既に行き詰まった人類を、完全な単体としての生物へと人工進化させる方法が……
+en: The words of the one who made this Earth, and made humans. The one we call God... And they describe a way to take humanity, a flawed and divided species already at a dead end, and artificially evolve it into a single, perfect being...
+
+@5825 カヲル
+ja: 行き詰まった人類を、完全な単体としての生物へと進化させる方法？　具体的にはそれはどういうことなのですか？
+en: A way for humanity to evolve out of its dead end, into a single, perfect being? What does that mean, exactly?
+
+@5927 ミサト
+ja: 神から生まれたヒトは、知恵を手に入れ、火を手に入れることで、他の生物たちの上に立った。長い年月をかけ、科学を発達させ、核という太陽を手に入れ、様々なものを手に入れて、ヒトは神に近づこうとして来た。でも、ヒトと神の間には決定的な違い、壁があった……その壁とは……
+en: Humans, born of God, gained knowledge, then fire, and rose above all other creatures. Over the ages they built up science, made a sun from the atom, and gained so much more, to get closer to God. But one decisive difference remained, a wall... That wall is...
+
+@6106 シンジ
+ja: 命……
+en: Our lives...
+
+@6159 ミサト
+ja: そう、限りある命。ヒトが神になるには、不死の命を得るしかない。そして、その方法が『死海文書』には書いてあったのよ
+en: Yes. Our lives end. The only way for humans to become God is to gain a life that doesn't. And how to do that was written in the Dead Sea Scrolls.
+
+@6264 シンジ
+ja: ヒトが神になる方法……
+en: A way for humans to become God...
+
+@6325 ミサト
+ja: ヒトが永遠の命を手に入れるためには、神の園にある『生命の樹の実』を食べるしかない
+en: There's only one way for humans to gain eternal life: by eating the fruit of the Tree of Life in God's garden.
+
+@6414 シンジ
+ja: 生命の樹の実？　そんな樹がこの世界のどこかにあるんですか？　また、あるとして、そこに至る具体的なプロセスは？
+en: The fruit of the Tree of Life? Does a tree like that actually exist somewhere? And if it does, how exactly would anyone get to it?
+
+@6518 ミサト
+ja: 残念だけど、加持君のマイクロチップに、その部分は記録されてなかった……
+en: Unfortunately, that part wasn't on Kaji's microchip...
+
+@6602 シンジ
+ja: それはどうしてですか？
+en: Why not?
+
+@6663 ミサト
+ja: ……発見された『死海文書』は、完全ではなかったそうよ。おそらく、その欠けた部分に、ヒトが生命の樹へと至る方法が書かれていたに違いないわ
+en: ...The Dead Sea Scrolls weren't complete when they were found, apparently. The missing part must be where it says how humans can reach the Tree of Life.
+
+@6779 キール
+ja: 具体的な方法がわからずして、人類補完計画など進められないのではないか？
+en: Without knowing the exact method, surely no one could proceed with a Human Instrumentality Project?
+
+@6864 ミサト
+ja: おそらく人類補完委員会は、その欠落部分を持っているわ
+en: The Committee probably has that missing part.
+
+@6939 キール
+ja: …………
+en: ......
+
+@6993 ミサト
+ja: そして、その内容も、これまでにわかった事実から十分推測できるわ。そのキーワードは、光の巨人よ
+en: And from what we've uncovered so far, we can make a pretty good guess at what it says. The key is the Giant of Light.
+
+@7088 シンジ
+ja: 光の巨人……それは、セカンドインパクトの際に目撃されたという、エヴァに良く似たアレですか？
+en: The Giant of Light... Is that the thing people say they saw during Second Impact, the one that looked a lot like an Eva?
+
+@7183 ミサト
+ja: ええ。加持君のチップによれば、セカンドインパクト発生の数ヶ月以上前に、南極で『巨人』が発見された。それは、神より生まれし、最初のヒト『アダム』だった
+en: Yes. According to Kaji's chip, a giant was discovered in Antarctica at least several months before Second Impact. It was Adam, the first human, born of God.
+
+@7329 アスカ
+ja: アダムと……エヴァ……
+en: Adam and... Eva...
+
+@7390 ミサト
+ja: ヒトが神の『生命の樹』に至るには『アダム』が必要だった。でも、そのアダムには『魂』がなかった。ただの『器』でしかなかったの。ヒトは、アダムに魂を宿すため、様々な実験を繰り返し、やがて、ひとつの答えを見出した
+en: To reach God's Tree of Life, humans needed Adam. But this Adam had no soul. He was nothing but a vessel. They tried one experiment after another to give him a soul, and in time they found an answer.
+
+@7542 シンジ
+ja: その答えとは……？
+en: And that answer was...?
+
+@7601 ミサト
+ja: ヒトとアダムの融合……
+en: Merging a human with Adam...
+
+@7695 ミサト
+ja: そうよ。ヒトはアダムと融合することによって、彼の『魂』になるってことがわかったのよ……あとは時間をかけてでも、その融合の方法を見つければいいはずだった……
+en: That's what they learned. By merging with Adam, a human would become his soul... From there, finding a way to do it should've been just a matter of time...
+
+@7821 シンジ
+ja: はずだった……？
+en: Should've been...?
+
+@7879 ミサト
+ja: 調査が進むうちに、ヒトは見つけてしまったの……『ガフの部屋』を
+en: But as the research went on, they ended up finding something... the "Chamber of Guf."
+
+@7981 レイ
+ja: ガフの部屋……生まれてくる子供の魂が集まっているといわれる部屋のことね……
+en: The Chamber of Guf... The room where the souls of children yet to be born are said to gather...
+
+@8068 ミサト
+ja: そう、そのガフの部屋には、様々な『魂』が眠っていた。すなわち、あたしたちが『死徒』と呼ぶ生命体が……
+en: Yes. And in that Chamber of Guf, all kinds of souls were sleeping. The life forms we call Angels...
+
+@8161 シンジ
+ja: 死徒が……！？
+en: The Angels were...?!
+
+@8218 ミサト
+ja: 生まれる前の魂が集まる部屋に、死徒がいる。これが意味するものは何か
+en: Angels, in the room where souls gather before they're born. What does that tell you?
+
+@8300 シンジ
+ja: ……まさか、アダムの魂は……
+en: ...Wait... Then Adam's soul...
+
+@8364 ミサト
+ja: ええ……アダムと融合できる権利を持つのは、ヒトだけではなかったの
+en: Yes... Humans weren't the only ones with the right to merge with Adam.
+
+@8445 カヲル
+ja: となると、アダムの魂たりえる存在として、ヒトと死徒は等しいものと言えるのではありませんか？
+en: Then, if either one could be Adam's soul, wouldn't you say that humans and Angels are equals?
+
+@8540 ミサト
+ja: その通り。『死徒』は『別の可能性』だったの。ヒトの形を捨てた人類なのよ……あたしたち人類も『死徒』なのよ
+en: Exactly. The Angels were another possibility. A humanity that cast off the human form... And we humans are Angels, too.
+
+@8768 キール
+ja: 静粛に！
+en: Order in the court!
+
+@8821 シンジ
+ja: ミサトさん、続けてください
+en: Misato, please go on.
+
+@8884 ミサト
+ja: アダムと融合できる死徒は、ただひとつ。人類は、他の死徒が目覚める前に、アダムとの融合をしようと必死になった。しかし……
+en: Only a single Angel can merge with Adam. Humanity was desperate to be the one, before the other Angels woke up. But...
+
+@9036 ミサト
+ja: あの日、実験は失敗し、あるいは失敗させられ、アダムは暴走し、大爆発は起こった……人類の希望を託した『神の器』も消滅してしまった
+en: That day, the experiment failed, or was made to fail. Adam went berserk, and there was a massive explosion... Even the vessel of God that carried all of humanity's hopes was gone.
+
+@9148 シンジ
+ja: これが、セカンドインパクトの正体……
+en: So that's what Second Impact really was...
+
+@9299 ミサト
+ja: いいえ、それだけじゃないわ。セカンドインパクトの後、長い間、ヒトが南極に近づけなかったのはなぜかわかる？
+en: No, there's more to it. Do you know why nobody could go near Antarctica for so long after Second Impact?
+
+@9401 アスカ
+ja: 死徒の爆発によって、おびただしい量の残留放射能が検出されたからでしょ？
+en: Because the Angel's explosion left a ton of radiation behind, right?
+
+@9486 ミサト
+ja: ええ、でもよく考えてみて？　あなたたちが死徒を倒した後、放射能は検出されたかしら？
+en: Yes, but think about it. After you defeated an Angel, was there ever any radiation?
+
+@9577 シンジ・アスカ
+ja: あっ……！
+en: Oh...!
+
+@9637 レイ
+ja: まさか……
+en: It can't be...
+
+@9692 ミサト
+ja: そのまさか……核兵器が使われたのよ。アダムには、万が一の暴走に備え、自爆用の核兵器がセットされていたの。そして、同じく南極で見つかったガフの部屋……死徒の寝床にも、核がセットされた
+en: But it is... Nuclear weapons were used. Adam had been fitted with one to make him self-destruct, in case he ever went berserk. And the Chamber of Guf, also found in Antarctica... the place where the Angels slept... was rigged with nukes, too.
+
+@9831 カヲル
+ja: 自分たちが失敗しても、他の死徒にはアダムはやらない。そういうことですか？
+en: Even if humanity failed, it would never let any other Angel have Adam. Is that what you mean?
+
+@9917 ミサト
+ja: そうよ……すべての死徒を殺すため、そして、ガフの部屋を破壊することで新たな死徒の誕生を抑制するために、あの日、核が使われたのよ
+en: That's right... To kill every last Angel, and to destroy the Chamber of Guf so that no new ones would be born. That's why they used nuclear weapons that day.
+
+@10029 シンジ
+ja: じゃあ、ボクたちが戦っている死徒は何なんですか？
+en: Then what are the Angels we've been fighting?
+
+@10103 ミサト
+ja: いい質問ね。核でガフの部屋は吹っ飛んだ。でも、死徒を殺すことはできなかった。死徒にダメージを与え、覚醒を遅らせるのがやっとだったのよ
+en: Good question. The nukes blew the Chamber of Guf to pieces. But they couldn't kill the Angels. The most they could do was hurt them and delay their awakening.
+
+@10219 アスカ
+ja: それが、１５年だったってワケね
+en: By 15 years, huh?
+
+@10295 ミサト
+ja: 死徒は１５年かかってようやく覚醒した。でも、完全な姿ではなかった。だから、同類であるヒトを殺し、そのエネルギーを食らうことで、完全体になり……そして、今度こそアダムと融合しようとしたのよ
+en: It took the Angels 15 years to finally awaken, and even then they weren't complete. So they killed humans, their own kind, and devoured their energy to become complete... And this time, they were going to merge with Adam.
+
+@10437 カヲル
+ja: セカンドインパクトでアダムは消えたのでは……？
+en: But didn't Adam vanish in Second Impact...?
+
+@10510 ミサト
+ja: エヴァシリーズは、アダムから作られたものよ。死徒は、エヴァにアダムのニオイを感じたんでしょうね。でも、それだけじゃない
+en: The Eva series was made from Adam. The Angels must have caught the scent of Adam on the Evas. But that's not all.
+
+@10618 シンジ
+ja: …………？
+en: ......?
+
+@10673 ミサト
+ja: 爆発したオリジナルのアダムの細胞片から再生された、もう１つのアダム。加持君は、ドイツからそれを運んできたの
+en: There's another Adam. It was regenerated from cell fragments of the original, the one that blew up. Kaji brought it here from Germany.
+
+@10776 アスカ
+ja: ええっ、加持さんが？
+en: What?! Kaji did?
+
+@10836 ミサト
+ja: その証拠に、あなたたちの出発直前、ドイツに死徒が現れたのよ
+en: And here's the proof: right before you and Kaji set out, an Angel appeared in Germany.
+
+@10915 アスカ
+ja: あいつは……加持さんを狙ってたのね！？
+en: So that thing... was after Kaji?!
+
+@10966 シンジ
+ja: そのアダムは、今どこにあるんですか？
+en: Where is that Adam now?
+
+@11034 ミサト
+ja: 加持君から碇司令の手に渡り……おそらく、回収された
+en: It passed from Kaji into Commander Ikari's hands... and by now, it's probably been retrieved.
+
+@11108 シンジ
+ja: だから、死徒は父さんを襲ったんですね……
+en: So that's why the Angel attacked Father...
+
+@11178 ミサト
+ja: どうしても、アダムが欲しかったのよ……人類補完委員会の連中は
+en: They had to have Adam, whatever it took... that bunch on the Human Instrumentality Committee.
+
+@11258 シンジ
+ja: 人類補完委員会……？　それって、ヘンじゃないですか。人類補完委員会の目的は、ヒトの進化であり、父さんもそのことは知っていたはずです。それなら、父さんを殺す理由なんてないよ！
+en: The Committee...? But that doesn't make sense. The Committee's goal is human evolution, and Father must have known about that, too. So they'd have no reason to kill him!
+
+@11375 レイ
+ja: 碇司令が、人類補完計画を阻止しようとしていたのなら……
+en: If Commander Ikari was trying to stop the Human Instrumentality Project...
+
+@11452 ミサト
+ja: そうじゃないことはわかってるわ
+en: We know he wasn't.
+
+@11517 アスカ
+ja: だとしたら、なんで人類補完委員会が碇司令を狙わなきゃならないワケ？
+en: Then why the heck would the Committee have to go after Commander Ikari?
+
+@11600 ミサト
+ja: 可能性は、ただ１つ
+en: There's only one possibility.
+
+@11659 シンジ
+ja: まさか……まさか、人類補完委員会の正体は……死徒！？
+en: No way... You mean the Human Instrumentality Committee is really... Angels?!
+
+@11717 アスカ
+ja: そんなことって、アリ？
+en: Is that even possible?
+
+@11760 シンジ
+ja: そうか……人類をウラから操り、自分たちがアダムと融合することで、究極の生命体『神』になろうと企む死徒がいる！　そう考えると、このパズルのピースが、すべてキチンと収まるよ！
+en: So that's it... There are Angels controlling humanity from the shadows! They're out to merge with Adam themselves and become the ultimate life form, God! Look at it that way, and every piece of the puzzle fits!
+
+@12036 キール
+ja: 静粛に！　碇シンジよ。仮に、その死徒が存在するとして、それは、誰だと言うのだ？
+en: Order! Shinji Ikari. Supposing that such an Angel does exist, who do you say it is?
+
+@12353 アスカ
+ja: 私が手を貸すまでもないわね。この中で１番怪しい奴を選べばいいのよ！
+en: You don't need my help for this one. Just pick the shadiest character in the room!
+
+@12458 レイ
+ja: 碇君にとって、誰が信用できて、誰が信用できないか。そう考えてみれば、簡単に答えが出るはず
+en: Ikari. Who can you trust, and who can't you? Think of it that way, and the answer should be easy.
+
+@12647 キール
+ja: ん、その人物が死徒だというのか？
+en: Hm? You say that this person is an Angel?
+
+@12704 シンジ
+ja: え～っと……は、はい！
+en: Ummm... Y-yes!
+
+@12755 キール
+ja: ふむ……ゼーレ側。ネルフ側のこの発言に対してどうか？
+en: Hmm... SEELE, what do you say to this statement by NERV?
+
+@12821 カヲル
+ja: 絶望したよ、シンジ君。根拠もなく、人を死徒だとは言えないという言葉は、嘘だったようだね
+en: I despair, Shinji. You said, "You can't call a person an Angel without proof." It seems that was a lie.
+
+@12905 アスカ
+ja: ったく……何やってんのよ、こんな簡単な問題に
+en: Good grief... What are you doing? That was such an easy question!
+
+@12947 レイ
+ja: 碇君、もう間違えられないわ。慎重に
+en: Ikari, you can't make another mistake. Be careful.
+
+@12985 シンジ
+ja: え、違うの……？　う、うん、もう間違えないよ
+en: Oh, that's not it...? O-okay, I won't mess up again.
+
+@13028 アスカ
+ja: 誰が１番怪しいか。直感で行きなさい！！
+en: Who's the shadiest one here? Go with your gut!!
+
+@13189 カヲル
+ja: …………はぁ……キール委員長、判決を
+en: ......Sigh... Chairman Keel, your verdict, please.
+
+@13247 キール
+ja: うむ……
+en: Very well...
+
+@13285 シンジ
+ja: ちょ、ちょっと待ってください！！
+en: W-wait a minute, please!!
+
+@13342 ミサト
+ja: シンジ君……もういいわ……
+en: Shinji... It's all right. That's enough...
+
+@13390 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@13431 カヲル
+ja: 見苦しいな、シンジ君。テキトーなことを言った君には、もう発言権はないんだよ。わかるよね？
+en: How unseemly, Shinji. You said the first thing that came to mind, and with that, you gave up your right to speak. You do understand, don't you?
+
+@13515 シンジ
+ja: うっ……
+en: Ngh...
+
+@13558
+ja: 裁決は出された。言うまでもなく、僕らの負け……ミサトさんのお父さんは、死徒として逮捕された
+en: The ruling was handed down. Needless to say, we lost... They arrested Misato's father as an Angel.
+
+@13617
+ja: 大きすぎた失態を間近で見ていたゼーレは、すぐさま僕をネルフから解任した
+en: SEELE had been right there to see how badly I blew it, and they dismissed me from NERV on the spot.
+
+@13666
+ja: 僕の居場所は、もうどこにもなくて、ただ部屋と学校を行き来する日々が続いていくだろう……
+en: There's no place left for me anywhere. My days will probably just go on like this, back and forth between my room and school...
+
+@13872 シンジ
+ja: 人類をウラから操り、神になろうとする死徒の正体、それは……キール・ロレンツ委員長、あなたです！
+en: The Angel who has been controlling humanity from the shadows, the one who means to become God... is you, Chairman Keel Lorenz!

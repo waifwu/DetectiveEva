@@ -1,0 +1,79 @@
+@1023 [subtitle]
+ja: あれが、九号機と十号機ね
+en: So those are Unit-09 and Unit-10.
+
+@1128 [subtitle]
+ja: そうよ。整備チームのチェックを受けて
+en: Yes. The maintenance team will check them over,
+
+@1241 [subtitle]
+ja: 異常なければ参号機と一緒にケイジに格納するわ
+en: and if all is well, they'll go in the Cage with Unit-03.
+
+@1343 [subtitle]
+ja: 何事も、なければいいんだけど……
+en: I just hope nothing happens...
+
+@2996 [subtitle]
+ja: それじゃ、悪いけど
+en: All right, then. Sorry to do this to you,
+
+@3109 [subtitle]
+ja: 今夜いっぱい例の死徒を見張っててね
+en: but keep an eye on that Angel all night, okay?
+
+@3155 [subtitle]
+ja: 明日の朝には、研究所が引き取りに来るはずだから
+en: The lab team should be here to pick it up tomorrow morning.
+
+@3336 [subtitle]
+ja: ええ～！？　それじゃ寝ずの番！？
+en: Whaaat?! You mean we have to stay up all night?!
+
+@3483 [subtitle]
+ja: やだ～、もう～！寝不足はお肌の大敵なのにぃ！
+en: Ugh, come ON! Losing sleep is murder on my skin!
+
+@3709 [subtitle]
+ja: 仕方ないわ
+en: We have no choice.
+
+@3793 [subtitle]
+ja: 基地の復旧作業で、警備の手が足りないもの
+en: With the repair work, the base is short on guards.
+
+@4036 [subtitle]
+ja: あんたって、ホント優等生ね！
+en: Well, aren't you Little Miss Honor Student!
+
+@4218 [subtitle]
+ja: まあまあ、いいじゃない。林間学校だと思って！
+en: Now, now, it's not so bad. Think of it as summer camp!
+
+@4338 [subtitle]
+ja: キャンプファイヤーでもして楽しみなさいって
+en: Light a campfire or something and have fun!
+
+@4516 [subtitle]
+ja: そうだね。日ごろの過酷な任務を離れ
+en: True. Away from our grueling daily duties,
+
+@4664 [subtitle]
+ja: 静かな山の中で過ごせるなんて、滅多にない機会だ
+en: here in the quiet of the mountains... It's a rare treat.
+
+@4769 [subtitle]
+ja: しかも、そばにシンジくんがいてくれるなんて……
+en: And with Shinji by my side, no less...
+
+@4821 [subtitle]
+ja: 最高の休日かも知れないな
+en: This may just be the perfect getaway.
+
+@5493 [subtitle]
+ja: カ、カヲル君……
+en: K-Kaworu...
+
+@5707 [subtitle]
+ja: あんたたち……何やってんのよ
+en: You two... What the heck are you doing?

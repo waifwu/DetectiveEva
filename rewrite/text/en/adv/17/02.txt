@@ -1,0 +1,11 @@
+@139 モノリス
+ja: 最後の死徒がセントラルドグマに侵入しました。現在降下中
+en: The last Angel has broken into Central Dogma. It is now descending.
+
+@201 モノリス
+ja: 予定通りだな
+en: As planned.
+
+@263 キール
+ja: 碇ゲンドウ、キミの遺志は我らが受け継ごう
+en: Gendo Ikari, we shall finish what you left undone.

@@ -1,0 +1,227 @@
+@1095 [subtitle]
+ja: おっそいわね！　何やってんのよ！
+en: You are SO slow! What are you doing?!
+
+@1277 [subtitle]
+ja: 早く抜いてっ！
+en: Pull me out already!
+
+@1628 [subtitle]
+ja: ちょ、ちょっと待って……
+en: H-hold on a second...
+
+@1885 [subtitle]
+ja: あ、バ、バカッ！　そんなに動かしたら……
+en: Ah! I-idiot! If you shake me around like that...
+
+@2008 [subtitle]
+ja: ああっ！　あ、あ、あああああ～っ！
+en: Aah! Ah, a-aaaaaah!
+
+@2053 [subtitle]
+ja: 目が回るぅ～っ！
+en: Everything's spinniiing!
+
+@2131 [subtitle]
+ja: ア、アスカっ！　そんなに暴れたら……
+en: A-Asuka! If you keep thrashing around...
+
+@2229 [subtitle]
+ja: ひっこぬけないよ！
+en: I can't pull you out!
+
+@2691 [subtitle]
+ja: ん、んんんっ！
+en: Nn, nnngh!
+
+@2887 [subtitle]
+ja: よいしょっ！
+en: Heave-ho!
+
+@3025 [subtitle]
+ja: わ、わ、うわわっ！
+en: Wh-wh-whoaaa!
+
+@4077 [subtitle]
+ja: バカシンジ！　いつまで倒れてんのよ！
+en: Stupid Shinji! How long are you gonna lie there?!
+
+@4177 [subtitle]
+ja: 早く準備しなさいよ！
+en: Hurry up and get ready!
+
+@4216 [subtitle]
+ja: わ、わかってるよ！
+en: I-I know!
+
+@4458 [subtitle]
+ja: え？　ど、どういうこと！？
+en: Huh? Wh-what's going on?!
+
+@5020 [subtitle]
+ja: 似合うじゃないか、アスカ！
+en: Looks good on you, Asuka!
+
+@5115 [subtitle]
+ja: 今回の作戦には、まさにピッタリだ
+en: A perfect fit for this operation.
+
+@5161 [subtitle]
+ja: あ～～ん！　いやぁぁぁ～ッ！！
+en: Aaagh! Nooooooo!!
+
+@5256 [subtitle]
+ja: なによ、コレ～～ッ！！
+en: What IS this thing?!
+
+@5297 [subtitle]
+ja: ポジトロンハンマーを装着したエヴァ弐号機を使って
+en: We take Eva Unit-02 with the Positron Hammer on it...
+
+@5410 [subtitle]
+ja: ボウリングをやるのさ！
+en: and we go bowling!
+
+@6186 [subtitle]
+ja: ちょっとシンジ！　私と代わって！
+en: Hey, Shinji! Trade places with me!
+
+@6294 [subtitle]
+ja: なんだよ
+en: Oh, come on.
+
+@6372 [subtitle]
+ja: 自分がやるって言ったんじゃないか！
+en: You're the one who said you'd do it!
+
+@6419 [subtitle]
+ja: アスカ
+en: Asuka.
+
+@6509 [subtitle]
+ja: それは弐号機専用のアタッチメントなんだ
+en: That attachment was built just for Unit-02.
+
+@6556 [subtitle]
+ja: 君にしかできない
+en: You're the only one who can do it.
+
+@6662 [subtitle]
+ja: そ、そんなぁ～加持さんまでぇ～！
+en: Oh, nooo, not you, too, Kaji!
+
+@6774 [subtitle]
+ja: って、まさか
+en: Wait, don't tell me...
+
+@6807 [subtitle]
+ja: このオシリのとこにある穴、これって……
+en: These holes back here on my butt... Are they...
+
+@6856 [subtitle]
+ja: 君の想像通りさ
+en: Exactly what you think.
+
+@6937 [subtitle]
+ja: そこに指を入れてつかむんだ
+en: You stick your fingers in there and grab hold.
+
+@7051 [subtitle]
+ja: やっぱり～！！
+en: I knew iiit!!
+
+@7133 [subtitle]
+ja: で、弐号機を投げるのって……
+en: And the one throwing Unit-02 is...
+
+@7179 [subtitle]
+ja: 初号機……ということになるな
+en: That would be... Unit-01.
+
+@7667 [subtitle]
+ja: いやあぁぁぁぁぁ～ッ！！
+en: Nooooooooooo!!
+
+@7944 [subtitle]
+ja: もう一度、段取りを確認するわよ？
+en: Let's go over the procedure one more time.
+
+@8138 [subtitle]
+ja: 作戦開始と同時に
+en: As soon as the operation starts,
+
+@8173 [subtitle]
+ja: 初号機が死徒の中央部をねらって
+en: Unit-01 aims for the center of the Angel
+
+@8216 [subtitle]
+ja: ポジトロンハンマーを叩き込み
+en: and slams the Positron Hammer into it,
+
+@8258 [subtitle]
+ja: １０本全てに同時にダメージを与えるの
+en: damaging all ten towers at the same time.
+
+@8304 [subtitle]
+ja: ポジトロンハンマーと弐号機の耐用回数は２回
+en: The Positron Hammer and Unit-02 can only take two throws.
+
+@8353 [subtitle]
+ja: ２回以内に１０本の塔すべてを倒すのよ
+en: So you have to knock down all ten in two tries.
+
+@8399 [subtitle]
+ja: ２人とも、大丈夫？
+en: Are you two okay with that?
+
+@8438 [subtitle]
+ja: 大丈夫です
+en: I'm okay with it.
+
+@8558 [subtitle]
+ja: こっちも……大丈夫よ。一応ね
+en: I'm... okay with it, too. I guess.
+
+@8641 [subtitle]
+ja: 作戦開始まで、あと３分
+en: Three minutes until the operation starts.
+
+@8731 [subtitle]
+ja: カウントダウン、開始します
+en: Beginning countdown.
+
+@8981 [subtitle]
+ja: い、行くよ……アスカ
+en: H-here goes... Asuka.
+
+@9478 [subtitle]
+ja: ちょっとシンジ
+en: Hey, Shinji.
+
+@9564 [subtitle]
+ja: 今、エッチなこと考えたでしょ？
+en: You were just thinking something dirty, weren't you?
+
+@9611 [subtitle]
+ja: なんだよそれ？
+en: What's that supposed to mean?
+
+@9767 [subtitle]
+ja: 穴の中で指を動かしたりしたら
+en: If you so much as wiggle your fingers in those holes,
+
+@9860 [subtitle]
+ja: 承知しないんだからね！
+en: you are SO dead!
+
+@9905 [subtitle]
+ja: わ、わかってるよ
+en: I-I know, I know.
+
+@10034 [subtitle]
+ja: あ～ん、どうして私がこんな目に～～
+en: Waaah, why is this happening to meee...
+
+@10190 [subtitle]
+ja: ナカヤマ作戦、スタートです
+en: Operation Nakayama begins now.

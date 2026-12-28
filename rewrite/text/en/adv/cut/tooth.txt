@@ -1,0 +1,143 @@
+@356 トウジ
+ja: ちょ、ちょっと待ってや、センセ。参号機が虫歯なんはわかった。でも、なんでワシが乗らなならんのや？
+en: H-hold on a sec, Professor! I get that Unit-03's got a cavity. But why do I gotta be the one ridin' in it?!
+
+@473 リツコ
+ja: 口を開いていてもらわないと、検診できないからよ
+en: Because someone has to keep its mouth open for the exam.
+
+@549 アスカ
+ja: いつまでもギャーギャーうるさいのよ！　男だったら、覚悟決めなさい！
+en: Quit your whining already! Be a man and suck it up!
+
+@612 トウジ
+ja: ううう……わ、わかった！　ワシも男や！　早いとこ診察してんか！
+en: Urgh... A-all right! I AM a man! Hurry up and take a look, will ya?!
+
+@673 リツコ
+ja: わかったわ。それじゃ、口を開けて
+en: All right, then. Open wide.
+
+@719 トウジ
+ja: あ、あの、お願いですから……痛くせんといて……
+en: U-um, please, ma'am, I'm begging you... Don't make it hurt...
+
+@779 リツコ
+ja: シンジ君。カメラを参号機の口の中に
+en: Shinji. Put the camera inside Unit-03's mouth.
+
+@849 シンジ
+ja: はい
+en: Yes.
+
+@1090 碇
+ja: でかいな
+en: That is big.
+
+@1143 冬月
+ja: ああ
+en: Yes.
+
+@1290 リツコ
+ja: 想像以上に、虫歯が進んでるわね
+en: The decay is further along than I imagined.
+
+@1354 マヤ
+ja: 虫歯から、パターン青を検出！　かなり強い波長です！
+en: Pattern Blue! It's coming from the cavity! The Angel's waves are really strong!
+
+@1409 リツコ
+ja: 早く処理しなければ、歯の神経から、やがては参号機の体全体が死徒のコントロール下に置かれることになるわね
+en: If we don't treat this soon, the Angel will spread through the nerve, and sooner or later, Unit-03's entire body will be under its control.
+
+@1510 ミサト
+ja: どうするの？
+en: What do we do?
+
+@1560 リツコ
+ja: 決まってるじゃない。虫歯は……抜くのよ
+en: Isn't it obvious? A rotten tooth... gets pulled.
+
+@1632 トウジ
+ja: なんやてえぇ！？
+en: WHAAAT?!
+
+@1704 リツコ
+ja: レイ、アスカ、２人で参号機の口を開いて固定して！　シンジ君！　虫歯を調べて、引っこ抜くのよ！
+en: Rei, Asuka, hold Unit-03's mouth open, both of you! Shinji! Find the rotten tooth and yank it out!
+
+@1780 トウジ
+ja: ほんはへっひょうひゃぁ！
+en: Hat's hoo hwuel!
+
+@1844 レイ
+ja: 痛そう……それに、出血しそうね
+en: That looks painful... And it will probably bleed.
+
+@1912 アスカ
+ja: 死ぬのに比べたら、そのくらいの痛み、どうってことないわよ！　シンジ！　ちゃっちゃと抜きましょう
+en: It beats dying! A little pain like that is nothing! Shinji! Let's just yank the thing and get it over with!
+
+@1989 トウジ
+ja: うあああああああああ！
+en: AAAAAAAAAARGH!
+
+@2053 シンジ
+ja: トウジ！　ごめんっ！
+en: Toji! I'm sorry!
+
+@2286 リツコ
+ja: シンジ君。トウジ君と参号機のシンクロ率は１００％を越えているわ。虫歯以外の歯を抜けば、その場でショック死する可能性があるの。十分注意してちょうだい
+en: Shinji. Toji's sync rate with Unit-03 is over 100 percent. Pull any tooth but the bad one, and the shock could kill him on the spot. Be extremely careful.
+
+@2404 シンジ
+ja: 了解。行くよ……トウジ
+en: Roger. Here goes... Toji.
+
+@2496 エヴァ参号機
+ja: ウゴオオオオオオ！
+en: Ugoooooooh!
+
+@2527 シンジ
+ja: これか……！
+en: Is this the one...?!
+
+@2565 シンジ
+ja: トウジ、ガマンしてよね！
+en: Hang in there, Toji!
+
+@2621 エヴァ参号機
+ja: ウゴオオオオオオオオ！！
+en: Ugoooooooooooh!!
+
+@2831 ミサト
+ja: ビンゴっ！
+en: Bingo!
+
+@2880 マヤ
+ja: 虫歯からパターン青検出！
+en: Pattern Blue! It's coming from the tooth!
+
+@2945 シンジ
+ja: これが……死徒？
+en: So this is... the Angel?
+
+@3051 シンジ
+ja: これは！？
+en: What's that?!
+
+@3186 シンジ
+ja: こいつだ！　こいつが死徒の正体なんだ！
+en: That's the one! That's the Angel's true form!
+
+@3257 シンジ
+ja: 逃がすか！
+en: You're not getting away!
+
+@3330 碇
+ja: シンジ、おまえが倒すんだ
+en: Shinji. You will defeat it.
+
+@3372 シンジ
+ja: そんなこと、父さんに言われなくても！
+en: I don't need you to tell me that, Father!

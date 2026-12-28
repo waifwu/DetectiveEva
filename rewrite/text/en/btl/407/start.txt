@@ -1,0 +1,59 @@
+@3342 [subtitle]
+ja: トウジ……
+en: Toji...
+
+@3409 [subtitle]
+ja: ボクは、ゼーレに囚われたトウジを
+en: SEELE took Toji prisoner,
+
+@3618 [subtitle]
+ja: 助け出すことができなかった
+en: and I couldn't rescue him.
+
+@3661 [subtitle]
+ja: その後、トウジの姿を見たものは誰もいない
+en: Nobody has seen him since.
+
+@3711 [subtitle]
+ja: 本当に、トウジは死徒だったのだろうか？
+en: Was Toji really an Angel?
+
+@3760 [subtitle]
+ja: いや、そんなはずはない
+en: No. He couldn't have been.
+
+@3801 [subtitle]
+ja: きっと、あの死徒はまだどこかにいる
+en: The Angel must still be out there somewhere.
+
+@3848 [subtitle]
+ja: どこかにいて……ボクらを狙っているに違いないんだ
+en: Out there somewhere... and it's after us. I know it is.
+
+@3902 [subtitle]
+ja: 今、この瞬間にも……
+en: Even now, at this very moment...
+
+@4330 [subtitle]
+ja: カヲル君は、参号機とトウジを連れて行った
+en: Kaworu took Unit-03 and Toji away.
+
+@4461 [subtitle]
+ja: あれ以来、トウジは帰ってこない
+en: Toji never came back.
+
+@4506 [subtitle]
+ja: ボクは、友達を見殺しにしたんだ……
+en: I left my friend to die...
+
+@4553 [subtitle]
+ja: そんなボクに、捜査官を続ける資格はない
+en: After that, I don't deserve to be an investigator anymore.
+
+@4683 [subtitle]
+ja: ボクは、ネルフを辞めようと思う
+en: I think I'm going to quit NERV.
+
+@4728 [subtitle]
+ja: その後のことは、まだ考えていない……
+en: I haven't thought about what comes after that yet...

@@ -1,0 +1,531 @@
+@168 シンジ
+ja: アオイさん！
+en: Aoi!
+
+@280 アオイ
+ja: …………
+en: ......
+
+@331 シンジ
+ja: よかった……無事だったんですね……
+en: Thank goodness... You're all right...
+
+@568 シンジ
+ja: あ　あの……何があったんですか？
+en: U-um... What happened?
+
+@615 アオイ
+ja: …………
+en: ......
+
+@694 シンジ
+ja: あの穴から死徒は出て行ったんですか？
+en: Did the Angel get out through that hole?
+
+@743 アオイ
+ja: …………
+en: ......
+
+@786 シンジ
+ja: そうですか……
+en: So it did...
+
+@993 マヤ
+ja: こちら本部。シンジ君、状況は？
+en: This is HQ. Shinji, what's your status?
+
+@1063 シンジ
+ja: アオイさんは無事保護しました。死徒は、理科室の外壁を破壊。外に逃亡したようです。アオイさんが目撃しているので間違いありません
+en: I've found Aoi. She's safe. The Angel broke through the outer wall of the science lab, and it looks like it escaped outside. Aoi saw it happen, so there's no doubt.
+
+@1179 マヤ
+ja: 了解です
+en: Roger.
+
+@1238 シンジ
+ja: 綾波さんは、見つかりましたか？
+en: Have you found Ayanami?
+
+@1307 日向
+ja: 依然、所在は不明です
+en: Her whereabouts are still unknown.
+
+@1372 ミサト
+ja: レイにとって最悪の状況になったわね
+en: Things couldn't look any worse for Rei.
+
+@1444 シンジ
+ja: そうですか……
+en: That bad, huh...
+
+@1731 シンジ
+ja: 綾波さん！！
+en: Ayanami!!
+
+@1887
+ja: レイ！　レイ！
+en: Rei! Rei!
+
+@2081 ミサト
+ja: よかった、意識が戻ったわ
+en: Thank goodness, she's awake.
+
+@2388 カヲル
+ja: 失礼します
+en: Pardon the intrusion.
+
+@2469 シンジ
+ja: 誰……？
+en: Who's that...?
+
+@2543 カヲル
+ja: はじめまして、碇シンジ君
+en: How do you do, Shinji Ikari?
+
+@2607 シンジ
+ja: えっ？
+en: Huh?
+
+@2807 カヲル
+ja: 美しい瞳に、血と悪意を映さなくてはならないなんて、運命は時に哀しすぎる
+en: To think that such beautiful eyes must reflect blood and malice... How very sad fate can be at times.
+
+@2873 シンジ
+ja: えっ……
+en: What...?
+
+@2908 カヲル
+ja: いや、キミがサードチルドレンであることは、ボクにとっては喜ぶべきことなのかもしれない
+en: No. Perhaps I should rejoice that you are the Third Child.
+
+@2981 シンジ
+ja: ……キ、キミは一体……！？
+en: ...Wh-who are you...?!
+
+@3025 カヲル
+ja: ボクはカヲル。渚カヲル。キミのクラスメイトさ
+en: I'm Kaworu. Kaworu Nagisa. Your classmate.
+
+@3078 シンジ
+ja: 渚君……
+en: Nagisa...
+
+@3113 カヲル
+ja: カヲルでいいよ
+en: Call me Kaworu.
+
+@3178 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@3216 カヲル
+ja: ふふ困惑しているようだね。ボクは、ネルフの上位機関にあたる、対死徒対策組織ゼーレの査察官なんだ
+en: Heh. You seem perplexed. I am an inspector from SEELE, the anti-Angel organization that ranks above NERV.
+
+@3294 シンジ
+ja: ゼーレ……？　査察官……？
+en: SEELE...? An inspector...?
+
+@3417 ミサト
+ja: ネルフが対死徒の捜査を目的とした組織なら、ゼーレは死徒の目的並びに謎の解明を行い、裁く組織なの。つまり、警察と検察の関係というわけ
+en: NERV's job is to investigate Angels. SEELE's is to find out what they're after, unravel the mystery behind them, and put them on trial. Basically, we're the police and they're the prosecutors.
+
+@3560 カヲル
+ja: そして、今、キミたちネルフの捜査によって得られた情報を元に、ボクは死徒を確保しに来たというわけさ
+en: And now, acting on the information that you at NERV have gathered, I have come to secure the Angel.
+
+@3699 シンジ
+ja: 死徒って……まさか……
+en: The Angel...? You can't mean...
+
+@3782 カヲル
+ja: そう、そのまさかさ
+en: Ah, but I do.
+
+@3913 シンジ
+ja: ちょっと待ってよ、どうして綾波さんを？
+en: Hold on a second! Why Ayanami?
+
+@3978 カヲル
+ja: どうして？　その疑問に対して、全く同じ言葉をキミに返すよ
+en: Why? That is the very question I should be asking you.
+
+@4052 シンジ
+ja: …………
+en: ......
+
+@4102 カヲル
+ja: 綾波レイは警察官惨殺現場に居合わせた。その後、吉祥寺区内を徘徊。第壱中学に着くや、美術室前で女生徒を殺害。ネルフの隊員３名が犯人は綾波レイだと証言。並びにその様子は監視カメラの映像にも収められている。そして、その現場に残された指紋ならびにＤＮＡは、綾波レイ本人のものと完全に合致した。そして、それらを調べたのは他でもない、碇シンジ君、キミじゃないか
+en: Rei Ayanami was there when the police were slaughtered, roamed Kichijoji, then killed a girl outside First Junior High's art room. Three NERV personnel named her. A camera saw it all. The prints and DNA match perfectly. Who examined them? You, Shinji Ikari.
+
+@4322 シンジ
+ja: で、でも……彼女は……
+en: B-but... she's...
+
+@4364 カヲル
+ja: 彼女の身柄を拘束します
+en: I am taking her into custody.
+
+@4427 ミサト
+ja: なっ！？　ちょっと待ちなさいよ！
+en: What?! Hey, wait just a minute!
+
+@4489 カヲル
+ja: 何を待つのですか？
+en: Wait for what, may I ask?
+
+@4544 ミサト
+ja: なんでレイが拘束されなければ……
+en: Why does Rei have to be taken into...
+
+@4622 カヲル
+ja: 先程も申しましたとおり、死徒としてです。問題はないはずです。そうだろう？
+en: As I said a moment ago, because she is an Angel. Surely there can be no objection. Wouldn't you agree, Ikari?
+
+@4705 シンジ
+ja: カ、カヲル君。少しだけ綾波さんと話をさせてもらえないかな
+en: K-Kaworu. Could you let me talk to Ayanami, just for a little while?
+
+@4779 カヲル
+ja: 時間の無駄だと思うんだけど？
+en: I think that would be a waste of time.
+
+@4839 シンジ
+ja: 少しだけでいいんだ
+en: Just a little while. That's all I'm asking.
+
+@4894 ミサト
+ja: そうね、それがいいわね。それくらいの時間はあるわよね、渚君？
+en: Right, I think that'd be best. We can spare that much time, can't we, Kaworu?
+
+@4970 カヲル
+ja: ……了解しました。それで碇君が納得してくれるのなら
+en: ...Very well. If that is what it takes to satisfy Ikari.
+
+@5063 シンジ
+ja: ありがとう……カヲル君
+en: Thank you... Kaworu.
+
+@5126 ミサト
+ja: そうと決まれば、一刻も無駄にできないわ。シンジ君！　レイと話をしてちょうだい
+en: That settles it, then. We don't have a second to waste. Shinji! Go talk to Rei.
+
+@5195 シンジ
+ja: はい
+en: Okay.
+
+@5383 レイ
+ja: あなたは？
+en: Who are you?
+
+@5443 シンジ
+ja: ボクは碇シンジ……君と同じ、対死徒特殊捜査官だよ
+en: I'm Shinji Ikari... I'm a Special Anti-Angel Investigator, same as you.
+
+@5497 レイ
+ja: そう。何を話せばいいの？
+en: I see. What should I tell you?
+
+@5540 シンジ
+ja: 死徒について覚えてることと、その、学校で起こった事件の犯行時刻にキミがどこで何をしていたか……
+en: What you remember about the Angel, and, um, where you were and what you were doing at the time of the murder at the school...
+
+@5617 レイ
+ja: 死徒の話と、私のアリバイね
+en: The Angel, and my alibi.
+
+@5661 シンジ
+ja: アリバイって……キミを疑ってるわけじゃ……
+en: Your alibi...? It's not like I suspect you...
+
+@5712 レイ
+ja: 気にする必要はないわ。仕事だもの
+en: There's no need to worry about it. It's your job.
+
+@5759 シンジ
+ja: …………
+en: ......
+
+@5844 レイ証言１
+ja: 私に、アリバイがないのはわかっているわ。病室を抜け出したのは、死徒の捜査をするためよ
+en: I know I have no alibi. I slipped out of my hospital room to investigate the Angel.
+
+@5917 シンジ
+ja: どうして、そんな身体で外に出たりしたの？
+en: Why did you go out when you were hurt this badly?
+
+@5985 レイ証言２
+ja: 私は、死徒が最初に擬態していた生徒が殺されるのを見た。死徒は人間から血を吸った後、その人間の姿に変化した……
+en: I saw a student being killed. The Angel drank her blood, then changed into her. Hers was the first form it took...
+
+@6070 シンジ
+ja: やっぱり、死徒は人間をコピーしてるのか
+en: I knew it. The Angel copies humans.
+
+@6137 レイ証言３
+ja: もし、死徒が私に化けているなら、私以外に死徒を見つけることはできない。だから、私は捜査に戻ろうとした
+en: If the Angel has taken my form, only I can find it. So I tried to go back to the investigation.
+
+@6235 レイ証言４
+ja: 私が話せるのはこれだけ。あとはあなたのほうが詳しいと思う
+en: That's all I can tell you. I think you know more about the rest than I do.
+
+@6421 レイ証言１
+ja: 私に、アリバイがないのはわかっているわ。病室を抜け出したのは、死徒の捜査をするためよ
+en: I know I have no alibi. I slipped out of my hospital room to investigate the Angel.
+
+@6496 シンジ
+ja: 病室を抜け出した後、具体的には何を？
+en: After you slipped out of your hospital room, what did you do, exactly?
+
+@6546 レイ
+ja: あまり覚えてないわ
+en: I don't remember much.
+
+@6588 シンジ
+ja: その格好のままで外に？
+en: You went outside dressed like that?
+
+@6631 レイ
+ja: ええ、私が着ていたものは、ここにはないみたいだから……
+en: Yes. The clothes I had on before don't seem to be here, so...
+
+@6793 レイ証言２
+ja: 私は、死徒が最初に擬態していた生徒が殺されるのを見た。死徒は人間から血を吸った後、その人間の姿に変化した……
+en: I saw a student being killed. The Angel drank her blood, then changed into her. Hers was the first form it took...
+
+@6880 シンジ
+ja: キミは、最初の殺人を見たんだね？
+en: You saw the first murder, didn't you?
+
+@7091 シンジ
+ja: 人間に変化する前の死徒はどんな姿なの？
+en: What does the Angel look like before it changes into a human?
+
+@7142 レイ
+ja: 死徒は物陰に隠れてて、血を吸う触手だけが見えたの……物陰から出て来たときには、彼女の姿に変化していたわ……
+en: It was hiding in the shadows. I saw only the tentacle that drank the blood... When it came out, it had already changed into her form...
+
+@7228 シンジ
+ja: 血を吸った相手に変化するなら、今はキミに変化していてもおかしくないよね？
+en: If it turns into the person whose blood it drank, then it could have turned into you by now, right?
+
+@7372 カヲル
+ja: 待った。容疑者を誘導するような尋問は認められないな
+en: Hold it. I can't permit you to ask the suspect leading questions.
+
+@7430 シンジ
+ja: でも、彼女は現場を見たって……
+en: But she says she saw it happen...
+
+@7478 カヲル
+ja: 綾波レイが死徒ならば、現場を見たのは当然だよね
+en: If Rei Ayanami is the Angel, then of course she saw it happen.
+
+@7534 シンジ
+ja: それは……
+en: But that's...
+
+@7572 カヲル
+ja: この話はここまでにしてほしいな
+en: Let us leave it at that, please.
+
+@7620 シンジ
+ja: …………
+en: ......
+
+@7782 レイ証言３
+ja: もし、死徒が私に化けているなら、私以外に死徒を見つけることはできない。だから、私は捜査に戻ろうとした
+en: If the Angel has taken my form, only I can find it. So I tried to go back to the investigation.
+
+@7865 シンジ
+ja: ……キミにしか死徒を見つけられないって、どういうこと？
+en: ...What do you mean, only you can find the Angel?
+
+@7924 レイ
+ja: 死徒が私をコピーしたなら、私以外に、それが本物かどうか証明できないもの……
+en: If the Angel has copied me, only I can prove which one is real...
+
+@8096 レイ証言４
+ja: 私が話せるのはこれだけ。あとはあなたのほうが詳しいと思う
+en: That's all I can tell you. I think you know more about the rest than I do.
+
+@8157 シンジ
+ja: ボクのほうが詳しい……それはそうだな……
+en: I know more... I guess that's true...
+
+@8419 カヲル
+ja: 碇シンジ君、まだ何か聞きたいことがあるのかい？　ないなら、そろそろ……
+en: Shinji Ikari, is there anything else you want to ask? If not, it's about time we...
+
+@8561 シンジ
+ja: も、もう少しだけ話を聞きたいんだけど……
+en: I-I just want to ask her a few more things...
+
+@8614 カヲル
+ja: わかった。手短に頼むよ
+en: Very well. Keep it brief, please.
+
+@8783 シンジ
+ja: ……今、聞けるのはこのくらいかな。ところでカヲル君、なぜ綾波さんを連れて行くの？
+en: ...I guess that's about all I can ask her right now. Kaworu, what are you taking Ayanami away for?
+
+@8880 カヲル
+ja: 確保された死徒は、ゼーレによって調査及び研究が行われる
+en: Once an Angel has been secured, it is examined and studied by SEELE.
+
+@8963 シンジ
+ja: その後は？
+en: And after that?
+
+@8999 カヲル
+ja: もちろん処分される
+en: Naturally, it is disposed of.
+
+@9063 シンジ
+ja: 処分って……
+en: Disposed of...?
+
+@9124 カヲル
+ja: そう。殺されるんだよ
+en: Yes. It is killed.
+
+@9193 シンジ
+ja: そんな！　もし、彼女が死徒じゃなかったらどうするんだよ？
+en: You can't! What if she's not an Angel? What then?!
+
+@9252 カヲル
+ja: やはり、死だ
+en: Death, all the same.
+
+@9317 シンジ
+ja: どうして？　調べたら分かるんじゃないの！？
+en: Why? Can't you find out by examining her?!
+
+@9393 カヲル
+ja: 死徒は未知の生命体だ。ヒトが死徒を完全に見破れるという保証はない
+en: Angels are an unknown form of life. There is no guarantee that a human can unmask one with complete certainty.
+
+@9484 シンジ
+ja: 状況証拠だけで、殺すって言うの！？
+en: You'd kill her on circumstantial evidence alone?!
+
+@9532 カヲル
+ja: 碇君だってわかっているだろう。死徒は人類の未来を左右する恐るべき存在なんだ。疑わしきは罰せず、では済まない。ヒトの社会に、不安要素を送り返すようなことはできない。ならば、ヒト１人の犠牲は……
+en: You know this as well as I do, Ikari. Angels are fearsome beings that hold mankind's future in their hands. "Innocent until proven guilty" won't do. We can't send a potential threat back into human society. And so, the sacrifice of one human being...
+
+@9683 シンジ
+ja: ひどい……ひどいよ、そんなの……
+en: That's horrible... That's just horrible...
+
+@9730 カヲル
+ja: 勘違いしないでほしいな。これはすべてゼーレの方針なんだよ。ボクがそれを望んでいるわけではないんだ
+en: Please don't misunderstand. All of this is SEELE's policy. It isn't something I wish for.
+
+@9809 シンジ
+ja: ……でも
+en: ...But...
+
+@9893 レイ
+ja: 碇君、私は死徒じゃない。私は私。でも証明のしようがない
+en: Ikari, I'm not an Angel. I am me. But there's no way to prove it.
+
+@9981 カヲル
+ja: その通り。碇シンジ君の捜査によれば、死徒は人間をＤＮＡレベルで完全にコピーすることができるんだからね
+en: Exactly. After all, according to Shinji Ikari's investigation, an Angel can copy a human perfectly, right down to the DNA.
+
+@10086 レイ
+ja: でも、私は死徒じゃない
+en: But I'm not an Angel.
+
+@10158 シンジ
+ja: ……綾波さん、言ったよね？　自分が死徒を追わないと『また人が死ぬ』って
+en: ...Ayanami, you said it, remember? That you have to go after the Angel, or "more people will die."
+
+@10223 レイ
+ja: ……言ったわ
+en: ...I did.
+
+@10260 シンジ
+ja: 信じるよ
+en: I believe you.
+
+@10319 レイ
+ja: え？
+en: What?
+
+@10352 シンジ
+ja: ボクはあの言葉を……キミを信じる。だから、絶対にキミが死徒じゃないってことを証明してみせる
+en: I believe what you said... I believe in you. So I'm going to prove that you're not an Angel, no matter what.
+
+@10494 カヲル
+ja: ……信ずる心は、怖れさえも越える、か。ならば、その先にチャンスがあってしかるべきだ
+en: ...So a heart that believes can overcome even fear. Then it is only right that a chance should lie beyond that fear.
+
+@10584 シンジ
+ja: チャンス？
+en: A chance?
+
+@10643 カヲル
+ja: ……ゼーレといえどもお偉い方々はヒトの子。無実のヒトを殺したとあっては寝覚めが悪い。それに、ネルフの捜査にミスがないとは言えない。ゆえに、ネルフからの申し立てがあれば、逮捕した死徒についての審判が開かれる
+en: ...Even SEELE's exalted leaders are only human. Killing an innocent person would cost them sleep. Nor can it be said that NERV's investigation is free of error. And so, an arrested Angel is granted a trial, if NERV petitions for one.
+
+@10791 シンジ
+ja: ゼーレの審判……
+en: A SEELE trial...
+
+@10830 カヲル
+ja: そう、ゼーレの審判だ。その場で、君が彼女の無実を証明できれば、彼女を助けることができる
+en: Yes, a SEELE trial. If you can prove her innocence there, you can save her.
+
+@10904 シンジ
+ja: もし、証明できなかったら……
+en: And if I can't prove it...?
+
+@10949 カヲル
+ja: チャンスは一度きりだよ
+en: You will have only one chance.
+
+@11006 シンジ
+ja: …………
+en: ......
+
+@11041 カヲル
+ja: ヒトとシト、似て非なる生命の形、裁かれるは汝か罪か
+en: Man and Angel, forms of life so alike and yet not the same. Will it be you who is judged, or the sin?
+
+@11112 シンジ
+ja: カヲル君……申し立てるよ、ボクは綾波さんの逮捕に異論を唱える。そして、審判を開いてもらう！
+en: Kaworu... I'm filing that petition. I'm challenging Ayanami's arrest, and I want a trial!
+
+@11188 カヲル
+ja: ……時間だ。彼女はゼーレが拘束する。行こう、綾波
+en: ...Time is up. SEELE is taking her into custody. Let us go, Ayanami.
+
+@11281 レイ
+ja: …………
+en: ......
+
+@11537 シンジ
+ja: ……綾波さん……
+en: ...Ayanami...
+
+@11769 碇
+ja: ……はい。ネルフは死徒審判を申し立てます……ええ、では、朗報をお待ちしています
+en: ...Yes. NERV petitions for an Angel Trial... Yes. Then I will await the good news.
+
+@11894 冬月
+ja: ゼーレの死徒審判か……申し立てが認められると思うかね？
+en: SEELE's Angel Trial... Do you think they'll grant the petition?
+
+@11950 碇
+ja: 連中は認めざるを得んよ。自分たちが見つけた数少ない適応者を殺して、あとで間違いでした、では済まんからな
+en: They have no choice. They cannot kill one of the few compatible subjects they have found and then say it was a mistake.
+
+@12046 冬月
+ja: なんにせよ、キミの息子にとっては、いきなりの試練だな
+en: Be that as it may, your son is being thrown straight into a trial by fire.
+
+@12116 碇
+ja: ……すべては、予定通りだよ
+en: ...Everything is going according to plan.

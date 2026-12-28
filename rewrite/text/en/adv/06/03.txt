@@ -1,0 +1,655 @@
+@163 アスカ
+ja: あ、あの野郎っ！　どこにもいないじゃないの！　さてはこの私に恐れをなして逃げたのね！
+en: Th-that jerk! I can't find him anywhere! I bet he got so scared of me he ran for it!
+
+@258 シンジ
+ja: いや……いたよ
+en: No... He was here.
+
+@312 アスカ
+ja: ええっ～！？　どこよ、どこにいたのよ！　て言うか、なんでしょっ引いて来ないの！　あんた一体何考えてんのよ～っ！！
+en: Whaaat?! Where? Where was he?! And why didn't you haul him in?! What the heck were you thinking?!
+
+@416 シンジ
+ja: お、落ち着いて！　いたけど、今はいないんだよ！
+en: C-calm down! He was here, but he isn't now!
+
+@471 アスカ
+ja: はぁ！？　あんた今、あの店長がいたって言ったじゃないの！
+en: Huh?! But you just told me the manager was here!
+
+@531 シンジ
+ja: だから、さっきはいたらしいんだけど、今はいないんだ！
+en: I mean, it looks like he was here a while ago, but now he's not!
+
+@609 レイ
+ja: ……どういうこと？
+en: ...What do you mean?
+
+@665 シンジ
+ja: このディスプレイを見てよ
+en: Look at this display.
+
+@781 レイ
+ja: コクブンジ……店長の名前
+en: Kokubunji... The manager's name.
+
+@840 アスカ
+ja: な、なによ！　あいつ、ここにいたって言うの？
+en: Wh-what?! You mean he was right here?
+
+@893 レイ
+ja: そういうことね
+en: That's what it means.
+
+@947 シンジ
+ja: 店長さんも、このレーンを調べようとしたんだろうね……
+en: I guess the manager was trying to check this lane, too...
+
+@1020 アスカ
+ja: 何よ……何なのよ！　そうすると、あいつも消えちゃったってこと？
+en: What the... What's going on?! So he's disappeared, too?
+
+@1098 シンジ
+ja: そういうことかも知れない
+en: Could be.
+
+@1142 アスカ
+ja: それって……どういうことよ
+en: And that means... what?
+
+@1202 シンジ
+ja: あっ……そうか！　そういうことだったのか！！
+en: Oh... I get it! So that's what's been going on!!
+
+@1271 アスカ
+ja: な、何よ！　急に大きな声出したりして！
+en: Wh-what?! Don't go yelling out of nowhere!
+
+@1322 シンジ
+ja: 死徒の正体が……ようやくわかった気がする
+en: I think I finally know... what the Angel really is.
+
+@1389 アスカ
+ja: ホント！？　どこ！　どこなのよ！　死徒はどこにいるの！？　早く言いなさいよ！
+en: Really?! Where? Where is it?! Where's the Angel?! Hurry up and tell us!
+
+@1459 シンジ
+ja: 死徒はたぶん……
+en: The Angel is probably...
+
+@1682 シンジ
+ja: この第１０レーンだ！　レーン自体が、死徒だったんだよ！
+en: It's Lane 10! The lane itself was the Angel all along!
+
+@1816 アスカ
+ja: ふ～～～ん……
+en: Uh-huuuh...
+
+@1879 レイ
+ja: …………
+en: ......
+
+@1939 シンジ
+ja: いなくなった７人の共通点は、この第１０レーンでボウリングをしたことなんだ。つまり、この場所でボウリングをすると、レーンに化けていた死徒が活動を開始して、ボールを投げた人間を飲み込んで……
+en: The seven missing people have one thing in common: they bowled on Lane 10. So when somebody bowls here, the Angel disguised as the lane wakes up and swallows whoever threw the ball...
+
+@2066 アスカ
+ja: ……アンタ。もう帰っていいわよ
+en: ...Hey. You can go home now.
+
+@2130 レイ
+ja: 休んだほうがいいわ
+en: You should get some rest.
+
+@2190 シンジ
+ja: え？　え？　な、なに？　ボク、何かおかしなこと言ったかな？
+en: Huh? What? Wh-what is it? Did I say something weird?
+
+@2275 カヲル
+ja: いやいや、とても素直で、シンジ君らしい発想だよ
+en: Not at all. It's a very straightforward idea, and very like you, Shinji.
+
+@2332 アスカ
+ja: ……って言うかさ、あんた、本物のバカでしょ？
+en: ...Seriously, though. You're a certified idiot, you know that?
+
+@2424 シンジ
+ja: な、なんでだよっ！？
+en: Wh-why?! What's wrong with it?!
+
+@2509 アスカ
+ja: はぁ！？　わかんないっての！？　だからあんたはバカなのよっ！　さっきあんたは、その第１０レーンでボウリングをしたばっかりでしょうが！
+en: What?! You don't get it?! THAT'S why you're an idiot! You just finished bowling on Lane 10 yourself!
+
+@2637 シンジ
+ja: ……あ
+en: ...Oh.
+
+@2674 アスカ
+ja: それなのに！　アンタは！　消えもせずに！ここにいるんでしょうが！！
+en: And yet! Here you are! Not vanished! Standing right in front of us!!
+
+@2771 シンジ
+ja: あああああっ！　そうだっ！！
+en: Aaaaargh! You're right!!
+
+@2819 アスカ
+ja: もうちょっとアタマ使っていきなさいよね！はい！　やり直し！
+en: Use your head a little more, will you?! Okay! Do-over!
+
+@2999 シンジ
+ja: このスコアラーだよ。これが死徒なんだ
+en: It's this scoring machine. This is the Angel.
+
+@3108 アスカ
+ja: はぁ！？　この点数計算しかできなそうな機械が死徒！？　あんた、何を言い出すのよ！
+en: What?! THIS thing's the Angel?! It looks like all it can do is add up points! What are you talking about?!
+
+@3182 シンジ
+ja: でも、死徒はどんな形でも取り得るっていうことだから、別にこの機械に化けていたとしてもおかしくないよ。それに、このスコアラーが死徒だと考えると、全てのつじつまが合うんだ
+en: But Angels can supposedly take any form, so it wouldn't be that weird if one disguised itself as this machine. And if the scoring machine is the Angel, then everything fits.
+
+@3320 レイ
+ja: どういうこと？
+en: How so?
+
+@3361 シンジ
+ja: まず、このボウリング場に来て失踪した６人について考えて見たんだ。ボウリング場に来て行方がわからなくなったのは、この第１０レーンを使った人間だけ。他のレーン、第１レーンから第９レーンで遊んでいた人たちは、誰も失踪していない
+en: First, I thought about the six people who disappeared after coming to this bowling alley. Every one of them was using Lane 10. Nobody playing on the other lanes, 1 through 9, has gone missing.
+
+@3697 アスカ
+ja: だったら、レーン自体が死徒だって言う可能性は？
+en: Then couldn't the lane itself be the Angel?
+
+@4067 シンジ
+ja: それは、さっきボクが確かめたじゃないか。アスカも見ただろ？
+en: I just tested that, remember? You saw it, too, Asuka.
+
+@4155 アスカ
+ja: う……それは……そうね
+en: Uh... Well... Yeah, I guess you did.
+
+@4291 シンジ
+ja: で、レーンではなくて、何か６人……いや、国分寺さんをいれて７人だけど、彼らが共通して触ったものは何かって考えた。最初はボールも考えたんだけど、ボールは違う
+en: So it's not the lane. Then I wondered what else all six of them... no, seven, counting Mr. Kokubunji... what else they'd all touched. At first I thought it might be the balls, but it's not.
+
+@4421 アスカ
+ja: なぜ？
+en: Why not?
+
+@4813 アスカ
+ja: はあ！？　あんた馬鹿！？
+en: Huh?! What are you, stupid?!
+
+@4866 シンジ
+ja: ど、どうしてだよ……
+en: Wh-why would you say that...?
+
+@4936 カヲル
+ja: はははっ。その答えじゃ、そういわれても仕方ないね
+en: Ha ha ha. With an answer like that, you can hardly blame her.
+
+@4981 カヲル
+ja: 確かにその証拠も重要だけど、順序が違うよ、シンジ君。少し教えすぎかな？
+en: That evidence does matter, but you have the order wrong, Shinji. Have I given away a little too much?
+
+@5056 シンジ
+ja: 順序……よし、もう一度！
+en: The order... Okay, one more time!
+
+@5213 カヲル
+ja: …………
+en: ......
+
+@5257 アスカ
+ja: …………
+en: ......
+
+@5300 レイ
+ja: …………
+en: ......
+
+@5344 シンジ
+ja: み、みんな、どうしたんだよ。黙っちゃってさ……
+en: Wh-what's wrong, everybody? You've all gone quiet...
+
+@5426 カヲル
+ja: 理由はいうまでもないよ、シンジ君。自分でもわかっているだろう？
+en: I hardly need to tell you why, Shinji. You already know, don't you?
+
+@5497 アスカ
+ja: サードチルドレンがこんなものなんて……同じチルドレンとして恥ずかしいわ
+en: So this is the best the Third Child can do... As a fellow Child, I'm embarrassed.
+
+@5571 レイ
+ja: 碇君、調子でも悪いの？
+en: Ikari, are you not feeling well?
+
+@5642 シンジ
+ja: い、いや……そんなことは……
+en: N-no... It's not that...
+
+@5697 アスカ
+ja: 死徒がらみの事件を連続で解決したって聞いてたけど、まるで嘘だったみたいね
+en: I'd heard you solved one Angel case after another, but I guess that was a total lie.
+
+@5774 アスカ
+ja: あんた邪魔だから、隅っこで私の華麗な推理を聞いてなさい！
+en: You're in the way. Go sit in the corner and listen to MY brilliant deductions!
+
+@5877 シンジ
+ja: （そのあと、アスカは事件をとんとん拍子で解決に導いた）
+en: (After that, Asuka solved the case without a hitch.)
+
+@5925 シンジ
+ja: （それからも、アスカは次々と難事件を解決して、父さんからも信頼されるようにもなっていった）
+en: (And from then on, Asuka cracked one tough case after another, until even Father came to trust her.)
+
+@5991 シンジ
+ja: （僕はずっと、父さんから褒めてもらえないだろう……）
+en: (I guess Father's never going to praise me...)
+
+@6188 シンジ
+ja: トウジたちは、ボールを持ってくる前に消えてしまってるようなんだ。それに対して……
+en: It looks like Toji's group vanished before they'd brought over any balls. But compare that to...
+
+@6616 アスカ
+ja: はあ！？　あんた馬鹿！？
+en: Huh?! What are you, stupid?!
+
+@6669 シンジ
+ja: ど、どうしてだよ……
+en: Wh-why would you say that...?
+
+@6739 カヲル
+ja: はははっ。その答えじゃ、そういわれても仕方ないね
+en: Ha ha ha. With an answer like that, you can hardly blame her.
+
+@6784 カヲル
+ja: 今はボールの話をしているんだよ。まず最初にボウリングをしようとしていたのは誰なのか……少し教えすぎかな？
+en: We're talking about the balls right now. Who were the first ones to actually get ready to bowl...? Have I given away a little too much?
+
+@6857 シンジ
+ja: 最初に……よし、もう一度！
+en: The first ones... Okay, one more time!
+
+@7013 カヲル
+ja: …………
+en: ......
+
+@7057 アスカ
+ja: …………
+en: ......
+
+@7100 レイ
+ja: …………
+en: ......
+
+@7144 シンジ
+ja: み、みんな、どうしたんだよ。黙っちゃってさ……
+en: Wh-what's wrong, everybody? You've all gone quiet...
+
+@7226 カヲル
+ja: 理由はいうまでもないよ、シンジ君。自分でもわかっているだろう？
+en: I hardly need to tell you why, Shinji. You already know, don't you?
+
+@7297 アスカ
+ja: サードチルドレンがこんなものなんて……同じチルドレンとして恥ずかしいわ
+en: So this is the best the Third Child can do... As a fellow Child, I'm embarrassed.
+
+@7371 レイ
+ja: 碇君、調子でも悪いの？
+en: Ikari, are you not feeling well?
+
+@7442 シンジ
+ja: い、いや……そんなことは……
+en: N-no... It's not that...
+
+@7497 アスカ
+ja: 死徒がらみの事件を連続で解決したって聞いてたけど、まるで嘘だったみたいね
+en: I'd heard you solved one Angel case after another, but I guess that was a total lie.
+
+@7574 アスカ
+ja: あんた邪魔だから、隅っこで私の華麗な推理を聞いてなさい！
+en: You're in the way. Go sit in the corner and listen to MY brilliant deductions!
+
+@7677 シンジ
+ja: （そのあと、アスカは事件をとんとん拍子で解決に導いた）
+en: (After that, Asuka solved the case without a hitch.)
+
+@7725 シンジ
+ja: （それからも、アスカは次々と難事件を解決して、父さんからも信頼されるようにもなっていった）
+en: (And from then on, Asuka cracked one tough case after another, until even Father came to trust her.)
+
+@7791 シンジ
+ja: （僕はずっと、父さんから褒めてもらえないだろう……）
+en: (I guess Father's never going to praise me...)
+
+@7987 シンジ
+ja: 青葉さんたちの時は、一応ボールが置いてあった。この点から考えると、ボールが失踪に関係してるとは考えにくいよ
+en: With Aoba's group, there were balls here, at least. Given that difference, it's hard to see how the balls could have anything to do with the disappearances.
+
+@8093 アスカ
+ja: それはわかったわよ。でも、なぜスコアラーなの！？
+en: Okay, I get that. But why the scoring machine?!
+
+@8149 シンジ
+ja: 実はちょっと前から、疑いは持ってたんだ
+en: Actually, I've had my suspicions about it for a little while now.
+
+@8543 シンジ
+ja: 違う……これじゃないぞ
+en: No... It's not this one.
+
+@8594 シンジ
+ja: ……スコアラーに関係するもの。それを提示すればいいんだ
+en: ...Something to do with the scoring machine. That's what I need to show them.
+
+@8661 アスカ
+ja: あんた、心の声を口に出しすぎ……
+en: You know, your inner voice is supposed to stay on the inside...
+
+@8814 カヲル
+ja: …………
+en: ......
+
+@8858 アスカ
+ja: …………
+en: ......
+
+@8901 レイ
+ja: …………
+en: ......
+
+@8945 シンジ
+ja: み、みんな、どうしたんだよ。黙っちゃってさ……
+en: Wh-what's wrong, everybody? You've all gone quiet...
+
+@9027 カヲル
+ja: 理由はいうまでもないよ、シンジ君。自分でもわかっているだろう？
+en: I hardly need to tell you why, Shinji. You already know, don't you?
+
+@9098 アスカ
+ja: サードチルドレンがこんなものなんて……同じチルドレンとして恥ずかしいわ
+en: So this is the best the Third Child can do... As a fellow Child, I'm embarrassed.
+
+@9172 レイ
+ja: 碇君、調子でも悪いの？
+en: Ikari, are you not feeling well?
+
+@9243 シンジ
+ja: い、いや……そんなことは……
+en: N-no... It's not that...
+
+@9298 アスカ
+ja: 死徒がらみの事件を連続で解決したって聞いてたけど、まるで嘘だったみたいね
+en: I'd heard you solved one Angel case after another, but I guess that was a total lie.
+
+@9375 アスカ
+ja: あんた邪魔だから、隅っこで私の華麗な推理を聞いてなさい！
+en: You're in the way. Go sit in the corner and listen to MY brilliant deductions!
+
+@9495 シンジ
+ja: （そのあと、アスカは事件をとんとん拍子で解決に導いた）
+en: (After that, Asuka solved the case without a hitch.)
+
+@9543 シンジ
+ja: （それからも、アスカは次々と難事件を解決して、父さんからも信頼されるようにもなっていった）
+en: (And from then on, Asuka cracked one tough case after another, until even Father came to trust her.)
+
+@9609 シンジ
+ja: （僕はずっと、父さんから褒めてもらえないだろう……）
+en: (I guess Father's never going to praise me...)
+
+@9801 シンジ
+ja: そのきっかけになったのは、青葉さんたちがスコアラーに入れた名前なんだ
+en: What tipped me off was the names Aoba's group entered in the scoring machine.
+
+@9888 アスカ
+ja: 名前？
+en: Names?
+
+@9923 シンジ
+ja: そう。あの３人が、スコアラーになんて入力していたか、思い出してみてよ
+en: Right. Try to remember what those three typed into the machine.
+
+@10004 アスカ
+ja: ……そういえば『ヒュウガミサト』とか『アカギマヤ』とか、バカな名前を入れて……ああああっ！！
+en: ...Come to think of it, they put in dumb names like "Misato Hyuga" and "Maya Akagi"... Aaaaah!!
+
+@10082 シンジ
+ja: そうなんだ……スコアラーに名前を入れられた、リツコさんとミサトさんも、突然姿を消してるんだよ
+en: Exactly... Ritsuko's and Misato's names were entered in the scoring machine. And the two of them suddenly disappeared, too.
+
+@10175 アスカ
+ja: そして、国分寺も、スコアラーに名前を入れたために消えたって言うの？
+en: And you're saying Kokubunji vanished because he entered his name in it, too?
+
+@10255 シンジ
+ja: たぶん、そういうことだと思う。さっき、このボウリング場で死徒のパターンが検出されたのも、国分寺さんが消えた時なんじゃないかと思うんだ
+en: Probably, yeah. And when the Angel's pattern was detected in this bowling alley earlier, I think that was the moment Mr. Kokubunji vanished.
+
+@10368 アスカ
+ja: そ、そんなバカなことって……
+en: B-but that's just ridiculous...
+
+@10414 シンジ
+ja: でも、相手は死徒だからね
+en: Well, this is an Angel we're dealing with.
+
+@10478 レイ
+ja: どんなバカらしく、現実味のないことでも、平気で実現してしまう。それが死徒の怖いところ
+en: Ridiculous things. Impossible things. Angels make them happen as if it were nothing. That's what's frightening about them.
+
+@10552 アスカ
+ja: う……
+en: Ugh...
+
+@10623 カヲル
+ja: ……なるほど。筋は通っているみたいだね
+en: ...I see. It does seem to hold together.
+
+@10689 カヲル
+ja: しかし、今の話は全て、状況証拠を寄せ集めた推論に過ぎない。立証することはできるのかい？
+en: However, everything you've said is merely conjecture, pieced together from circumstantial evidence. Can you prove it?
+
+@10806 シンジ
+ja: …………
+en: ......
+
+@10857 カヲル
+ja: どうなんだい？　シンジくん。立証できないのならば、やはり僕としては、このボウリング場そのものを死徒とみなして、破壊するしかないな
+en: Well, Shinji? If you can't prove it, then I'm afraid I have no choice but to treat the whole bowling alley as the Angel and destroy it.
+
+@10974 シンジ
+ja: ……立証は、できるよ
+en: ...I can prove it.
+
+@11016 カヲル
+ja: へえ、どうやって？　ぜひ聞かせて欲しいな
+en: Oh? And how? I'd very much like to hear this.
+
+@11289 シンジ
+ja: このスコアラーを、破壊すればいいんだよ！
+en: All we have to do is destroy this scoring machine!
+
+@11386 レイ
+ja: ……？
+en: ...?
+
+@11445 カヲル
+ja: なるほどね。疑わしきは早めに処分する。キミも、死徒対策の基本が身についてきたようだね。シンジ君
+en: I see. Guilty until proven innocent, and the sooner disposed of, the better. You seem to be picking up the basics of dealing with Angels, Shinji.
+
+@11568 アスカ
+ja: おおっしゃぁ！　それじゃ、さっそく本部に戻って、エヴァで再出撃よ！
+en: Aaall right! Then it's back to HQ, and out again in our Evas!
+
+@11656 レイ
+ja: 待って
+en: Wait.
+
+@11710 シンジ
+ja: どうしたの、綾波さん？
+en: What's wrong, Ayanami?
+
+@11754 レイ
+ja: いなくなった７人は、どうなるの？
+en: What will happen to the seven people who disappeared?
+
+@11820 シンジ
+ja: そ、それは……きっと、死徒を倒せばみんな帰ってくるさ！
+en: W-well... I'm sure they'll all come back once we beat the Angel!
+
+@11922 アスカ
+ja: そうよ！　とにかく目の前の敵をぶったたく！　事件解決にはこれが一番なのよ！
+en: That's right! You see an enemy, you pound it! That's the best way to solve any case!
+
+@12008 レイ
+ja: ……そう
+en: ...I see.
+
+@12062 シンジ
+ja: …………
+en: ......
+
+@12117 アスカ
+ja: こら！　バカシンジ！　なにボケーっとしてんのよ！　行くわよ！
+en: Hey! Stupid Shinji! Quit spacing out! Let's go!
+
+@12198 シンジ
+ja: わ、わかったよ！
+en: O-okay, okay!
+
+@12305 ゲンドウ
+ja: エヴァンゲリオン、発進
+en: Evangelion, launch.
+
+@12434 シンジ
+ja: このスコアラーに、誰かが名前を入れてみればいいんだ。そして、名前を入れた人間が消えれば……
+en: Somebody just has to try entering their name in this scoring machine. And if they disappear...
+
+@12553 アスカ
+ja: このスコアラーが死徒であることがはっきりする……というわけね
+en: Then we'll know for sure this scoring machine is the Angel... I get it.
+
+@12636 カヲル
+ja: シンプルかつ、確実な立証方法だね。さすがだよ、シンジ君。しかし、誰が名前を入れるんだい？
+en: A simple and certain way to prove it. Impressive, Shinji. But who will enter their name?
+
+@12727 シンジ
+ja: それは……
+en: Well...
+
+@12808 シンジ
+ja: ……ボクがやるよ
+en: ...I'll do it.
+
+@12863 カヲル
+ja: キミが？　……それは困るね
+en: You? ...Now, that would be a problem.
+
+@12947 アスカ
+ja: なんであんたが困るのよ！
+en: Why is that YOUR problem?!
+
+@13006 カヲル
+ja: フッ……こっちのことさ
+en: Heh... That's my own affair.
+
+@13070 レイ
+ja: …………
+en: ......
+
+@13121 シンジ
+ja: でも、カヲル君。ボクがやるのが１番だと思うんだ。それが……一番いい
+en: But Kaworu, I think it should be me. That's... the best way.
+
+@13242 アスカ
+ja: ま、待ちなさいよ。この件を仕切るのはあたしよ！？　あんたにそんないいカッコは……
+en: W-wait just a minute. I'm the one running this case, remember?! I'm not letting you go and play the hero like...
+
+@13314 シンジ
+ja: うん。この事件を仕切るのはアスカだよね。だから……ボクが消えた後のことは、アスカに任せるよ
+en: Yeah. You're the one running this case, Asuka. So... once I'm gone, the rest is up to you.
+
+@13406 アスカ
+ja: ……あんた
+en: ...Shinji.
+
+@13443 シンジ
+ja: 大丈夫。アスカと綾波さんが、きっと助けてくれるって、ボクは信じてるから。だから……怖くないよ
+en: It'll be fine. I trust you and Ayanami to rescue me. So... I'm not scared.
+
+@13553 レイ
+ja: …………
+en: ......
+
+@13671 シンジ
+ja: ん！？　綾波さん！　何してるんだ！？
+en: Huh?! Ayanami! What are you doing?!
+
+@13720 レイ
+ja: 私がやるわ
+en: I'll do it.
+
+@13772 シンジ
+ja: ダメだよ！　ボクがやる！　そんな危険なこと、綾波さんにさせられないよ！
+en: No! I'll do it! I can't let you do something that dangerous, Ayanami!
+
+@13838 レイ
+ja: 大丈夫。私が消えても、代わりはいるもの
+en: It's all right. Even if I disappear, I can be replaced.
+
+@13939 シンジ
+ja: え！？
+en: What?!
+
+@14252 シンジ
+ja: 綾波さん！？
+en: Ayanami?!
+
+@14316 アスカ
+ja: ファースト！！
+en: First!!
+
+@14537 カヲル
+ja: どうやら、今回も正解にたどり着いたようだね。さすがだよ、シンジ君
+en: It seems you've arrived at the right answer once again. Impressive as ever, Shinji.
+
+@14657 アスカ
+ja: 何のん気なこと言ってんのよ！
+en: How can you be so calm about this?!
+
+@14736 シンジ
+ja: 綾波さん……
+en: Ayanami...
+
+@14935 サツキ
+ja: パターン青！！　死徒です！！
+en: Pattern Blue!! It's an Angel!!
+
+@15002 カエデ
+ja: さっきの何倍もの強い反応です！
+en: The signal's many times stronger than before!
+
+@15068 碇
+ja: どこだ？
+en: Where?
+
+@15125 サツキ
+ja: 新吉祥寺区。例の『塔』からです！
+en: New Kichijoji. It's coming from the "Towers"!
+
+@15344 シンジ
+ja: うわあぁぁッ！
+en: Whoaaa!
+
+@15404 アスカ
+ja: 何よ今度は！？
+en: NOW what?!
+
+@15464 カヲル
+ja: ……市街地の『塔』の方で、何かがあったようだね。行ってみよう
+en: ...It seems something has happened over by the "Towers" downtown. Let's go and see.

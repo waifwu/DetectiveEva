@@ -1,0 +1,47 @@
+@81 [radio]
+ja: 次は攻撃、パンチ系の攻撃は□ボタン
+en: Now for attacks. Punches are on the □ button.
+
+@194 [radio]
+ja: キック系は×ボタン
+en: Kicks are on the × button.
+
+@223 [radio]
+ja: シンクロ率で攻撃をつなげられるようになるから
+en: A high sync rate lets you chain attacks together,
+
+@298 [radio]
+ja: シンクロ率が上昇したときは試してみなさい
+en: so when yours climbs, give it a try.
+
+@352 [radio]
+ja: ミサトさん、シンクロ率ってなんですか？
+en: Misato, what's a sync rate?
+
+@420 [radio]
+ja: えーとね、エヴァとシンジくんの
+en: Umm, well... it's how synchronized you
+
+@488 [radio]
+ja: 同期率のことなんだけど
+en: and the Eva are with each other, but...
+
+@538 [radio]
+ja: 一言で言うと数字が高いと強くなるってこと
+en: in short: bigger number, stronger you.
+
+@578 [radio]
+ja: わかった？
+en: Got it?
+
+@617 [radio]
+ja: ○ボタンで防御することもできるから
+en: You can also guard with the ○ button,
+
+@687 [radio]
+ja: 危なくなったら必ず防御するのよ！
+en: so when things get dicey, make sure you do!
+
+@749 [radio]
+ja: □ボタンでパンチ　×ボタンでキック　○ボタンで防御/防御中に左スティックで入力方向に回避を行います
+en: □ to punch, × to kick, ○ to guard/Guard + left stick to dodge in any direction

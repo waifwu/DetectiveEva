@@ -1,0 +1,27 @@
+@453 シンジ
+ja: おかえり……収穫は？
+en: Welcome back... Any luck?
+
+@541 アスカ
+ja: 前置きはナシで始めましょ！
+en: Let's skip the small talk and get started!
+
+@804 シンジ
+ja: （せっかく２人が調査してきてくれたんだ。話を聞かなくちゃ）
+en: (They went out and did all this investigating for me. I'd better hear what they've got to say.)
+
+@1084 アスカ
+ja: ちょっとちょっと、せっかく情報持ってきてあげたんだから、私たちの話を聞いてよ
+en: Hey! We went to all this trouble to bring you information. The least you can do is listen!
+
+@1182 シンジ
+ja: あ、ごめん。ちゃんと聞くよ
+en: Oh, sorry. I'm listening.
+
+@1272 レイ
+ja: 碇君、何をしているの？
+en: Ikari, what are you doing?
+
+@1342 シンジ
+ja: う、うん……ちょっと緊張しちゃって。話はちゃんと聞くよ
+en: Uh, well... I'm just a little nervous. I'll listen, I promise.

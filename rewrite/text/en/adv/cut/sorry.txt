@@ -1,0 +1,43 @@
+@128 レイ
+ja: 碇君……どうしたの？
+en: Ikari... What's wrong?
+
+@185 シンジ
+ja: あ、あの……さっきはごめん
+en: U-um... I'm sorry about before.
+
+@229 レイ
+ja: 何が？
+en: What was?
+
+@264 シンジ
+ja: 僕が作戦を無視したから、綾波さんは……
+en: I ignored the plan, and because of that, you...
+
+@330 レイ
+ja: 大したことなかったから
+en: It was nothing serious.
+
+@389 シンジ
+ja: よかった……それと……ありがとう
+en: I'm glad... And... thank you.
+
+@452 レイ
+ja: えっ？
+en: What?
+
+@502 シンジ
+ja: 綾波さんがかばってくれなかったら、僕もあいつらも……
+en: If you hadn't shielded us, those two and I would have...
+
+@559 レイ
+ja: ……初号機がいないと、音叉攻撃ができなくなるから
+en: ...Without Unit-01, the tuning fork attack is impossible.
+
+@630 シンジ
+ja: そ、そうだよね……ごめん
+en: R-right, of course... Sorry.
+
+@673 レイ
+ja: 話はそれだけ？
+en: Is that all you came to say?

@@ -1,0 +1,123 @@
+@1381 [subtitle]
+ja: 初号機・零号機、配置完了
+en: Unit-01 and Unit-00 in position.
+
+@1479 [subtitle]
+ja: 音響設備、問題なし
+en: No problems with the sound equipment.
+
+@1584 [subtitle]
+ja: いつでも放送開始できます
+en: We can start the broadcast at any time.
+
+@1645 [subtitle]
+ja: 了解
+en: Got it.
+
+@1736 [subtitle]
+ja: シンジ君、レイ、始めるわよ
+en: Shinji, Rei, let's get started.
+
+@1806 [subtitle]
+ja: はい
+en: Right.
+
+@1866 [subtitle]
+ja: 了解
+en: Understood.
+
+@2625 [subtitle]
+ja: 今度こそ……死徒を倒す！
+en: This time... I'm taking that Angel down!
+
+@4073 [subtitle]
+ja: パターン青！　死徒です！
+en: Pattern Blue! It's an Angel!
+
+@4211 [subtitle]
+ja: 来るわよ！
+en: Here it comes!
+
+@4320 [subtitle]
+ja: 初号機・零号機、共に抗戦準備を！！
+en: Unit-01, Unit-00, both of you prepare for combat!
+
+@4369 [subtitle]
+ja: 死徒、出現！
+en: Angel sighted!
+
+@5654 [subtitle]
+ja: なんだ！？
+en: What's happening?!
+
+@5902 [subtitle]
+ja: 音楽、どうしたの！？
+en: Why's the music cutting out?!
+
+@6051 [subtitle]
+ja: 放送設備に故障箇所発見！
+en: Fault detected in the broadcast system!
+
+@6157 [subtitle]
+ja: なんとかならない！？
+en: Can't you do something?!
+
+@6339 [subtitle]
+ja: スピーカーケーブルに損傷有り！
+en: The speaker cable's damaged!
+
+@6467 [subtitle]
+ja: ダメです、音楽、消失しました！
+en: There's nothing I can do! We've lost the music!
+
+@6514 [subtitle]
+ja: こんなときに……早く修理して！
+en: Of all the times... Hurry up and fix it!
+
+@6626 [subtitle]
+ja: ケーブルの交換に５分を要します
+en: Replacing the cable will take five minutes.
+
+@6738 [subtitle]
+ja: 待てないわ！！
+en: We can't wait that long!
+
+@7041 [subtitle]
+ja: 待て！！
+en: Get back here!!
+
+@7357 [subtitle]
+ja: クソッ……！
+en: Damn it...!
+
+@7536 [subtitle]
+ja: 死徒の反応、消失しました
+en: Angel signal lost.
+
+@7634 [subtitle]
+ja: ただちに非常警報
+en: Sounding the emergency alarm now
+
+@7737 [subtitle]
+ja: 及び避難勧告を発令します！
+en: and issuing an evacuation advisory!
+
+@8160 [subtitle]
+ja: 市内全域、どこにも死徒の反応は見当たりません
+en: No Angel signal anywhere in the entire city.
+
+@8421 [subtitle]
+ja: どうする……市内の警報スピーカーで音楽を流す？
+en: What do we do...? Play the music over the city's alarm speakers?
+
+@8776 [subtitle]
+ja: でも……
+en: But...
+
+@8825 [subtitle]
+ja: 問題ないわ。戦闘は継続可能よ
+en: It's not a problem. We can still fight.
+
+@9034 [subtitle]
+ja: リツコ！？
+en: Ritsuko?!

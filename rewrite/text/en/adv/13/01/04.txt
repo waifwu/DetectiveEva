@@ -1,0 +1,103 @@
+@279 レイ
+ja: 加持さんのスイカ畑へ行きましょう
+en: Let's go to Kaji's melon patch.
+
+@520 レイ
+ja: 早く追いましょう
+en: We should hurry after her.
+
+@547 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@599 リツコ
+ja: おそらく、加持君のスイカ畑ね
+en: Kaji's melon patch, most likely.
+
+@632 シンジ
+ja: わかりました
+en: All right.
+
+@749 シンジ
+ja: 加持さんが……どうして
+en: Kaji... But why...?
+
+@778 レイ
+ja: 現場に行けば、何かわかるはずよ
+en: If we go to the scene, we should learn something.
+
+@812 シンジ
+ja: ……そうだね。アスカも現場にいるはずだし
+en: ...You're right. And Asuka should be there too.
+
+@927 シンジ
+ja: あの～リツコさんとマヤさんは？
+en: Um... where are Ritsuko and Maya?
+
+@983 青葉
+ja: ああ、マヤちゃんと博士ならケイジにいってると思うよ
+en: Oh, Maya and Dr. Akagi? I think they went over to the Cage.
+
+@1050 シンジ
+ja: ありがとうございます
+en: Okay. Thank you.
+
+@1101 青葉
+ja: ははは、礼なんていらないっての
+en: Ha ha, come on, you don't have to thank me for that!
+
+@1214 アスカ
+ja: リツコとマヤに用でもあるの？
+en: What do you need Ritsuko and Maya for?
+
+@1270 シンジ
+ja: うん、エヴァが出撃してないか聞いておこうと思って
+en: Well, I thought I'd ask them if any of the Evas had been launched.
+
+@1335 レイ
+ja: エヴァ犯人説
+en: The "Eva did it" theory.
+
+@1383 アスカ
+ja: そんなことあるわけないってのに
+en: Like that would ever happen.
+
+@1440 シンジ
+ja: 念のためだよ
+en: Just to be sure.
+
+@1532 シンジ
+ja: ケイジに行ってみよう
+en: Let's go to the Cage.
+
+@1590
+ja: 会話
+en: Talk
+
+@1746 レイ
+ja: 何を調べるの？
+en: What are you going to examine?
+
+@1796 シンジ
+ja: えっ？　いや、特には……
+en: Huh? Oh, nothing in particular...
+
+@1916 シンジ
+ja: リツコさんとマヤさんの姿が見えないけど……
+en: I don't see Ritsuko or Maya anywhere...
+
+@1979 アスカ
+ja: 誰かに聞いてみたらいいんじゃない？
+en: Why don't you try asking somebody?
+
+@2038 シンジ
+ja: うん、そうだね
+en: Yeah, good idea.
+
+@2143 シンジ
+ja: もう発令所には用はないな。ケイジにいこう
+en: There's nothing left to do in the Command Center. Let's go to the Cage.
+
+@2211
+ja: 調べる
+en: Examine

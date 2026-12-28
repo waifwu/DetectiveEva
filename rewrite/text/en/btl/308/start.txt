@@ -1,0 +1,43 @@
+@1748 [subtitle]
+ja: これ……ネルフのマークだ。でもエビだよ……
+en: This has... the NERV emblem on it. But it's a shrimp...
+
+@2113 [subtitle]
+ja: それは偽装形態だ。表面をはがしてみろ
+en: That's its camouflage. Try peeling off the shell.
+
+@2237 [subtitle]
+ja: はい
+en: Right.
+
+@2778 [subtitle]
+ja: これか！？
+en: Is this it?!
+
+@2843 [subtitle]
+ja: いいぞシンジ君！　ストライクだ
+en: That's it, Shinji! Strike!
+
+@2968 [subtitle]
+ja: よくやったわ、シンジ！
+en: Good work, Shinji!
+
+@3059 [subtitle]
+ja: あとは私と弐号機にまっかせなさい！
+en: Now just leave the rest to me and Unit-02!
+
+@3106 [subtitle]
+ja: アスカ！？　どこにいるの？
+en: Asuka?! Where are you?
+
+@3445 [subtitle]
+ja: 弐号機に乗り込んだのよ！
+en: I'm in Unit-02!
+
+@3603 [subtitle]
+ja: 早く地面から引っこ抜きなさい！
+en: Now hurry up and pull me out of the ground!
+
+@3846 [subtitle]
+ja: わ、わかったよ……
+en: O-okay...

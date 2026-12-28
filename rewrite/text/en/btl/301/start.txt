@@ -1,0 +1,203 @@
+@1965 [subtitle]
+ja: 間もなく第壱中学校上空
+en: Approaching First Junior High airspace.
+
+@2055 [subtitle]
+ja: 予定より、４２分の遅れ
+en: We are 42 minutes behind schedule.
+
+@2096 [subtitle]
+ja: 大遅刻じゃないの！
+en: We're ridiculously late!
+
+@2201 [subtitle]
+ja: いちいち御前崎まで行ってらんない！
+en: I'm not going all the way out to Omaezaki!
+
+@2246 [subtitle]
+ja: ここで降りるわ！　パージして！
+en: I'm getting off here! Release me!
+
+@2291 [subtitle]
+ja: しかし……
+en: But...
+
+@2363 [subtitle]
+ja: うっさいわね！
+en: Oh, shut up!
+
+@2719 [subtitle]
+ja: あんたはあたしを運ぶのがお仕事！
+en: Your job is to haul me around!
+
+@2763 [subtitle]
+ja: あたしは、ここで死徒と戦うのがお仕事！
+en: My job is to fight Angels right here!
+
+@2810 [subtitle]
+ja: 黙って自分の仕事をやってりゃいいのよ！
+en: So zip it and do your own job!
+
+@2857 [subtitle]
+ja: さっさとパージしなさい！
+en: Now hurry up and release me!
+
+@3089 [subtitle]
+ja: りょ、了解！
+en: R-roger!
+
+@3178 [subtitle]
+ja: エヴァ弐号機、パージ３秒前、２、１……
+en: Releasing Eva Unit-02 in three, two, one...
+
+@3378 [subtitle]
+ja: Ａｂｆａｈｒｔ！！
+en: Abfahrt!!
+
+@4806 [subtitle]
+ja: な、な、な、な、な、な！　なんや！　あれぇ！！
+en: Wh-wh-wh-wh-wh... What the heck is that?!
+
+@4907 [subtitle]
+ja: エヴァ弐号機……
+en: Eva Unit-02...
+
+@4977 [subtitle]
+ja: おおおお！？
+en: Whoooaaa?!
+
+@5069 [subtitle]
+ja: あ、あれが
+en: Th-that's...
+
+@5101 [subtitle]
+ja: エヴァンゲリオン・プロダクトタイプっ！？
+en: the production model Evangelion?!
+
+@6162 [subtitle]
+ja: …………
+en: ......
+
+@6274 [subtitle]
+ja: …………ゴクっ
+en: ...Gulp.
+
+@6452 [subtitle]
+ja: 第３新東京市のみなさぁ～～～ん！
+en: Hellooooo, people of Tokyo-3!
+
+@6652 [subtitle]
+ja: グ～テンタぁ～～～～～ク！？
+en: Guten Taaaaaag!
+
+@6789 [subtitle]
+ja: うおおおおおおお～っ！！
+en: Yeeeeaaaaah!!
+
+@6966 [subtitle]
+ja: おおおおおおお！　すっげぇ～！！
+en: Whoaaaa! That's so awesome!!
+
+@7144 [subtitle]
+ja: 何だよ碇ぃ！　こんな仕掛けがあるんなら
+en: Come on, Shinji! If you had a stunt like this lined up,
+
+@7191 [subtitle]
+ja: 先に教えといてくれよぉ～っ！！
+en: you should've told us sooner!!
+
+@7236 [subtitle]
+ja: いや……ボクも知らなかったんだけど……
+en: No... I didn't know about it, either...
+
+@7413 [subtitle]
+ja: うおおおおおおっ！
+en: Woooooow!
+
+@7549 [subtitle]
+ja: 謎のベールに包まれたエヴァンゲリオン弐号機！
+en: Evangelion Unit-02, the Eva shrouded in mystery!
+
+@7599 [subtitle]
+ja: それが今、俺たちの学校にっ！！
+en: And now it's here, at our very own school!!
+
+@7670 [subtitle]
+ja: おっと、こうしちゃいられない！　カメラカメラっ！
+en: What am I doing just standing here?! Camera! Camera!
+
+@7788 [subtitle]
+ja: ……なあ、碇
+en: ...Hey, Shinji.
+
+@7855 [subtitle]
+ja: なに？
+en: What?
+
+@7944 [subtitle]
+ja: 『ぐーてんたーく』って、なんや？
+en: What's "goo-ten tahk" mean?
+
+@8075 [subtitle]
+ja: えーと……なんだっけ
+en: Um... What was it again?
+
+@8235 [subtitle]
+ja: ドイツ語で『こんにちは』
+en: It's "hello" in German.
+
+@8341 [subtitle]
+ja: そっか……
+en: Oh, right...
+
+@8444 [subtitle]
+ja: なんか、派手なヤツがきたなあ……
+en: Man, they sure sent us a flashy one...
+
+@8800 [subtitle]
+ja: 大人気じゃないか、アスカ
+en: Well, aren't you popular, Asuka.
+
+@8908 [subtitle]
+ja: 加持さん？　一緒にネルフ本部に行くのね？
+en: Kaji? You're coming to NERV HQ with me, right?
+
+@9048 [subtitle]
+ja: あー……俺は、ちょっとお仕事があるんだ
+en: Uh... I've got a little work to do.
+
+@9165 [subtitle]
+ja: もうしばらく
+en: So stick around a little longer
+
+@9198 [subtitle]
+ja: 学校のみんなにサービスしてあげててくれ
+en: and give the kids at school a good show.
+
+@9334 [subtitle]
+ja: ええ～！？　一緒に行ってくれないの
+en: Whaaat?! You're not coming with me?
+
+@9424 [subtitle]
+ja: すんませ～ん！　目線こっちにくださ～い！
+en: Excuse me! Could you look this way, pleeease?!
+
+@9546 [subtitle]
+ja: ほら、ファンの子が呼んでるよ
+en: See? Your fans are calling you.
+
+@9660 [subtitle]
+ja: また後で会おう
+en: I'll catch up with you later.
+
+@9730 [subtitle]
+ja: ああ～ん！　加持さ～ん！！
+en: Awww! Kajiiii!!
+
+@9911 [subtitle]
+ja: おおおおおおお～っ！
+en: Yeeeeaaaaah!
+
+@10158 [subtitle]
+ja: なんだかなぁ……
+en: Oh, man...

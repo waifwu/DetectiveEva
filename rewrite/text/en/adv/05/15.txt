@@ -1,0 +1,19 @@
+@864 リツコ
+ja: これで検査は終わりよ。幸い、異常はどこにも見られないわ
+en: That's the last of the tests. Fortunately, I can't find anything wrong with you.
+
+@954 シンジ
+ja: ……リツコさん、あの２人は……？
+en: ...Ritsuko, what about those two...?
+
+@1017 リツコ
+ja: 鈴原君と相田君なら散々お説教されて、今帰ったところ
+en: Suzuhara and Aida? They got a good long lecture and left just a moment ago.
+
+@1074 シンジ
+ja: 綾波さんは？
+en: And Ayanami?
+
+@1127 リツコ
+ja: レイは、３０４号室よ
+en: Rei is in Room 304.

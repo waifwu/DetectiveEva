@@ -1,0 +1,23 @@
+@122 エヴァ乙型
+ja: グアァァァ……
+en: GRAAAGH...
+
+@201 シンジ
+ja: はぁはぁはぁ……
+en: Huff... huff... huff...
+
+@291 アスカ
+ja: やった……の……？
+en: Did you... get it...?
+
+@390 レイ
+ja: ＡＴフィールド……！
+en: An A.T. Field...!
+
+@434 エヴァ乙型
+ja: グオォォォォォォォッ……！！
+en: GRROOOOOOAAAR...!!
+
+@669 シンジ
+ja: ……来い！
+en: ...Come on, then!

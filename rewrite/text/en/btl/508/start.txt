@@ -1,0 +1,95 @@
+@604 [subtitle]
+ja: 発進！
+en: Launch!
+
+@2887 [subtitle]
+ja: 装甲隔壁は２体のエヴァにより、突破されています
+en: The two Evas have broken through the armored bulkheads.
+
+@3025 [subtitle]
+ja: 目標、第２コキュートスを通過
+en: Target has passed Second Cocytus.
+
+@3145 [subtitle]
+ja: エヴァ初号機、ルート２を降下、目標追撃中
+en: Eva Unit-01 descending Route 2, in pursuit of the target.
+
+@3556 [subtitle]
+ja: 裏切ったな！
+en: You betrayed me!
+
+@3694 [subtitle]
+ja: ボクの気持ちを裏切ったな！
+en: You betrayed my feelings!
+
+@3972 [subtitle]
+ja: 初号機、第４層に到達。目標と接触します
+en: Unit-01 has reached Level 4. Making contact with the target.
+
+@4466 [subtitle]
+ja: いた！
+en: There he is!
+
+@4992 [subtitle]
+ja: 待っていたよ、シンジ君
+en: I've been waiting for you, Shinji.
+
+@5213 [subtitle]
+ja: カヲル君！
+en: Kaworu!
+
+@8101 [subtitle]
+ja: エヴァシリーズ
+en: The Eva series.
+
+@8241 [subtitle]
+ja: アダムより生まれし、人間にとって、忌むべき存在
+en: Born of Adam, and abhorred by humankind.
+
+@8502 [subtitle]
+ja: それを利用してまで生きようとするリリン
+en: And yet the Lilin would even use them to go on living.
+
+@8655 [subtitle]
+ja: ボクにはわからないよ
+en: I don't understand it.
+
+@9031 [subtitle]
+ja: カヲル君！　やめてよ！　どうしてだよ！
+en: Kaworu! Stop it! Why are you doing this?!
+
+@9403 [subtitle]
+ja: 運命か
+en: Fate, I suppose.
+
+@9490 [subtitle]
+ja: 人の希望は、悲しみで綴られているね
+en: Human hope is written in sorrow.
+
+@9981 [subtitle]
+ja: エヴァ両機、最下層に到達
+en: Both Evas have reached the lowest level.
+
+@10268 [subtitle]
+ja: 目標、ターミナルドグマまで、あと２０
+en: Target closing on Terminal Dogma. 20 to go.
+
+@12201 [subtitle]
+ja: 目標ロスト！
+en: Target lost!
+
+@12587 [subtitle]
+ja: そんなバカな……この至近距離ではありえないぞ！
+en: That's crazy... There's no way we could lose him at such close range!
+
+@12725 [subtitle]
+ja: いえ、初号機、弐号機共に反応が消えてます
+en: But the signals from Unit-01 and Unit-02 are gone, too.
+
+@12857 [subtitle]
+ja: まずい！　最後の結界を張ったんだわ！
+en: Damn! He's put up his final barrier!
+
+@12986 [subtitle]
+ja: ダメです！　パイロットとの連絡も取れません！
+en: It's no use! We can't reach the pilot, either!

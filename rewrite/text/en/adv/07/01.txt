@@ -1,0 +1,95 @@
+@1207 冬月
+ja: 完成したばかりの新型、ドイツからエヴァ参号機、アメリカからエヴァ四号機。それに極秘に開発が進んでいたエヴァ量産機……よく、あちらさんが手放したものだな
+en: Brand-new models. Eva Unit-03 from Germany, Unit-04 from America. And a mass-production model, developed in total secrecy... I'm amazed they parted with them.
+
+@1312 碇
+ja: 零号機が実験中に暴走した、あの一件が漏れたらしい
+en: It seems word got out about Unit-00 going berserk during that experiment.
+
+@1392 碇
+ja: 比較的安定しているはずの零号機で事故が起これば、腰が引けるのは無理もない
+en: Unit-00 was supposed to be fairly stable. If even that one could have an accident, it is no wonder they got cold feet.
+
+@1459 冬月
+ja: スパイ……あるいは、罠。はたまたそのどちらでもなく……
+en: A spy... or a trap. Or perhaps neither...
+
+@1552 碇
+ja: 問題ない
+en: There is no problem.
+
+@1587 冬月
+ja: ……そうか。それにしても、この様子。エヴァの見本市と言ったところか
+en: ...If you say so. Still, look at all this. One might call it an Eva trade fair.
+
+@1650 碇
+ja: そうだな
+en: One might.
+
+@1698 冬月
+ja: １０分後にシンクロテスト、明日の朝が起動実験だ。フォース・チルドレンは？
+en: The sync test is in ten minutes, the activation test tomorrow morning. And the Fourth Child?
+
+@1764 碇
+ja: 問題ない。もう参号機に……
+en: There is no problem. The Fourth is already in Unit-03...
+
+@1905 碇
+ja: ……
+en: ......
+
+@1938 冬月
+ja: ……停電か？
+en: ...A blackout?
+
+@1974 碇
+ja: らしいな
+en: So it seems.
+
+@5000 シンジ
+ja: こ、これが……エヴァ同士の殺人現場……！
+en: S-so this is the crime scene... Evas murdering Evas...!
+
+@5082 アスカ
+ja: ウソ……
+en: No way...
+
+@5148 リツコ
+ja: 被害者は、ドイツから到着したばかりの参号機。アメリカから到着したばかりの四号機。そして、先行量産型の五号機
+en: The victims are Unit-03, fresh from Germany; Unit-04, fresh from America; and Unit-05, an early mass-production model.
+
+@5233 シンジ
+ja: エヴァがそんなに作られてたなんて……
+en: I had no idea they'd built so many Evas...
+
+@5283 リツコ
+ja: この３機が、シンクロ実験の準備のため、このケイジに入っていたところで、基地全体のシステムがバックアップも含めて突然ダウンしたの。このうち、参号機は重傷を負ったものの、命は取り止めたわ
+en: The three were here in the Cage being prepped for a sync test when every system on the base suddenly went down, backups included. Unit-03 was badly wounded, but it survived.
+
+@5435 レイ
+ja: 参号機はどうしたの？
+en: What did you do with Unit-03?
+
+@5477 リツコ
+ja: その場で応急処置を行い、まだケイジ内にとどめてあるわ
+en: It was given first aid on the spot, and it's still here in the Cage.
+
+@5535 シンジ
+ja: だ、大丈夫なんですか？
+en: W-will it be all right?
+
+@5578 リツコ
+ja: 大丈夫よ。エヴァは人造人間とは言っても、人間ほど脆弱ではないわ。それに……現時点では、他の場所に移すわけにはいかないのよ。死徒だという疑いが、晴れていない以上はね
+en: It'll be fine. An Eva may be an artificial human, but it's not as fragile as we are. Besides... we can't move it anywhere yet. Not while it's still suspected of being an Angel.
+
+@5691 シンジ
+ja: ……そうですか
+en: ...Oh. Okay.
+
+@5760 ミサト
+ja: とにかく、捜査開始よ。シンジ君は、被害者の捜査。レイとアスカは手分けして、演習場の周囲に犯人の遺留品がないか調べて
+en: Anyway, let's start investigating. Shinji, you take the victims. Rei, Asuka, split up and search around the base's training ground for anything the killer left behind.
+
+@5850 一同
+ja: 了解
+en: Roger.

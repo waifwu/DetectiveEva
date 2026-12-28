@@ -1,0 +1,855 @@
+@273 シンジ
+ja: これでひと通り、現場は見てきたわけだね
+en: So that's pretty much all the crime scenes covered now.
+
+@365 レイ
+ja: 碇君の意見は？
+en: What do you think, Ikari?
+
+@404 シンジ
+ja: ……そうだな……ボクがひっかかってるのは……
+en: ...Let's see... What's bothering me is...
+
+@774 シンジ
+ja: 楽譜、かな……
+en: The sheet music, I guess...
+
+@827 レイ
+ja: 楽譜……委員長の？
+en: The sheet music... Class Rep's?
+
+@883 シンジ
+ja: どうも気になるんだ。タイトルも作曲者もわからない、あの古い楽譜が……
+en: It just keeps bothering me. That old sheet music, with no title and no composer's name...
+
+@963 レイ
+ja: だけど、第２の事件の被害者・香椎エリカは楽譜に触れてもいないはずだし、第３の事件の被害者・薩摩ミミが持っていたのはコピーよ
+en: But the second victim, Erika Kashii, couldn't even have touched the sheet music. And the third, Mimi Satsuma, only had a copy.
+
+@1071 シンジ
+ja: そうなんだけど……
+en: I know, but...
+
+@1111 レイ
+ja: もう１度よく考えて。本当にあの楽譜が気になるの？
+en: Think it over once more. Carefully. Is it really the sheet music that bothers you?
+
+@1182 シンジ
+ja: …………
+en: ......
+
+@1369 シンジ
+ja: やっぱり楽譜だ
+en: I still say it's the sheet music.
+
+@1422 レイ
+ja: そう……わかった
+en: I see... All right.
+
+@1639 カヲル
+ja: ご招待ありがとう。朗報を期待していいのかな？
+en: Thank you for the invitation. May I hope for good news?
+
+@1693 シンジ
+ja: ああ。ボクなりに考えて出した結論だよ
+en: Yeah. I've thought it through as best I can. Here's my answer.
+
+@1743 シンジ
+ja: ボクは……死徒の正体を、この楽譜だと考える！
+en: I believe the Angel is really... this sheet music!
+
+@1812 カヲル
+ja: 楽譜……？
+en: The sheet music...?
+
+@1849 シンジ
+ja: そう。この委員長の楽譜こそが、死徒なんだ！
+en: That's right. Class Rep's sheet music is the Angel!
+
+@1917 カヲル
+ja: 悪いけど、納得できないな。何故そう思ったんだい？
+en: I'm sorry, but I'm not convinced. What makes you think so?
+
+@1973 シンジ
+ja: それは、こういうことさ……
+en: Well, here's how I see it...
+
+@2384 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+en: Shinji, what is that supposed to tell me? If it's a joke, it isn't a very funny one.
+
+@2456 シンジ
+ja: こ、これじゃない……？
+en: Th-this isn't it...?
+
+@2506 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+en: Calm down, Ikari. Think back carefully. Which case had a piano at the scene?
+
+@2560 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+en: If you go through it all in order, the answer should come to you.
+
+@2620 シンジ
+ja: う、うん……わかったよ
+en: O-okay... Got it.
+
+@2749 カヲル
+ja: ……んん、それに何の意味があるのか、僕にはわからないな
+en: ...Hmm. I'm afraid I don't see what that has to do with anything.
+
+@2834 レイ
+ja: 私も……残念だけど
+en: Neither do I... unfortunately.
+
+@2883 シンジ
+ja: え？
+en: Huh?
+
+@2944 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+en: Shinji, would you mind telling me why you put that forward as strong evidence?
+
+@3020 シンジ
+ja: えっと……それは……
+en: Um... Well...
+
+@3070 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+en: Surely you didn't just pick something at random?
+
+@3135 シンジ
+ja: …………
+en: ......
+
+@3179 カヲル
+ja: 答えられないということは、その通りみたいだね
+en: Since you can't answer, it seems that's exactly what you did.
+
+@3241 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+en: I'm sorry, but I can hardly release Hikari Horaki on the strength of this.
+
+@3293 シンジ
+ja: …………
+en: ......
+
+@3337 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+en: I'm very disappointed, Shinji. And here I was expecting a brilliant deduction...
+
+@3419 シンジ
+ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+en: (After that, I never found the clue that would have solved the case. They branded Class Rep an Angel and took her away...)
+
+@3484 シンジ
+ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
+en: (I stopped showing up for work at NERV, and then I left Tokyo-3 altogether. I doubt I'll ever have anything to do with an Angel case again...)
+
+@3651 シンジ
+ja: まず、第１の事件の被害者・那智キョウコ先生が弾いていたピアノの譜面台には、委員長が置き忘れた楽譜が残されていた
+en: Let's start with the first victim, Ms. Kyoko Nachi. Class Rep had left her sheet music behind, and it was still on the stand of the piano Ms. Nachi was playing.
+
+@3738 カヲル
+ja: 彼女が意図的に忘れた可能性もある。もちろん、被害者を殺害する機会を得るためにね
+en: She may have left it there on purpose. To give herself a chance to kill the victim, of course.
+
+@3809 シンジ
+ja: そうだね。けど、それは後だ。次はこれ……
+en: True. But we'll get to that later. Next, there's this...
+
+@4210 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+en: Shinji, what is that supposed to tell me? If it's a joke, it isn't a very funny one.
+
+@4282 シンジ
+ja: こ、これじゃない……？
+en: Th-this isn't it...?
+
+@4332 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+en: Calm down, Ikari. Think back carefully. Which case had a piano at the scene?
+
+@4386 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+en: If you go through it all in order, the answer should come to you.
+
+@4446 シンジ
+ja: う、うん……わかったよ
+en: O-okay... Got it.
+
+@4575 カヲル
+ja: ……んん、それに何の意味があるのか、僕にはわからないな
+en: ...Hmm. I'm afraid I don't see what that has to do with anything.
+
+@4660 レイ
+ja: 私も……残念だけど
+en: Neither do I... unfortunately.
+
+@4709 シンジ
+ja: え？
+en: Huh?
+
+@4770 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+en: Shinji, would you mind telling me why you put that forward as strong evidence?
+
+@4846 シンジ
+ja: えっと……それは……
+en: Um... Well...
+
+@4896 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+en: Surely you didn't just pick something at random?
+
+@4961 シンジ
+ja: …………
+en: ......
+
+@5005 カヲル
+ja: 答えられないということは、その通りみたいだね
+en: Since you can't answer, it seems that's exactly what you did.
+
+@5067 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+en: I'm sorry, but I can hardly release Hikari Horaki on the strength of this.
+
+@5119 シンジ
+ja: …………
+en: ......
+
+@5163 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+en: I'm very disappointed, Shinji. And here I was expecting a brilliant deduction...
+
+@5245 シンジ
+ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+en: (After that, I never found the clue that would have solved the case. They branded Class Rep an Angel and took her away...)
+
+@5310 シンジ
+ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
+en: (I stopped showing up for work at NERV, and then I left Tokyo-3 altogether. I doubt I'll ever have anything to do with an Angel case again...)
+
+@5479 シンジ
+ja: 第３の事件の被害者・薩摩ミミ先生。彼女は以前から委員長の楽譜に興味を持っていたそうだ
+en: The third victim, Ms. Mimi Satsuma. Apparently, she'd been interested in Class Rep's sheet music for a while.
+
+@5553 カヲル
+ja: 被害者は楽譜のコピーを持っていたそうだね
+en: I hear the victim had a copy of the sheet music.
+
+@5605 シンジ
+ja: うん。つまり、２人の被害者に共通するのは、楽譜なんだ
+en: Yeah. So that's what those two victims have in common: the sheet music.
+
+@5679 レイ
+ja: ……でも、碇君。楽譜の持ち主は委員長だし、薩摩ミミはそのコピーを持っていただけよ
+en: ...But Ikari, the sheet music belongs to Class Rep. Mimi Satsuma only had a copy of it.
+
+@5751 シンジ
+ja: この楽譜は委員長が偶然手に入れたもので、タイトルもなければ作曲者もわからない古いものだ。ボクも少しだけ聴いたけど、全然知らない曲だった
+en: Class Rep came across this sheet music by chance. It's old, it has no title, and nobody knows who composed it. I heard a little of the piece myself, but I didn't recognize it at all.
+
+@5867 カヲル
+ja: 那智キョウコ、薩摩ミミ、洞木ヒカリ……この楽譜に興味を持ったのは、事実上この３人に絞られるということかい？
+en: Kyoko Nachi, Mimi Satsuma, Hikari Horaki... So, in effect, only these three ever took an interest in this sheet music. Is that what you're saying?
+
+@5952 シンジ
+ja: そうだよ。この楽譜が死徒だと仮定して、曲に興味を持った人間だけを狙ってるんだとしたら……
+en: Right. Suppose this sheet music is the Angel, and it only goes after people who take an interest in the piece...
+
+@6045 シンジ
+ja: 委員長は、死徒どころか、むしろ死徒のターゲットだったんだ！
+en: Then Class Rep isn't the Angel at all. She was its target!
+
+@6122 レイ
+ja: 確かに、第１の事件と第３の事件については、わずかな時間の差で、委員長が殺されていてもおかしくはない状況ではあったけど……
+en: In the first and third cases, yes. If the timing had been slightly different, Class Rep could have been the one killed. But...
+
+@6229 シンジ
+ja: だろう？　だから……
+en: See? So that's why...
+
+@6288 カヲル
+ja: 第２の事件についてはどう説明するんだい？ネルフ鑑識課職員・香椎エリカ……彼女はこの楽譜には一切触ったことがないはずだ
+en: Then how do you explain the second case? Erika Kashii of NERV Forensics... Surely she never so much as touched this sheet music.
+
+@6378 シンジ
+ja: 香椎さんは音楽室で那智先生がこの曲を弾いていた映像を見たのかもしれない。それで興味を持ったんだとしたら……
+en: Ms. Kashii may have seen the footage of Ms. Nachi playing this piece in the music room. If that got her interested...
+
+@6463 カヲル
+ja: 強引だな。それだと、あの曲を偶然耳にした人物はすべてターゲットになる可能性があるってことになるよ。例えば鈴原君だって……
+en: That's a stretch. By that logic, anyone who happened to hear the piece could become a target. Toji Suzuhara, for example...
+
+@6555 シンジ
+ja: トウジの場合、気になってるのは音楽じゃなくて、委員長本人みたいだけど……
+en: With Toji, I don't think it's the music he's interested in. More like Class Rep herself...
+
+@6638 カヲル
+ja: いずれにせよ、他にも彼女たちがあの曲を弾いているところを耳にした人物は多いはずだ。学校内で聞いてみれば、すぐにわかることだろう
+en: In any case, plenty of other people must have heard those three playing that piece. Ask around the school, and you'll find out soon enough.
+
+@6748 シンジ
+ja: …………
+en: ......
+
+@6798 レイ
+ja: 碇君？
+en: Ikari?
+
+@6833 シンジ
+ja: なんだろう……今、何か引っかかったような……
+en: What was that...? Just now, something almost clicked...
+
+@6902 カヲル
+ja: まだ楽譜が死徒だと言い張るつもりかい？
+en: Do you still insist that the sheet music is the Angel?
+
+@6953 シンジ
+ja: ……違う。そうじゃなくて……
+en: ...No. That's not it. It's...
+
+@7013 レイ
+ja: 碇君。まだ結論を出すには早かったんじゃないかしら
+en: Ikari. Maybe it was still too early to draw a conclusion.
+
+@7069 シンジ
+ja: ……そうだね。やっぱりもう少し考えてみるよ
+en: ...You're right. I'd better think it over some more.
+
+@7137 カヲル
+ja: そうかい？　君がそう言うなら、待ってみよう
+en: Oh? Well, if that's what you want, I'll wait.
+
+@7205 シンジ
+ja: 本当にごめん……
+en: I'm really sorry...
+
+@7346 レイ
+ja: 碇君。少し考えをまとめて
+en: Ikari. Take a moment to collect your thoughts.
+
+@7390 シンジ
+ja: ああ……
+en: Yeah...
+
+@7578 シンジ
+ja: ピアノ、かな……
+en: The piano, I guess...
+
+@7632 レイ
+ja: ピアノ？　音楽室の？
+en: The piano? The one in the music room?
+
+@7674 シンジ
+ja: すべての事件は音楽室から始まってる。ましてあのピアノは、被害者が死ぬ直前まで弾いていただろうものだ。どうしても、気になる
+en: This whole string of cases started in the music room. And the victim there was probably playing that piano right up until she died. I just can't get it out of my head.
+
+@7765 レイ
+ja: だけど、第２・第３の事件の被害者たちは？彼女たちは事件発生時、あのピアノに触れてもいないわ
+en: But what about the second and third victims? When they were killed, they weren't even touching that piano.
+
+@7857 シンジ
+ja: そうなんだけど……
+en: I know, but...
+
+@7912 レイ
+ja: もう一度よく考えて。本当にあのピアノが気になるの？
+en: Think it over once more. Carefully. Is it really the piano that bothers you?
+
+@7984 シンジ
+ja: …………
+en: ......
+
+@8173 シンジ
+ja: やっぱりピアノだ
+en: I still say it's the piano.
+
+@8212 レイ
+ja: そう……わかった
+en: I see... All right.
+
+@8392 カヲル
+ja: ご招待ありがとう。朗報を期待していいのかな？
+en: Thank you for the invitation. May I hope for good news?
+
+@8446 シンジ
+ja: ああ。ボクなりに考えて出した結論だよ
+en: Yeah. I've thought it through as best I can. Here's my answer.
+
+@8496 シンジ
+ja: ボクは……死徒の正体を、このピアノだと考える！
+en: I believe the Angel is really... this piano!
+
+@8566 カヲル
+ja: ピアノ……？
+en: The piano...?
+
+@8604 シンジ
+ja: そう。この音楽室のピアノこそが、死徒なんだ！
+en: That's right. This piano, right here in the music room, is the Angel!
+
+@8673 カヲル
+ja: 悪いけど、納得できないな。何故そう思ったんだい？
+en: I'm sorry, but I'm not convinced. What makes you think so?
+
+@8729 シンジ
+ja: それは……
+en: Well, because...
+
+@9116 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+en: Shinji, what is that supposed to tell me? If it's a joke, it isn't a very funny one.
+
+@9188 シンジ
+ja: こ、これじゃない……？
+en: Th-this isn't it...?
+
+@9238 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+en: Calm down, Ikari. Think back carefully. Which case had a piano at the scene?
+
+@9292 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+en: If you go through it all in order, the answer should come to you.
+
+@9352 シンジ
+ja: う、うん……わかったよ
+en: O-okay... Got it.
+
+@9481 カヲル
+ja: ……んん、それに何の意味があるのか、ボクにはわからないな
+en: ...Hmm. I'm afraid I don't see what that has to do with anything.
+
+@9567 レイ
+ja: 私も……残念だけど
+en: Neither do I... unfortunately.
+
+@9616 シンジ
+ja: え？
+en: Huh?
+
+@9677 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+en: Shinji, would you mind telling me why you put that forward as strong evidence?
+
+@9753 シンジ
+ja: えっと……それは……
+en: Um... Well...
+
+@9803 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+en: Surely you didn't just pick something at random?
+
+@9868 シンジ
+ja: …………
+en: ......
+
+@9912 カヲル
+ja: 答えられないということは、その通りみたいだね
+en: Since you can't answer, it seems that's exactly what you did.
+
+@9974 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+en: I'm sorry, but I can hardly release Hikari Horaki on the strength of this.
+
+@10026 シンジ
+ja: …………
+en: ......
+
+@10070 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+en: I'm very disappointed, Shinji. And here I was expecting a brilliant deduction...
+
+@10152 シンジ
+ja: （その後、ボクは事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+en: (After that, I never found the clue that would have solved the case. They branded Class Rep an Angel and took her away...)
+
+@10218 シンジ
+ja: （ボクはネルフの仕事を避け、第３新東京市からも離れた。もうボクが、死徒の事件に関わることはないだろう……）
+en: (I stopped showing up for work at NERV, and then I left Tokyo-3 altogether. I doubt I'll ever have anything to do with an Angel case again...)
+
+@10386 シンジ
+ja: まず、第１の事件の被害者・那智キョウコ先生は、趣味でピアノを弾いていた。たまに放課後、この音楽室のピアノを借りていたそうだ
+en: Let's start with the first victim, Ms. Kyoko Nachi. She played the piano as a hobby. Apparently, she'd sometimes use this one here in the music room after school.
+
+@10479 カヲル
+ja: 音楽室のピアノを借りていたのは、洞木ヒカリも同じだろう？
+en: But Hikari Horaki used the music room piano, too, didn't she?
+
+@10539 シンジ
+ja: そうだね。けど、それは後だ。次はこれ……
+en: True. But we'll get to that later. Next, there's this...
+
+@10937 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+en: Shinji, what is that supposed to tell me? If it's a joke, it isn't a very funny one.
+
+@11009 シンジ
+ja: こ、これじゃない……？
+en: Th-this isn't it...?
+
+@11059 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+en: Calm down, Ikari. Think back carefully. Which case had a piano at the scene?
+
+@11113 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+en: If you go through it all in order, the answer should come to you.
+
+@11173 シンジ
+ja: う、うん……わかったよ
+en: O-okay... Got it.
+
+@11302 カヲル
+ja: ……んん、それに何の意味があるのか、僕にはわからないな
+en: ...Hmm. I'm afraid I don't see what that has to do with anything.
+
+@11387 レイ
+ja: 私も……残念だけど
+en: Neither do I... unfortunately.
+
+@11436 シンジ
+ja: え？
+en: Huh?
+
+@11497 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+en: Shinji, would you mind telling me why you put that forward as strong evidence?
+
+@11573 シンジ
+ja: えっと……それは……
+en: Um... Well...
+
+@11623 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+en: Surely you didn't just pick something at random?
+
+@11688 シンジ
+ja: …………
+en: ......
+
+@11732 カヲル
+ja: 答えられないということは、その通りみたいだね
+en: Since you can't answer, it seems that's exactly what you did.
+
+@11794 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+en: I'm sorry, but I can hardly release Hikari Horaki on the strength of this.
+
+@11846 シンジ
+ja: …………
+en: ......
+
+@11890 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+en: I'm very disappointed, Shinji. And here I was expecting a brilliant deduction...
+
+@11972 シンジ
+ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+en: (After that, I never found the clue that would have solved the case. They branded Class Rep an Angel and took her away...)
+
+@12037 シンジ
+ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
+en: (I stopped showing up for work at NERV, and then I left Tokyo-3 altogether. I doubt I'll ever have anything to do with an Angel case again...)
+
+@12204 シンジ
+ja: 第３の事件の被害者・薩摩ミミ先生。彼女は音楽教師で、当然日常的にこのピアノを弾いている
+en: The third victim, Ms. Mimi Satsuma. She was a music teacher, so naturally she played this piano all the time.
+
+@12279 カヲル
+ja: そりゃそうさ。事実上、彼女はこの音楽室の主なんだから
+en: Well, of course. For all practical purposes, this music room was her domain.
+
+@12337 シンジ
+ja: うん。つまり、２人の被害者に共通するのは、このピアノを弾いていた人間、ということなんだ
+en: Yeah. So that's what those two victims have in common. They both played this piano.
+
+@12428 レイ
+ja: ……でも、碇君。彼の言う通り、ピアノを弾いていたのは委員長も同じよ
+en: ...But Ikari, Class Rep played this piano, too. Just as he said.
+
+@12510 シンジ
+ja: このピアノは許可さえ取れば誰でも弾くことができる。だけど、わざわざピアノを借りる人はほとんどいなかったそうだ
+en: Anyone can play this piano, as long as they get permission. But apparently, hardly anybody ever bothered to ask.
+
+@12611 カヲル
+ja: 那智キョウコ、薩摩ミミ、洞木ヒカリ……頻繁にこのピアノに触れていたのは、事実上この３人に絞られるということかい？
+en: Kyoko Nachi, Mimi Satsuma, Hikari Horaki... So, in effect, only these three touched this piano on a regular basis. Is that what you're saying?
+
+@12699 シンジ
+ja: そうだよ。このピアノが死徒だと仮定して、ピアノを弾いた人間をターゲットにしていたとしたら……
+en: Right. Suppose this piano is the Angel, and it's been targeting the people who play it...
+
+@12777 シンジ
+ja: 委員長は、死徒どころか、むしろ死徒のターゲットだったんだ！
+en: Then Class Rep isn't the Angel at all. She was its target!
+
+@12854 レイ
+ja: 確かに、第１の事件と第３の事件については、わずかな時間の差で、委員長が殺されていてもおかしくない状況ではあったけど……
+en: In the first and third cases, yes. If the timing had been slightly different, Class Rep could have been the one killed. But...
+
+@12945 シンジ
+ja: だろう？　だから……
+en: See? So that's why...
+
+@13002 カヲル
+ja: 第２の事件についてはどう説明するんだい？ネルフ鑑識課職員・香椎エリカ……彼女はこのピアノには一切触ったことがないはずだ
+en: Then how do you explain the second case? Erika Kashii of NERV Forensics... Surely she never so much as touched this piano.
+
+@13110 シンジ
+ja: それは……まだわからない。もしかしたら、第２の事件だけは犯人が別にいるのかもしれないし……
+en: That... I don't know yet. Maybe only the second case had a different killer...
+
+@13202 カヲル
+ja: その考えはむしろ僕には有り難いね。何せ、第２の事件には洞木ヒカリのアリバイがある。その事件だけが別人の犯行だとしたら、ますます彼女が死徒であると証明しやすい
+en: That idea actually suits me very well. After all, the second case is the one Hikari Horaki has an alibi for. If that one case was somebody else's doing, it becomes all the easier to prove that she's the Angel.
+
+@13327 シンジ
+ja: そ、そんな……
+en: N-no, that's not...
+
+@13382 レイ
+ja: 碇君……本当にこのピアノが死徒だというの？
+en: Ikari... Are you really saying this piano is the Angel?
+
+@13435 シンジ
+ja: …………
+en: ......
+
+@13637 シンジ
+ja: ……ごめん。やっぱりもう少し考えてみるよ
+en: ...Sorry. I'd better think it over some more.
+
+@13706 カヲル
+ja: そうかい？　君がそう言うなら、もう少しだけ待ってみよう
+en: Oh? Well, if that's what you want, I'll wait just a little longer.
+
+@13781 シンジ
+ja: 本当にごめん……
+en: I'm really sorry...
+
+@13908 レイ
+ja: 碇君。少し考えをまとめて
+en: Ikari. Take a moment to collect your thoughts.
+
+@13952 シンジ
+ja: ああ……
+en: Yeah...
+
+@14119 シンジ、おもむろに通信を入れる
+ja: ……ミサトさん。すぐにエヴァの出撃許可をください
+en: ...Misato. Please give me permission to launch the Eva right away.
+
+@14175 ミサト
+ja: え？　出撃って……
+en: Huh? Launch...?
+
+@14216 シンジ
+ja: お願いします！　死徒を出現させ、せん滅します
+en: Please! I'm going to make the Angel appear and destroy it.
+
+@14270 ミサト
+ja: ……わかったわ
+en: ...All right.
+
+@14349 カヲル
+ja: 何をするつもりだい？
+en: What do you intend to do?
+
+@14391 シンジ
+ja: ……ピアノを、壊すんだ
+en: ...I'm going to destroy the piano.
+
+@14450 レイ
+ja: 碇君……
+en: Ikari...
+
+@14486 シンジ
+ja: 攻撃を加えられれば、嫌でも姿を現すさ……この推理が絶対に正しいと、ボクはきっと証明してみせる！
+en: If it gets attacked, it'll have to show itself, like it or not... I'm absolutely right about this, and I'll prove it. You'll see!
+
+@14598 ミサト
+ja: シンジ君。ごめんなさい、今はちょっと無理だわ
+en: Shinji? I'm sorry, but that's not going to work right now.
+
+@14654 シンジ
+ja: なんでですか？
+en: Why not?
+
+@14678 ミサト
+ja: 初号機は、整備で朝まで使えないらしいの。零号機ならだせるんだけど……
+en: Turns out Unit-01's down for maintenance until morning. We could send out Unit-00, but...
+
+@14746 シンジ
+ja: わかりました。明日の朝、エヴァで出撃します
+en: Okay. Then I'll take the Eva out tomorrow morning.
+
+@14784 ミサト
+ja: 了解
+en: Got it.
+
+@15011 レイ
+ja: ピアノでも、楽譜でもないということ？
+en: You mean it's neither the piano nor the sheet music?
+
+@15061 シンジ
+ja: うん。たとえば、なぜピアノが消えるかといえば
+en: Right. Take the piano, for example. We can rule it out because...
+
+@15445 レイ
+ja: ……だから？
+en: ...So?
+
+@15490 シンジ
+ja: ごめん、これじゃないや……
+en: Sorry, this isn't it...
+
+@15541 シンジ
+ja: ……もう１度、気を取り直して
+en: ...Okay, let me pull myself together and try again.
+
+@15670 レイ
+ja: …………
+en: ......
+
+@15712 シンジ
+ja: ……あ、綾波さん？
+en: ...A-Ayanami?
+
+@15758 レイ
+ja: 碇君、疲れているのよ。本部に戻って休んだ方がいいわ
+en: Ikari, you're tired. You should go back to HQ and rest.
+
+@15822 シンジ
+ja: きゅ、急に何を……僕は疲れてなんていないよ
+en: Wh-where did that come from...? I'm not tired at all.
+
+@15880 レイ
+ja: 後は、私に任せて
+en: Leave the rest to me.
+
+@15992 ミサト
+ja: シンジ君？
+en: Shinji?
+
+@16018 シンジ
+ja: あ、ミサトさん
+en: Oh, Misato.
+
+@16046 ミサト
+ja: シンジ君、もういいわ。あなたは帰ってきて
+en: Shinji, that's enough. I want you to come back.
+
+@16087 シンジ
+ja: え？
+en: Huh?
+
+@16148 シンジ
+ja: （その後、僕はすぐにネルフの一員ではなくなった。解任させられたんだ）
+en: (It wasn't long before I was out of NERV. They let me go.)
+
+@16203 シンジ
+ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
+en: (All I heard was a rumor that Ayanami solved the case... But it has nothing to do with me anymore.)
+
+@16354 シンジ
+ja: 第３の事件の被害者・薩摩ミミ先生も、やはり殺される直前まで演奏していたようだけど……それはピアノじゃなく、彼女の私物であるこのキーボードなんだ。ここでピアノという可能性は消える
+en: It seems the third victim, Ms. Mimi Satsuma, was playing right up until she was killed, too... But not the piano. She was playing this, her own keyboard. So that rules out the piano.
+
+@16488 レイ
+ja: ……それなら楽譜は？
+en: ...Then what about the sheet music?
+
+@16530 シンジ
+ja: 楽譜そのものについては、ちょっと迷ったんだ。でもね……
+en: I did go back and forth a little on the sheet music itself. But the thing is...
+
+@16896 レイ
+ja: ……だから？
+en: ...So?
+
+@16941 シンジ
+ja: ごめん、これじゃないや……
+en: Sorry, this isn't it...
+
+@16992 シンジ
+ja: ……もう１度、気を取り直して
+en: ...Okay, let me pull myself together and try again.
+
+@17121 レイ
+ja: …………
+en: ......
+
+@17163 シンジ
+ja: ……あ、綾波さん？
+en: ...A-Ayanami?
+
+@17209 レイ
+ja: 碇君、疲れているのよ。本部に戻って休んだ方がいいわ
+en: Ikari, you're tired. You should go back to HQ and rest.
+
+@17273 シンジ
+ja: きゅ、急に何を……僕は疲れてなんていないよ
+en: Wh-where did that come from...? I'm not tired at all.
+
+@17331 レイ
+ja: 後は、私に任せて
+en: Leave the rest to me.
+
+@17443 ミサト
+ja: シンジ君？
+en: Shinji?
+
+@17469 シンジ
+ja: あ、ミサトさん
+en: Oh, Misato.
+
+@17497 ミサト
+ja: シンジ君、もういいわ。あなたは帰ってきて
+en: Shinji, that's enough. I want you to come back.
+
+@17538 シンジ
+ja: え？
+en: Huh?
+
+@17599 シンジ
+ja: （その後、僕はすぐにネルフの一員ではなくなった。解任させられたんだ）
+en: (It wasn't long before I was out of NERV. They let me go.)
+
+@17654 シンジ
+ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
+en: (All I heard was a rumor that Ayanami solved the case... But it has nothing to do with me anymore.)
+
+@17805 シンジ
+ja: 那智先生はともかく、薩摩先生が持っていたのはコピーなんだよ。楽譜そのものが死徒だとしたら、薩摩先生が殺されるのはおかしい
+en: It works for Ms. Nachi, but Ms. Satsuma only had a copy. If the sheet music itself were the Angel, it wouldn't make sense for her to be killed.
+
+@17912 レイ
+ja: …………
+en: ......
+
+@17948 シンジ
+ja: それに、何より重要なのは、第２の事件の被害者である香椎さんは、このピアノにも楽譜にも触れたことがないってことなんだ
+en: And the most important thing is that Ms. Kashii, the second victim, never touched this piano or the sheet music.
+
+@18036 レイ
+ja: 確かにそうね
+en: That is true.
+
+@18074 シンジ
+ja: 前にも言った通り、ボクはこの３つの事件はすべて同一犯だと思ってる。だからこそ、３人の事件すべてに共通する条件が存在しない限り、死徒とは断定できないんだ
+en: Like I said before, I think the same killer's behind all three cases. So unless something fits all three, we can't say for sure that it's the Angel.
+
+@18180 レイ
+ja: それは、第２の事件にアリバイのある委員長は死徒じゃない、という根拠にもなるわね
+en: That's also a reason to say Class Rep isn't the Angel. She has an alibi for the second case.
+
+@18251 シンジ
+ja: そうさ。だからこそボクは、なんとかして死徒の正体を突き止めたい……
+en: Exactly. That's why I want to find out what the Angel really is, whatever it takes...
+
+@18315 レイ
+ja: わかったわ。もう１度、２人で状況を整理してみましょう
+en: All right. Let's go over everything one more time. Together.

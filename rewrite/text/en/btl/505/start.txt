@@ -1,0 +1,55 @@
+@1650 [subtitle]
+ja: カヲル君……泣いてるの……
+en: Kaworu... Are you crying...?
+
+@1883 [subtitle]
+ja: 涙、そうかボクは泣いていたんだね……
+en: Tears... Ah, so I was crying...
+
+@2079 [subtitle]
+ja: カヲル君、ありがとう……
+en: Thank you, Kaworu...
+
+@2232 [subtitle]
+ja: ボク、誰かからそんな風に思ってもらったこと
+en: Somebody caring about me like that...
+
+@2286 [subtitle]
+ja: なかった……
+en: I've never had that before...
+
+@2523 [subtitle]
+ja: でも、もう戻れないよ……
+en: But I can't go back now...
+
+@2580 [subtitle]
+ja: 戻る方法なんてわからないし……
+en: I don't even know how...
+
+@2762 [subtitle]
+ja: 戻れるさ
+en: You can.
+
+@2868 [subtitle]
+ja: もう一度、心の壁を作ればいい
+en: Just build the wall around your heart again.
+
+@3027 [subtitle]
+ja: エヴァとのシンクロ率を下げればいいんだよ
+en: All you need to do is lower your sync rate with the Eva.
+
+@3209 [subtitle]
+ja: そんなこと……できないよ……
+en: But... I can't do that...
+
+@3442 [subtitle]
+ja: 大丈夫。ボクが手伝う
+en: It's all right. I'll help you.
+
+@3536 [subtitle]
+ja: さあ、帰ろう……夏への扉は、そこにある
+en: Come, let's go home... The door into summer is right there.
+
+@3923 [subtitle]
+ja: うん……
+en: Okay...

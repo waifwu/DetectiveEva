@@ -1,0 +1,175 @@
+@1756 [subtitle]
+ja: ちょ、ちょっと待ってや、センセ
+en: H-hold on a sec, Professor!
+
+@1872 [subtitle]
+ja: 参号機が虫歯なんはわかった
+en: I get that Unit-03's got a cavity.
+
+@1913 [subtitle]
+ja: でも、なんでワシが乗らなならんのや？
+en: But why do I gotta be the one ridin' in it?!
+
+@2082 [subtitle]
+ja: 口を開いていてもらわないと、検診できないからよ
+en: Because someone has to keep its mouth open for the exam.
+
+@2441 [subtitle]
+ja: いつまでもギャーギャーうるさいのよ！
+en: Quit your whining already!
+
+@2648 [subtitle]
+ja: 男だったら、覚悟決めなさい！
+en: Be a man and suck it up!
+
+@2877 [subtitle]
+ja: ううう……
+en: Urgh...
+
+@2967 [subtitle]
+ja: わ、わかった！　ワシも男や！
+en: A-all right! I AM a man!
+
+@3009 [subtitle]
+ja: 早いとこ診察してんか！
+en: Hurry up and take a look, will ya?!
+
+@3050 [subtitle]
+ja: わかったわ。それじゃ、口を開けて
+en: All right, then. Open wide.
+
+@3403 [subtitle]
+ja: あ、あの、お願いですから……
+en: U-um, please, ma'am, I'm begging you...
+
+@3572 [subtitle]
+ja: 痛くせんといて……
+en: Don't make it hurt...
+
+@3770 [subtitle]
+ja: シンジ君。カメラを参号機の口の中に
+en: Shinji. Put the camera inside Unit-03's mouth.
+
+@4118 [subtitle]
+ja: はい
+en: Right.
+
+@4511 [subtitle]
+ja: でかいな
+en: That is big.
+
+@4600 [subtitle]
+ja: ああ
+en: Yes.
+
+@4787 [subtitle]
+ja: 想像以上に、虫歯が進んでるわね
+en: The decay is further along than I imagined.
+
+@5009 [subtitle]
+ja: 虫歯から、パターン青を検出！
+en: Pattern Blue! It's coming from the cavity!
+
+@5100 [subtitle]
+ja: かなり強い波長です！
+en: The Angel's waves are really strong!
+
+@5140 [subtitle]
+ja: 早く処理しなければ、歯の神経から
+en: If we don't treat this soon, the Angel will spread through the nerve,
+
+@5260 [subtitle]
+ja: やがては参号機の体全体が
+en: and sooner or later, Unit-03's entire body
+
+@5300 [subtitle]
+ja: 死徒のコントロール下に置かれることになるわね
+en: will be under its control.
+
+@5437 [subtitle]
+ja: どうするの？
+en: What do we do?
+
+@5548 [subtitle]
+ja: 決まってるじゃない
+en: Isn't it obvious?
+
+@5629 [subtitle]
+ja: 虫歯は……
+en: A rotten tooth...
+
+@5662 [subtitle]
+ja: 抜くのよ
+en: gets pulled.
+
+@5713 [subtitle]
+ja: なんやてえぇ！？
+en: WHAAAT?!
+
+@6445 [subtitle]
+ja: レイ、アスカ、２人で参号機の口を開いて固定して！
+en: Rei, Asuka, hold Unit-03's mouth open, both of you!
+
+@6568 [subtitle]
+ja: シンジ君！　虫歯を調べて、引っこ抜くのよ！
+en: Shinji! Find the rotten tooth and yank it out!
+
+@6619 [subtitle]
+ja: ほんはへっひょうひゃぁ！
+en: Hat's hoo hwuel!
+
+@6698 [subtitle]
+ja: 痛そう……それに、出血しそうね
+en: That looks painful... And it will probably bleed.
+
+@6782 [subtitle]
+ja: 死ぬのに比べたら
+en: It beats dying!
+
+@6889 [subtitle]
+ja: そのくらいの痛み、どうってことないわよ！
+en: A little pain like that is nothing!
+
+@6937 [subtitle]
+ja: シンジ！　ちゃっちゃと抜きましょう
+en: Shinji! Let's just yank the thing and get it over with!
+
+@8233 [subtitle]
+ja: トウジ！　ごめんっ！
+en: Toji! I'm sorry!
+
+@8342 [subtitle]
+ja: うあああああああああ！
+en: AAAAAAAAAARGH!
+
+@9069 [subtitle]
+ja: ビンゴっ！
+en: Bingo!
+
+@9154 [subtitle]
+ja: 虫歯からパターン青検出！
+en: Pattern Blue! It's coming from the tooth!
+
+@9332 [subtitle]
+ja: これが……死徒
+en: So this is... the Angel?
+
+@9459 [subtitle]
+ja: これは！？
+en: What's that?!
+
+@9572 [subtitle]
+ja: こいつだ！　こいつが死徒の正体なんだ！
+en: That's the one! That's the Angel's true form!
+
+@9724 [subtitle]
+ja: 逃がすか！
+en: You're not getting away!
+
+@9806 [subtitle]
+ja: シンジ、おまえが倒すんだ
+en: Shinji. You will defeat it.
+
+@9883 [subtitle]
+ja: そんなこと、父さんに言われなくても！
+en: I don't need you to tell me that, Father!

@@ -1,0 +1,83 @@
+@292 シンジ
+ja: うわっ……！
+en: Aah...!
+
+@363 レイ
+ja: ……ひどい
+en: ...Horrible.
+
+@400 シンジ
+ja: この人は……？
+en: Who is this...?
+
+@453 レイ
+ja: 音楽の薩摩ミミ先生ね
+en: Ms. Mimi Satsuma. The music teacher.
+
+@511 シンジ
+ja: そんな……
+en: No...
+
+@547 レイ
+ja: 委員長を見てくるわ。あなたは本部に連絡を
+en: I'll check on Class Rep. You contact HQ.
+
+@614 シンジ
+ja: あ、ああ……
+en: Y-yeah...
+
+@758 ミサト
+ja: シンジ君、死徒の反応が消えたわ。そっちは？
+en: Shinji, the Angel's signal disappeared. How are things on your end?
+
+@826 シンジ
+ja: ……教室で死体を発見しました。被害者は……音楽の薩摩ミミ先生です
+en: ...I found a body in the classroom. The victim is... Ms. Mimi Satsuma, the music teacher.
+
+@890 ミサト
+ja: なんてこと……！　すぐにそちらへ向かうわ。あなたはその場で待機しててちょうだい
+en: Oh, my God...! We'll be right there. You stay put and wait for us.
+
+@961 シンジ
+ja: はい……
+en: Okay...
+
+@1030 シンジ
+ja: 今回も、第１発見者は委員長、か……
+en: So once again, Class Rep was the first one to find the body...
+
+@1246 シンジ
+ja: ミサトさん、委員長は……
+en: Misato, is Class Rep...?
+
+@1290 ミサト
+ja: ずいぶん錯乱してたけど、やっと落ち着いたわ。……ムリもないわね、２度目の殺人現場だもの。ひどいようなら鎮静剤を使おうと思ってたんだけど……しっかりした子ね
+en: She was pretty hysterical, but she's finally calmed down. ...Can't blame her. It's her second murder scene. I was ready to give her a sedative if it got any worse, but... she's a strong kid.
+
+@1399 シンジ
+ja: …………
+en: ......
+
+@1450 ミサト
+ja: 今なら話を聞けるわよ。事情聴取、始めてちょうだい
+en: She can talk to us now. Go ahead and start the questioning.
+
+@1506 シンジ
+ja: ……はい
+en: ...Okay.
+
+@1614 シンジ
+ja: 委員長……大丈夫？
+en: Class Rep... are you okay?
+
+@1673 ヒカリ
+ja: 碇君……
+en: Ikari...
+
+@1726 リツコ
+ja: 事情聴取ね。現場で見たことをすべて話してちょうだい。できるわね？
+en: We have some questions for you. Tell us everything you saw at the scene. You can do that, can't you?
+
+@1808 ヒカリ
+ja: ……はい……
+en: ...Yes...

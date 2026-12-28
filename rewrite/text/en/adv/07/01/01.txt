@@ -1,0 +1,675 @@
+@621 アスカ
+ja: すごい惨状ね……何も言う気になれないわ
+en: It's a total bloodbath... I don't even know what to say.
+
+@749 レイ
+ja: ダメ……分からないことが多すぎる
+en: It's no use... There is too much we don't know.
+
+@890 シンジ
+ja: ２度の事件の中で、唯一生き残っているのは参号機だけ、ってことですよね？
+en: So Unit-03 is the only one that survived both times, right?
+
+@943 リツコ
+ja: そうよ。他のエヴァは、みな殺害されているわ。修復不可能なものが大半よ
+en: That's right. The other Evas were all killed, and most of the bodies are beyond repair.
+
+@995 シンジ
+ja: 参号機は怪しまれて当然の状況か……
+en: No wonder Unit-03's under suspicion...
+
+@1155 アスカ
+ja: どうなってるわけ？　死徒は倒したはずじゃないの？
+en: What is going on here? I thought we already beat the Angel!
+
+@1224 シンジ
+ja: 最初から２匹いたんだ……そう考えれば、筋が通るよ
+en: There were two from the start... If you look at it that way, it all fits.
+
+@1293 アスカ
+ja: ２匹……ああ、もう！！　シンジ、どうやっても見つけるわよ！
+en: Two... Oh, come ON! Shinji, we're finding that thing, no matter what!
+
+@1367 シンジ
+ja: うん
+en: Right.
+
+@1459 アスカ
+ja: あんた、なあに油売ってんのよ！　さっさと死徒の手がかり探しなさいよ！
+en: What are you slacking off for?! Hurry up and find some trace of the Angel!
+
+@1605 レイ
+ja: 碇君、何か見つかった？
+en: Ikari, did you find anything?
+
+@1661 シンジ
+ja: いや、まだ全部は見てないよ
+en: No, I haven't looked at everything yet.
+
+@1718 レイ
+ja: 何か見つかればいいけど……
+en: I hope we find something...
+
+@1776 シンジ
+ja: 見つけるさ、絶対に
+en: We will. No matter what.
+
+@1876 レイ
+ja: ここは私に任せて
+en: I will take this area.
+
+@1929 シンジ
+ja: うん
+en: Okay.
+
+@1986
+ja: 会話
+en: Talk
+
+@2436 シンジ
+ja: ミサトさん、だいたい調べ終わりました
+en: Misato, I think we've checked just about everything.
+
+@2475 ミサト
+ja: そう……何かわかった？
+en: All right... Did you find anything out?
+
+@2507 シンジ
+ja: いえ、まだ何ともいえません……
+en: Not really. I can't say anything for sure yet...
+
+@2543 ミサト
+ja: そうね……ひとまず会議室に集まって
+en: Right... Let's regroup in the conference room, then.
+
+@2581 シンジ
+ja: はい、わかりました
+en: All right.
+
+@3737 シンジ
+ja: これが、エヴァ、参号機……
+en: So this is Eva Unit-03...
+
+@3812 リツコ
+ja: 今回、ケイジにいた中で唯一生き残ったエヴァよ。と言っても、ご覧の通り傷だらけだけど
+en: It's the only Eva in the Cage that survived. Though as you can see, it's covered in wounds.
+
+@3889 シンジ
+ja: 他のエヴァと争ったんでしょうか？
+en: Do you think it got into a fight with the other Evas?
+
+@3941 リツコ
+ja: あるいは、犯人とね
+en: Or with the killer.
+
+@3986 シンジ
+ja: 全身血まみれだ……これは、返り血なのかな、それとも自分の血なのかな……
+en: It's drenched in blood... Is that someone else's, or its own...?
+
+@4057 リツコ
+ja: こうなってしまっては、区別がつかないわ
+en: At this point, there's no way to tell.
+
+@4112 シンジ
+ja: そうだ。このエヴァには、操縦者がいたんですよね？
+en: Oh, right. This Eva had a pilot on board, didn't it?
+
+@4172 リツコ
+ja: そうよ。後で話を聞けるはずよ
+en: Yes. You should get a chance to talk to the pilot later.
+
+@5273 シンジ
+ja: エヴァの歯が、むき出しになってる……
+en: The Eva's teeth are bared...
+
+@5356 リツコ
+ja: 口周りの拘束具を破壊するほどの痛みがあったということね
+en: It must have been in enough pain to break the restraints around its mouth.
+
+@5421 シンジ
+ja: じゃあ、口元の血も……
+en: Then the blood on its mouth is...
+
+@5470 リツコ
+ja: 食いしばったせいで、出血したと思われるわ
+en: It probably clenched its teeth so hard that it bled.
+
+@5528 シンジ
+ja: 右手で、顔を押さえるような体勢になってますけど、そのあたりにケガがあるんでしょうか？
+en: It's holding its right hand to its face. Could it be hurt there?
+
+@5608 リツコ
+ja: 外傷は見られないけど……
+en: I don't see any external injuries there, but...
+
+@5856 シンジ
+ja: （口周りの拘束具は壊れて、歯がむき出し……それほどの痛みの原因は、戦いで受けた傷なんだろうか……？）
+en: (The restraints around its mouth are broken, its teeth are bared... Is all that pain really from the wounds it got in the fight...?)
+
+@6064 シンジ
+ja: この開いているカバーは？
+en: What's this open compartment?
+
+@6141 リツコ
+ja: プログレッシブナイフを収納する部分ね
+en: That's where the Progressive Knife is stored.
+
+@6197 シンジ
+ja: ナイフは……入ってないですね
+en: The knife... isn't in there.
+
+@6249 リツコ
+ja: ナイフは、参号機の足元に落ちてるわ
+en: It's lying on the floor at Unit-03's feet.
+
+@6304 シンジ
+ja: って言うことは、使ったのか……
+en: Which means it was used...
+
+@6414 シンジ
+ja: （参号機のプログレッシブナイフは床に落ちている。普通に考えれば、参号機が四号機を殺害したことになるけど、犯人がナイフを奪い、それで四号機を殺害した可能性もある。決定的な証拠とはいえないな）
+en: (Unit-03's Progressive Knife is on the floor. The obvious answer is that Unit-03 killed Unit-04, but someone else could have grabbed the knife and done it. It's not conclusive evidence.)
+
+@6636 シンジ
+ja: 傷だらけですね。これは……ほとんどが切り傷なのかな？　だいぶ大きな刃物を使ったみたいだ
+en: It's covered in wounds. Are these... mostly cuts? That must have been a pretty big blade.
+
+@6744 リツコ
+ja: たぶん、四号機や伍号機が使っている両刃の剣ね
+en: Probably the double-bladed swords that Unit-04 and Unit-05 use.
+
+@6979 シンジ
+ja: （参号機の傷が、四号機、伍号機の剣から受けたものであることは間違いないみたいだ）
+en: (Looks like there's no doubt about it. Unit-03's wounds came from the swords that Unit-04 and Unit-05 use.)
+
+@7149 シンジ
+ja: このナイフは参号機のものですか？
+en: Is this Unit-03's knife?
+
+@7233 リツコ
+ja: そうよ
+en: Yes.
+
+@7440 シンジ
+ja: （ナイフには血が大量に付着している。使用されたと見て間違いないだろう）
+en: (There's a lot of blood on the knife. It's safe to say it was used.)
+
+@7628 シンジ
+ja: エヴァ、四号機か……
+en: So this is Eva Unit-04...
+
+@8066 シンジ
+ja: プログレッシブナイフで、胸をひと突きか……ねぇ、エヴァに心臓ってあるのかな……
+en: One stab to the chest with a Progressive Knife... Um, do Evas even have hearts...?
+
+@8170 リツコ
+ja: 四号機の胸には、Ｓ２機関が埋め込まれてるの。おそらく、犯人はＳ２機関の破壊を狙ったんでしょう。それに加えて、胸からの大量出血で絶命したのね。他に外傷がないところをみると、起動前に不意打ちされたみたい
+en: Unit-04 has an S2 Engine embedded in its chest. The killer was probably out to destroy it. Losing that, on top of heavy bleeding from the chest, was fatal. There are no other external wounds, so it seems Unit-04 was caught off guard before activation.
+
+@8501 シンジ
+ja: （死因は出血多量……）
+en: (Cause of death: blood loss...)
+
+@8531 シンジ
+ja: （起動前に殺されたみたいだ）
+en: (It looks like it was killed before it was activated.)
+
+@8694 シンジ
+ja: これは……四号機の武器ですか？
+en: Is this... Unit-04's weapon?
+
+@8774 リツコ
+ja: そうよ。これと同じものを量産機も持っているわ
+en: Yes. The mass-production model carries one just like it.
+
+@8834 シンジ
+ja: 血がついてない……ということは、これは使われていないのかな
+en: There's no blood on it... So does that mean it wasn't used?
+
+@8901 リツコ
+ja: 四号機が抵抗する間もなく殺されたとしたら、そういうことになるわね
+en: If Unit-04 was killed before it could even resist, then yes, that would follow.
+
+@9041 シンジ
+ja: エヴァが起動していない間、剣は床に突き立てて置くんですか？
+en: When an Eva isn't active, do they leave its sword stuck in the floor like this?
+
+@9116 リツコ
+ja: まさか。しっかりコンテナに保管しているはずよ
+en: Of course not. The swords are supposed to be stored securely in containers.
+
+@9157 シンジ
+ja: でも、使われた形跡のない剣がコンテナの外に出ています
+en: But this one's out of its container, and there's no sign that it was used.
+
+@9202 シンジ
+ja: どういうことでしょう？
+en: What do you think that means?
+
+@9232 リツコ
+ja: 憶測だけれど、参号機が取り出して、使おうとしたんじゃないかしら？
+en: I'm only guessing, but maybe Unit-03 took it out and tried to use it.
+
+@9283 リツコ
+ja: でも、扱えずにその場に置いた
+en: But it couldn't handle the sword and left it there.
+
+@9316 シンジ
+ja: この剣の扱いって、そんなに難しいんですか？
+en: Are these swords really that hard to handle?
+
+@9356 リツコ
+ja: そうね。少なくともパイロットなり立てには、難しいでしょうね
+en: Yes. For someone who's only just become a pilot, at least.
+
+@9404 リツコ
+ja: 歩くのもままならないんですから
+en: At that stage, they can barely even walk.
+
+@9489 シンジ
+ja: （血が付いていない剣。おそらく、使われていないんだろう）
+en: (A sword with no blood on it. It probably wasn't used.)
+
+@9673 シンジ
+ja: エヴァ、伍号機……
+en: Eva Unit-05...
+
+@10108 シンジ
+ja: 首が切られてる……切断面はぐちゃぐちゃだ。それに、大量の血か……
+en: Its head's been cut off... The stump's a mangled mess. And there's so much blood...
+
+@10205 リツコ
+ja: 刃物で切ったのではなく、引きちぎった……という感じね
+en: It wasn't cut with a blade. It looks more like it was... torn off.
+
+@10269 シンジ
+ja: …………
+en: ......
+
+@10311 リツコ
+ja: どうしたの？
+en: What's wrong?
+
+@10355 シンジ
+ja: い、いえ……殺し方が、なんていうか、その……あまりにすさまじいので
+en: N-nothing... It's just, the way it was killed, it's, um... so brutal...
+
+@10426 リツコ
+ja: これがエヴァの本性なのよ。シンジ君、よく見ておきなさい
+en: This is what Evas really are. Take a good look, Shinji.
+
+@10491 シンジ
+ja: ……は、はい
+en: ...R-right.
+
+@10704 シンジ
+ja: （首の切断による出血でショック死。首の断面は刃物などで切断されたものではなく、引きちぎられたという感じだ）
+en: (Its head was severed, and it died of shock from the blood loss. But the stump doesn't look like the work of a blade. It's more like the head was torn off.)
+
+@10909 シンジ
+ja: この剣、だいぶ血がついてますね。これでかなり激しく争ったんでしょうね
+en: There's a lot of blood on this sword. It must have been used in a pretty fierce fight.
+
+@11014 リツコ
+ja: そうね。おそらく、ついている血の大半は参号機のものだと思うわ
+en: Yes. I'd say most of that blood is Unit-03's.
+
+@11082 シンジ
+ja: そのようですね……
+en: It looks that way...
+
+@11187 シンジ
+ja: （握られた剣には血液が付着している。大半は参号機のもののようだ）
+en: (There's blood on the sword in its hand. Most of it seems to be Unit-03's.)
+
+@11920 シンジ
+ja: 相変わらず歯が、むき出しになってますね。歯を食いしばりすぎて、口周りの拘束具を破壊するほどの痛みって、何があったんでしょうね？
+en: Its teeth are still bared. What kind of pain would make it clench them so hard that it broke the restraints around its mouth?
+
+@12045 リツコ
+ja: 死徒に襲われた傷の痛みかと思ったんだけど……様子が違うわね
+en: I'd assumed it was pain from the wounds the Angel gave it, but... that doesn't seem to be it.
+
+@12110 シンジ
+ja: うーん……
+en: Hmm...
+
+@12337 シンジ
+ja: 拘束具が取れてしまった原因は何なんでしょう？
+en: What could have made the restraints come off?
+
+@12403 リツコ
+ja: はっきりとはわからないわ。あの時はパイロットも乗っていたわけだし
+en: I can't say for certain. Keep in mind, there was a pilot on board at the time, too.
+
+@12479 シンジ
+ja: トウジ……たしか、夢を見たっていってたな
+en: Toji... I think he said something about having a dream.
+
+@12577 シンジ
+ja: 歯を食いしばるって、どんな時にするものですか？
+en: What would make someone clench their teeth like that?
+
+@12644 リツコ
+ja: それは人間が、という意味？
+en: A human, you mean?
+
+@12701 シンジ
+ja: はい
+en: Yes.
+
+@12747 リツコ
+ja: そうね……痛みに耐える時や何かを我慢する時ね
+en: Let's see... Trying to bear pain, or trying to hold something back.
+
+@12813 シンジ
+ja: 耐える、我慢……ですか。似通った動作ですよね？
+en: Bearing pain, holding something back... From the outside, they'd look pretty much the same, wouldn't they?
+
+@12854 シンジ
+ja: この状況からすれば、やっぱり痛みに耐えていた、が１番妥当な線に思えるな……
+en: From the look of things, my best guess is still that it was trying to bear pain...
+
+@12957 シンジ
+ja: 他の場所も見てみよう。何か発見があるかもしれない
+en: I should check the other spots too. Maybe I'll find something.
+
+@13104 シンジ
+ja: あいかわらず傷だらけですが……
+en: It's still covered in wounds, but...
+
+@13181 リツコ
+ja: 特に傷が増えているとか、容態が悪化しているとかいうことはなさそうね
+en: It doesn't seem to have any new ones, and its condition isn't getting worse.
+
+@13250 シンジ
+ja: 不幸中の幸いですね
+en: Well, that's something, at least.
+
+@13457 シンジ
+ja: 参号機の修理はまだ行われないんですか？
+en: They still aren't repairing Unit-03?
+
+@13520 リツコ
+ja: まだ容疑者扱いされているからダメね。その間、修理や補給はできないわ
+en: They can't. It's still being treated as a suspect. Until that changes, it can't be repaired or resupplied.
+
+@13571 シンジ
+ja: 少し可愛そうですね……
+en: I feel kind of sorry for it...
+
+@13726 シンジ
+ja: あれ？　ナイフは？
+en: Huh? Where's the knife?
+
+@13797 リツコ
+ja: 参号機のナイフはいちおう証拠品ですからね。しばらく鑑識に保管するわ
+en: Unit-03's knife does count as evidence, after all. Forensics will be holding on to it for a while.
+
+@13920 シンジ
+ja: 鑑識に回されたってことは、検査もしたんですね？
+en: If it went to Forensics, that means they tested it too, right?
+
+@13987 リツコ
+ja: ええ、もちろんよ
+en: Yes, of course.
+
+@14013 シンジ
+ja: 何か出ましたか？
+en: Did they find anything?
+
+@14039 リツコ
+ja: いいえ、特に気になることはなかったわ
+en: No, nothing of particular interest.
+
+@14173 シンジ
+ja: うーん……
+en: Hmm...
+
+@14234 リツコ
+ja: どう？　何か気になることがあった？
+en: Well? Did anything catch your eye?
+
+@14269 シンジ
+ja: ……見てみて、何かに引っかかったんですけど、それが何だか……
+en: ...Something I saw is bothering me, but I can't put my finger on it...
+
+@14316 リツコ
+ja: 何かに気がついたら、連絡をちょうだい
+en: If it comes to you, let me know.
+
+@14351 シンジ
+ja: はい、わかりました
+en: Okay, I will.
+
+@14377 シンジ
+ja: （とりあえず、捜査は終わりにしよう。みんながしてくれてる仕事を手伝おう）
+en: (That's enough investigating for now. Everybody else is busy working, so I should go help out.)
+
+@15050 シンジ
+ja: 死体の損傷が激しいな……それに、あたりは血まみれだ
+en: The body's badly mangled... And there's blood everywhere.
+
+@15137 リツコ
+ja: 死因は出血多量ね
+en: Cause of death was blood loss.
+
+@15841 シンジ
+ja: これは、刃物で切ったものじゃないですね
+en: This wasn't done with a blade, was it?
+
+@15922 リツコ
+ja: そうね。すごい力で引きちぎられたようね
+en: No. It looks like the limbs were torn off with incredible force.
+
+@15977 シンジ
+ja: それって確か、伍号機の首も……
+en: Wait, wasn't it the same with Unit-05's head...?
+
+@16028 リツコ
+ja: そういえばそうね……
+en: Come to think of it, you're right...
+
+@16154 シンジ
+ja: これは、犯人に食いちぎられたというか、噛みつかれたんですね。歯形は取れますか？
+en: So the killer bit a chunk out of it here, or at least sank its teeth in. Can you take an impression of the bite marks?
+
+@16229 リツコ
+ja: できるわよ。鑑識にまわしておくわ
+en: I can. I'll pass it on to Forensics.
+
+@16483 シンジ
+ja: 首も腕と同じように、引きちぎられたみたいだ
+en: It looks like the head was torn off too, just like the arms.
+
+@16696 シンジ
+ja: こっちが十号機か
+en: So this one's Unit-10.
+
+@17247 シンジ
+ja: きれいに真っ二つに切られてますね。大きな刃物で一気に切断したんでしょう
+en: It's been cut clean in two. It must have been a single swing of a big blade.
+
+@17347 リツコ
+ja: 凶器はそこに落ちている、両刃剣ね
+en: The murder weapon is the double-bladed sword lying there.
+
+@17560 シンジ
+ja: ずっと思っていたんですけど、両刃剣ってそんなに切れ味が良さそうには見えないんですけど……
+en: I've been wondering this whole time... Those double-bladed swords don't look all that sharp, do they?
+
+@17650 リツコ
+ja: その剣は、重さを利用して相手を叩き斬るようにできているわ
+en: That sword is built to use its own weight to hack through an opponent.
+
+@17697 リツコ
+ja: 斬るというよりは、断つの方が表現としてあっているわね
+en: It doesn't slice so much as cleave.
+
+@17895 シンジ
+ja: 剣についてる血は、犯人のものと見てよさそうですね
+en: I guess we can assume the blood on Unit-10's sword is the killer's.
+
+@17984 リツコ
+ja: そうね。抵抗して、争った際に相手に手傷を負わせているんでしょうね
+en: Yes. It must have resisted and wounded its opponent in the struggle.
+
+@18238 シンジ
+ja: 犯人の血か……これはすぐに検査に回されるんですか？
+en: The killer's blood... Will this get tested right away?
+
+@18309 リツコ
+ja: そうしたいけれど、鑑識は前の事件の仕事で手一杯になっているのよ
+en: I'd like it to be, but Forensics has its hands full with the previous murders.
+
+@18359 リツコ
+ja: その剣の検査は、かなり後になりそうね
+en: It'll be quite a while before they get to that sword.
+
+@18396 シンジ
+ja: そうですか
+en: Oh, okay.
+
+@18561 シンジ
+ja: これが、十号機を殺した凶器ですね
+en: So this is the weapon that killed Unit-10.
+
+@18642 リツコ
+ja: 死体に残された傷からして、ほぼ間違いなさそうね
+en: Judging by the wound on the body, almost certainly.
+
+@18703 シンジ
+ja: これは……九号機が持っていたものでしょうか？
+en: Is this... the one Unit-09 was carrying?
+
+@18763 リツコ
+ja: たぶんそうね
+en: Probably.
+
+@18992 シンジ
+ja: 犯人は九号機が起動する前に行動を開始し、その不意を付き、武器を奪い、犯行に及んだ
+en: The killer made its move before Unit-09 was activated. It caught Unit-09 off guard, took its weapon, and killed it.
+
+@19051 シンジ
+ja: そして、それに気づき起動した十号機と争い、十号機をも殺害……
+en: Then Unit-10 noticed and activated. The two of them fought, and the killer got Unit-10 too...
+
+@19100 シンジ
+ja: 流れとしてはそんな感じになるか……
+en: That's roughly how it must have gone...
+
+@19366 シンジ
+ja: 参号機は……殺されてない
+en: Unit-03... is still alive.
+
+@19440 リツコ
+ja: そうね。最初の事件と同じね
+en: Yes. Same as the first time.
+
+@19489 シンジ
+ja: …………
+en: ......
+
+@20217 シンジ
+ja: 血が出ているのは、新しい傷ですね。これは……刃物の傷ですか
+en: The wounds that are bleeding must be new. These are... from a blade?
+
+@20311 リツコ
+ja: 傷のサイズから判断して、両刃剣によるものよ
+en: Judging by their size, they're from a double-bladed sword.
+
+@20370 シンジ
+ja: 両刃剣……十号機の……ですよね、きっと
+en: A double-bladed sword... Unit-10's... It has to be, doesn't it?
+
+@20427 リツコ
+ja: そうね。参号機にとっては、不利な状況証拠だわ
+en: Yes. And that's circumstantial evidence against Unit-03.
+
+@20669 シンジ
+ja: 考えたくないけど、最初と今回には参号機が犯人である可能性が少なくともあるんだ……
+en: I hate to think it, but the first time and this time, at least, Unit-03 could have been the killer...
+
+@20755 リツコ
+ja: あせってはダメよ、シンジ君
+en: Don't rush it, Shinji.
+
+@20787 リツコ
+ja: じっくり調査して、自分の納得のいく答えを探しなさい
+en: Take your time, investigate carefully, and look for an answer you can believe in.
+
+@20831 シンジ
+ja: ……はい
+en: ...Right.
+
+@21044 シンジ
+ja: 歯のあたりに、ずいぶん大量の血がついてますね。まるで……
+en: There's an awful lot of blood around its teeth. It's almost like...
+
+@21137 リツコ
+ja: 九号機を食いちぎったみたいに？
+en: Like it bit chunks out of Unit-09?
+
+@21190 シンジ
+ja: ええ……それに、なんで、ほっぺたを押さえてるんですかね？
+en: Yes... And why do you think it's holding its cheek?
+
+@21256 リツコ
+ja: ケガでもしてるのかしら？
+en: Maybe it's injured?
+
+@21306 シンジ
+ja: う～ん……ん？
+en: Hmm... Huh?
+
+@21351 リツコ
+ja: どうしたの？
+en: What is it?
+
+@21395 シンジ
+ja: よく見ると、右頬が腫れてるような気がするんですが
+en: If you look closely, its right cheek seems kind of swollen.
+
+@21457 リツコ
+ja: 言われてみれば、そんな風にも見えるわね
+en: Now that you mention it, it does look that way.
+
+@21514 シンジ
+ja: 何があったんだろう？
+en: What could have happened to it?
+
+@21711 シンジ
+ja: 右頬を殴られた……とかですかね？
+en: Maybe... somebody punched it in the right cheek?
+
+@21773 リツコ
+ja: まさか。エヴァの特殊装甲をなめないでくれる？
+en: Hardly. That's an Eva's special armor you're insulting.
+
+@21814 シンジ
+ja: す、すみません……でも、そうなると一体何が理由で？
+en: S-sorry... But then what could've caused it?
+
+@21994 シンジ
+ja: あれ？　ナイフは？
+en: Huh? Where's the knife?
+
+@22065 リツコ
+ja: 参号機のナイフはいちおう証拠品ですからね。しばらく鑑識に保管するわ
+en: Unit-03's knife does count as evidence, after all. Forensics will be holding on to it for a while.
+
+@22267 ミサト
+ja: 現場検証は終わった？
+en: Done examining the scene?
+
+@22333 シンジ
+ja: ええ、ひと通りは
+en: Yes, I've covered pretty much everything.
+
+@22396 レイ
+ja: こちらも
+en: So have we.
+
+@22432 ミサト
+ja: わかったわ。それじゃ、調査結果を鑑識に回すから、結果が出るまでしばらく眠っておきなさい。お疲れ様
+en: All right. I'll send the findings to Forensics, so get some sleep until the results are in. Good work, everyone.

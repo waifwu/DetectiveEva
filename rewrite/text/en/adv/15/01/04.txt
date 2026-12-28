@@ -1,0 +1,199 @@
+@680 シンジ
+ja: （……話すって、エヴァと？　何やってんだろ、僕は……）
+en: (...Talk? To an Eva? What am I doing...?)
+
+@795 リツコ
+ja: エヴァの検査はしておきます。シンジ君は病院へいきなさい
+en: We'll run the tests on the Evas. You go to the hospital, Shinji.
+
+@864
+ja: 会話
+en: Talk
+
+@993 シンジ
+ja: （現場……司令執務室に向かわないと）
+en: (The scene... I have to get to the Commander's office.)
+
+@1171 シンジ
+ja: （初号機の臀部に付着したコンクリの粉は、間違いなく執務室に散らばったその破片と材質が一致するだろう）
+en: (The concrete dust on Unit-01's buttocks is bound to match the fragments scattered around the office.)
+
+@1263
+ja: 調べる
+en: Examine
+
+@1494 シンジ
+ja: ……これじゃない…………
+en: ...This isn't it...
+
+@1644 シンジ
+ja: ……コンクリートのカケラだ……やっぱり……
+en: ...Bits of concrete... I knew it...
+
+@1831 ミサト
+ja: まさかとは思ったけど……今回も、エヴァが凶器に使われたのね
+en: I was hoping I was wrong... So an Eva was the murder weapon this time, too.
+
+@1934 シンジ
+ja: ええ、父さんは、エヴァ初号機のオシリに敷かれて死んだみたいです……でも、ボクはエヴァを動かしてません
+en: Yes. It looks like Father was crushed to death under Eva Unit-01's butt... But I wasn't the one controlling the Eva.
+
+@2037 ミサト
+ja: ……加持君殺しの犯人が碇司令だと思ってたのに、その碇司令が同じ手口で殺されるなんて……一体、どうなってるの……？
+en: ...I thought Commander Ikari was the one who killed Kaji. And now he's been killed the very same way... What is going on here...?
+
+@2125 シンジ
+ja: とぼけなくてもいいですよ、ミサトさん……
+en: You can stop playing innocent, Misato...
+
+@2193 ミサト
+ja: なに、とぼけるって？
+en: What do you mean, playing innocent?
+
+@2235 シンジ
+ja: 葛城博士が殺され、加持さんが殺され、そして今度は碇司令が殺された。葛城博士と、加持さんの件はともかく、今回の件について最も強い動機を持つ人物は２人います
+en: Dr. Katsuragi was killed, Kaji was killed, and now Commander Ikari. The other cases aside, two people had a stronger motive than anyone to kill the Commander.
+
+@2358 シンジ
+ja: ミサトさんとリツコさんです
+en: You and Ritsuko.
+
+@2418 シンジ
+ja: ミサトさんは、愛する人を２人も奪った碇ゲンドウへの復讐を
+en: You wanted revenge on Gendo Ikari for taking away two people you loved.
+
+@2478 シンジ
+ja: リツコさんは、恥を忍んで愛人関係を告白したのに、救わんとした碇ゲンドウに全否定され、復讐を誓った
+en: Ritsuko swallowed her pride and admitted to the affair to save Gendo Ikari. And he denied everything. So she swore revenge.
+
+@2558 シンジ
+ja: 思惑の合致した２人は、ダミーシステムによりエヴァ初号機を操縦し、碇ゲンドウを殺害した……
+en: You both wanted the same thing. So the two of you used the Dummy System to control Eva Unit-01, and you murdered Gendo Ikari...
+
+@2649 ミサト
+ja: ちょっと、何言ってんのよ！
+en: Hey, what are you talking about?!
+
+@2694 シンジ
+ja: 客観的に状況を分析しただけです。少なくとも、ゼーレのやり方なら逮捕するのに十分な状況ですよ
+en: I'm just analyzing the situation objectively. By SEELE's standards, at least, it's more than enough for an arrest.
+
+@2786 ミサト
+ja: シンジ君、確かにあたしは碇司令が怪しいと思ってたし、今も思ってる。でも、疑いだけでヒトを殺すようなことはしない。神に誓ったっていいわ
+en: Shinji, yes, I suspected Commander Ikari, and I still do. But I don't kill people just because I suspect them. I swear to God.
+
+@2903 シンジ
+ja: ……そうですよね。ミサトさんは人を殺したりしませんよね。ボクの推理が間違ってますよね
+en: ...That's right. You wouldn't kill anyone, would you? I got it wrong, didn't I...?
+
+@2993 ミサト
+ja: …………
+en: ......
+
+@3029 シンジ
+ja: でももういいや。ボクががんばっても褒めてくれる人はいないから……もう、どうでもいいや……
+en: Oh, forget it. No matter how hard I try, there's no one left to tell me I did well... I just don't care anymore...
+
+@3126 リツコ
+ja: シンジ君……
+en: Shinji...
+
+@3226 カヲル
+ja: やあ、捜査かい。ご苦労様
+en: Ah, investigating? Keep up the good work.
+
+@3327 ミサト
+ja: あなた、ここで何をしてるの？
+en: What are you doing here?
+
+@3373 カヲル
+ja: 犯人を確保したので、とりあえず伝えておこうと思ってね
+en: I have the killer in custody. I just thought I would let you know.
+
+@3452 ミサト
+ja: えっ、犯人を？　一体誰なの……？
+en: Wait, you caught the killer? Who is it...?
+
+@3521 カヲル
+ja: キミたちも良く知っている人物さ……連れて来てくれるかい？
+en: Someone all of you know very well... Bring the prisoner in, would you?
+
+@3741 ミサト
+ja: うそ…………
+en: It can't be...
+
+@3814 葛城博士
+ja: ミサト……！
+en: Misato...!
+
+@3852 カヲル
+ja: 彼の名は葛城ヒデアキ
+en: His name is Hideaki Katsuragi.
+
+@3918 シンジ
+ja: 葛城ヒデアキ……ミサトさんのお父さん……
+en: Hideaki Katsuragi... Misato's father...
+
+@3994 カヲル
+ja: そう、南極調査隊の隊長にして、１５年前に亡くなったはずの、葛城博士だよ
+en: That's right. The leader of the Antarctic expedition, who supposedly died 15 years ago: Dr. Katsuragi.
+
+@4062 葛城博士
+ja: ミサト……ミサトなんだな……？
+en: Misato... It is you, isn't it, Misato...?
+
+@4109 ミサト
+ja: ほんとに……お父……さん……なの……？
+en: Is it really... you... Dad...?
+
+@4172 葛城博士
+ja: 夢でも幽霊でもない、私だよ……ミサト……！
+en: I'm not a dream, and I'm not a ghost. It's me... Misato...!
+
+@4225 ミサト
+ja: ……生きてたのね……お父さん……
+en: ...You're alive... Dad...
+
+@4274 葛城博士
+ja: ミサト……！
+en: Misato...!
+
+@4312 リツコ
+ja: でも、どうして葛城博士が碇司令殺害の犯人なの？　動機は？
+en: But what makes you think Dr. Katsuragi killed Commander Ikari? What's the motive?
+
+@4372 カヲル
+ja: それは、そのうち明らかになると思いますよ
+en: I expect that will become clear in time.
+
+@4424 ミサト
+ja: お父さん……
+en: Dad...
+
+@4463 葛城博士
+ja: …………
+en: ......
+
+@4499 カヲル
+ja: ミサトさん、あなたにも聞きたいことがあります。任意同行ということでご一緒願えますか？
+en: Misato, I have some questions for you as well. Would you come along with us? On a voluntary basis, of course.
+
+@4573 ミサト
+ja: ……ええ……
+en: ...All right...
+
+@4875 レイ
+ja: 碇君
+en: Ikari.
+
+@4930 シンジ
+ja: 何？
+en: What is it?
+
+@4963 レイ
+ja: 碇司令の検死が終わったわ。病院で会えるそうよ
+en: Commander Ikari's autopsy is finished. They say you can see him at the hospital.
+
+@5033 シンジ
+ja: ありがとう。今、行くよ……
+en: Thanks. I'm on my way...

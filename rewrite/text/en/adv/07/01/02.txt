@@ -1,0 +1,279 @@
+@587 アスカ
+ja: １度ならず２度までも……くぅぅぅ、悔しいぃぃぃぃ！！
+en: Once was bad enough, but TWICE...?! Arrrgh, this makes me so mad!!
+
+@660 アスカ
+ja: 絶対手がかりを見つけてやるわ！　シンジ、あんたもちゃんと探しなさいよ！
+en: I am SO finding a clue! And you'd better search like you mean it too, Shinji!
+
+@785 アスカ
+ja: こんな間抜け、生涯の恥よ！　ああ、もう、犯人ぶん殴りたいわ！！
+en: I look like a total idiot, and I'll never live it down! Argh, I wanna punch whoever did this right in the face!!
+
+@930 レイ
+ja: これだけの惨状を作りながらも、誰にも見つかっていない。言いたくないけれど、見事ね
+en: All this carnage, and still no one saw who did it. I don't want to say it, but it is impressive.
+
+@1063 レイ
+ja: 容疑者は参号機だけ……パイロットも疑われるわ。覚悟しておきましょう
+en: Unit-03 is the only suspect... The pilot will be suspected too. We should be ready for that.
+
+@1196 シンジ
+ja: （会話……と言っても誰もいないし）
+en: (Talk... to who? There's nobody here.)
+
+@1230 シンジ
+ja: （今は黙々と調査に勤しもう……）
+en: (For now, I'll just keep my head down and investigate...)
+
+@1288
+ja: 会話
+en: Talk
+
+@3002 シンジ
+ja: 六号機か……
+en: So this is Unit-06...
+
+@3517 シンジ
+ja: 剣で胸を一突きか。ここはたしかＳ２機関でしたね……あまり抵抗した様子も見られませんね
+en: One sword thrust through the chest. That's where the S2 Engine is, right...? There's not much sign that it fought back.
+
+@3624 リツコ
+ja: 例によって不意打ちかしらね。無理もないわ。私たちも予想していなかったことだもの
+en: Another surprise attack, I suppose. You can hardly blame Unit-06. We didn't see this coming either.
+
+@3701 シンジ
+ja: 傷口の大きさからして、武器は両刃剣ですか？
+en: Going by the size of the wound, the weapon was a double-bladed sword, right?
+
+@3760 リツコ
+ja: ほぼ間違いないわね
+en: Almost certainly.
+
+@3971 シンジ
+ja: （両刃剣で胸を一突きか……激しく抵抗した様子はないな。不意打ちだったんだろう）
+en: (One thrust through the chest with a double-bladed sword... It doesn't look like it put up much of a fight. It must have been a surprise attack.)
+
+@4173 シンジ
+ja: 自分の剣は握ったままですね。血の１滴もついていないな
+en: It's still gripping its own sword. There's not a single drop of blood on it.
+
+@4264 リツコ
+ja: 一応、構えてはいるところをみると、抵抗しようとしたのね
+en: It did at least raise its sword, so it must have tried to resist.
+
+@4490 シンジ
+ja: （抵抗はしようとしたが、それ以上の速さの攻撃によって殺された……）
+en: (It tried to resist, but the attack was faster, and it was killed...)
+
+@4542 シンジ
+ja: （もし戦うとなったら、僕に勝ち目はあるだろうか……？）
+en: (If it came to a fight, would I stand a chance...?)
+
+@4829 シンジ
+ja: これは……七号機だな
+en: This one's... Unit-07.
+
+@5428 シンジ
+ja: 剣が胸を貫通して地面に突き刺さってる……
+en: The sword went through its chest and into the ground...
+
+@5513 リツコ
+ja: 犯人は相当な力の持ち主のようね
+en: The killer seems to be remarkably strong.
+
+@5566 シンジ
+ja: この剣でＳ２機関を破壊されたんですね。これは、誰の剣なんだろう？
+en: So this sword destroyed its S2 Engine. But whose sword is it?
+
+@5724 リツコ
+ja: 状況から見て、伍号機の剣のようね
+en: Judging by the scene, it looks like Unit-05's.
+
+@5851 シンジ
+ja: ……その伍号機が、七号機のすぐそばに倒れている。何か、意味があるのかな？
+en: ...And Unit-05 is lying right beside Unit-07. Does that mean something?
+
+@6119 シンジ
+ja: （七号機に刺さっている剣は伍号機のもの。それで、伍号機は近くに倒れている……）
+en: (The sword stuck in Unit-07 belongs to Unit-05. And Unit-05 is lying close by...)
+
+@6177 シンジ
+ja: （何かを感じさせないでもない位置だけど……予感だけじゃ話にならない）
+en: (I can't help feeling there's something about where it's lying... But a hunch alone won't get us anywhere.)
+
+@6339 シンジ
+ja: 真ん中から真っ二つですね
+en: It's snapped in two, right in the middle.
+
+@6416 リツコ
+ja: 伍号機の剣で刺されそうになったときに、これで身を守ろうとしたのね。でも……
+en: Unit-07 must have tried to shield itself with this when Unit-05's sword came at it. But...
+
+@6491 シンジ
+ja: 凶器は剣を貫通し、そのまま七号機のボディに突き刺さった、ということですね
+en: The murder weapon went right through its sword and on into Unit-07's body.
+
+@6761 シンジ
+ja: （同じ材質の剣を貫いて、さらにエヴァの装甲さえも簡単に突破している）
+en: (It pierced a sword made of the same material, then went through an Eva's armor like it was nothing.)
+
+@6814 シンジ
+ja: （犯人は恐ろしく力が強いと考えられる……エヴァでは太刀打ちできない相手のような気がしてくるけど……）
+en: (The killer must be frighteningly strong... I'm starting to feel like an Eva would be no match for it...)
+
+@6883 シンジ
+ja: （それも憶測でしかない、か……）
+en: (But that's only a guess too...)
+
+@7105 シンジ
+ja: こっちは八号機だな
+en: And this one's Unit-08.
+
+@7700 シンジ
+ja: 頭のてっぺんから、腹のあたりまで切り裂かれてる。この凶器もやっぱり……
+en: It's been sliced open from the top of its head down to its stomach. So the weapon here was also...
+
+@7800 リツコ
+ja: 切り口からして、両刃剣ね
+en: A double-bladed sword. You can tell from the cut.
+
+@8028 シンジ
+ja: （凶器は量産型の両刃剣。外傷は、再確認するまでもない、か……）
+en: (The weapon was a mass-production model's double-bladed sword. No need to check the wounds again, I guess...)
+
+@8078 シンジ
+ja: （即死だったことは間違いない）
+en: (It must have died instantly.)
+
+@8256 シンジ
+ja: この剣、血もついてないし、そもそもこの体勢は剣を構えようとした雰囲気じゃないな。これは、不意打ちを受けた、っていうことなんだろうか
+en: There's no blood on this sword, and from this pose, it doesn't look like Unit-08 was even trying to raise it. Does that mean it was a surprise attack?
+
+@8386 リツコ
+ja: そうね。そして、たぶん八号機が最初に殺されたのね
+en: Yes. And Unit-08 was probably the first to be killed.
+
+@8603 シンジ
+ja: （剣に血は付いていない。構えを取ったようでもないから、起動前に殺されたのかもしれない）
+en: (No blood on the sword. Unit-08 doesn't seem to have raised it either, so it may have been killed before it was activated.)
+
+@8822 シンジ
+ja: この死体、どうしてこんなところにあるんだろう？
+en: What's this body doing all the way over here?
+
+@8907 リツコ
+ja: 夕べは、参号機の足元にあったはずだけど……
+en: Last night it was at Unit-03's feet, as far as I know...
+
+@9118 シンジ
+ja: （……んん、やっぱり気になるなぁ。犯人が動かしたに違いないけど、でも、何の意味があるんだ……？）
+en: (...Hmm, that really does bother me. The killer must have moved it, but what would be the point...?)
+
+@9266 シンジ
+ja: 特に変わったところはないみたいだ
+en: It doesn't look like anything's changed here.
+
+@9451 シンジ
+ja: 参号機には……動いた形跡もないし、傷もない
+en: Unit-03... doesn't look like it's moved at all. No new wounds, either.
+
+@9534 シンジ
+ja: （この状態じゃ殺人なんで到底無理だ。だけど、参号機だけが生きている。また容疑者になるだろうな……）
+en: (It couldn't possibly kill anyone like this. But Unit-03 is the only one still alive. It's bound to be a suspect again...)
+
+@10116 シンジ
+ja: さっきの戦闘で破壊しちゃったからな。もう、粉々だよ。こんな状態になって、悪さできるんだろうか？
+en: Well, we did smash it in that fight just now. It's in tiny pieces. Could it still do any harm like this?
+
+@10253 シンジ
+ja: それにしても、エヴァの両刃剣の姿を真似るなんて……
+en: I can't believe it copied an Eva's double-bladed sword, though...
+
+@10296 シンジ
+ja: 死徒は何でもありって何度も聞いたけど、本当に何でもありだな……
+en: I've been told over and over that anything goes with Angels, but I guess they really did mean ANYTHING...
+
+@10345 シンジ
+ja: そのうち、大気圏外から攻撃できる奴とか出てくるんじゃないかな？
+en: One of these days, we'll probably get one that attacks us from orbit.
+
+@10560 シンジ
+ja: さっきと比べて、特に変わったところはないな……って言うか、この伍号機自体が死徒だったわけじゃないしね
+en: Nothing's really changed since earlier... Then again, it's not like Unit-05 itself was the Angel.
+
+@10700 シンジ
+ja: 特に調べる必要もないか。伍号機は操られていただけなんだから
+en: I guess there's no need to check it. Unit-05 was only being controlled.
+
+@10872 シンジ
+ja: 考えてみれば悲惨な事件だったよな。殺されたのは伍号機も含めて……５体のエヴァか
+en: When you think about it, this was an awful case. Counting Unit-05... five Evas were killed.
+
+@10947 シンジ
+ja: でも、この死体、早く埋葬するなりなんなりしたほうがいいんじゃないかな。気候が気候だし……
+en: But shouldn't somebody bury these bodies soon, or something? I mean, in this climate...
+
+@11081 シンジ
+ja: 第１の事件が昨日の午前中だから、もう少しで３０時間か……
+en: The first murders were yesterday morning, so it's been almost 30 hours...
+
+@11127 シンジ
+ja: 鮮度ガタ落ち。そろそろいけない臭いが……
+en: They're way past their expiration date. And the smell is starting to get seriously nasty...
+
+@11165 シンジ
+ja: うっぷ……
+en: Urp...
+
+@11319 シンジ
+ja: これといって目新しいものは見つからないな。カンが外れたかな……
+en: I'm not finding anything new. Maybe my hunch was wrong...
+
+@11444 アスカ
+ja: シンジ！　何か手がかりは見つかったの！？
+en: Shinji! Did you find any clues?!
+
+@11516 シンジ
+ja: それが……何も
+en: Well... no.
+
+@11575 アスカ
+ja: はぁ！？　それじゃ一体、何のためにここに残ってたのよ。丸っきりのムダ骨じゃない！
+en: Excuse me?! Then what did you even stay behind for? This was a total waste of time!
+
+@11667 シンジ
+ja: ま、まあ……そういうことになるかな
+en: W-well... I guess it was.
+
+@11736 アスカ
+ja: はあ……そんなことだろうとは思ってたわ
+en: Sigh... I figured as much.
+
+@11807 シンジ
+ja: ご、ごめん……
+en: S-sorry...
+
+@11865 レイ
+ja: 大丈夫。仕事はあるから
+en: It's all right. There is still work to do here.
+
+@11928 シンジ
+ja: え？
+en: Huh?
+
+@11981 カヲル
+ja: これから僕たち４人で、例の死徒がおかしな動きをしないかどうか、朝まで監視するんだ
+en: The four of us are going to keep watch until morning, in case that Angel tries anything strange.
+
+@12071 カヲル
+ja: 楽しみだね、シンジ君。まるでキャンプみたいじゃないか
+en: I'm looking forward to it, Shinji. It's almost like camping, isn't it?
+
+@12149 シンジ
+ja: そ、そうだね……
+en: Y-yeah, sure is...
+
+@12223 レイ
+ja: ……怪しい雰囲気
+en: ...Something is going on between those two.

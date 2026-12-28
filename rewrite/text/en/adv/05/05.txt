@@ -1,0 +1,107 @@
+@477 シンジ
+ja: さっきも思ったけど……殺害現場にしては綺麗すぎるな。争った形跡もないし、まったく乱れた様子が見られない
+en: I thought so earlier, too... This place is way too neat for a murder scene. No sign of a struggle, nothing out of place at all.
+
+@565 捜査員Ａ
+ja: 今のところ、犯人を示す痕跡は見つかっていません
+en: So far, we haven't found anything that points to the killer.
+
+@624 シンジ
+ja: 死徒はどんな形態をとっているんだろう。この前の事件のときみたいに、人をコピーしているのか……それとも……
+en: I wonder what form the Angel's taking. Is it copying a person, like in the last case? Or...
+
+@713 捜査員Ａ
+ja: 現在、監視カメラを解析中です。わかり次第、連絡が入ります
+en: The security camera footage is being analyzed now. We'll be notified as soon as they find anything.
+
+@777 シンジ
+ja: カメラに死徒の姿が映っていればいいけど……
+en: I hope the camera caught the Angel...
+
+@929 シンジ
+ja: （部屋からは何も見つかっていない。しかも、争った形跡もない……）
+en: (They haven't found anything in the room. And there's no sign of a struggle, either...)
+
+@999 シンジ
+ja: （だけど、被害者は首の骨を折られて即死……状況が繋がってくれないなぁ）
+en: (But the victim's neck was broken and she died instantly... The pieces just won't fit together.)
+
+@1072 シンジ
+ja: （腕力のある死徒とか……今の段階だと、そんな推理しかできないか……くそっ！）
+en: (An Angel with brute strength, maybe...? Right now, that's the best theory I've got... Damn it!)
+
+@1229 シンジ
+ja: （情報が全然足りない……これじゃ推理どころじゃないな）
+en: (We don't have nearly enough information... There's no way to build a real theory on this.)
+
+@1424 シンジ
+ja: 蓋が開いたままだ。弾いてる最中に襲われたのかな
+en: The lid's still open. Was she attacked while she was playing?
+
+@1484 捜査員Ａ
+ja: ピアノに目立った外傷はありませんが……
+en: There's no visible damage to the piano, but...
+
+@1557 シンジ
+ja: あれ？　この楽譜は……
+en: Huh? This sheet music...
+
+@1684 シンジ
+ja: やっぱり、委員長のだ。音楽室に忘れていった楽譜って、これのことだよな？
+en: I knew it. It's Class Rep's. This must be the sheet music she said she left in here.
+
+@1772 シンジ
+ja: 譜面台に置いてあるってことは……もしかして、那智先生もこの曲を弾いてた……？
+en: And if it's on the music stand... maybe Ms. Nachi was playing this piece, too...?
+
+@1942 シンジ
+ja: （ピアノに外傷はない、か……蓋が開いていたってことは、先生はピアノを弾いてのかな？）
+en: (No damage to the piano, huh... If the lid was open, does that mean Ms. Nachi was playing it?)
+
+@2141 シンジ
+ja: 委員長が言ってた通り、本当に古いや……曲にも全然覚えがない。誰が作った曲なんだろう？
+en: It really is old, just like Class Rep said... And I don't recognize the piece at all. Who could have written it?
+
+@2239 シンジ
+ja: 持ち物に名前を書いておくなんて、律儀だな。それにこの書き込み……そっか、いつも間違える場所ってここなんだ……
+en: She even puts her name on her things... She's so responsible. And she wrote something here... Oh, so this is the spot where she always messes up...
+
+@2455 ミサト
+ja: シンジ君、そっちの状況はどう？
+en: Shinji, how's it going over there?
+
+@2504 シンジ
+ja: はい、大体のところは……
+en: Oh, I've got most of it covered...
+
+@2550 ミサト
+ja: そろそろ監視カメラの解析結果が出るわ。あたしとリツコは先に向かってるわね
+en: They should be done analyzing the security camera footage soon. Ritsuko and I are going on ahead to take a look.
+
+@2620 シンジ
+ja: わかりました
+en: Got it.
+
+@3036 日向
+ja: 波長パターン青！　死徒出現！
+en: Wavelength: Pattern Blue! An Angel has appeared!
+
+@3114 青葉
+ja: 場所は第壱中学校。またしても、学校全体が覆われています！
+en: Location: First Junior High. The waves are blanketing the whole school again!
+
+@3320 リツコ
+ja: なんですって？　またなの！？
+en: What? Again?!
+
+@3463 ミサト
+ja: シンジ君、聞こえた？　すぐに捜索して！
+en: Shinji, did you hear that? Start searching right away!
+
+@3546 シンジ
+ja: はい！
+en: Right!
+
+@3627 ミサト
+ja: どうなってんのよ……もう
+en: What the heck is going on...? Jeez.

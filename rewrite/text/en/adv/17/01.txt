@@ -1,0 +1,215 @@
+@532 日向
+ja: 加持さんに、リツコさん、それに碇司令まで……数日の間に、３人もの人がいなくなるなんて、現実感がなさすぎるよ……
+en: Kaji, Ritsuko, and even Commander Ikari... Three people gone in just a few days. It doesn't feel real at all...
+
+@660 青葉
+ja: ……リツコさんは、上司としては厳しかったからさ……いなくなっちまえなんて思ったこともあったけど……実際にいなくなっちまうとな……
+en: ...Ritsuko was a tough boss, you know... There were times I even wished she was gone... And now that she really is gone...
+
+@793 マヤ
+ja: 青葉さん、そんなこと考えてたんですか？
+en: Aoba, you actually thought that?
+
+@843 青葉
+ja: 誰だって、上司がムカつくことはあるだろう？
+en: Everybody gets sick of their boss sometimes, right?
+
+@911 マヤ
+ja: 青葉さんがそんなこと思わなければ……リツコセンパイは……青葉さんのバカ！
+en: If you'd never thought that... then Ritsuko would still... Aoba, you idiot!
+
+@996 日向
+ja: おいおい……そんなにヤツ当たりしちゃ、青葉がかわいそうだよ
+en: Hey, come on... Don't take it out on Aoba like that. Poor guy...
+
+@1056 マヤ
+ja: だって……
+en: But...
+
+@1110 青葉
+ja: いいさ。それでマヤちゃんの気分が晴れるなら……
+en: It's okay. As long as it makes you feel better, Maya...
+
+@1164 マヤ
+ja: 青葉さん……
+en: Aoba...
+
+@1221 日向
+ja: それにしても、これからオレたちはどうなっちまうんだろうな……
+en: Still... what's going to happen to us now...?
+
+@1295 青葉・伊吹
+ja: …………
+en: ......
+
+@1501 冬月
+ja: ……では、キミたちは、まだ死徒の攻撃は終わってないというのかね？
+en: ...So you're telling me the Angel attacks aren't over yet?
+
+@1607 ミサト
+ja: はい。加持君のファイルによれば、ガフの部屋に眠っていた死徒の数は合計１７。そのうち、ドイツ支部で倒されたものが４、北米支部で倒されたのが３……
+en: That's right, sir. According to Kaji's file, a total of 17 Angels were sleeping in the Chamber of Guf. The German branch defeated 4 of them, and the North American branch 3...
+
+@1709 冬月
+ja: 我々が倒した１０体を加えれば、合計は１７だが……
+en: But add the 10 that we defeated, and that already makes 17...
+
+@1824 シンジ
+ja: 違います。最後に倒した死徒は、アメリカで回収されたＳ２機関がミサトさんのお父さんを取りこんで死徒化したものです。だから、加持さんのファイルの中にあった１７体の死徒には含まれないはずです
+en: No, sir. The last Angel we defeated started out as the S2 Engine recovered in America. It absorbed Misato's father and turned into an Angel. So it shouldn't count as one of the 17 in Kaji's file.
+
+@1947 冬月
+ja: なるほど……それで、残っているのは……？
+en: I see... Then which one is left?
+
+@1999 シンジ
+ja: 最初の死徒です。かつて、セカンドインパクト直前に葛城博士とミサトさんを襲ったヤツです
+en: The first Angel. The one that attacked Dr. Katsuragi and Misato just before Second Impact.
+
+@2072 冬月
+ja: なぜそう言えるのかね？
+en: What makes you say that?
+
+@2115 ミサト
+ja: ……加持君のファイルによれば、南極調査隊がガフの部屋を発見した時点で、成長が済んでいたのは１６体。最後の１体は、卵の状態だったため、どんな姿なのか不明だということです
+en: ...According to Kaji's file, when the Antarctic expedition discovered the Chamber of Guf, only 16 were fully grown. The last one was still an egg, so nobody knows what it looks like.
+
+@2248 冬月
+ja: 正体のわからぬ１７番目の死徒か……
+en: So, a 17th Angel, and we have no idea what it is...
+
+@2297 ミサト
+ja: 同時に、あたしたち人類が遭遇した最初の死徒でもあります。おそらく、セカンドインパクトの影響で目覚め、エネルギーを得るために、南極調査隊を襲ったんだと思います
+en: It's also the first Angel anyone ever encountered. Most likely, the events of Second Impact woke it up, and it attacked the Antarctic expedition because it needed energy.
+
+@2425 冬月
+ja: ……弱いな。死徒が赤木君に擬態していた可能性……葛城博士が１７番目の死徒だった可能性……そもそも１６体しか死徒はおらず、碇の殺害に関しては、すべて赤木君の計画だった可能性……それらを完全に否定するにはいたってないように思えるが
+en: ...That's thin. An Angel may have taken Dr. Akagi's form... Dr. Katsuragi may have been the 17th Angel... Or there were only ever 16 to begin with, and Dr. Akagi planned Ikari's murder all on her own... As I see it, you haven't fully ruled out any of that.
+
+@2570 シンジ
+ja: でも、リツコさんが１人でこの計画を行えたとは思えません。ＭＡＧＩのアクセスログをいくら調べても改ざんの痕跡のカケラすら出てきません。いくらリツコさんといえども全く痕跡を残さずにログを書き換えることは不可能に近いと、日向さんたちも言っていました
+en: But I don't think Ritsuko could have carried out this plan alone. We've gone over the MAGI's access logs again and again, and there's no sign at all of tampering. Hyuga and the others say rewriting them without a trace is next to impossible, even for Ritsuko.
+
+@2723 ミサト
+ja: 仮にＭＡＧＩのログはゴマ化せたとしても、人目に触れずにダミーシステムを準備することはできません
+en: Even if she did manage to doctor the MAGI's logs, she couldn't have set up the Dummy System without anybody noticing.
+
+@2823 アスカ
+ja: だいたい、南極で回収した『生命のスープ』から葛城博士をサルベージするにしたって、そんな装置どこにあったわけ？
+en: And anyway, say she did salvage Dr. Katsuragi from the soup of life recovered in Antarctica. Where was she supposed to get the equipment for that?
+
+@2929 レイ
+ja: それに、南極で『生命のスープ』を回収するのは１人ではムリだわ
+en: One person couldn't have recovered the soup of life in Antarctica, either.
+
+@2990 冬月
+ja: ……確かに、説明がつかないことが多いな。それで、キミはどう考えているのかね？　最後の死徒は、次にどう動く？
+en: ...True, a good deal remains unexplained. What's your view, then? What will the last Angel do next?
+
+@3075 ミサト
+ja: これはあたしのカンですが、１７番目の死徒は、これまでの死徒とは違い、人類と同等かそれ以上の知恵を持っています。結果的には間違っていましたが、昨日の審判でシンジ君がキールを死徒だと考えたあの推理は案外当たっているような気がします
+en: This is just a hunch, but I think the 17th Angel's different from the others. It's as smart as we are, maybe smarter. At yesterday's trial, Shinji's theory was that Keel was an Angel. He turned out to be wrong, but I have a feeling he wasn't that far off.
+
+@3238 冬月
+ja: やはり、キールが死徒だと？
+en: You mean to say Keel is the Angel after all?
+
+@3283 ミサト
+ja: いえ、キールではないと思います。ですが、人類補完計画に関わる組織のどこかに１７番目の死徒が紛れ込み、裏で糸を引いているのは確実だと思われます
+en: No, I don't think it's Keel. But I'm convinced the 17th Angel has slipped into one of the organizations involved in the Human Instrumentality Project, and it's pulling the strings.
+
+@3405 冬月
+ja: 人を知り顔を知り心を知らず……ということか
+en: You can know a man, know his face, and never know his heart... Is that it?
+
+@3475 アスカ
+ja: ええっ、どういう意味？
+en: Huh? What does that mean?
+
+@3539 ミサト
+ja: 敵はすぐそばにいるかもしれない、ということわざよ
+en: It's a saying. It means the enemy could be right beside us.
+
+@3809 日向
+ja: エヴァ零号機、弐号機起動！
+en: Eva Unit-00 and Unit-02 are activating!
+
+@3896 冬月
+ja: どうなっている……パイロットは誰だ？
+en: What's going on...? Who's piloting them?
+
+@3987 マヤ
+ja: 無人です！　零号機、弐号機ともにエントリープラグは挿入されていません！
+en: Nobody! Neither Unit-00 nor Unit-02 has an Entry Plug inserted!
+
+@4053 冬月
+ja: 誰も乗っていない？　まさか……
+en: Nobody aboard? That can't be...
+
+@4162 日向
+ja: セントラルドグマにＡＴフィールドの発生を確認！
+en: A.T. Field detected in Central Dogma!
+
+@4216 冬月
+ja: エヴァか？
+en: An Eva?
+
+@4273 日向
+ja: いえ、パターン青！　まちがいありません、死徒です！！
+en: Negative! Pattern Blue! No doubt about it, it's an Angel!!
+
+@4351 冬月
+ja: なんだと？
+en: What?!
+
+@4440 アナウンス
+ja: 目標は第４層を通過。なおも降下中
+en: Target has passed Level 4. Still descending.
+
+@4490 アナウンス
+ja: 目標は第５層を通過。なおも降下中
+en: Target has passed Level 5. Still descending.
+
+@4558 冬月
+ja: セントラルドグマの全隔離壁を緊急閉鎖！　少しでもいい、時間を稼げ！
+en: Emergency lockdown! Seal every bulkhead in Central Dogma! Buy us whatever time you can!
+
+@4664 マヤ
+ja: 監視モニターに人影を確認！
+en: Human figure on the security monitor!
+
+@4730 ミサト
+ja: 人影！？
+en: A human figure?!
+
+@4786 マヤ
+ja: 間もなく出ます。正面モニター！
+en: It's coming up on the main monitor!
+
+@5453 シンジ
+ja: どうして、カヲル君がセントラルドグマに！？
+en: What's Kaworu doing in Central Dogma?!
+
+@5548 アスカ
+ja: １７番目の死徒は渚カヲルだって言うの？
+en: You mean the 17th Angel is Kaworu Nagisa?
+
+@5620 シンジ
+ja: そんな！　カヲル君が死徒だなんて、信じられないよ！
+en: No way! Kaworu, an Angel? I don't believe it!
+
+@5698 ミサト
+ja: 考えるのは後よ、シンジ君！　初号機で追いかけなさい！
+en: Think about it later, Shinji! Take Unit-01 and go after him!
+
+@5773 シンジ
+ja: ……はい！
+en: ...Right!
+
+@5881 ミサト
+ja: 渚カヲルが死徒だとして、なぜ零号機と弐号機を？
+en: If Kaworu Nagisa is an Angel, what does he want with Unit-00 and Unit-02?
+
+@5977 冬月
+ja: もしや、エヴァシリーズとの融合を果たすつもりなのか……
+en: Could he be planning to merge with the Eva series...?

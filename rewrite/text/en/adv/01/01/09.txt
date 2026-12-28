@@ -1,0 +1,47 @@
+@704 シンジ
+ja: （……って言っても、どう説明すればいいんだろう。学生なんてたくさんいるだろうし）
+en: (...Ask people, sure, but how do I even describe her? "A student"? There must be tons of those around.)
+
+@811 シンジ
+ja: （似顔絵とか写真があれば効率的なんだけど……そう上手くは行かないよなぁ）
+en: (A sketch or a photo would make this a lot easier... but I guess I won't get that lucky.)
+
+@942 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+en: (Nobody here I can talk to... That guy I talked to earlier must go to my school, too.)
+
+@1046 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+en: (I'll stop people going by and show them the photo.)
+
+@1141 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+en: (Ayanami... Could it be...? No, I can think about that later. First I have to go after her. She ran off somewhere past SAYYOU, right?)
+
+@1218
+ja: 会話
+en: Talk
+
+@1382 シンジ
+ja: （犯人の血の跡もない。……どうしようか）
+en: (Not even a trace of that thing's blood... What do I do now?)
+
+@1469 シンジ
+ja: （地道に歩いてみるしかないか……）
+en: (I guess all that's left is plain old legwork...)
+
+@1581 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+en: (Maybe if I show people the photo I just got, I'll come up with a lead.)
+
+@1686 シンジ
+ja: （今は聞き込みの方が優先だ）
+en: (I should ask around first.)
+
+@1776 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+en: (No need to look around here anymore. I should go after that Ayanami girl now.)
+
+@1836
+ja: 調べる
+en: Examine

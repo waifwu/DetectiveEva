@@ -1,0 +1,7 @@
+@2411 [help]
+ja: Ｌ２ボタン・Ｒ２ボタンで怪しいと思うものを/つかんで、ポジトロンハンマーを探せ！
+en: Press L2 or R2 to grab anything suspicious,/and find the Positron Hammer!
+
+@2720 [radio]
+ja: とにかくいろいろなものを掴んで確かめてみよう
+en: I'll just grab whatever I can and check it out.

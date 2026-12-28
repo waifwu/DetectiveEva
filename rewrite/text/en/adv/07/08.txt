@@ -1,0 +1,107 @@
+@371 トウジ
+ja: ちょ、ちょっと待ってや、センセ。参号機が虫歯なんはわかった。でも、なんでワシが乗らなならんのや？
+en: H-hold on a sec, Professor! I get that Unit-03's got a cavity. But why do I gotta be the one ridin' in it?!
+
+@492 リツコ
+ja: 口を開いていてもらわないと、検診できないからよ
+en: Because someone has to keep its mouth open for the exam.
+
+@571 アスカ
+ja: いつまでもギャーギャーうるさいのよ！　男だったら、覚悟決めなさい！
+en: Quit your whining already! Be a man and suck it up!
+
+@636 トウジ
+ja: ううう……わ、わかった！　ワシも男や！　早いとこ診察してんか！
+en: Urgh... A-all right! I AM a man! Hurry up and take a look, will ya?!
+
+@699 リツコ
+ja: わかったわ。それじゃ、口を開けて
+en: All right, then. Open wide.
+
+@747 トウジ
+ja: あ、あの、お願いですから……痛くせんといて……
+en: U-um, please, ma'am, I'm begging you... Don't make it hurt...
+
+@810 リツコ
+ja: シンジ君。カメラを参号機の口の中に
+en: Shinji. Put the camera inside Unit-03's mouth.
+
+@883 シンジ
+ja: はい
+en: Right.
+
+@1143 碇
+ja: でかいな
+en: That is big.
+
+@1199 冬月
+ja: ああ
+en: Yes.
+
+@1356 リツコ
+ja: 想像以上に、虫歯が進んでるわね
+en: The decay is further along than I imagined.
+
+@1423 マヤ
+ja: 虫歯から、パターン青を検出！　かなり強い波長です！
+en: Pattern Blue! It's coming from the cavity! The Angel's waves are really strong!
+
+@1480 リツコ
+ja: 早く処理しなければ、歯の神経から、やがては参号機の体全体が死徒のコントロール下に置かれることになるわね
+en: If we don't treat this soon, the Angel will spread through the nerve, and sooner or later, Unit-03's entire body will be under its control.
+
+@1584 ミサト
+ja: どうするの？
+en: What do we do?
+
+@1637 リツコ
+ja: 決まってるじゃない。虫歯は……抜くのよ
+en: Isn't it obvious? A rotten tooth... gets pulled.
+
+@1712 トウジ
+ja: なんやてえぇ！？
+en: WHAAAT?!
+
+@1787 リツコ
+ja: レイ、アスカ、２人で参号機の口を開いて固定して！　シンジ君！　虫歯を調べて、引っこ抜くのよ！
+en: Rei, Asuka, hold Unit-03's mouth open, both of you! Shinji! Find the rotten tooth and yank it out!
+
+@1865 トウジ
+ja: ほんはへっひょうひゃぁ！
+en: Hat's hoo hwuel!
+
+@1932 レイ
+ja: 痛そう……それに、出血しそうね
+en: That looks painful... And it will probably bleed.
+
+@2003 アスカ
+ja: 死ぬのに比べたら、そのくらいの痛み、どうってことないわよ！　シンジ！　ちゃっちゃと抜きましょう
+en: It beats dying! A little pain like that is nothing! Shinji! Let's just yank the thing and get it over with!
+
+@2082 トウジ
+ja: うあああああああああ！
+en: AAAAAAAAAARGH!
+
+@2149 シンジ
+ja: トウジ！　ごめんっ！
+en: Toji! I'm sorry!
+
+@3139 シンジ
+ja: これが……死徒？
+en: So this is... the Angel?
+
+@3403 シンジ
+ja: こいつだ！　こいつが死徒の正体なんだ！
+en: That's the one! That's the Angel's true form!
+
+@3477 シンジ
+ja: 逃がすか！
+en: You're not getting away!
+
+@3554 碇
+ja: シンジ、おまえが倒すんだ
+en: Shinji. You will defeat it.
+
+@3598 シンジ
+ja: そんなこと、父さんに言われなくても！
+en: I don't need you to tell me that, Father!

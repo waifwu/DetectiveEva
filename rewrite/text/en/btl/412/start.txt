@@ -1,0 +1,11 @@
+@595 [subtitle]
+ja: 鑑識の結果が出たわ
+en: The results are in from Forensics.
+
+@742 [subtitle]
+ja: 九号機の噛み傷についてだけど……
+en: About the bite wounds on Unit-09...
+
+@788 [subtitle]
+ja: 歯形は参号機のものと一致したわよ
+en: The bite marks match Unit-03's teeth.

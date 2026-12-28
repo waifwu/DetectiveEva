@@ -1,0 +1,79 @@
+@153 アスカ
+ja: 聞いた？　ミサトのパパが犯人だって！
+en: Did you hear? They're saying Misato's dad did it!
+
+@227 シンジ
+ja: うん、知ってるよ。父さんは？
+en: Yeah, I know. Where's Father?
+
+@296 レイ
+ja: 霊安室よ
+en: In the morgue.
+
+@351 シンジ
+ja: 会ってくるよ……
+en: I'm going to see him...
+
+@392 レイ
+ja: 碇君、大丈夫？
+en: Ikari, are you all right?
+
+@433 アスカ
+ja: ……一緒に行ってあげてもいいわよ？
+en: ...I could go with you, if you want.
+
+@484 シンジ
+ja: ううん……２人にして欲しいんだ……
+en: No... I'd like to be alone with him...
+
+@914 コマンドシンジ
+ja: （何かを話せる雰囲気じゃない）
+en: (This doesn't feel like the time or place to talk.)
+
+@947 シンジ
+ja: （それ以上に、僕が口を開きたくない）
+en: (More than that, I just don't want to say anything.)
+
+@1074 シンジ
+ja: …………
+en: ......
+
+@1121 アスカ
+ja: な、何よ……何か言いなさいよ
+en: Wh-what...? Say something, will you?
+
+@1178 シンジ
+ja: 父さんを殺したのは、僕かもしれない
+en: I might be the one who killed Father.
+
+@1237 レイ
+ja: えっ？
+en: What?
+
+@1308 アスカ
+ja: あっ、ちょっ、待ちなさいよ！
+en: Hey, w-wait! Get back here!
+
+@1407 シンジ
+ja: 確かめるんだ。エヴァに乗って……
+en: I'm going to find out. In the Eva...
+
+@1483
+ja: 会話
+en: Talk
+
+@1612 シンジ
+ja: （調べる……？）
+en: (Examine...?)
+
+@1638 シンジ
+ja: （何をしようって言うんだ、僕は……）
+en: (What do I think I'm doing...?)
+
+@1744 シンジ
+ja: （院内は、耳が痛くなりそうなくらい静かだ）
+en: (The hospital is so quiet, my ears are almost ringing.)
+
+@1807
+ja: 調べる
+en: Examine

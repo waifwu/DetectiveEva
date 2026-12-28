@@ -1,0 +1,35 @@
+@223 アスカ
+ja: ……これが、死徒の存在を匂わす加持さんのダイイングメッセージだとして、一体、誰が死徒なのかしら？
+en: ...Okay, say these were Kaji's dying words, and he was hinting that there's an Angel around. Then who the heck IS it?
+
+@324 シンジ
+ja: ……それを突き止めるには、情報が足りないよ……
+en: We don't know enough to figure that out...
+
+@398 アスカ
+ja: どんな情報が必要か言って？　調べてくるから
+en: Then tell me what you need to know. I'll go find out.
+
+@466 シンジ
+ja: ポイントはひとつ。加持さんの足取り、これしかない
+en: It all comes down to one thing. We have to retrace Kaji's steps.
+
+@537 アスカ
+ja: 加持さんの足取り調査……
+en: Retrace his steps, huh...
+
+@581 シンジ
+ja: 加持さんが何を調べて、どう行動していたのか、どんな小さなことでもいいから、片っ端から情報を集めて欲しい
+en: What he was looking into, where he went, what he did... I need you to find out everything you can, no matter how small.
+
+@664 アスカ
+ja: わかったわ……やってみる
+en: Okay... I'll give it a try.
+
+@724 レイ
+ja: 行きましょう
+en: Let's go.
+
+@813 シンジ
+ja: …………
+en: ......

@@ -1,0 +1,159 @@
+@128 カヲル
+ja: ボクとしたことが、対応の遅れから新たな事件を招いてしまったようだ。こんなことならば、無理をしてでも夕べのうちに参号機を連行するべきだった
+en: How unlike me. It seems I was too slow to act, and now there has been another incident. Had I known it would come to this, I would have taken Unit-03 away last night, whatever it took.
+
+@267 アスカ
+ja: また出て来たわね！　何度私たちのジャマをすれば気が済むのよ！
+en: You again! Don't you ever get tired of getting in our way?!
+
+@346 カヲル
+ja: あいかわらずだね、セカンドチルドレン。そんなに邪険にしなくても、すぐに出て行くよ。参号機と鈴原トウジを連れてね。これ以上の被害を出すわけにはいかない
+en: You never change, Second Child. You needn't be so hostile. I'll be leaving right away, and taking Unit-03 and Toji Suzuhara with me. I can't allow any more harm to be done.
+
+@472 シンジ
+ja: カヲル君。キミは、この事件の犯人が参号機だと思ってるの？
+en: Kaworu. Do you think Unit-03 did this?
+
+@549 カヲル
+ja: 参号機と鈴原トウジさ。他に考えられるかい？
+en: Unit-03 and Toji Suzuhara. Who else could it be?
+
+@602 シンジ
+ja: 参号機は十字架に拘束されてるし、トウジも軟禁されてたんだよ？　どうやってこんなに派手な事件を起こせるの？
+en: Unit-03 was strapped to a cross, and Toji was locked up too. How could they pull off something on this scale?
+
+@703 カヲル
+ja: そこが死徒の死徒たるゆえんさ。死徒ならば、どんな非常識なことでも平気でやってのける
+en: That is precisely what makes an Angel an Angel. An Angel will pull off the most outrageous things as though they were nothing.
+
+@796 シンジ
+ja: でも、今回の事件に限って言えば、参号機が犯人だって言うのは無理がありすぎるよ。それよりも、もっと怪しいヤツがいる
+en: But this time, at least, pinning it on Unit-03 is just too much of a stretch. There's a much better suspect.
+
+@902 カヲル
+ja: へえ……それは誰なんだい？　シンジ君
+en: Oh...? And who might that be, Shinji?
+
+@972 シンジ
+ja: その手がかりをにぎるのは、これさ
+en: Here. This is the clue that'll tell us.
+
+@1405 カヲル
+ja: それがどうかしたのかい？
+en: What about it?
+
+@1492 シンジ
+ja: えっと……これが死徒なんだよ
+en: Um... This is the Angel.
+
+@1561 カヲル
+ja: どうして？
+en: What makes you say so?
+
+@1622 シンジ
+ja: いや、なんとなく……そんな気がする
+en: Well, I don't know... I just kind of have a feeling.
+
+@1695 カヲル
+ja: シンジ君。すまないが、それだけでは根拠にも何もならないよ
+en: I'm sorry, Shinji, but a feeling alone is no grounds for anything.
+
+@1792 シンジ
+ja: （……その場しのぎの答じゃダメだ。根拠のある証拠を突き出さないと）
+en: (...I can't just wing it. I need to hit him with evidence that actually holds up.)
+
+@2090 カヲル
+ja: これは？
+en: And this is?
+
+@2126 シンジ
+ja: 伍号機の両刃剣だよ。今回の事件で殺されたエヴァ３体は、どういうわけか全員これで殺されてるんだ
+en: Unit-05's double-bladed sword. For some reason, all three Evas in this incident were killed with it.
+
+@2225 シンジ
+ja: おそらく、犯人は他の剣を使うチャンスは充分あったに違いないんだ。それなのに、３体とも、この剣で殺されている
+en: The killer must have had plenty of chances to use one of the other swords. And yet it was this one, all three times.
+
+@2310 カヲル
+ja: 何故わかるんだい？
+en: How can you tell?
+
+@2351 シンジ
+ja: 現場の状況からさ。他の剣には血が全然ついていなかった
+en: Just from looking at the scene. There was no blood at all on the other swords.
+
+@2429 シンジ
+ja: つまり、殺人には使われてないんだ。それに……
+en: Which means they weren't used in the murders. And besides...
+
+@2483 カヲル
+ja: それに？
+en: Besides?
+
+@2908 カヲル
+ja: それがどうかしたのかい？
+en: What about it?
+
+@2976 シンジ
+ja: えっと……これ、死徒っぽくない？
+en: Um... Doesn't this look kind of Angel-ish to you?
+
+@3047 カヲル
+ja: シンジ君。それだけでは根拠が非常に薄弱だと言わざるを得ないね
+en: Shinji. If that is all you have, I must say your case is extremely flimsy.
+
+@3118 シンジ
+ja: （……その場しのぎの答じゃダメだ。根拠のある証拠を突き出さないと）
+en: (...I can't just wing it. I need to hit him with evidence that actually holds up.)
+
+@3361 シンジ
+ja: 伍号機の死体の位置が、すごく気になるんだ
+en: The position of Unit-05's corpse really bothers me.
+
+@3448 レイ
+ja: 死体が動いたことは、確かに気になるわね
+en: Yes. The corpse moved. That bothers me, too.
+
+@3517 シンジ
+ja: それだけじゃない。位置が絶妙なんだよ
+en: That's not all. The spot it ended up in is just too perfect.
+
+@3609 アスカ
+ja: 絶妙？
+en: Too perfect?
+
+@3662 シンジ
+ja: 全ての殺人の凶器に使われた伍号機の剣。これが、突き刺さったままになっているということは、七号機が最後に殺されてるはずなんだ
+en: Unit-05's sword was the weapon in all of the murders. And since it's still stuck in Unit-07, Unit-07 must have been killed last.
+
+@3794 レイ
+ja: そうね
+en: That's right.
+
+@3829 シンジ
+ja: そして、その最後に殺された七号機の横に、凶器となった剣を持っている伍号機の死体が転がっていた……これって、偶然かな？
+en: And lying right beside that last victim was the corpse of Unit-05. The owner of the murder weapon... Is that a coincidence?
+
+@3961 アスカ
+ja: そして、伍号機は最初の事件の現場にもいた……
+en: And Unit-05 was at the scene of the first incident too...
+
+@4059 シンジ
+ja: どう思う？　カヲル君
+en: What do you think, Kaworu?
+
+@4118 カヲル
+ja: 憶測にすぎないね。何ら物的証拠があるわけではないんだからね
+en: That is nothing but conjecture. You haven't a shred of physical evidence.
+
+@6062 カヲル
+ja: どうやら、立証はできなかったようだね。無理もない。参号機と鈴原トウジ以外に、死徒がいるはずもないんだからね
+en: It seems you've failed to prove it. Small wonder, when there can be no Angel but Unit-03 and Toji Suzuhara.
+
+@6167 アスカ
+ja: ちょっと！　バカシンジ！　どうすんのよ！
+en: Hey! Stupid Shinji! What are you gonna do now?!
+
+@6292 シンジ
+ja: どうしようも……ない
+en: There's nothing... I can do.

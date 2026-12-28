@@ -1,0 +1,123 @@
+@1027 [subtitle]
+ja: ああっ！！
+en: Aaah!!
+
+@1389 [subtitle]
+ja: うわぁぁぁぁぁっ！
+en: Waaaaaaah!
+
+@1806 [subtitle]
+ja: どうして、この２人がこんなところにいるのよ！
+en: What are those two doing out here?!
+
+@1909 [subtitle]
+ja: ミサトさん、このまま戦ったら巻き込んじゃいます！
+en: Misato, if I keep fighting, they'll get caught up in it!
+
+@2166 [subtitle]
+ja: かまわん。戦闘を続けろ
+en: I do not care. Continue the battle.
+
+@2247 [subtitle]
+ja: でも、死んじゃうよ！
+en: But they'll die!
+
+@2401 [subtitle]
+ja: 避難勧告は出ている。我々に責任はない
+en: An evacuation advisory is in effect. We bear no responsibility.
+
+@2496 [subtitle]
+ja: 僕たちは何のために戦ってるんだよ？
+en: What are we even fighting for?
+
+@2678 [subtitle]
+ja: ヒトを守るためじゃないの！？
+en: Isn't it to protect people?!
+
+@2724 [subtitle]
+ja: そうだ
+en: It is.
+
+@2813 [subtitle]
+ja: ２人の命を救うために、エヴァを失うわけにはいかん
+en: We cannot afford to lose an Eva to save two lives.
+
+@2869 [subtitle]
+ja: できないよ！
+en: I can't do it!
+
+@3032 [subtitle]
+ja: 何か手はないの、ミサトさん！！
+en: Isn't there anything we can do, Misato?!
+
+@3164 [subtitle]
+ja: ……戦いなさい、シンジ君！
+en: ...Fight, Shinji!
+
+@3247 [subtitle]
+ja: ミサトさんまでそんなこと！
+en: Not you too, Misato!
+
+@3406 [subtitle]
+ja: 甘えないで！
+en: Don't be such a child!
+
+@3493 [subtitle]
+ja: あなたはそういう仕事をしてるのよ！
+en: This is your job!
+
+@3647 [subtitle]
+ja: ……うわぁぁぁぁぁ……！
+en: ...Aaaaaaaah...!
+
+@4083 [subtitle]
+ja: ２人とも、早く乗って！
+en: You two, get in, quick!
+
+@4162 [subtitle]
+ja: て、転校生！
+en: N-new kid!
+
+@4231 [subtitle]
+ja: 早く！！
+en: Hurry!!
+
+@4633 [subtitle]
+ja: エヴァ初号機、神経系統に異常発生！
+en: Malfunction in Unit-01's nervous system!
+
+@4785 [subtitle]
+ja: 異物を２つも挿入したからよ
+en: It's because he put two foreign objects in the plug.
+
+@4917 [subtitle]
+ja: 神経パルスにノイズが混じってるんだわ
+en: They're causing noise in the nerve pulses.
+
+@5002 [subtitle]
+ja: シンクロ率低下！
+en: Sync rate dropping!
+
+@5136 [subtitle]
+ja: 何を考えてるの！！
+en: What are you thinking?!
+
+@5541 [subtitle]
+ja: シンジ君、これ以上は戦えないわ！
+en: Shinji, you can't go on fighting like this!
+
+@5638 [subtitle]
+ja: 撤退しなさい！
+en: Retreat!
+
+@5677 [subtitle]
+ja: …………
+en: ......
+
+@5835 [subtitle]
+ja: 綾波さん、今だ！
+en: Ayanami, now!
+
+@6037 [subtitle]
+ja: 了解
+en: Understood.

@@ -1,0 +1,211 @@
+@204 アスカ
+ja: どうなってんのよ？　キールが私たちに助け舟を出すなんて……
+en: What's going on? Since when does Keel throw us a lifeline?
+
+@285 レイ
+ja: 事情は良く分からないけど、碇司令の尋問中にも、不自然に中断させることがあったわ
+en: I don't really know why. But there were times he cut Commander Ikari's questioning short, too. It was unnatural.
+
+@377 シンジ
+ja: おそらく、キール委員長は、加持さんがミサトさんに託した『真実』が何なのかを知りたがってる。そして、それは、キール委員長にとって、公にされては困る秘密に違いない
+en: I think Chairman Keel wants to know just what "truth" Kaji entrusted to Misato. And whatever it is, it has to be a secret he can't risk getting out.
+
+@521 アスカ
+ja: それが見つかれば、一発逆転もあるってこと？
+en: So if we find it, we might turn this whole thing around in one shot?
+
+@574 シンジ
+ja: ……賭けてみる価値はあるね
+en: ...It's worth the gamble.
+
+@618 レイ
+ja: 加持さんの遺品を調べましょう
+en: Let's examine the things Kaji left behind.
+
+@985 シンジ
+ja: …………
+en: ......
+
+@1114 シンジ
+ja: ……ダメだ。遺品は１度ゼーレにも調べられてるし、こんな分かりやすいところに、大事なものを隠すハズがない
+en: ...It's no good. SEELE's already been through all of this, and Kaji would never hide anything important somewhere so obvious.
+
+@1247 アスカ
+ja: でも、加持さんはソレをミサトに渡したかったんでしょ？　どうやって伝えるつもりだったのかしら？
+en: But Kaji wanted to give it to Misato, right? How was he planning to let her know?
+
+@1345 レイ
+ja: 留守電だと思う
+en: The voicemail, I think.
+
+@1399 シンジ
+ja: ……あのメッセージか。調べるだけ調べてみよう！
+en: ...That message, huh? Well, it can't hurt to go over it again!
+
+@1573 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+en: Katsuragi, it's me. By the time you hear this, I'll probably have caused you a whole lot of trouble. I'm sorry. And...
+
+@1675 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+en: It took me years, but I finally know who scarred you.
+
+@1755 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+en: I'm sorry. So close all this time, and I never noticed...
+
+@1829 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@1902 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+en: Oh, and say hi to Penpen for me. See ya!
+
+@2012 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+en: Katsuragi, it's me. By the time you hear this, I'll probably have caused you a whole lot of trouble. I'm sorry. And...
+
+@2135 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+en: It took me years, but I finally know who scarred you.
+
+@2236 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+en: I'm sorry. So close all this time, and I never noticed...
+
+@2331 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@2411 シンジ
+ja: やっぱり、コレが気になるよ……『真実はキミのそばにいる』って部分。『ある』じゃなくて『いる』なのはなぜなのか……
+en: This part still bothers me... "The truth lives right beside you." Why did he say "lives" and not "lies"...?
+
+@2522 レイ
+ja: モノに隠したのではなく、誰かにその真実を託したってことだと思う……
+en: I don't think he hid the truth in an object. I think he entrusted it to someone...
+
+@2611 アスカ
+ja: でも誰よ？　私たちが知る限り、そんな人はいないわよ？
+en: But who? We don't know a single person who fits.
+
+@2688 シンジ
+ja: ……ん？　もしそれが『人』じゃないとしたら……
+en: ...Hm? What if it's not a "person"...?
+
+@2761 アスカ
+ja: ええっ？
+en: What?
+
+@2815 シンジ
+ja: メッセージの最後、加持さんっぽいから聞き流しちゃったけど……
+en: The end of the message. It sounded so much like Kaji that I didn't think twice about it, but...
+
+@2897 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+en: Oh, and say hi to Penpen for me. See ya!
+
+@2972 アスカ
+ja: ああっ！
+en: Oh!
+
+@3031 レイ
+ja: それなら『いる』って言うのも間違ってないわ
+en: Then "lives" isn't wrong at all.
+
+@3108 シンジ
+ja: 急いで探すんだ……ペンペンを！
+en: Quick, we have to find... Penpen!
+
+@3237 シンジ
+ja: メッセージの最後、いかにも加持さんが言いそうなセリフだから聞き流しちゃったけど……
+en: The end of the message. It's exactly the kind of thing Kaji would say, so I didn't think twice about it, but...
+
+@3330 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+en: Oh, and say hi to Penpen for me. See ya!
+
+@3405 シンジ
+ja: やっぱり、死を覚悟した人にしては、ヘンな感じがする……
+en: It really does sound strange, coming from someone who was ready to die...
+
+@3488 アスカ
+ja: じゃあどうしてそんなことを言ったの？
+en: Then why'd he say it?
+
+@3540 シンジ
+ja: ……それは……ん？　あっ、もしかしてコレ……！
+en: ...Well... Hm? Oh! Maybe this is why...!
+
+@3615 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@3713 アスカ
+ja: これがどうしたの？
+en: What about it?
+
+@3756 シンジ
+ja: コレだよ！　『真実はキミのそばにいる』って部分
+en: This part, right here! "The truth lives right beside you"!
+
+@3829 アスカ
+ja: この部分は、真犯人が身近な人物にいるって解釈したはずよ
+en: But we figured that part meant the real culprit was somebody close to Misato.
+
+@3890 シンジ
+ja: それが『真犯人』ではなく、『真実を知る誰か』だとしたら？
+en: What if he didn't mean "the real culprit"? What if he meant "someone who knows the truth"?
+
+@3968 アスカ
+ja: 誰かってまさか……？
+en: Someone? You don't mean...?
+
+@4012 シンジ
+ja: そのまさかだよ！
+en: That's exactly who I mean!
+
+@4054 シンジ
+ja: 急いで探すんだ……ペンペンを！
+en: Quick, we have to find... Penpen!
+
+@4138 アスカ
+ja: ちょっと本部！　ペンペンがどこにいるか探して！
+en: Hey, HQ! Find out where Penpen is!
+
+@4218 青葉
+ja: ……ペンペン……ですか？
+en: ...Did you say... Penpen?
+
+@4263 青葉
+ja: 今公判中でしょ？　なんで
+en: Aren't you guys in the middle of a trial? Why would you--
+
+@4309 アスカ
+ja: 何でもいいから、さっさと探してったら！
+en: Never mind why, just hurry up and find him!
+
+@4361 青葉
+ja: はいはい、少々お待ちください
+en: Yes, ma'am. One moment, please.
+
+@4408 青葉
+ja: あ、いた！　都合よく……
+en: Oh, there he is! Well, that's handy...
+
+@4470 アスカ
+ja: どこ！
+en: Where?!
+
+@4506 青葉
+ja: 第壱中学西校舎！
+en: First Junior High, West Building!
+
+@4564 アスカ
+ja: シンジ、いくわよ！
+en: Come on, Shinji!
+
+@4644 シンジ
+ja: うん！
+en: Right!

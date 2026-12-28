@@ -1,0 +1,7 @@
+@249
+ja: 会話
+en: Talk
+
+@323
+ja: 調べる
+en: Examine

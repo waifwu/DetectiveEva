@@ -1,0 +1,11 @@
+@113 シンジ
+ja: ……いないよ。どこにいったんだろう？
+en: ...Mr. Kokubunji's not here. Where did he go?
+
+@192 シンジ
+ja: まったく……アスカは後先考えずに飛び出すんだから
+en: Jeez... Asuka always goes charging off without thinking.
+
+@277 シンジ
+ja: 誰もいないや……
+en: There's nobody here...

@@ -1,0 +1,235 @@
+@84 シンジ
+ja: ……藤急はこっちのはずなんだけど
+en: ...Tohkyu should be right around here...
+
+@471 シンジ
+ja: えっ？
+en: Huh?
+
+@649 シンジ
+ja: ……完全に見失った
+en: ...I've completely lost her.
+
+@753 ケンスケ
+ja: やあ
+en: Hey there.
+
+@804 シンジ
+ja: あっ、キミは……
+en: Oh, it's you...
+
+@1169 シンジ
+ja: （彼の話を聞いた方がいいような気がするけど……）
+en: (I feel like I should talk to him first, though...)
+
+@1266 シンジ
+ja: （アーケード街か……早くあの子を追わないと……）
+en: (The shopping arcade, huh... I've got to hurry and catch up with her...)
+
+@1327 シンジ
+ja: （アーケード街なら、きっと人目が多いはずだ。どこかのお店で写真を見せてみよう）
+en: (There must be plenty of people in the arcade. I'll try showing the photo in one of the shops.)
+
+@1742 シンジ
+ja: （おかしい……なんであの子が……）
+en: (That's weird... What's that girl doing here...?)
+
+@1836 シンジ
+ja: （やっぱりおかしい。なんであの子が……）
+en: (It's definitely weird. What would that girl be doing here...?)
+
+@2393 ケンスケ
+ja: よっ！　バケモノは見つかった？
+en: Yo! Did you find the monster?
+
+@2443 シンジ
+ja: いや……それが……こっちに来なかった？
+en: No, um... Didn't it come this way?
+
+@2519 ケンスケ
+ja: いや？　見てないよ。さっき警察にも聞かれたけど、完全に姿をくらましたみたいだね
+en: Nope, haven't seen it. The police just asked me the same thing. Sounds like it's vanished into thin air.
+
+@2610 シンジ
+ja: 警察も見失っちゃったのか……
+en: So the police lost it too...
+
+@2678 ケンスケ
+ja: ふむふむ、捜査は難航中……と
+en: Uh-huh... "Investigation hits a snag"... got it.
+
+@2789 シンジ
+ja: あの……
+en: Um...
+
+@2885 ケンスケ
+ja: それで、他に手がかりは？　何かないの？
+en: So, any other leads? Anything at all?
+
+@2958 シンジ
+ja: 手がかり……
+en: Leads...
+
+@3163 シンジ
+ja: （警報が鳴ったのに結構人がいるなぁ……）
+en: (Even with that warning, there are still quite a few people out...)
+
+@3254 シンジ
+ja: （何か知っていそうな人は、残念だけどいそうにないな）
+en: (Too bad. Nobody here looks like they'd know anything.)
+
+@3380 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+en: (Nobody here I can talk to... That guy I talked to earlier must go to my school, too.)
+
+@3488 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+en: (I'll stop people going by and show them the photo.)
+
+@3588 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+en: (Ayanami... Could it be...? No, I can think about that later. First I have to go after her. She ran off somewhere past SAYYOU, right?)
+
+@3667
+ja: 会話
+en: Talk
+
+@3836 シンジ
+ja: （さっきの女の子……ボクを助けてくれた子に似てたような……）
+en: (That girl I just saw... She looked kind of like the one who saved me...)
+
+@3907 シンジ
+ja: （いや、まさかね……）
+en: (No, it couldn't be...)
+
+@4009 シンジ
+ja: （でも、あれは似すぎだ。なにか、嫌な予感がする……）
+en: (But she looked way too much like her. I've got a bad feeling about this...)
+
+@4102 シンジ
+ja: （なにか、嫌な予感がする……）
+en: (I've got a bad feeling about this...)
+
+@4195 シンジ
+ja: （こんな時に……怖くないのかな？）
+en: (Out here at a time like this... Isn't he scared?)
+
+@4315 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+en: (Maybe if I show people the photo I just got, I'll come up with a lead.)
+
+@4419 シンジ
+ja: （今は聞き込みの方が優先だ）
+en: (I should ask around first.)
+
+@4509 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+en: (No need to look around here anymore. I should go after that Ayanami girl now.)
+
+@4569
+ja: 調べる
+en: Examine
+
+@4867 シンジ
+ja: 綾波レイって子なんだけど……
+en: There's this girl named Rei Ayanami...
+
+@4942 ケンスケ
+ja: 綾波って……この綾波？
+en: Ayanami...? You mean this Ayanami?
+
+@5139 シンジ
+ja: そう、この子だよ！　知ってるの？
+en: Yeah, that's her! You know her?
+
+@5216 ケンスケ
+ja: さあ、クラスメイトってだけで、詳しいことは何も知らないんだよなぁ。あんまり学校に来ないし、来てもほとんどしゃべらないし。謎だらけ
+en: Well, she's in my class, but that's about all I know. She doesn't come to school much, and when she does, she barely says a word. She's one big mystery.
+
+@5332 シンジ
+ja: その写真……もらえないかな？
+en: That photo... Could I maybe have it?
+
+@5400 ケンスケ
+ja: いいぜ。でも……タダってワケには行かないな。捜査の秘密情報と交換だ
+en: Sure. But... not for free. I'll trade it for some inside info on the investigation.
+
+@5486 シンジ
+ja: え？　何のこと？
+en: Huh? What do you mean?
+
+@5588 ケンスケ
+ja: とぼけなくてもいいって。さあ、教えてくれよ
+en: C'mon, don't play dumb. Spill it.
+
+@5663 シンジ
+ja: え、えーと……秘密情報っていっても、これぐらいしか……
+en: Uh, well... I don't really have much inside info. Just this...
+
+@5858 ケンスケ
+ja: やっぱり、綾波か……！　どうしてキミがこの写真を欲しがるのか？　そこに秘密があると思ったんだよなぁ
+en: So it IS about Ayanami...! I figured there had to be some secret behind why you want this photo.
+
+@5959 シンジ
+ja: 秘密って言っても、ちょっと気になることがあるだけで……
+en: It's not really a secret. There's just something that's been bothering me...
+
+@6102 ケンスケ
+ja: 続けて続けて……
+en: Go on, go on...
+
+@6162 シンジ
+ja: キミも見てたと思うけど……彼女、救急車で運ばれて行っただろう。とても歩ける状態じゃなかった。それなのに、この辺で……何度も
+en: You probably saw it, too... She was taken away in an ambulance, right? She was in no condition to walk. And yet I've seen her around here... again and again...
+
+@6263 ケンスケ
+ja: ふむふむ……確かに妙な話だね。それで？
+en: Uh-huh... Yeah, that is strange. And?
+
+@6321 シンジ
+ja: それだけ……
+en: That's it...
+
+@6381 ケンスケ
+ja: それだけか……
+en: That's it, huh...
+
+@6427 シンジ
+ja: ……ダメ？
+en: ...Not good enough?
+
+@6513 ケンスケ
+ja: 持って行きなよ
+en: Go ahead, take it.
+
+@6572 シンジ
+ja: いいの？
+en: Are you sure?
+
+@6630 ケンスケ
+ja: ああ、その写真を使って、もっと大きな情報を掴んでくれよな！
+en: Yeah. Just use that photo to dig up something even bigger for me!
+
+@6711 シンジ
+ja: ありがとう！
+en: Thank you!
+
+@6833 ケンスケ
+ja: そうだ、バケモノは見なかったけど綾波ならちらっと見かけたぜ
+en: Oh, right. I didn't see the monster, but I did catch a glimpse of Ayanami.
+
+@6928 シンジ
+ja: ホントに？！
+en: Really?!
+
+@6955 ケンスケ
+ja: ああ、遠目に見ただけだけどあれは間違いなく綾波だった。アーケード街の方に向かっていたみたいだね
+en: Yeah. Only from a distance, but that was Ayanami, no doubt about it. Looked like she was headed for the shopping arcade.
+
+@7045 シンジ
+ja: ありがとう！　さっそく行ってみるよ
+en: Thanks! I'll head over there right now.
+
+@7623
+ja: （よし……アーケード街か、確か向こうだったな。行ってみよう！）
+en: (Okay... The shopping arcade. It's over that way, right? I'd better get going!)

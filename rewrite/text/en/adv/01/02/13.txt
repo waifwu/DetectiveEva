@@ -1,0 +1,167 @@
+@198 シンジ
+ja: ……アオイさん、どこですか？　いたら返事をしてください！
+en: ...Aoi, where are you? If you're here, please answer me!
+
+@402 シンジ
+ja: アオイさん、いないみたいだな……どこ行ったんだろ？　また後で来てみるか……
+en: I guess Aoi's not here... Where'd she go? I'll try coming back later...
+
+@604 シンジ
+ja: 準備室かな……
+en: Maybe the prep room...
+
+@1185 シンジ
+ja: （静かだ……誰もいない）
+en: (It's so quiet... Nobody's here.)
+
+@1293 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+en: Shinji, the Angel can wait. Right now, finding survivors comes first.
+
+@1336 シンジ
+ja: わかりました
+en: All right.
+
+@1412 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+en: (Maybe I should go back to where I found Aoi.)
+
+@1501 シンジ
+ja: 誰かいませんか！
+en: Is anybody here?!
+
+@1547 シンジ
+ja: （……反応なしっと）
+en: (...Nope. No answer.)
+
+@1627 シンジ
+ja: （静かだ……人の気配もない）
+en: (It's so quiet... Not a soul around.)
+
+@1712 シンジ
+ja: （どこだ……、アオイさんはどこだ……）
+en: (Where is she...? Where's Aoi...?)
+
+@1801 シンジ
+ja: （そうしたいけど、アオイさんがいないんじゃあ……）
+en: (I'd like to talk to Aoi, but if she's not here...)
+
+@1896 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@1997 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+en: (I've talked to just about everybody. Now I just need something to back up what they told me.)
+
+@2117 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@2217 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科準備室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science prep room.)
+
+@2320 シンジ
+ja: （理科準備室に行ってみよう）
+en: (I'll try the science prep room.)
+
+@2409 シンジ
+ja: （早く死徒の情報を集めないと……もう裁判は始まってるんだ）
+en: (I have to find out more about the Angel, fast... The trial's already started.)
+
+@2508 シンジ
+ja: （早く死徒の情報を集めないと……もう裁判は始まってるんだ）
+en: (I have to find out more about the Angel, fast... The trial's already started.)
+
+@2606 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@2658
+ja: 会話
+en: Talk
+
+@2802 シンジ
+ja: （特に目に付くものはないなぁ）
+en: (Nothing here really catches my eye.)
+
+@2906 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+en: (...Doesn't look like anyone's here. I have to find the survivors soon, or the Angel's going to...)
+
+@3002 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+en: (More people will die... No. I won't let that happen!)
+
+@3104 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+en: (Nothing much here. I should go back to where I found Aoi.)
+
+@3201 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
+en: (I don't see any leads on Ayanami or the Angel here... It might be faster to just ask somebody.)
+
+@3322 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+en: (I wonder if Aoi's okay... She's supposed to be resting in the infirmary...)
+
+@3431 シンジ
+ja: （どこだ……、アオイさんはどこだ……）
+en: (Where is she...? Where's Aoi...?)
+
+@3520 シンジ
+ja: （作業をしていた形跡はないな。まだ体調が悪いのかな？）
+en: (It doesn't look like Aoi's been working in here. Is she still not feeling well?)
+
+@3617 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@3719 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+en: (...This whole school seems to be full of security cameras.)
+
+@3791 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+en: (There's one hanging here, too. It's like a black eyeball with a piercing red light...)
+
+@3860 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+en: (...That's it! If one of the cameras caught Natsuko Kako...!)
+
+@3951 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+en: (Where do they keep the footage, though? I doubt it's in the AV room...)
+
+@4029 シンジ
+ja: （やっぱり、あそこになるのかな？）
+en: (I guess there's only one place it could be...)
+
+@4140 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@4240 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科準備室かな？）
+en: (Oh, that's right. I haven't seen Aoi yet. The science prep room, maybe?)
+
+@4339 シンジ
+ja: （理科準備室に行ってみよう）
+en: (I'll try the science prep room.)
+
+@4428 シンジ
+ja: （気になるものはない。別の場所を探してみよう）
+en: (Nothing here stands out. I'll look somewhere else.)
+
+@4521 シンジ
+ja: （気になるものはない。別の場所を探してみよう）
+en: (Nothing here stands out. I'll look somewhere else.)
+
+@4614 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@4666
+ja: 調べる
+en: Examine

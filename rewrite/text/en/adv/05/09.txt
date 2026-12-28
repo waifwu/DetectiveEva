@@ -1,0 +1,191 @@
+@225 ヒカリ証言１
+ja: 実は、今日の放課後に、ミミ先生にピアノを教えてもらう約束をしてたの……
+en: The thing is, I was supposed to have a piano lesson with Ms. Mimi after school today...
+
+@312 ヒカリ証言２
+ja: あたしが練習してたあの曲を、教えてくれることになっていて……
+en: She was going to teach me that piece I've been practicing...
+
+@394 ヒカリ証言３
+ja: 教室に向かってたら、ピアノの音が聞こえてきて……もう来てるんだと思ったところで、不意に演奏が止まったの
+en: On my way to the classroom, I heard the piano... I thought, oh, she's already here, and right then the playing suddenly stopped.
+
+@497 ヒカリ証言４
+ja: そして……ドアを開けたら、ミミ先生が……あんな……！
+en: And then... when I opened the door, Ms. Mimi was... It was so...!
+
+@648 ヒカリ証言１
+ja: 実は、今日の放課後に、ミミ先生にピアノを教えてもらう約束をしてたの……
+en: The thing is, I was supposed to have a piano lesson with Ms. Mimi after school today...
+
+@740 シンジ
+ja: 約束？
+en: You two had set that up?
+
+@777 ヒカリ
+ja: ええ。昼休みにたまたま会って、そのときにね
+en: Yes. We ran into each other at lunch, and that's when we arranged it.
+
+@832 シンジ
+ja: その約束は、１６時３０分に教室で、ということ？
+en: So the plan was to meet in the classroom at 16:30?
+
+@889 ヒカリ
+ja: そうよ
+en: That's right.
+
+@926 シンジ
+ja: だけど、教室でピアノの練習なんて……
+en: But how do you practice the piano in a classroom...?
+
+@978 ヒカリ
+ja: 音楽室はまだ使えないし、ミミ先生は私物のキーボードを持ってたから、それでやることになってたの
+en: We still can't use the music room, and Ms. Mimi had a keyboard of her own, so we were going to use that.
+
+@1130 ヒカリ証言２
+ja: あたしが練習してたあの曲を、教えてくれることになっていて……
+en: She was going to teach me that piece I've been practicing...
+
+@1217 シンジ
+ja: でも、あの曲の楽譜は、まだ返してないのに……
+en: But we haven't given you back the sheet music for that piece yet...
+
+@1273 ヒカリ
+ja: ええ。でも、ミミ先生はコピーを持ってたから
+en: No. But Ms. Mimi had a copy.
+
+@1350 レイ
+ja: あの楽譜のコピーを？
+en: A copy of that sheet music?
+
+@1394 ヒカリ
+ja: そうよ。あたしがあんまり熱心だからって、興味を持ってたみたい。おととい、自分も弾いてみたいからコピーさせてって言われたの
+en: That's right. I was so into it, I guess she got curious. The day before yesterday, she asked if she could copy it, because she wanted to try playing it herself.
+
+@1488 シンジ
+ja: 音楽の先生なら、すぐに弾けるだろうしね
+en: And a music teacher could probably play it right off the bat.
+
+@1541 ヒカリ
+ja: でも、昼に会ったときには、忙しくてまだ弾いてないって言ってたわ。だから、放課後一緒に練習しましょうって……
+en: But when I saw her at lunch, she said she'd been too busy to play it yet. So she suggested we practice it together after school...
+
+@1700 ヒカリ証言３
+ja: 教室に向かってたら、ピアノの音が聞こえてきて……もう来てるんだと思ったところで、不意に演奏が止まったの
+en: On my way to the classroom, I heard the piano... I thought, oh, she's already here, and right then the playing suddenly stopped.
+
+@1808 シンジ
+ja: その演奏って……
+en: That playing you heard...
+
+@1850 ヒカリ
+ja: ええ、あの楽譜の曲だったわ。あたしがつっかえてたところも綺麗に弾けてて、さすがだと思ったんだもの
+en: Yes, it was the piece from that sheet music. She even breezed right through the part where I always get stuck. I thought, no wonder she's a music teacher...
+
+@2004 ヒカリ証言４
+ja: そして……ドアを開けたら、ミミ先生が……あんな……！
+en: And then... when I opened the door, Ms. Mimi was... It was so...!
+
+@2087 シンジ
+ja: そのとき、教室の中には誰もいなかった？
+en: And there was nobody else in the classroom at that point?
+
+@2140 ヒカリ
+ja: いなかった……と、思うわ
+en: No, there wasn't... I think.
+
+@2209 リツコ
+ja: 曖昧なのね
+en: That's rather vague.
+
+@2248 ヒカリ
+ja: だって、入ってすぐに先生が倒れてるのが目に入って……怖くて、何が何だかわからなくて……
+en: I mean, the moment I went in, I saw her lying there... I was so scared, I didn't know what was going on...
+
+@2325 シンジ
+ja: 委員長が教室から飛び出してきたのと、ボクたちが教室に着いたのはほぼ同時でした。もしそのとき中に誰かいたなら、ボクたちが気づかないはずないと思います
+en: Class Rep came running out of the classroom at almost the same moment we got there. If anyone had been inside, I don't see how we could have missed them.
+
+@2432 リツコ
+ja: ……確かに、そうね
+en: ...You have a point.
+
+@2604 リツコ
+ja: 大体これくらいね。シンジ君、まだ何かある？
+en: That about covers it. Shinji, is there anything else?
+
+@2778 シンジ
+ja: すみません、もう少しだけ……
+en: Sorry, just a little more...
+
+@2826 リツコ
+ja: ……どうぞ
+en: ...Go ahead.
+
+@2967 シンジ
+ja: とりあえず、こんなところで……
+en: I think that's all for now...
+
+@3032 ヒカリ
+ja: あ、あたしっ……どうして！？　仲のいい先生ばっかり！
+en: I-I... Why?! Why is it always the teachers I'm close to?!
+
+@3125 シンジ
+ja: 委員長……
+en: Class Rep...
+
+@3178 ヒカリ
+ja: あたしに優しくしてくれたから？　あたしが悪いの？　あたしが……
+en: Because they were kind to me? Is it my fault? Is it my...
+
+@3256 シンジ
+ja: 委員長、落ち着いて……
+en: Class Rep, calm down...
+
+@3316 リツコ
+ja: 昨日の今日で、彼女もかなり消耗しているのよ。睡眠剤を打ちましょう。少し眠りなさい
+en: First yesterday, and now this. It's taken a lot out of her. I'll give her a shot to help her sleep. ...You get some rest now.
+
+@3406 ヒカリ
+ja: …………
+en: ......
+
+@3486 リツコ
+ja: ここは私に任せて、あなたたちは捜査を続けて
+en: I'll take care of things here. You two get back to the investigation.
+
+@3572 レイ
+ja: 了解
+en: Understood.
+
+@3622 シンジ
+ja: …………
+en: ......
+
+@3782 ミサト
+ja: これで３人目ね……
+en: That makes three...
+
+@3823 シンジ
+ja: すみません
+en: I'm sorry.
+
+@3860 ミサト
+ja: 悔やんでても仕方ないわ。とりあえず現場検証……あまり時間がないわよ、シンジ君
+en: There's no use beating yourself up over it. For now, go examine the scene... We don't have much time, Shinji.
+
+@3945 シンジ
+ja: え？
+en: Huh?
+
+@3979 ミサト
+ja: そろそろ面倒なのが動きそうだから
+en: I've got a feeling a certain troublemaker is about to make a move.
+
+@4043 レイ
+ja: ……捜査、続行します
+en: ...We'll continue the investigation.
+
+@4085 ミサト
+ja: 頼むわ
+en: I'm counting on you.

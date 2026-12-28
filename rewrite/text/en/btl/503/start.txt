@@ -1,0 +1,147 @@
+@610 [subtitle]
+ja: いつも現実は目の前にある
+en: Reality is always right in front of us.
+
+@734 [subtitle]
+ja: そこに目を向けようとしないのは
+en: If we refuse to look at it,
+
+@781 [subtitle]
+ja: 傷つきたくないからだ
+en: it's because we don't want to get hurt.
+
+@823 [subtitle]
+ja: ボクだけじゃない
+en: It's not just me.
+
+@863 [subtitle]
+ja: 誰だって……
+en: It's everyone...
+
+@1103 [subtitle]
+ja: そう
+en: Yes.
+
+@1203 [subtitle]
+ja: 人は目を閉じ、眠り、夢を見る
+en: People close their eyes, sleep, and dream.
+
+@1249 [subtitle]
+ja: でも
+en: But...
+
+@1282 [subtitle]
+ja: 夢がいつも気持ちの良いものだとは限らない……
+en: dreams are not always pleasant...
+
+@1336 [subtitle]
+ja: 何も見たくない
+en: I don't want to see anything.
+
+@1441 [subtitle]
+ja: だけど、目を閉じることも許されない
+en: But I'm not allowed to close my eyes, either.
+
+@1490 [subtitle]
+ja: だったら、どうしろって言うの？
+en: So what am I supposed to do?
+
+@1537 [subtitle]
+ja: 逃げるなと言うつもりはない
+en: I won't tell you to stop running away.
+
+@1635 [subtitle]
+ja: だが、いつまで逃げ続けられる？
+en: But how long can you keep running?
+
+@1682 [subtitle]
+ja: この世界が終わるまでだよ
+en: Until this world ends.
+
+@1763 [subtitle]
+ja: その人生に何の意味がある
+en: What meaning does a life like that have?
+
+@1842 [subtitle]
+ja: そんなのわからないよ
+en: I don't know.
+
+@1950 [subtitle]
+ja: でも
+en: But...
+
+@1983 [subtitle]
+ja: 苦しんだり悲しんだりするのはイヤなんだよ！
+en: I don't want to suffer! I don't want to be sad!
+
+@2036 [subtitle]
+ja: 助けてよ！
+en: Help me!
+
+@2073 [subtitle]
+ja: あなたを助けられるのはあなたしかいないわ
+en: The only one who can help you is you.
+
+@2170 [subtitle]
+ja: ムリだよ！　助けてよ！
+en: I can't! Help me!
+
+@2260 [subtitle]
+ja: ボクに優しくしてよ！
+en: Be nice to me!
+
+@2302 [subtitle]
+ja: 無様ね
+en: How pathetic.
+
+@2364 [subtitle]
+ja: そんな目でボクを見ないでよ
+en: Don't look at me like that.
+
+@2447 [subtitle]
+ja: かわいそうな子……
+en: You poor child...
+
+@2521 [subtitle]
+ja: それもイヤだ！
+en: I don't want that, either!
+
+@2618 [subtitle]
+ja: いつまでも、ダダこねてるんじゃないわよ！
+en: How long are you gonna keep up this tantrum?!
+
+@2923 [subtitle]
+ja: さっさと出てきなさい！
+en: Get out here already!
+
+@3047 [subtitle]
+ja: 碇君
+en: Ikari.
+
+@3237 [subtitle]
+ja: シンクロ率が上がってます！
+en: His sync rate is rising!
+
+@3350 [subtitle]
+ja: ２５０、３００……
+en: 250... 300...
+
+@3391 [subtitle]
+ja: エントリープラグを強制排出
+en: Force-eject the Entry Plug.
+
+@3710 [subtitle]
+ja: ダメです！　予備と擬似信号も拒絶されました！
+en: No good! The backup and the dummy signal were rejected, too!
+
+@3822 [subtitle]
+ja: 直轄回路もダメです。シンクロ率、更に上昇！
+en: Direct circuits are no good, either. Sync rate still climbing!
+
+@3956 [subtitle]
+ja: ３５０……３８０……４００！
+en: 350... 380... 400!
+
+@4002 [subtitle]
+ja: プラグの映像回路、復旧しました
+en: Video circuits in the plug restored.

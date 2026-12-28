@@ -1,0 +1,111 @@
+@220 シンジ
+ja: ミサトさん、ボクに話って……
+en: Misato, you wanted to talk to me...?
+
+@268 ミサト
+ja: 言わなくてもわかるでしょう？　どうして命令を無視して、あんな無茶なことしたの！？
+en: I shouldn't have to spell it out. Why did you ignore orders and do something so reckless?!
+
+@359 シンジ
+ja: ……勝ったんだから、いいじゃないですか
+en: ...We won, so it's fine, right?
+
+@412 ミサト
+ja: いいわけないでしょう！　あなたは、エヴァは人類を守るために戦ってるのよ。勝手なことして、死なれたら困るのよ！
+en: No, it is not fine! You and the Eva are fighting to protect humanity. We can't have you going off on your own and getting yourself killed!
+
+@516 シンジ
+ja: 代わりはいるんでしょう？
+en: I can be replaced, can't I?
+
+@610 ミサト
+ja: ちょっと、もういっぺん言ってみなさいよ！
+en: Hey! Say that again, I dare you!
+
+@664 シンジ
+ja: ミサトさんは殺せるんですね……
+en: You're capable of killing people, aren't you, Misato...
+
+@729 ミサト
+ja: えっ？
+en: What?
+
+@766 シンジ
+ja: 死徒を倒すためなら、人を見殺しにできるんですね……
+en: If that's what it takes to beat the Angels, you can just let people die...
+
+@841 ミサト
+ja: …………
+en: ......
+
+@895 シンジ
+ja: 教えてください。ミサトさんはどうして死徒と戦ってるんですか？　それはすごく大事なことなんでしょう？　誰かを犠牲にできるほど。そのために、ボクも必要なんでしょう？
+en: Please tell me. Why do you fight the Angels, Misato? It must be for something really important, right? Important enough to sacrifice somebody. And that's why you need me, too, isn't it?
+
+@1025 ミサト
+ja: あんた、いい加減にしなさいよ！
+en: That is ENOUGH out of you!
+
+@1090 シンジ
+ja: ……ボクにはわからないよ……人を見殺しにしてまで、エヴァに乗らなきゃいけない理由が……
+en: ...I just don't understand... why I have to pilot the Eva, even if it means letting people die...
+
+@1185 ミサト
+ja: シンジ君……ごめん
+en: Shinji... I'm sorry.
+
+@1274 ミサト
+ja: 私の父は……セカンドインパクトで亡くなった……いいえ、セカンドインパクトの直前、死徒に殺されたのよ
+en: My father... died in Second Impact... No. Right before Second Impact, he was killed by an Angel.
+
+@1374 シンジ
+ja: …………
+en: ......
+
+@1430 ミサト
+ja: 私が死徒と戦う理由は……復讐よ……
+en: The reason I fight the Angels... is revenge...
+
+@1481 シンジ
+ja: …………
+en: ......
+
+@1537 ミサト
+ja: だから、さっきシンジ君が言った通り、私にはあなたが必要なの……でも、ダメね。作戦行動中に、私情が先に出ちゃうなんて、作戦責任者、失格だわ……
+en: So it's just like you said, Shinji. I do need you... But I'm hopeless. Letting my personal feelings come first in the middle of an operation... I'm not fit to be in charge.
+
+@1660 シンジ
+ja: …………
+en: ......
+
+@1736 ミサト
+ja: 葛城ミサト、反省します！　だから、こんなダメ指揮官だけど、許してちょうだい。次からは、シンジ君の気持ちもちゃんと考えるから、ネ！
+en: Misato Katsuragi has seen the error of her ways! So forgive this hopeless commander of yours, will you? From now on I'll think about your feelings too, Shinji. Okay?
+
+@1850 シンジ
+ja: ……ミサトさん……
+en: ...Misato...
+
+@1911 ミサト
+ja: そろそろ行かなくちゃ。始末書の山が待ってるわん！
+en: I'd better get going. There's a mountain of incident reports waiting for little old me!
+
+@1986 シンジ
+ja: 始末書……？
+en: Incident reports...?
+
+@2061 ミサト
+ja: ここだけの話、今日の戦いで傷ついたエヴァ２台分の修理代だけで、戦闘機が７１機買えちゃうの……
+en: Just between us, the repair bill alone for the two Evas damaged today would buy you 71 fighter jets...
+
+@2157 シンジ
+ja: えっ……！？
+en: What...?!
+
+@2215 ミサト
+ja: じゃあ、また明日ね。私は今日は泊まりだから
+en: Well, see you tomorrow. I'm staying here overnight.
+
+@2319 シンジ
+ja: （僕のせいで、ミサトさんは始末書なんか書かなくちゃいけないんだな……）
+en: (So it's my fault Misato's stuck writing all those incident reports...)

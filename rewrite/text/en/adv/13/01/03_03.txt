@@ -1,0 +1,203 @@
+@111 シンジ
+ja: メッセージは、書き出すと、全部で５つに分けられる
+en: Written out, the message breaks down into five parts.
+
+@366 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+en: Katsuragi, it's me. By the time you hear this, I'll probably have caused you a whole lot of trouble. I'm sorry. And...
+
+@468 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+en: It took me years, but I finally know who scarred you.
+
+@548 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+en: I'm sorry. So close all this time, and I never noticed...
+
+@622 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@695 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+en: Oh, and say hi to Penpen for me. See ya!
+
+@767 シンジ
+ja: これを、ひとつひとつ検証しよう
+en: Let's go through these one by one.
+
+@926 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+en: Katsuragi, it's me. By the time you hear this, I'll probably have caused you a whole lot of trouble. I'm sorry. And...
+
+@1035 シンジ
+ja: ……改めてこの部分を聞くと、加持さんは自分が殺されるのが分かってたみたいだな……
+en: ...Listening to this part again, it sounds like Kaji knew he was going to be killed...
+
+@1145 アスカ
+ja: それって、やっぱり加持さんがスパイだったってこと？
+en: So he really was a spy?
+
+@1204 シンジ
+ja: そうとは言い切れないけど、加持さんの行動を良く思わない“敵”がいたのは間違いないと思う……
+en: Not necessarily. But I'm sure he had an enemy. Somebody didn't like what he was doing...
+
+@1304 レイ
+ja: 加持さんの行動を洗い直す必要がありそうね
+en: It seems we need to go back over everything Kaji did.
+
+@1374 アスカ
+ja: わかった。それは私がやるわ
+en: Okay. I'll take care of that.
+
+@1461 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+en: It took me years, but I finally know who scarred you.
+
+@1548 シンジ
+ja: ……イロイロ解釈できそうな部分だな……
+en: You could take this part all sorts of ways.
+
+@1636 レイ
+ja: これをマヤさんに聞かせてみたの。そしたら……
+en: I played this for Maya. And...
+
+@1743 マヤ
+ja: なんだか、フラれた男が自分をフッた女に謝ってるみたいね
+en: It kind of sounds like a guy apologizing to the woman who dumped him.
+
+@1859 アスカ
+ja: ……こう言ってたわ。加持さんとミサトはイロイロあったみたいだし……
+en: ...That was her take. And Kaji and Misato do seem to have a lot of history...
+
+@1944 シンジ
+ja: 普通はそう聞こえるだろうね。でも、加持さんがスパイのようなことをしてたのなら……この部分は別の意味を持ってくる
+en: That's how most people would hear it. But if Kaji was doing something like spying, this part takes on a different meaning.
+
+@2068 レイ
+ja: 加持さんが調べていたのは、ミサトに関する何か……
+en: Kaji was investigating something to do with Misato...
+
+@2148 アスカ
+ja: “傷”よ！
+en: The SCAR!
+
+@2231 シンジ
+ja: 傷？
+en: What scar?
+
+@2267 アスカ
+ja: 以前、ミサトと一緒にお風呂に入ったときに見たの。ミサトの胸には、大きな傷があったわ……昔の傷だって言ってたけど……
+en: I saw it once when Misato and I were in the bath. She's got this big scar on her chest... She said it was an old one, but...
+
+@2374 シンジ
+ja: その傷は、きっと、死徒につけられたものだよ
+en: I'm pretty sure an Angel gave her that scar.
+
+@2445 アスカ
+ja: ええっ、死徒？
+en: What? An Angel?
+
+@2486 シンジ
+ja: ミサトさんは言ってた。１５年前、ミサトさんのお父さんを殺し、自分を襲った死徒を見つけて倒すために、ネルフに入ったんだって……
+en: Misato told me about it. An Angel attacked her 15 years ago and killed her father. She joined NERV to hunt it down and destroy it...
+
+@2598 アスカ
+ja: ミサトのパパを殺した死徒ですって！？
+en: The Angel that killed Misato's dad?!
+
+@2671 レイ
+ja: 最初の死徒、そして加持さんを殺した犯人でもある……
+en: The first Angel. And the one that killed Kaji as well...
+
+@2747 シンジ
+ja: おそらく……
+en: Probably...
+
+@2803 アスカ
+ja: 一体、誰だって言うのよ？
+en: So who IS it?!
+
+@2849 シンジ
+ja: まだわからない……でも、ミサトさんが『犯人が分かった』と言ったなら、きっとこの留守電メッセージの中に、手がかりがあるはずだよ
+en: I don't know yet... But if Misato says she's figured out who the killer is, there's got to be a clue somewhere in this voicemail.
+
+@3019 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+en: I'm sorry. So close all this time, and I never noticed...
+
+@3103 シンジ
+ja: ……これだけじゃ、意味を解読するのは難しいな。先に、他を検証してからにしよう
+en: It's hard to tell what this part means on its own. Let's look at the other parts first.
+
+@3263 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+en: I'm sorry. So close all this time, and I never noticed...
+
+@3347 シンジ
+ja: 加持さんが調べてたのが、ミサトさんのお父さんを殺した死徒のことなら、この部分の意味はひとつしかない
+en: If Kaji was investigating the Angel that killed Misato's father, this part can only mean one thing.
+
+@3449 シンジ
+ja: 死徒は、ミサトさんの身近にいる……ってことだ
+en: The Angel... is somewhere very close to Misato.
+
+@3545 アスカ
+ja: 身近って……まさか、ネルフの中に死徒が？
+en: Close to her...? You don't mean there's an Angel inside NERV?
+
+@3601 シンジ
+ja: そこまで言い切れないけど……ボクたちが知ってる人物という可能性はある……
+en: I can't say that for sure... but it could be somebody we know...
+
+@3750 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@3833 シンジ
+ja: これだけじゃなんとも言えないけど、ミサトさんのすぐ近くに、大事な何かがあるってコトか……
+en: I can't say much from this alone, but maybe it means there's something important right near Misato...
+
+@3950 レイ
+ja: 他の部分を検証してから、もう１度、この部分を考えましょう
+en: Let's look at the other parts first, then think about this one again.
+
+@4100 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@4183 アスカ
+ja: これまでの検証から考えると、この部分も、ミサトの身近に死徒が潜んでるのを意味してるってコトになるわよね？
+en: Going by what we've worked out so far, this part also means there's an Angel lurking close to Misato, right?
+
+@4294 シンジ
+ja: うん……でも、よく聞くと、これってヘンだな
+en: Yeah... But when you listen closely, it's kind of strange.
+
+@4351 アスカ
+ja: えっ、ナニが？
+en: Huh? What is?
+
+@4394 シンジ
+ja: 正しい日本語なら、真実は『そばにいる』じゃなくて『そばにある』だと思うんだけど？
+en: Wouldn't you normally say the truth "lies" right beside you, not "lives"?
+
+@4492 レイ
+ja: あえて間違えたとしたら？
+en: What if he said it wrong on purpose?
+
+@4577 シンジ
+ja: ……そうか！　ここに違和感を残すことで、メッセージに２つの意味があることを伝えたかったわけか……きっと、それだよ！
+en: ...Of course! He made this part sound strange as a hint that the message has two meanings... That has to be it!
+
+@4713 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+en: Oh, and say hi to Penpen for me. See ya!
+
+@4788 シンジ
+ja: ペンペンによろしく、か……加持さんらしいと言えば、加持さんらしいね……そういえば、ペンペンはどうしてるんだろ？
+en: "Say hi to Penpen," huh... That's just like Kaji, I guess... Come to think of it, I wonder how Penpen's doing.
+
+@4913 アスカ
+ja: 日向あたりが面倒見てるんじゃないの？
+en: Isn't Hyuga or somebody looking after him?

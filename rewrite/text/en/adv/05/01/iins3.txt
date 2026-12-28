@@ -1,0 +1,79 @@
+@137 レイ
+ja: 今のところ、死徒についてわかっていることは……出現時のターゲットが絞り込めないこと、犯行の後は反応そのものが消失してしまうことね
+en: What we know about the Angel so far... When it appears, we can't pinpoint its location. And after the crime, the signal itself disappears.
+
+@254 シンジ
+ja: …………
+en: ......
+
+@307 レイ
+ja: 碇君？
+en: Ikari?
+
+@344 シンジ
+ja: 昨日、カヲル君に言われたんだ。委員長を解放するべきじゃなかった、って
+en: Yesterday, Kaworu told me we shouldn't have let Class Rep go.
+
+@396 レイ
+ja: …………
+en: ......
+
+@434 シンジ
+ja: 第２の殺人のときには、委員長にはアリバイがあった。だけど、最初の殺人についてのアリバイは、まだ立証されていないはずだからって
+en: She had an alibi for the second murder. But he said her alibi for the first one still hasn't been proven.
+
+@529 レイ
+ja: そうね
+en: That's true.
+
+@584 シンジ
+ja: だけど……ボクは、この事件は同一犯だと思ってる。前の事件のように、死徒がいろんな人間に擬態してる可能性もなくはないけど、でも、彼女は違うと思うんだ
+en: But... I think it was the same killer both times. I guess the Angel could be taking the form of different people, like in the last case, but... I don't think it's her.
+
+@690 レイ
+ja: ……希望的観測ね
+en: ...Wishful thinking.
+
+@769 シンジ
+ja: カヲル君にも、そう言われたよ。でも……
+en: That's what Kaworu said, too. But...
+
+@837 レイ
+ja: 私たちの仕事は犯人を捕まえること。委員長が死徒じゃないと言うのなら、その根拠を示せばいい
+en: Our job is to catch the killer. If you say Class Rep isn't the Angel, all you have to do is back it up.
+
+@931 シンジ
+ja: ……うん。そうだね
+en: ...Yeah. You're right.
+
+@989 レイ
+ja: あなたはどう思ってるの？　死徒の正体は？
+en: What do you think the Angel really is?
+
+@1043 シンジ
+ja: まだ手探りだけど……たぶん、死徒が現れるには、何か必要条件があるんじゃないかと思う
+en: I'm still feeling my way here, but... maybe there's some condition the Angel needs before it can appear.
+
+@1117 レイ
+ja: 必要条件……
+en: A condition...
+
+@1157 シンジ
+ja: ２つの事件には、いくつかの共通点がある。そこを徹底的に洗い直すんだ。そうすれば、きっと……！
+en: The two cases have a few things in common. If we go back over every single one of those, I'm sure we'll--
+
+@1376 ミサト
+ja: シンジ君、レイ！　また出たわ、死徒よ。状況は前回・前々回と同様、学校全体に反応が出てる。すぐに捜索して！
+en: Shinji, Rei! It's back! The Angel! Same as the last two times, the signal's coming from all over the school. Start searching right away!
+
+@1502 シンジ
+ja: クッ……！
+en: Damn...!
+
+@1558 レイ
+ja: 了解。捜索開始します
+en: Understood. Beginning the search.
+
+@1619 シンジ
+ja: 今度こそ、逃がさない！
+en: This time, I won't let it get away!

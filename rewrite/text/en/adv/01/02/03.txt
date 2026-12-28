@@ -1,0 +1,211 @@
+@775 シンジ
+ja: （静かだ……誰もいない）
+en: (It's so quiet... Nobody's here.)
+
+@944 シンジ
+ja: ミサトさん。死徒はその後移動していますか？
+en: Misato, has the Angel moved again?
+
+@1013 ミサト
+ja: 反応が弱くてトレースが難しいの。だから死徒の捜索より、今は生存者を探す方を優先して
+en: The signal's weak and hard to trace. So forget about hunting the Angel for now. Finding survivors comes first.
+
+@1070 シンジ
+ja: わかりました
+en: All right.
+
+@1146 シンジ
+ja: （今はリツコさんがいる現場に急ごう）
+en: (I'd better hurry and join Ritsuko at the scene.)
+
+@1234 シンジ
+ja: 誰かいませんか！
+en: Is anybody here?!
+
+@1280 シンジ
+ja: （……反応なしっと）
+en: (...Nope. No answer.)
+
+@1360 シンジ
+ja: （静かだ……人の気配もない）
+en: (It's so quiet... Not a soul around.)
+
+@1500 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@1605 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I can't be messing around here! I have to get to the science lab!)
+
+@1876 シンジ
+ja: 他に何かありませんか？　気づいたこととか
+en: Is there anything else? Anything you noticed?
+
+@1939 サツキ
+ja: ううん、ごめんなさい。私も気が動転してて
+en: No, I'm sorry. I was pretty shaken up myself.
+
+@2005 シンジ
+ja: いや、十分です。ありがとうごうざいます
+en: That's okay, you've told me plenty. Thank you.
+
+@2097 サツキ
+ja: 碇君、気をつけてね
+en: Be careful, Shinji.
+
+@2152 シンジ
+ja: はい
+en: I will.
+
+@2242 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@2343 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+en: (I've talked to just about everybody. Now I just need something to back up what they told me.)
+
+@2463 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@2563 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@2664 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@2751 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@2848 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@2900
+ja: 会話
+en: Talk
+
+@3044 シンジ
+ja: （特に目に付くものはないなぁ）
+en: (Nothing here really catches my eye.)
+
+@3148 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+en: (...Doesn't look like anyone's here. I have to find the survivors soon, or the Angel's going to...)
+
+@3244 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+en: (More people will die... No. I won't let that happen!)
+
+@3346 シンジ
+ja: （特に何もない。今はリツコさんがいる現場に急ごう）
+en: (Nothing much here. I'd better hurry and join Ritsuko at the scene.)
+
+@3441 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
+en: (I don't see any leads on Ayanami or the Angel here... It might be faster to just ask somebody.)
+
+@3563 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+en: (I wonder if Aoi's okay... She's supposed to be resting in the infirmary...)
+
+@3728 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@3833 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I don't have time to look around! I have to get to the science lab!)
+
+@3961 シンジ
+ja: （サツキさんから話を聞いてみよう）
+en: (I'll see what Satsuki can tell me.)
+
+@4048 シンジ
+ja: （早く事件の情報を集めないと）
+en: (I have to find out more about the case, and fast.)
+
+@4138 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@4240 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+en: (...This whole school seems to be full of security cameras.)
+
+@4312 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+en: (There's one hanging here, too. It's like a black eyeball with a piercing red light...)
+
+@4381 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+en: (...That's it! If one of the cameras caught Natsuko Kako...!)
+
+@4472 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+en: (Where do they keep the footage, though? I doubt it's in the AV room...)
+
+@4550 シンジ
+ja: （やっぱり、あそこになるのかな？）
+en: (I guess there's only one place it could be...)
+
+@4661 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@4761 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@4862 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@4949 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@5046 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@5098
+ja: 調べる
+en: Examine
+
+@5335 シンジ
+ja: 昨日の事件のこと、詳しく教えてもらえませんか？
+en: Could you tell me exactly what happened yesterday?
+
+@5419 サツキ
+ja: 私とカエデは一緒に現場に行ったから、その話はカエデから聞いてもらうとして、アオイに聞いた話をするわね
+en: Kaede and I went to the scene together, so I'll let her tell you that part. I'll tell you what I heard from Aoi.
+
+@5517 シンジ
+ja: アオイさんから聞いた話？
+en: You talked to Aoi?
+
+@5561 サツキ
+ja: あの子、ショックで、今日もまだ話せないみたいだけど、昨日の治療中に少しだけ話を聞けたの
+en: She's in shock, and it seems she still can't talk today. But yesterday, while she was being treated, she did manage to tell me a little.
+
+@5651 シンジ
+ja: そうですか。それじゃ、お願いします
+en: I see. Please, go ahead.
+
+@5700 サツキ
+ja: アオイが理科室で死徒の分析をしてた時、外で物音がしたんですって。慌てて行って見ると、美術室の前で綾波レイがナツコちゃんを襲ってたの。手をナツコちゃんの胸に突き刺して、そこから血を吸ってたって……そして、その後、死徒に襲われてるところへ私たちが駆けつけたってわけ
+en: Aoi was doing the Angel analysis in the science lab when she heard a noise outside. She ran out and saw Rei Ayanami attacking Natsuko by the art room, with a hand plunged into her chest, drinking her blood... Then the Angel went for Aoi, and we came running.
+
+@5862 シンジ
+ja: ……犯人は、たぶん綾波さんのクローンとなった死徒なんです。何か本物との違いみたいなものはありませんでしたか？
+en: ...The killer was probably the Angel. It had turned itself into a clone of Ayanami. Did anything about it seem different from the real one?
+
+@5964 サツキ
+ja: さあ……あれが２人、目の前に並んでも区別は無理だと思うわ
+en: Hmm... Even if the two of them were standing side by side right in front of me, I don't think I could tell them apart.

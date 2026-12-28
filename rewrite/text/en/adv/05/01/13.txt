@@ -1,0 +1,115 @@
+@338
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@449 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+en: Two people dead yesterday alone... Damn it, I swear I'll find that Angel.
+
+@520 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+en: Ikari, don't rush. It's good that you're determined, but there are things we have to do first.
+
+@602 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+en: ...You're right. Okay, let's start with the two murder scenes from yesterday.
+
+@735 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@794 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@849 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@923 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@986 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@1036 シンジ
+ja: ………………
+en: ......
+
+@1126 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@1175 レイ
+ja: うん
+en: Yes.
+
+@1271 レイ
+ja: 現場検証に行きましょう
+en: Let's go examine the scene.
+
+@1322 シンジ
+ja: ２－Ａの教室だったね
+en: Class 2-A, right?
+
+@1421 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+en: Sorry, Ayanami, but is it okay if I go check on Class Rep?
+
+@1489 レイ
+ja: 構わないわ
+en: I don't mind.
+
+@1534 シンジ
+ja: ありがとう
+en: Thanks.
+
+@1627 レイ
+ja: 時間がないわ。早く現場を見て回りましょう
+en: There's no time to lose. Let's go look over the scenes.
+
+@1687 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@1738
+ja: 会話
+en: Talk
+
+@1863
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@1979 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+en: (This isn't one of yesterday's murder scenes. Looking around here can wait.)
+
+@2100 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@2171 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@2217 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@2351 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+en: (Right now, I should be looking into the new victim.)
+
+@2462 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+en: (There's nothing left to look into. We've already examined the scene...)
+
+@2581 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう１度全部見てみよう）
+en: (There's no time to look around here. We should go over all the murder scenes again.)
+
+@2659
+ja: 調べる
+en: Examine

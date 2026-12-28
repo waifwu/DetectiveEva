@@ -1,0 +1,323 @@
+@481 ケンスケ
+ja: お、ガンバってるね、碇捜査官。この名探偵・相田ケンスケの力を借りに来たのかな？
+en: Oh, hard at work, Investigator Ikari? Have you come to enlist the services of the great detective Kensuke Aida?
+
+@573 シンジ
+ja: い、いや、そういうわけじゃ……
+en: N-no, not exactly...
+
+@660 レイ
+ja: ……素人は用無し
+en: ...We have no use for amateurs.
+
+@724 シンジ
+ja: ちょ、ちょっと、綾波さん！　いくらなんでも、そんなにはっきり言っちゃ……
+en: H-hey, Ayanami! You can't just come right out and say it like that!
+
+@817 ケンスケ
+ja: …………
+en: ......
+
+@873 レイ
+ja: 行くわ
+en: I'm going.
+
+@912 シンジ
+ja: あっ……ま、待って、綾波さん！
+en: W-wait, Ayanami!
+
+@1001 ケンスケ
+ja: …………
+en: ......
+
+@1042 ケンスケ
+ja: ちょっと傷ついた……
+en: That kinda hurt...
+
+@1314 レイ
+ja: 確認するわ。被害者は薩摩ミミ・２３歳。第壱中学校の音楽教師
+en: Confirming the facts. The victim is Mimi Satsuma, 23, music teacher at First Junior High.
+
+@1379 シンジ
+ja: 死亡推定時刻は１６時１０分から１６時３０分の間。死因は……頚椎損傷によるもの、だね
+en: Estimated time of death is between 16:10 and 16:30. Cause of death... a cervical spine injury, right?
+
+@1455 レイ
+ja: 以上、検証始めます
+en: Correct. Facts confirmed. Beginning the examination.
+
+@1820 シンジ
+ja: また、首の骨……か
+en: A broken neck... again.
+
+@1868 レイ
+ja: 同じ手口ね
+en: The same method.
+
+@1932 シンジ
+ja: 他に外傷はなし……衣服の乱れもないし、今度もほとんど抵抗はしていないみたいだな
+en: No other injuries... Her clothes aren't disturbed, either. Looks like she barely put up a fight, same as the others.
+
+@2029 レイ
+ja: 委員長の話によると、直前までピアノを弾いていたということよ。那智先生のときと同じ
+en: According to Class Rep, she was playing the piano until just before it happened. The same as Ms. Nachi.
+
+@2109 シンジ
+ja: そうだね……
+en: Right...
+
+@2283 シンジ
+ja: 死因は頚椎の損傷、衣服の乱れ、外傷もない
+en: Cause of death: a cervical spine injury. Clothes undisturbed, no external wounds.
+
+@2345 シンジ
+ja: 前の２件と同じだな……やっぱり、同一犯か……
+en: Same as the last two cases... So it's the same killer after all...
+
+@2405 レイ
+ja: そう見えるけど、まだ決断をするには早すぎるわ
+en: It looks that way, but it's still too early to draw conclusions.
+
+@2446 レイ
+ja: もっと情報を集めてからじゃないと
+en: We need to gather more information first.
+
+@2503 シンジ
+ja: そうだね……
+en: True...
+
+@2664 レイ
+ja: 次は部屋の方を調べましょう
+en: Let's examine the room next.
+
+@2697 シンジ
+ja: ……そうだね。そうしよう
+en: ...Right. Let's do that.
+
+@2894 シンジ
+ja: 遺体周辺の机や椅子が少し倒れてるくらいで、他には乱れもない。この辺は前の事件２つと同じだ
+en: Apart from a few desks and chairs knocked over near the body, there's no sign of a disturbance. That much is the same as the last two cases.
+
+@2993 レイ
+ja: 碇君。今回も監視カメラがやられてる
+en: Ikari. The security camera was destroyed this time, too.
+
+@3067 シンジ
+ja: クソッ……
+en: Damn it...
+
+@3109 レイ
+ja: 同一犯ね。間違いないわ
+en: It's the same killer. There's no doubt.
+
+@3176 シンジ
+ja: キーボードが転がってる。側にある紙は、委員長が言ってた楽譜のコピーだね
+en: There's a keyboard on the floor. And the paper next to it is the copy of the sheet music Class Rep mentioned.
+
+@3248 レイ
+ja: 死徒が現れるための必要条件……３つの事件に共通するものって、一体、何？
+en: The condition the Angel needs to appear... What exactly do all three cases have in common?
+
+@3339 シンジ
+ja: …………
+en: ......
+
+@4171 レイ
+ja: 第３の事件、薩摩ミミ殺害現場よ
+en: The third case. The scene of Mimi Satsuma's murder.
+
+@4239 シンジ
+ja: もう１度、じっくり見てみよう
+en: Let's take another good, careful look.
+
+@4288 レイ
+ja: そうね。どこか気になるところはある？
+en: Yes. Does anything here stand out to you?
+
+@4694 シンジ
+ja: 最新式のキーボードだ……確か、薩摩先生の私物だったよな
+en: This keyboard's the latest model... It belonged to Ms. Satsuma herself, right?
+
+@4779 レイ
+ja: 音楽室が使えないから、委員長との練習のために持ち込んだものね。運んだのは相田君らしいけど
+en: The music room is off-limits, so she brought it here to practice with Class Rep. Apparently, Aida did the carrying.
+
+@4906 シンジ
+ja: ……あ、まだ音が鳴る
+en: ...Oh, it still plays.
+
+@4981 レイ
+ja: 壊れてはいないみたいね。先生が倒れた時に、机から落ちただけみたい
+en: It doesn't seem to be broken. It must have just fallen off the desk when Ms. Satsuma collapsed.
+
+@5072 シンジ
+ja: 教室に向かってた委員長が、薩摩先生がこれを弾く音を聴いてるんだったね。那智先生と同様、殺される直前まで弾いてたんだろうな……
+en: On her way to the classroom, Class Rep heard Ms. Satsuma playing this, right? She must've been playing right up until she was killed, just like Ms. Nachi...
+
+@5418 シンジ
+ja: 弾いているところを襲われたのかな？
+en: So was she attacked right in the middle of playing?
+
+@5473 レイ
+ja: たぶん、その可能性が高いわね。争った形跡がないもの
+en: Most likely. There are no signs of a struggle.
+
+@5537 シンジ
+ja: うん、そうだね
+en: Yeah, you're right.
+
+@5734 シンジ
+ja: 薩摩先生が、委員長の楽譜をコピーしたものだね。確かに委員長のあの熱心さを見れば、どんな曲かって興味も沸くかも
+en: This is the copy Ms. Satsuma made of Class Rep's sheet music. I can see how she might get curious about the piece, with Class Rep working so hard at it.
+
+@5827 レイ
+ja: そういうもの？
+en: Is that how it works?
+
+@5894 シンジ
+ja: 綾波さんは、全然興味ないの？
+en: Aren't you curious at all, Ayanami?
+
+@5947 レイ
+ja: 別に
+en: Not really.
+
+@6008 シンジ
+ja: そ、そう……
+en: O-oh...
+
+@6053 レイ
+ja: それで？
+en: And?
+
+@6116 シンジ
+ja: あ、いや……この楽譜の曲なんだけど、結局ボクもきちんと最後まで聴いたことないんだよなぁ、と思って
+en: Oh, uh... I was just thinking, I never did get to hear this piece all the way to the end myself.
+
+@6203 レイ
+ja: それなら、自分で弾いてみたら？
+en: Then why don't you play it yourself?
+
+@6258 シンジ
+ja: 残念だけど、ピアノは弾けないんだ。チェロなら少しはできるんだけど……
+en: I wish I could, but I can't play the piano. I do play the cello a little, though...
+
+@6601 シンジ
+ja: 綾波さんは音楽とか聴かないの？
+en: Don't you ever listen to music, Ayanami?
+
+@6635 レイ
+ja: ええ、興味ないもの
+en: No. It doesn't interest me.
+
+@6684 シンジ
+ja: ……そっか
+en: ...Oh.
+
+@6825 シンジ
+ja: 委員長の楽譜のコピー、か。那智先生と同じで演奏中に殺されている……
+en: The copy of Class Rep's sheet music... Ms. Satsuma was killed in the middle of playing, just like Ms. Nachi...
+
+@6897 シンジ
+ja: この２人の接点はあるんだけどなぁ
+en: There IS a link between those two, but...
+
+@6932 レイ
+ja: ２人目の被害者、香椎エリカは演奏していなかった……
+en: The second victim, Erika Kashii, wasn't playing...
+
+@6996 シンジ
+ja: そうなんだよね
+en: Yeah, that's the thing.
+
+@7713
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@7841 シンジ
+ja: 気落とすなよ……
+en: Don't let it get you down...
+
+@7892 ケンスケ
+ja: 慰めるな、余計傷つく
+en: Don't try to cheer me up. That only makes it hurt more.
+
+@7964 レイ
+ja: ……ズブの素人
+en: ...Rank amateur.
+
+@8014 ケンスケ
+ja: 碇……俺を殺してくれ
+en: Ikari... Kill me now.
+
+@8087 シンジ
+ja: 一言でそこまで深い傷を！？
+en: Two little words cut you THAT deep?!
+
+@8162 レイ
+ja: ……帰れ素人
+en: ...Go home, amateur.
+
+@8211 ケンスケ
+ja: うわあああぁぁぁん！
+en: Waaaaaaah!
+
+@8312 シンジ
+ja: あ、綾波さん！　やり過ぎだよ！
+en: A-Ayanami! That's going too far!
+
+@8368 レイ
+ja: ……ちょっとすっきり
+en: ...That was a little satisfying.
+
+@8464 シンジ
+ja: あぁ……ケンスケ、そうとうダメージを受けたみたいだ
+en: Oh, man... I think Kensuke took some serious damage.
+
+@8530 レイ
+ja: ……やり過ぎたみたいね
+en: ...I seem to have gone too far.
+
+@8646 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+en: Sorry, Ayanami, but is it okay if I go check on Class Rep?
+
+@8714 レイ
+ja: 構わないわ
+en: I don't mind.
+
+@8759 シンジ
+ja: ありがとう
+en: Thanks.
+
+@8863 レイ
+ja: 時間がないわ。早く他の現場も見て回りましょう
+en: There's no time to lose. Let's go look over the other scenes, too.
+
+@8925 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@8989
+ja: 会話
+en: Talk
+
+@9114
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@9228 シンジ
+ja: （へこんでるケンスケ以外、異常はない）
+en: (Nothing abnormal here, aside from one very dejected Kensuke.)
+
+@9347 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+en: (There's nothing left to look into. We've already examined the scene...)
+
+@9479 シンジ
+ja: （ここはすでに調べつくしたかな……残りの殺害現場へ急ごう）
+en: (I think we've covered everything here... Let's hurry to the remaining murder scenes.)
+
+@9550
+ja: 調べる
+en: Examine

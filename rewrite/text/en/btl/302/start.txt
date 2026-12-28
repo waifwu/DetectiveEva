@@ -1,0 +1,39 @@
+@2190 [subtitle]
+ja: うっそ！　マジ！？
+en: No way! Are you serious?!
+
+@2263 [subtitle]
+ja: どうして！？　なんで増えてるんだろう？
+en: But how?! Why are there more of them?
+
+@2357 [subtitle]
+ja: はぁ！？　あんた、バカぁ！？
+en: Huh?! What are you, stupid?!
+
+@2461 [subtitle]
+ja: あのピンが死徒だからにきまってんじゃない！
+en: Because those pins are an Angel, obviously!
+
+@2513 [subtitle]
+ja: 確証はないわ
+en: There's no proof.
+
+@2580 [subtitle]
+ja: そうだよ
+en: She's right.
+
+@2659 [subtitle]
+ja: 状況は限りなく怪しいけど、でも……
+en: The whole thing does look really suspicious, but...
+
+@2707 [subtitle]
+ja: あー！　めんどくさい！
+en: Argh! What a pain!
+
+@2817 [subtitle]
+ja: もういいわ！　私が本部に連絡する！
+en: That does it! I'm calling HQ!
+
+@2863 [subtitle]
+ja: あいつをぶっ壊す許可を取るわよ！
+en: I'm getting permission to smash those things!

@@ -1,0 +1,147 @@
+@394 アナウンス
+ja: こちらは、第３新東京市警察です。現在、この付近で、武器を持った不審な人物が目撃されています。市民の皆さんは、戸締りに気をつけて、できるだけ外出をお控えください。通行中の方は、お近くの避難所にお入りください。こちらは、第３新東京市警察です……
+en: This is the Tokyo-3 police. A suspicious person carrying a weapon has been sighted in this area. Residents, please lock your doors and stay inside as much as possible. If you are outdoors, please proceed to the nearest shelter. This is the Tokyo-3 police...
+
+@651 ミサト
+ja: よりによって、こんな時に……まいったわね
+en: Of all the times for this to happen... Just great.
+
+@1014 シンジ
+ja: ……通じないや……やっぱり、来るんじゃなかった
+en: ...I can't get through... I knew I shouldn't have come.
+
+@1255 シンジ
+ja: はぁ……
+en: Sigh...
+
+@1339 シンジ
+ja: 避難って、どこに行けばいいんだよ……？
+en: Take shelter? Where am I supposed to go...?
+
+@1413 シンジ
+ja: ん？
+en: Hm?
+
+@1582 シンジ
+ja: …………
+en: ......
+
+@1643 警官Ａの声
+ja: 止まれ、止まらんと撃つぞ！
+en: Stop! Stop or I'll shoot!
+
+@1788 死徒Ａの声
+ja: グァァァァ！？
+en: Graaaah?!
+
+@1862 シンジ
+ja: ……近くだ！？
+en: ...That was close by!
+
+@2118 シンジ
+ja: これは……！
+en: What the...!
+
+@2202 シンジ
+ja: ！？
+en: ?!
+
+@2421 青葉
+ja: 犯人追跡中の警官隊全滅！
+en: The police squad chasing the suspect has been wiped out!
+
+@2487 伊吹
+ja: 現場の映像、出ます！
+en: Visual from the scene, on screen now!
+
+@2695 リツコ
+ja: ……なんてこと……
+en: ...My God...
+
+@2900 日向
+ja: マギが謎の信号を補足！
+en: The MAGI have picked up an unknown signal!
+
+@3041 リツコ
+ja: 謎の信号？
+en: An unknown signal?
+
+@3077 日向
+ja: 初めて見る波形です……分析パターン青！！
+en: I've never seen a waveform like it... Analysis says... Pattern Blue!!
+
+@3206 死徒Ａ
+ja: グゥゥゥゥゥ……
+en: Grrrrrr...
+
+@3246 リツコ
+ja: まさか……！？
+en: It can't be...!
+
+@3443 冬月
+ja: ……１５年ぶりだね
+en: ...It's been fifteen years.
+
+@3505 碇
+ja: ああ、間違いない。死徒だ
+en: Yes. There is no mistaking it. It is an Angel.
+
+@4204 レイ
+ja: ……
+en: ......
+
+@4559 レイレイ
+ja: キャアッ！！
+en: Aaah!!
+
+@4597 死徒Ａ
+ja: グゥゥゥゥ……グワァァァ！！
+en: Grrrrr... Graaaah!!
+
+@4946 レイ
+ja: ！
+en: !
+
+@5060 レイ
+ja: ……くっ！
+en: ...Ngh!
+
+@5239 シンジ
+ja: ！？……血を……吸ってる？
+en: ?! ...Is it... drinking her blood?
+
+@5507 レイ
+ja: 逃げて……
+en: Run...
+
+@5642 シンジ
+ja: ……え？　……で、でも……！
+en: Huh...? B-but...!
+
+@5882 リツコ
+ja: この子！
+en: That's him!
+
+@6037 碇
+ja: …………
+en: ......
+
+@6211 リツコ
+ja: 葛城一尉に連絡を取って！
+en: Get me Captain Katsuragi!
+
+@6277 伊吹
+ja: つながりません！
+en: I can't reach her!
+
+@6335 リツコ
+ja: 何やってるのよ、ミサト……
+en: What are you doing, Misato...?
+
+@6410 シンジ
+ja: や、やめ……やめろよっ！
+en: S-stop... Stop it!
+
+@6671 死徒Ａ
+ja: グゥゥゥゥゥゥ……
+en: Grrrrrrr...

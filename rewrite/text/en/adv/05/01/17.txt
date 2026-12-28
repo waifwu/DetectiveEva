@@ -1,0 +1,199 @@
+@415 シンジ
+ja: 委員長！？
+en: Class Rep?!
+
+@458 ヒカリ
+ja: あ……あ、あ……
+en: Ah... Ah, ah...
+
+@523 シンジ
+ja: 委員長、一体……
+en: Class Rep, what happened...?
+
+@591 ヒカリ
+ja: いや……どうして……！？　いやあああ！！
+en: No... Why...?! Nooooo!!
+
+@668 レイ
+ja: 碇君、中よ！
+en: Ikari, in there!
+
+@730 シンジ
+ja: ！！！
+en: !!!
+
+@1229
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@1340 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+en: Two people dead yesterday alone... Damn it, I swear I'll find that Angel.
+
+@1411 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+en: Ikari, don't rush. It's good that you're determined, but there are things we have to do first.
+
+@1493 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+en: ...You're right. Okay, let's start with the two murder scenes from yesterday.
+
+@1626 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@1685 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@1740 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@1814 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@1877 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@1927 シンジ
+ja: ………………
+en: ......
+
+@2017 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@2066 レイ
+ja: うん
+en: Yes.
+
+@2162 レイ
+ja: 現場検証に行きましょう
+en: Let's go examine the scene.
+
+@2213 シンジ
+ja: ２－Ａの教室だったね
+en: Class 2-A, right?
+
+@2312 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+en: Sorry, Ayanami, but is it okay if I go check on Class Rep?
+
+@2380 レイ
+ja: 構わないわ
+en: I don't mind.
+
+@2425 シンジ
+ja: ありがとう
+en: Thanks.
+
+@2518 レイ
+ja: 時間がないわ。早く現場を見て回りましょう
+en: There's no time to lose. Let's go look over the scenes.
+
+@2578 シンジ
+ja: うん、わかってるよ
+en: Yeah, I know.
+
+@2629
+ja: 会話
+en: Talk
+
+@2754
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@2870 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+en: (This isn't one of yesterday's murder scenes. Looking around here can wait.)
+
+@2991 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@3062 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@3108 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@3242 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+en: (Right now, I should be looking into the new victim.)
+
+@3353 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+en: (There's nothing left to look into. We've already examined the scene...)
+
+@3472 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう１度全部見てみよう）
+en: (There's no time to look around here. We should go over all the murder scenes again.)
+
+@3550
+ja: 調べる
+en: Examine
+
+@3931 ケンスケ
+ja: あ、碇……ミミ先生が殺されたってホントかよ！
+en: Oh, Ikari... Is it true Ms. Mimi got killed?!
+
+@4012 シンジ
+ja: う、うん……
+en: Y-yeah...
+
+@4059 ケンスケ
+ja: なんでだよ！　死徒はどうして美人ばっかり狙うんだよ！！　この世から美人がいなくなっちゃうじゃないか～！
+en: But why?! Why do Angels only go after beautiful women?! At this rate, there won't be any left in the world!
+
+@4170 レイ
+ja: ……早く帰ったら？
+en: ...Why don't you just go home?
+
+@4220 ケンスケ
+ja: 教室に荷物、置きっぱなしなんだよ。ミミ先生に追い出されちゃってさ。取りに戻ろうとしたら、封鎖されて入れないし！
+en: My stuff's still in the classroom! Ms. Mimi kicked me out, and when I went back to get it, the place was sealed off and I couldn't get in!
+
+@4337 シンジ
+ja: ……え？　追い出されたって、どういうこと？
+en: ...Huh? What do you mean, she kicked you out?
+
+@4419 ケンスケ
+ja: ああ、オレ、教室にキーボード運ぶの手伝ったんだ。せっかくだから何か弾いてもらおうと思ったんだけど、これから委員長と女の子同士の秘密練習だから出てけって。ひどいよなぁ～あれが最後の逢瀬だなんて……
+en: Oh, I helped her carry her keyboard to the classroom. I figured she could at least play me something, but she said she and Class Rep were about to have a secret girls-only practice, so out I went. So unfair... To think that was our last rendezvous...
+
+@4576 レイ
+ja: それはいつごろ？
+en: About what time was that?
+
+@4645 ケンスケ
+ja: えーっと、確か１６時の……１０分か１５分くらい？
+en: Uhh, if I remember right, it was... around 16:10, maybe 16:15?
+
+@4730 シンジ
+ja: つまり……先生の死亡推定時刻は、１６時１０分から遺体が発見された１６時３０分の間ってことか
+en: So that puts her estimated time of death between 16:10 and 16:30, when the body was found.
+
+@4814 レイ
+ja: ご協力感謝します
+en: Thank you for your cooperation.
+
+@4900 ケンスケ
+ja: はっ！
+en: At your service, ma'am!
+
+@4961 レイ
+ja: 行くわよ碇君
+en: We're going, Ikari.
+
+@5028 シンジ
+ja: あ、うん
+en: Oh, right.
+
+@5115 ケンスケ
+ja: ハッ……おーい！　オレの荷物～っ！！
+en: Wait a... Heeey! What about my stuff?!

@@ -1,0 +1,619 @@
+@321 シンジ
+ja: こ、これは……！
+en: Oh... Oh, no...!
+
+@385 アスカ
+ja: シンジ……加持さんが……加持さんが……っ！
+en: Shinji... Kaji's... Kaji's...!
+
+@457 シンジ
+ja: アスカ……
+en: Asuka...
+
+@496 アスカ
+ja: イヤ……っ！！！　私、こんなの認めない……っ！
+en: No...!! No, this isn't happening...!
+
+@574 レイ
+ja: ここは私と碇君で捜査するわ。あなたは休んでいたほうがいいと思う
+en: Ikari and I will investigate here. I think you should rest.
+
+@656 アスカ
+ja: 冗談じゃないわよ。私は加持さんを殺したヤツを、絶対に許さない！　許さないんだから！　わかってる！？　シンジ！？
+en: Not a chance. I'll never let whoever killed Kaji get away with this! Never, ever! You hear me, Shinji?!
+
+@812 アスカ
+ja: 加持さん……加持さぁん……うううっ……うっ……うわああぁああん！
+en: Kaji... Kajiii... Nngh... hic... Waaaaah!
+
+@895 シンジ
+ja: アスカ……やっぱり、この件はボクたちがやるよ。アスカは、戻ったほうが……
+en: Asuka... I think we'd better handle this one. You should head back and...
+
+@965 アスカ
+ja: ううっ……なによぉ……なんなのよぉ……あんたたち、そんなに私が邪魔なの……？
+en: Hic... What...? What's your problem...? Do you two want me out of the way that badly...?
+
+@1053 シンジ
+ja: そ、そういうわけじゃないよ。ただ、かなりショックを受けたと思うし……
+en: N-no, that's not it. It's just, this has to be a huge shock for you...
+
+@1121 アスカ
+ja: だから……私が、足手まといになるっていうの？　捜査の邪魔だって言うの？　そうなの？
+en: So... you're saying I'd slow you down? That I'd get in the way of the investigation? Is that it?
+
+@1213 シンジ
+ja: ……そんな
+en: ...No, I...
+
+@1252 アスカ
+ja: ……ハッキリ言いなさいよ……どうよ……どうなのよ！　バカシンジっ！
+en: ...Just say it... Well...? Well?! Say it, Stupid Shinji!
+
+@1397 アスカ
+ja: 冗談じゃないわ……マジ、冗談じゃないわよ……捜査から外されてたまるもんですか。加持さんを殺したホシは、私が挙げるのよ。私が、この手でっ！
+en: You've got to be kidding... You have seriously got to be kidding... Like hell you're taking me off this case. I'm the one who's going to nail Kaji's killer. Me, with my own two hands!
+
+@1530 アスカ
+ja: シンジ！　ファースト！　捜査を始めるわよ！
+en: Shinji! You too, First! Let's get this investigation going!
+
+@1601 シンジ
+ja: ……わかった。行こう、アスカ！
+en: ...Okay. Let's go, Asuka!
+
+@1767 カエデ
+ja: シンジ君、赤木博士が現場に来られないとのことなので、代わりに私が鑑識を行います
+en: Shinji, Dr. Akagi says she can't make it to the scene, so I'll be handling forensics in her place.
+
+@1840 サツキ
+ja: 私は検視を担当するわ。現場の状況で詳しく知りたいことがあったら、私たちに聞いてちょうだい
+en: I'll be doing the postmortem. If there's anything you want to know about the scene, just ask us.
+
+@1940 シンジ
+ja: 了解です
+en: Got it.
+
+@2348 シンジ
+ja: （今は調べる方が先。ディスカッションは、その後だ）
+en: (First we investigate. We can talk it over after that.)
+
+@2474 シンジ
+ja: 人の手形……巨人、か……
+en: A human handprint... A giant...
+
+@2526 シンジ
+ja: どうしたのよ。本部に帰るんじゃなかったの？
+en: What's the matter? I thought we were going back to HQ.
+
+@2587 シンジ
+ja: ああ、うん……
+en: Oh, yeah...
+
+@2649
+ja: 会話
+en: Talk
+
+@2858 レイ
+ja: もう十分調査をしたけど、まだ何か気になることがあるの？
+en: We have already investigated enough. Is something still bothering you?
+
+@2925 シンジ
+ja: いや、大丈夫。本部に帰ろう
+en: No, it's fine. Let's go back to HQ.
+
+@2993
+ja: 調べる
+en: Examine
+
+@5103 シンジ
+ja: 口から血が垂れてる以外は、どこにも傷はない……
+en: Apart from that trickle of blood from his mouth, I don't see a mark on him...
+
+@5185 サツキ
+ja: 死体の死後硬直の状況から見て、殺害時刻は昨晩の深夜０時から、発見時刻の６時の間だと思われるわ。下半身がこの状況だから、胃の内容物などから死亡時刻を推定するのは無理そうね
+en: Judging by the rigor mortis, I'd say he was killed between midnight last night and 6:00 this morning, when the body was found. With his lower body like this, I doubt we can narrow it down from the stomach contents.
+
+@5328 アスカ
+ja: 加持さん……まるで眠ってるみたい……
+en: Kaji... It's like he's just sleeping...
+
+@5452 シンジ
+ja: （この状態で死亡推定時刻を絞るのは難しいだろう……）
+en: (It'll be hard to narrow down the time of death with the body in this state...)
+
+@5518 レイ
+ja: 上半身に外傷はないわね
+en: There are no external injuries on the upper body.
+
+@5570 シンジ
+ja: ああ。口からの血は内臓破裂によるものだろうね
+en: Yeah. The blood from his mouth probably means ruptured organs.
+
+@5633 アスカ
+ja: 苦しかったかな……？
+en: Do you think he suffered...?
+
+@5684 シンジ
+ja: わからないけど、表情からして即死だったかもしれない
+en: I don't know. But from the look on his face, it might have been instant.
+
+@5789 シンジ
+ja: （微笑みを浮かべるその表情は、まるで眠っているようだ……）
+en: (With that faint smile on his face, he looks like he's asleep...)
+
+@5859 シンジ
+ja: 何で笑っていられるんだろう……？
+en: How can he be smiling...?
+
+@5915 レイ
+ja: わからない
+en: I don't know.
+
+@5961 アスカ
+ja: ……加持さん。犯人は、必ず私が！
+en: ...Kaji. I'll get whoever did this. I swear!
+
+@6157 シンジ
+ja: 人間の身体が……こんなにペチャンコになるなんて……信じられないよ……
+en: A human body... squashed this flat... I can't believe it...
+
+@6250 サツキ
+ja: 相当な圧力が加えられたみたいね
+en: It looks like a tremendous amount of pressure was applied.
+
+@6322 シンジ
+ja: 一体どうやって……
+en: But how...?
+
+@6367 サツキ
+ja: 少なくとも、一般の人間には不可能ね。戦車や巨大な車でひけば、こうなるかもしれないけど……それにしては、死体の表面がキレイな気もするし……
+en: No ordinary human could have done it, that much is certain. You might see this if he'd been run over by a tank or some other huge vehicle... but the surface of the body seems a little too clean for that...
+
+@6492 シンジ
+ja: 犯人が死徒であるという可能性は？
+en: Could an Angel have done this?
+
+@6544 サツキ
+ja: それもあると思って、昨日から今日にかけて、死徒の波長が検出されなかったか、調べてもらってるわ
+en: That occurred to me too. I've got people checking whether any Angel waves were detected between yesterday and today.
+
+@6707 シンジ
+ja: どれだけの重さがあればこんなことができるんだろう？
+en: How heavy would something have to be to do this?
+
+@6772 レイ
+ja: 戦車はだいたい５０トンくらいの重さね。大型車なら２０トンくらいかしら？
+en: A tank weighs about 50 tons. A large truck, perhaps 20.
+
+@6848 アスカ
+ja: でも、タイヤの跡がないわよ。それに轢かれたなら、もっと損傷が激しいはずよ
+en: But there are no tire tracks. And if he'd been run over, there'd be a lot more damage.
+
+@6925 シンジ
+ja: やっぱり、死徒の仕業なのか……？
+en: So it was an Angel after all...?
+
+@7021 シンジ
+ja: 別の箇所を調べてみよう
+en: Let's look somewhere else.
+
+@7073 アスカ
+ja: 絶対に犯人の手がかりを見つけてやるんだから！
+en: I'm going to find a lead on the killer if it's the last thing I do!
+
+@7230 シンジ
+ja: すごい血だと思ったけど……ほとんどが潰れたスイカなんだ……
+en: I thought it was a horrible amount of blood... but most of it's just crushed watermelon...
+
+@7318 サツキ
+ja: 状況から判断して、犯人と争った形跡はないし、一撃で加持さんは殺されたと考えられるわね
+en: There's no sign of a struggle. From the look of things, I'd say Kaji was killed with a single blow.
+
+@7419 アスカ
+ja: ……犯人は、どうやって加持さんのスキを突いたのかしら……
+en: ...How did the killer manage to catch Kaji off guard...?
+
+@7564 シンジ
+ja: それにしても出血が少なすぎる気がするんだけど……？
+en: Still... shouldn't there be a lot more blood than this?
+
+@7629 レイ
+ja: そうね。下が土だからっていう理由もあるけれど、それでも……
+en: Yes. Some of it would have soaked into the soil. But even so...
+
+@7699 アスカ
+ja: 急激に大きなエネルギーが加わって死に至った場合出血は少なくなるのよ
+en: When somebody's killed by a sudden, massive force, there isn't much bleeding.
+
+@7773 アスカ
+ja: 電車に轢かれたりした死体は出血が少ないのと同じね
+en: Same reason there's so little blood when somebody gets hit by a train.
+
+@7838 シンジ
+ja: へぇ、そうなの？
+en: Huh, really?
+
+@7886 レイ
+ja: 意外と物知りね
+en: You know more than I expected.
+
+@7934 アスカ
+ja: あんたらね……それでも探偵？　もっと医学とか勉強したら？
+en: Oh, come on, you two... And you call yourselves detectives? Try cracking a medical book sometime.
+
+@8042 シンジ
+ja: 急激に大きなエネルギーが加わったか……
+en: A sudden, massive force...
+
+@8102 アスカ
+ja: まぁ、それが何だかまでは、分からないけど
+en: Don't ask me what it was, though.
+
+@8262 シンジ
+ja: 加持さんの育ててたスイカ……こんなに立派に育ったのに、結局、加持さんは食べずに……
+en: The watermelons Kaji was growing... They turned out so well, and in the end he never got to eat one...
+
+@8362 サツキ
+ja: いいえ、加持さんは食べたみたいよ。ほっぺたにスイカの種が……
+en: Actually, it looks like he did have some. There's a watermelon seed on his cheek...
+
+@8497 レイ
+ja: 種ありスイカ……
+en: A watermelon with seeds...
+
+@8558 シンジ
+ja: 美味しかったのかな……
+en: I wonder if it tasted good...
+
+@8625 アスカ
+ja: 加持さんが愛情込めて育てたスイカよ。美味しかったに決まってるわ……
+en: Kaji poured his heart into growing it. Of course it tasted good...
+
+@8712 シンジ
+ja: そうだね……
+en: Yeah...
+
+@8835 シンジ
+ja: （形のいい大玉のスイカだ）
+en: (It's a big, nicely shaped watermelon.)
+
+@8889 シンジ
+ja: 加持さんは毎年スイカを作っているの？
+en: Did Kaji grow watermelons every year?
+
+@8947 レイ
+ja: そうね。収穫があるとよく持ってきていたわ
+en: Yes. He often brought us some when they were ripe.
+
+@9008 アスカ
+ja: 私も何度かもらったことあるわよ
+en: He gave me some a few times too.
+
+@9064 シンジ
+ja: 犯人は、加持さんがここに来ることを知っていたのか……？
+en: Did the killer know Kaji would be coming here...?
+
+@9193 レイ
+ja: もし、犯人が彼がここに来ることを知っていたのなら、待ち伏せていた可能性もある
+en: If the killer knew that he was coming, they may have been lying in wait.
+
+@9272 アスカ
+ja: 死徒だったら厄介ね。頭がそこそこ使えるってことじゃない
+en: If it's an Angel, that's trouble. It'd mean the thing's at least halfway smart.
+
+@9340 シンジ
+ja: うん。ただ、死徒だったとしても、どんな能力を持っているかで状況は変わってくる
+en: Yeah. But supposing it was an Angel, a lot would still depend on what kind of powers it has.
+
+@9396 シンジ
+ja: まだ結論は出さない方がいい
+en: Let's not jump to conclusions yet.
+
+@9572 シンジ
+ja: 地面にもずいぶん、圧力がかかったみたいだ……
+en: Looks like the ground got pressed down really hard too...
+
+@9653 カエデ
+ja: コンクリート並みに固まってます。ちょっと凸凹してますが……
+en: It's packed as hard as concrete. A little bumpy, though...
+
+@9736 シンジ
+ja: 犯人の足跡とか遺留品なんて、分からないですよね？
+en: So there's no way to find the killer's footprints or anything they left behind, right?
+
+@9796 カエデ
+ja: それが逆なんです。地面に圧力がかかったことで、周囲の地面が化石みたいになってるんです。調べれば、何か見つかるかもしれませんよ
+en: Actually, it's just the opposite. The pressure practically fossilized the ground around here. If you search it, you might find something.
+
+@9911 シンジ
+ja: 調べてみます
+en: I'll take a look.
+
+@10060 シンジ
+ja: 圧力だけでコンクリート並みの硬さに圧縮されるなんて……
+en: Packed as hard as concrete, just from pressure...
+
+@10128 シンジ
+ja: いったい、どれくらいの重さだったんだろう？
+en: Just how heavy was it?
+
+@10189 レイ
+ja: 少なくとも、普通のトラックなんかの重さでは、到底ないわね
+en: Far heavier than an ordinary truck, at the very least.
+
+@10258 アスカ
+ja: 日本じゃ、２０トントラックくらいが１番大きいクラスなんでしょう？
+en: The biggest trucks in Japan are only around 20 tons, right?
+
+@10331 アスカ
+ja: それくらいじゃ、こうはならないわ
+en: One of those couldn't have done this.
+
+@10388 シンジ
+ja: やっぱり死徒なのか……？
+en: So it really is an Angel...?
+
+@10516 レイ
+ja: 別の場所を調べてみましょう
+en: Let's examine another spot.
+
+@10570 アスカ
+ja: さすがに、ここからの収穫はもうなさそうだもんね
+en: Yeah, I don't think we'll get anything more out of this one.
+
+@10634 シンジ
+ja: ああ、わかった
+en: Yeah, okay.
+
+@10826 シンジ
+ja: ネルフ支給のハンドガンだ。加持さんのかな？
+en: A NERV-issue handgun. Is it Kaji's?
+
+@10967 シンジ
+ja: サツキさん、ちょっといいですか？
+en: Satsuki, do you have a moment?
+
+@11024 サツキ
+ja: ええ、何かしら？
+en: Yes, what is it?
+
+@11050 シンジ
+ja: この銃から指紋は取りましたか？
+en: Did you get any fingerprints off this gun?
+
+@11106 サツキ
+ja: さっき鑑識の方から結果が届いたところよ
+en: Forensics just sent over the results.
+
+@11143 シンジ
+ja: やっぱり、加持さんのものですか？
+en: They're Kaji's, aren't they?
+
+@11177 サツキ
+ja: ええ。指紋は一致しているわ
+en: Yes. The prints match.
+
+@11268 シンジ
+ja: （銃は加持さんのものだけど、一体誰に向けたんだろう……）
+en: (It's Kaji's gun, but who was he pointing it at...?)
+
+@11495 シンジ
+ja: 薬莢が落ちてるってことは……誰かがこの銃を使ったんだな
+en: A shell casing on the ground... So somebody fired this gun.
+
+@11581 アスカ
+ja: どこかに銃弾があるはずね
+en: Then there's got to be a bullet around here somewhere.
+
+@11763 シンジ
+ja: 加持さんの銃の薬莢だな……
+en: The shell casing from Kaji's gun...
+
+@11938 シンジ
+ja: 銃弾？　加持さんの銃の弾かな
+en: A bullet? Is it from Kaji's gun?
+
+@12038 シンジ
+ja: 地面に向けて銃を撃ったのかな……
+en: Did he fire at the ground...?
+
+@12110 カエデ
+ja: いえ、弾丸の先端が変型していることから考えて、何かに跳ね返り、地面に刺さったものと思われます
+en: No. The tip is deformed, so I think it ricocheted off something and then lodged in the ground.
+
+@12211 レイ
+ja: でも、地面に刺さっていたのなら、上から跳ね返って来たことになるわ……
+en: But to end up in the ground, it must have bounced back down from above...
+
+@12301 アスカ
+ja: となると、加持さんは空に向かって銃を撃ったってこと？
+en: Which means Kaji fired up at the sky?
+
+@12383 カエデ
+ja: そう考えるのが自然でしょうね
+en: I think that makes the most sense.
+
+@12448 シンジ
+ja: どういうことなんだろう？
+en: What does it mean?
+
+@12697 シンジ
+ja: 足跡だ……加持さんの靴と同じ形か……
+en: Footprints... Same shape as Kaji's shoes...
+
+@12774 アスカ
+ja: ２、３歩分ね……前に出ようとして、犯人に倒されたのかしら？
+en: Two or three steps' worth... Maybe he tried to step forward, and the killer took him down?
+
+@12862 シンジ
+ja: 下がったんだと思う。足跡をよく見て。つま先より、かかと側のほうが深くめり込んでるね
+en: I think he stepped back. Look closely. The heels are sunk in deeper than the toes.
+
+@12962 アスカ
+ja: あ！　分かった！　前に進むなら、つま先のほうが深くなるはずよ！？　そういうことでしょ？
+en: Oh! I get it! If he'd been moving forward, the toes would be deeper! That's what you mean, right?
+
+@13041 シンジ
+ja: そう。つまり、加持さんは後ろから襲われたわけではないということになる
+en: Right. Which means Kaji wasn't attacked from behind.
+
+@13169 シンジ
+ja: 後ろから襲われたわけではない。つまり正面からってことか？
+en: He wasn't attacked from behind. So it came from the front?
+
+@13237 レイ
+ja: 下側面からも考えられる
+en: It could also have come from the side, at a low angle.
+
+@13289 アスカ
+ja: いえ、それはないわ。側面からなら、こんな体勢にはならないはずよ
+en: No, it couldn't. If it had come from the side, he wouldn't have ended up in this position.
+
+@13361 シンジ
+ja: ……つまり、正面からってことか
+en: ...So it was from the front.
+
+@13609 アスカ
+ja: どうなってんのよ！　調べれば調べるほど、わからなくなるじゃないの！
+en: What IS this?! The more we look into it, the less it makes sense!
+
+@13695 シンジ
+ja: 加持さんが殺害された前後に起こったことをまとめると……犯人に襲われた時、加持さんは２、３歩下がった。加持さんは銃を上空に向かって発砲し、その銃弾は跳ね返され地面に刺さった。加地さんは、強い力で下半身を圧迫された
+en: Let me sum up what happened around the time of the murder... When the killer attacked, Kaji took two or three steps back. He fired his gun at the sky, and the bullet bounced back and lodged in the ground. And his lower body was crushed with incredible force.
+
+@13832 アスカ
+ja: 全然つながらないじゃない！
+en: None of that fits together at all!
+
+@13898 シンジ
+ja: そうかな……
+en: Doesn't it...?
+
+@13957 アスカ
+ja: えっ！？
+en: What?!
+
+@14008 アスカ
+ja: どうつながるって言うの？
+en: So how does it fit together, then?
+
+@14073 シンジ
+ja: そのヒントは、ここにあるよ
+en: The clue that ties it all together is right here.
+
+@14485 アスカ
+ja: これが、何をどうつなげるヒントなの？
+en: That's your clue? How does that tie anything together?
+
+@14558 レイ
+ja: これが何か？
+en: What about it?
+
+@14635 シンジ
+ja: えっと……その、あの……ボクにもよくわからないよ……
+en: Um... well, uh... I'm not really sure myself...
+
+@14740 アスカ
+ja: ちょっとしっかりしてよ
+en: Oh, get it together, would you?
+
+@14800 レイ
+ja: 碇君、もう１度よく考えて
+en: Ikari. Think it over once more. Carefully.
+
+@14877 シンジ
+ja: ごめん……今度こそ……
+en: Sorry... This time I'll get it...
+
+@15005 シンジ
+ja: これだよ
+en: This is it.
+
+@15062 アスカ
+ja: これ、って……地面よね？
+en: This...? That's the ground, isn't it?
+
+@15126 レイ
+ja: 圧力がかかった部分と、元の部分のどっち？
+en: The part that was pressed down, or the part that was not?
+
+@15178 シンジ
+ja: どっちもと言えば、どっちもかな
+en: Both, in a way.
+
+@15225 アスカ
+ja: なによ、それ？
+en: What's that supposed to mean?
+
+@15264 シンジ
+ja: ちょっと待って
+en: Hang on a second.
+
+@15364 シンジ
+ja: マヤさん、この現場一帯の航空写真を送ってもらえますか
+en: Maya, could you send me an aerial photo of the whole area around the scene?
+
+@15445 マヤ
+ja: 了解。すぐに転送します
+en: Roger. Sending it right away.
+
+@15672 アスカ
+ja: この写真がなんだって言うのよ？
+en: And what's this photo supposed to tell us?
+
+@15741 シンジ
+ja: よく見て……
+en: Look closely...
+
+@15985 レイ
+ja: ヒトの手形……
+en: A human handprint...
+
+@16054 アスカ
+ja: 加持さんを殺したのは……巨人だって言うの！？
+en: You're saying Kaji was killed by... a giant?!
+
+@16138 シンジ
+ja: うん。そう考えると、この現場の状況はすべて説明がつくんだ。加持さんは、何らかの理由でここに来た。そこに犯人が現れ、気づいた加持さんは自分の頭上に迫る巨大な手を見て後ずさり、発砲した。そして──
+en: Yeah. Think of it that way, and everything at this scene makes sense. Kaji came here for some reason. The killer showed up. Kaji noticed, saw a giant hand coming down at him from overhead, backed away, and fired. And then--
+
+@16362 アスカ
+ja: こんな巨大な犯人って……やっぱり死徒なのね！
+en: A killer that huge... So it IS an Angel!
+
+@16439 レイ
+ja: あるいは、エヴァ
+en: Or an Eva.
+
+@16479 アスカ
+ja: あんたバカぁ？　私たちは昨日の夜なんかにエヴァに乗ってないし、トウジの参号機だって、ドイツに出張中なのよ。この他のどこに、エヴァがあるっていうのよ？
+en: What are you, stupid? We weren't in our Evas last night, and Suzuhara's Unit-03 is away on assignment in Germany. So what other Eva is there?
+
+@16584 レイ
+ja: ……ゼーレのエヴァンゲリオン乙型
+en: ...SEELE's Evangelion Type-B.
+
+@16632 シンジ
+ja: カヲル君が？　それはありえないよ
+en: Kaworu? That's impossible.
+
+@16679 レイ
+ja: どうして？
+en: Why?
+
+@16716 シンジ
+ja: だって、カヲル君はボクたちと同じ、対死徒のエキスパートなんだし。乙型が出動すれば、ネルフ本部にも伝わるはずだよ
+en: Because he's a pro at fighting Angels, just like us. And if the Type-B had launched, NERV HQ would've heard about it.
+
+@16802 レイ
+ja: でも、参号機に取り付いていた虫歯型の死徒のように、エヴァを操ることができる死徒なら……
+en: But if there were an Angel that could control Evas, like the cavity Angel that latched onto Unit-03...
+
+@16877 アスカ
+ja: ……それは……
+en: ...Well...
+
+@16944 シンジ
+ja: とにかく、１度本部へ戻って、よく調べよう
+en: Anyway, let's go back to HQ and look into this properly.

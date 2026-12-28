@@ -1,0 +1,107 @@
+@570 ケンスケ
+ja: 取引の件、忘れないでくれよな！
+en: Don't forget our deal, okay?!
+
+@702 シンジ
+ja: （話せる人なんて……）
+en: (Who would I even talk to here...?)
+
+@782 シンジ
+ja: （…………）
+en: (......)
+
+@868 シンジ
+ja: （話しかけられそうな人は……いないな）
+en: (Anyone I could talk to...? Nope, nobody.)
+
+@975 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+en: (Nobody here I can talk to... That guy I talked to earlier must go to my school, too.)
+
+@1077 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+en: (I'll stop people going by and show them the photo.)
+
+@1172 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+en: (Ayanami... Could it be...? No, I can think about that later. First I have to go after her. She ran off somewhere past SAYYOU, right?)
+
+@1249
+ja: 会話
+en: Talk
+
+@1435 シンジ
+ja: ……これ、あいつの血かな？
+en: ...Could this be that thing's blood?
+
+@1514 ケンスケ
+ja: そう。あいつのさ
+en: Yup. That's its blood, all right.
+
+@1663 シンジ
+ja: 誰？
+en: Who's there?
+
+@1747 ケンスケ
+ja: オレは相田ケンスケ。ただの中学生。それよりキミ、あのバケモノを探してんだろ？
+en: Kensuke Aida, just your average junior high kid. But never mind me. You're looking for that monster, right?
+
+@1840 シンジ
+ja: 知ってるの？
+en: You know about it?
+
+@1884 ケンスケ
+ja: まあね
+en: You could say that.
+
+@1926 シンジ
+ja: ホント？
+en: Really?
+
+@1989 ケンスケ
+ja: オレ、見てたんだよ、キミの戦いっぷり！　いやぁ、すごかったなあ！　カッコよかったぜ！　な、どっちに行ったか教える代わりに、後で事件の話、聞かせてくれないか？
+en: I was watching you fight, man! That was incredible! So cool! Listen, I'll tell you which way it went if you tell me all about the case later. What do you say?
+
+@2122 シンジ
+ja: あ、えっと……うん……
+en: Oh, um... okay...
+
+@2190 ケンスケ
+ja: おっし！　取引成立だな。犯人は藤急の方へ行ったぜ
+en: All right! It's a deal. The killer went toward Tohkyu.
+
+@2269 シンジ
+ja: ありがとう。じゃあ……
+en: Thanks. Well, see you...
+
+@2318 ケンスケ
+ja: 取引の件、忘れないでくれよな！
+en: Don't forget our deal, okay?!
+
+@2535 シンジ
+ja: （血を追っていけば……たしか、藤急の方って言ったっけ）
+en: (If I follow the blood... He did say it went toward Tohkyu, right?)
+
+@2636 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+en: (That's weird... She can't have gotten very far.)
+
+@2750 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+en: (Maybe if I show people the photo I just got, I'll come up with a lead.)
+
+@2853 シンジ
+ja: （今は聞き込みの方が優先だ）
+en: (I should ask around first.)
+
+@2943 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+en: (No need to look around here anymore. I should go after that Ayanami girl now.)
+
+@3003
+ja: 調べる
+en: Examine
+
+@3146 シンジ
+ja: （使えるものなんて持ってないよ）
+en: (I don't have anything I can use.)

@@ -1,0 +1,7 @@
+@1626 [subtitle]
+ja: 順調のようだな
+en: Everything seems to be going smoothly.
+
+@1694 [subtitle]
+ja: ああ
+en: Yes.

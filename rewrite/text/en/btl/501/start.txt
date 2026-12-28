@@ -1,0 +1,39 @@
+@1346 [subtitle]
+ja: ……調べなきゃ
+en: ...I have to look into this.
+
+@1744 シンジ
+ja: （……話すって、エヴァと？何やってんだろ、僕は……）
+en: (...Talk? To an Eva? What am I doing...?)
+
+@1873 シンジ
+ja: ……調べなきゃ
+en: ...I have to look into this.
+
+@1960 リツコ
+ja: エヴァの検査はしておきます。シンジ君は病院へいきなさい
+en: We'll run the tests on the Evas. You go to the hospital, Shinji.
+
+@2026
+ja: 会話
+en: Talk
+
+@2147 シンジ
+ja: （現場……司令執務室に向かわないと）
+en: (The scene... I have to get to the Commander's office.)
+
+@2317 シンジ
+ja: （初号機の臀部に付着したコンクリの粉は、間違いなく執務室に散らばったその破片と材質が一致するだろう）
+en: (The concrete dust on Unit-01's buttocks is bound to match the fragments scattered around the office.)
+
+@2401
+ja: 調べる
+en: Examine
+
+@2624 シンジ
+ja: ……これじゃない…………
+en: ...This isn't it...
+
+@3138 [subtitle]
+ja: コンクリートのカケラだ……やっぱり……
+en: Bits of concrete... I knew it...

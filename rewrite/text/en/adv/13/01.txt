@@ -1,0 +1,119 @@
+@604
+ja: はい、葛城です。ただいま留守にしています。発信音の後に、メッセージをどうぞ
+en: Hi, this is Katsuragi. I can't come to the phone right now. Please leave a message after the tone.
+
+@729 加持
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+en: Katsuragi, it's me. By the time you hear this, I'll probably have caused you a whole lot of trouble. I'm sorry. And...
+
+@813 加持
+ja: 長年かかって、ようやくわかったよ。君を傷つけたのが、誰なのか
+en: It took me years, but I finally know who scarred you.
+
+@874 加持
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+en: I'm sorry. So close all this time, and I never noticed...
+
+@930 加持
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@985 加持
+ja: それから、ペンペンによろしく。じゃっ！
+en: Oh, and say hi to Penpen for me. See ya!
+
+@1116 留守電の音声
+ja: 午前０時２分です
+en: 12:02 a.m.
+
+@1567 カヲル
+ja: 葛城ミサトさん、加持リョウジ殺害事件の重要参考人としてゼーレ本部まで、ご同行願います
+en: Misato Katsuragi, I must ask you to come with me to SEELE HQ as a person of interest in the murder of Ryoji Kaji.
+
+@1669 一同
+ja: えっ……！？
+en: Wha...?!
+
+@1767 シンジ
+ja: どういうこと？
+en: What do you mean?
+
+@1827 カヲル
+ja: 誤解されるような難解なことを言ったつもりはないけど
+en: I don't believe I said anything complicated enough to be misunderstood.
+
+@1905 アスカ
+ja: ゴカイもロッカイもないわ！　加持さんが殺されただなんて、冗談は顔だけにしなさいよ！
+en: Misunderstood, shmisunderstood! Kaji, murdered? Quit joking around! Your face is enough of a joke already!
+
+@1978 カヲル
+ja: ミサトさんの顔を見ても、そういえるかい？
+en: Can you look at Misato's face and still say that?
+
+@2051 ミサト
+ja: え…………
+en: Huh...?
+
+@2103 アスカ
+ja: なに、マジな顔してんのよ……
+en: What's with the serious face...?
+
+@2165 ミサト
+ja: ここで笑えるほど、オトナじゃないのよね……
+en: I guess I'm not grown-up enough to smile through something like this...
+
+@2260 リツコ
+ja: じゃあ、加持君は……
+en: Then Kaji is...
+
+@2317 ミサト
+ja: ……おそらく
+en: ...Most likely.
+
+@2373 アスカ
+ja: ウソ、ウソよ！　加持さんが死んだなんて、信じないわよ！
+en: No... No! You're lying! Kaji's not dead! I don't believe you!
+
+@2452 レイ
+ja: 現場はどこ？
+en: Where is the crime scene?
+
+@2524 カヲル
+ja: 被害者の思い出の場所、といえばわかるかな
+en: A place full of memories for the victim. Does that tell you enough?
+
+@2593 アスカ
+ja: 被害者なんて言い方しないでよ！　私、確かめてくる！
+en: Don't you call him "the victim"! I'm going to go see for myself!
+
+@2695 シンジ
+ja: アスカ！
+en: Asuka!
+
+@2765 ミサト
+ja: シンジ君、追って！
+en: Shinji, go after her!
+
+@2822 シンジ
+ja: でも、ミサトさんは？
+en: But what about you, Misato?
+
+@2880 ミサト
+ja: あたしなら心配いらないわ。何かあったら、ゼーレの拘置所まで来て
+en: Don't worry about me. If anything happens, come find me at the SEELE detention center.
+
+@2977 カヲル
+ja: 同行していただけますね
+en: You will come with me, won't you?
+
+@3063 ミサト
+ja: ええ……レイ、シンジ君。アスカのこと、頼んだわよ
+en: Yes... Rei, Shinji. Look after Asuka for me.
+
+@3258 レイ
+ja: 碇君、私たちも行きましょう
+en: Ikari. We should go too.
+
+@3338 シンジ
+ja: うん……
+en: Right...

@@ -1,0 +1,115 @@
+@425 ミサト
+ja: 私の見た地獄
+en: The hell I saw.
+
+@519 ミサト
+ja: 消せない記憶
+en: A memory I can't erase.
+
+@628 隊員たちの声
+ja: ガフの扉が開くと同時に熱滅却処理を開始
+en: Begin thermal annihilation the moment the Door of Guf opens.
+
+@682 隊員たちの声
+ja: 表面の発光を止めろ！　予定限界値を超えている！
+en: Suppress that surface glow! It's past the projected limit!
+
+@740 隊員たちの声
+ja: 槍だ、槍を引き戻せ！
+en: The Lance! Pull back the Lance!
+
+@785 隊員たちの声
+ja: ＡＴフィールドが、全て解放されていきます
+en: The A.T. Fields are being released! All of them!
+
+@840 隊員たちの声
+ja: コンマ１秒でいい！　やつ自身にアンチＡＴフィールドに干渉可能な、エネルギーを絞り出させるんだ！
+en: Even a tenth of a second will do! Force that thing to put out enough energy of its own to disrupt the Anti-A.T. Field!
+
+@969 加持
+ja: 『シェルターの扉が閉まる直前、あたしはお父さんにオルゴール付きのペンダントを見せた。そして、そのすぐ後、お父さんから血の雨が降ってきた。気付くとお父さんの胸に大きな穴が空いていて、その向こうに、何か恐ろしい影が笑ってた……』と、生存者の少女は語った。当時の担当医の診察記録にはそうある
+en: "Just before the shelter door closed, I showed Dad my music-box pendant. Right after, his blood rained down. Next thing I knew, he had a big hole in his chest, and through it, some horrible shadow was laughing..." That's in the surviving girl's medical record.
+
+@1164 ミサト
+ja: …………
+en: ......
+
+@1439 ミサト
+ja: ……お父さんは、あたしをかばって、死徒に殺された……
+en: ...Dad was shielding me when the Angel killed him...
+
+@1523 加持
+ja: …………
+en: ......
+
+@1559 ミサト
+ja: …………
+en: ......
+
+@1612 加持
+ja: そのオルゴール……救助された時に、キミが握り締めてたっていう……
+en: That music box... They say you were clutching it when you were rescued...
+
+@1676 ミサト
+ja: そう。南極に行く前日、お父さんがくれたの……でも、その日、ケンカしちゃって……お礼も言わずに受け取って……ホントは嬉しかったの……だから、最後にそのことを伝えたくて……お父さんに見せたのよ。だけど……その時、お父さんが笑顔だったのかどうか……どうしても思い出せないの……
+en: Yeah. Dad gave it to me the day before we left for Antarctica... But we had a fight that day, and I never even thanked him... Deep down, I was happy... At the end I wanted him to know, so I showed it to him. But... was he smiling? I just can't remember...
+
+@1842 加持
+ja: そうか……
+en: I see...
+
+@1894 ミサト
+ja: ……あの犯人……あの死徒を見つけ出して、この手で討つまで、あたしのセカンドインパクトは終わらない……
+en: ...Until I find the one who did it... until I find that Angel and kill it with my own hands, my Second Impact won't be over...
+
+@2144 カヲル
+ja: １５年前、南極大陸で発生したセカンドインパクトは、人為的に引き起こされたものだった
+en: The Second Impact that struck Antarctica 15 years ago was brought about by human hands.
+
+@2217 カヲル
+ja: 加持リョウジが命と引き換えに残したマイクロチップは、未曾有の大惨事に人類補完委員会が関与していたことを示していた
+en: Ryoji Kaji gave his life for the microchip he left behind. It showed that the Human Instrumentality Committee had a part in that unprecedented catastrophe.
+
+@2305 カヲル
+ja: シンジ君は、繰り返される死徒事件と人類補完計画の秘密に迫ろうとしている……
+en: Shinji is closing in on the secrets of these recurring Angel cases and the Human Instrumentality Project...
+
+@2374 カヲル
+ja: でも、シンジ君、キミは忘れてるんじゃないのかい？　セカンドインパクトの直前に、キミのお父さんが南極を離れたことを
+en: But aren't you forgetting something, Shinji? Right before Second Impact, your father left Antarctica.
+
+@2907 碇
+ja: シンジ……
+en: Shinji...
+
+@3465 リツコ
+ja: ……あなたにとっては酷かもしれない。でも、この事件を解決できるのは、そして、解決しなくてはならないのはシンジ君、あなたなの……
+en: ...It may be cruel to ask this of you. But you're the one who can solve this case, Shinji. And you're the one who has to...
+
+@3584 シンジ
+ja: ……はい。わかりました
+en: ...Yes. I understand.
+
+@3627 リツコ
+ja: レイ、アスカ、シンジ君のフォローをお願いね
+en: Rei, Asuka, back Shinji up for me, please.
+
+@3703 レイ
+ja: 了解
+en: Understood.
+
+@3737 アスカ
+ja: ……ホントにやらせるつもりなの？
+en: ...You're really going to make him do this?
+
+@3785 リツコ
+ja: やるしかないのよ……シンジ君が生きていくために
+en: There's no other way... not if he's going to go on living.
+
+@3868 リツコ
+ja: ……シンジ君、あなたを信じてるから
+en: ...Shinji, I believe in you.
+
+@3917 シンジ
+ja: はい……
+en: Okay...

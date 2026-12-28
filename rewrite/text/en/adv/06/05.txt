@@ -1,0 +1,31 @@
+@153 アスカ
+ja: 出動前に、言っておくことがあるわ
+en: There's something I want to make clear before we go.
+
+@243 シンジ
+ja: なに？
+en: What?
+
+@314 アスカ
+ja: このヤマは私のヤマよ。したがって、あの死徒は私の獲物ってことね。あんたは手を出すんじゃないわよ？
+en: This is MY case. Which means I get to bag that Angel. So hands off, got it?
+
+@410 シンジ
+ja: アスカ、そんなこと言ってる場合じゃないだろ？　綾波さんやみんなを助けないと
+en: Asuka, this is no time for that! We have to save Ayanami and the others!
+
+@495 アスカ
+ja: ふん、何よ！　そんなにファーストが気になる！？　あんたたち、できてるんじゃないの？
+en: Hmph! You're THAT worried about First?! What, are you two an item or something?
+
+@584 シンジ
+ja: そんなんじゃないよ！
+en: It's not like that!
+
+@642 アスカ
+ja: ムキになっちゃって、バカじゃないの！　とにかく、あのボウリング死徒は、私が倒すわ！　あんたは、サポートよ！
+en: Look at you, getting all worked up! What an idiot! Anyway, I'm the one who's taking down that bowling Angel! You're my backup!
+
+@799 ゲンドウ
+ja: エヴァンゲリオン、発進
+en: Evangelion, launch.

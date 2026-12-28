@@ -1,0 +1,15 @@
+@2330 [subtitle]
+ja: はぁはぁはぁ……
+en: Huff... huff... huff...
+
+@2516 [subtitle]
+ja: やった……の……？
+en: Did you... get it...?
+
+@3593 [subtitle]
+ja: ＡＴフィールド……！
+en: An A.T. Field...!
+
+@9012 [subtitle]
+ja: 来い！
+en: Come on, then!

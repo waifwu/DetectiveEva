@@ -1,0 +1,91 @@
+@257 アスカ
+ja: ……以上、空振りの調査報告でした……ってゆうか、疑わしきは罰するで、壊したほうがいいと思うんですけど？
+en: ...And that's our report: a total washout. If you ask me, though, it's guilty until proven innocent. Shouldn't we just smash those pins?
+
+@366 冬月
+ja: ふふっ……セカンドチルドレンは、ずいぶんと頼もしいな
+en: Heh... The Second Child certainly inspires confidence.
+
+@474 リツコ
+ja: でも、アスカの言うことにも一理あると思います。あの『塔』の破壊許可を、委員会に申請してみたらいかがでしょうか？
+en: Still, I think Asuka has a point. Perhaps we should apply to the Committee for permission to destroy the "Towers"?
+
+@581 冬月
+ja: しかし、あの『塔』が、葛城君が用意した新兵器だという可能性もある。秘密計画ゆえに、葛城君以外は、誰もその実態を知らないんだ
+en: Then again, the "Towers" might be that new weapon Captain Katsuragi has prepared. It's a secret project, so nobody but her knows what it really is.
+
+@678 リツコ
+ja: エヴァ専用円環加速式陽電子アタッチメント試作２０型……通称ポジトロンハンマーよ
+en: That would be the Eva-specific Ring-Accelerated Positron Attachment, Prototype Model 20... better known as the Positron Hammer.
+
+@776 アスカ
+ja: ポジトロンハンマー！？　なんか、カッコイイ～！　ねえねえ、それってどんな武器なの？
+en: Positron Hammer?! Ooh, that sounds so cool! Come on, tell me! What kind of weapon is it?
+
+@870 リツコ
+ja: だから、ミサトしか知らないのよ。どこに隠してあるのかもね。ただ、あの塔がポジトロンハンマーだという可能性は低いわね
+en: That's just it. Only Misato knows what it is, or where it's hidden. Still, I doubt those towers are the Positron Hammer.
+
+@985 冬月
+ja: なぜかね？
+en: Why is that?
+
+@1043 リツコ
+ja: あれがポジトロンハンマーならば、葛城一尉が現場にいるはずですから
+en: If they were, Captain Katsuragi would be at the scene.
+
+@1127 冬月
+ja: ううむ……
+en: Hmm...
+
+@1315 碇
+ja: ……はい……わかりました。すぐに捜査官を派遣します
+en: ...Yes... Understood. I will send investigators immediately.
+
+@1391 碇
+ja: 第壱中学の生徒が行方不明になったとの通報だ。行方不明の生徒は、鈴原トウジ、相田ケンスケ、洞木ヒカリの３名。新吉祥寺ボウルの中から、突然姿を消した
+en: Students from First Junior High have been reported missing. Three of them: Toji Suzuhara, Kensuke Aida and Hikari Horaki. They vanished without warning from inside New Kichijoji Bowl.
+
+@1567 シンジ
+ja: トウジたちが！？
+en: Toji and the others?!
+
+@1609 碇
+ja: 失踪直前、鈴原トウジからネルフ本部の碇シンジあてに電話がかかっている
+en: Just before he disappeared, Toji Suzuhara phoned NERV HQ, asking for Shinji Ikari.
+
+@1700 シンジ
+ja: ボクに？
+en: For me?
+
+@1755 碇
+ja: ああ。私が代わりに出た
+en: Yes. I took the call in your place.
+
+@1823 シンジ
+ja: 父さんが！？
+en: You did, Father?!
+
+@1880 碇
+ja: お前に伝言がある。『ワシら、先に会場に行きます。後から新人を連れてくるように、碇くんに伝えてもらえまへんか？』とのことだ
+en: There is a message for you. "We're goin' on ahead to the lanes. Would ya mind tellin' Ikari to bring the new girl along later?" That is all.
+
+@1995 シンジ
+ja: そうか……アスカの歓迎ボウリング大会、やるつもりだったんだ……
+en: Oh, right... The bowling tournament to welcome Asuka. They were still going through with it...
+
+@2085 アスカ
+ja: ……やっぱり、あのボウリング場、怪しいわね！
+en: ...I knew it. There's something fishy about that bowling alley!
+
+@2165 レイ
+ja: とは限らないわ。ただの失踪事件かも
+en: Not necessarily. It may just be a missing persons case.
+
+@2241 リツコ
+ja: そうね。まずは現場を調べてみないと
+en: True. First we'll have to examine the scene.
+
+@2315 碇
+ja: では出動だ。現時点では通常の家出事件、または料金踏み倒し事件として扱い、とくに現場の封鎖などの措置は取らない
+en: Then move out. For now, we treat those three as ordinary runaways, or as customers who skipped out on the bill. The scene will not be sealed off. No special measures.

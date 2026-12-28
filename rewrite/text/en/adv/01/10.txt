@@ -1,0 +1,87 @@
+@989 シンジ
+ja: …………
+en: ......
+
+@1026 ミサト
+ja: 自分のせいだ、なんて思ってるんでしょ？
+en: You're thinking this is all your fault, aren't you?
+
+@1136 シンジ
+ja: …………
+en: ......
+
+@1173 ミサト
+ja: あなたはよくやったわ。初めてのエヴァで、あそこまでやれたことだけでも、ミラクルなんだから。シドいのは、死徒よ
+en: You did great. Getting that far your very first time in an Eva is a miracle in itself. The Angel's the one who's no angel.
+
+@1298 シンジ
+ja: …………
+en: ......
+
+@1351 ミサト
+ja: ごめん。流して
+en: Sorry. Forget I said that.
+
+@1944 シンジ
+ja: …………
+en: ......
+
+@2026 ミサト
+ja: いい眺めでしょ？
+en: Nice view, isn't it?
+
+@2081 シンジ
+ja: ボクがもっと上手く、エヴァを操縦できていれば、街は……
+en: If I'd handled the Eva better, the city wouldn't...
+
+@2155 ミサト
+ja: あなたがいなければ、この街はなくなってたかもしれない。シンジ君が守ったのよ、この街を
+en: If it weren't for you, this city might not even be here. You saved it, Shinji.
+
+@2244 シンジ
+ja: ……父さんは何か言ってましたか？
+en: ...Did Father say anything?
+
+@2291 ミサト
+ja: …………
+en: ......
+
+@2341 シンジ
+ja: …………
+en: ......
+
+@2376 ミサト
+ja: あなたは立派によくやったわ。自信を持ちなさい
+en: You did a great job, you really did. Have some faith in yourself.
+
+@2444 シンジ
+ja: ……はい
+en: ...Okay.
+
+@2511 シンジ
+ja: ミサトさん
+en: Misato.
+
+@2563 ミサト
+ja: なに？
+en: What is it?
+
+@2613 シンジ
+ja: 死徒って一体何なんですか？　どうして、人間を襲うんですか？
+en: What are the Angels, really? Why do they attack people?
+
+@2688 ミサト
+ja: ……それは、あたしたちにも分からない。きっと、これからの戦いの中で、見えて来るはずよ
+en: ...We don't know either. But there are more battles ahead, and I'm sure it'll start to make sense as we go.
+
+@2776 シンジ
+ja: これからの、戦い……
+en: More battles ahead...
+
+@2833 ミサト
+ja: がんばってね……ちがうな、がんばりましょう、シンジ君
+en: You've got this, okay...? No, that's not it. We've got this, Shinji.
+
+@2905 シンジ
+ja: ……はい、ミサトさん
+en: ...Right, Misato.

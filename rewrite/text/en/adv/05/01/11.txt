@@ -1,0 +1,187 @@
+@693
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@804 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+en: Two people dead yesterday alone... Damn it, I swear I'll find that Angel.
+
+@875 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+en: Ikari, don't rush. It's good that you're determined, but there are things we have to do first.
+
+@957 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+en: ...You're right. Okay, let's start with the two murder scenes from yesterday.
+
+@1090 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@1149 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@1204 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@1278 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@1341 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@1391 シンジ
+ja: ………………
+en: ......
+
+@1481 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@1530 レイ
+ja: うん
+en: Yes.
+
+@1626 レイ
+ja: 現場検証に行きましょう
+en: Let's go examine the scene.
+
+@1677 シンジ
+ja: ２－Ａの教室だったね
+en: Class 2-A, right?
+
+@1815 シンジ
+ja: 病人がいるのにケンカなんかして……
+en: Fighting like that with a patient in the room...
+
+@1875 レイ
+ja: あの２人はいつもあんな感じだわ
+en: Those two are always like that.
+
+@1934 シンジ
+ja: 仲が良いか悪いかわからないね
+en: I can't tell if they get along or not.
+
+@2037 シンジ
+ja: いつまでもここにいても仕方ない。３つの現場をもう１度調べよう
+en: We can't hang around here forever. Let's go over all three scenes again.
+
+@2110 レイ
+ja: そうね。急ぎましょう
+en: Yes. Let's hurry.
+
+@2199 シンジ
+ja: いつまでもここにいても仕方ない。３つの現場をもう１度調べよう
+en: We can't hang around here forever. Let's go over all three scenes again.
+
+@2270 レイ
+ja: そうね。急ぎましょう
+en: Yes. Let's hurry.
+
+@2328
+ja: 会話
+en: Talk
+
+@2453
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@2569 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+en: (This isn't one of yesterday's murder scenes. Looking around here can wait.)
+
+@2690 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@2761 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@2807 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@2941 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+en: (Right now, I should be looking into the new victim.)
+
+@3052 シンジ
+ja: （ドアの向こうからミサトさんとリツコさんの声が聞こえてくる）
+en: (I can hear Misato and Ritsuko on the other side of the door.)
+
+@3124
+ja: 調べる
+en: Examine
+
+@3384 トウジ
+ja: 放せ！　放せ言うとるやろ！　放せや！！
+en: Lemme go! I said lemme go! Get your hands off me!!
+
+@3494 シンジ
+ja: 何してるんですか！
+en: What are you doing to him?!
+
+@3535 トウジ
+ja: 転校生！
+en: New kid!
+
+@3656 トウジ
+ja: いいんちょが大変やってケンスケから連絡もろてん。来てみたら、いいんちょは薬で眠っとったし、あの姉さんが大丈夫や言うもんで、帰るか思ったら……
+en: Kensuke called me up, said Class Rep was in trouble. I get here and she's out cold from some kinda medicine, but the lady in there says she'll be fine, so I figure I'll head home, and then...
+
+@3758 トウジ
+ja: あの渚カヲルがゴツイのぎょーさん連れて来よった。そして言うたんや……いいんちょをナンタラの権限で逮捕するて！
+en: That Kaworu Nagisa guy shows up with a whole pack of huge goons. And he says he's arrestin' Class Rep, by the authority of somethin'-or-other!
+
+@3859 シンジ
+ja: カヲル君が……！
+en: Kaworu...!
+
+@3915 トウジ
+ja: 詰め寄ったら、ジャマや言われてこのザマや。何やねんアイツ、何の権利があっていいんちょを連れてく気やねん！　どつくくらいじゃ済まされへんぞ！！
+en: I got in his face, they said I was in the way, and now look at me. Who the hell does he think he is?! What gives him the right to take Class Rep?! I'll do a lot worse than hit him!!
+
+@4033 レイ
+ja: 彼はゼーレの査察官よ。残念だけど、権利ならあるわ
+en: He is a SEELE inspector. Unfortunately, he does have the right.
+
+@4089 トウジ
+ja: 知ったことかい！　おい転校生、いいんちょは無実やって証明してくれたんやないんか？なんで逮捕なんかされなあかんねん！
+en: Like I give a damn! Hey, new kid, didn't you prove Class Rep was innocent? So why the hell's she gettin' arrested?!
+
+@4193 シンジ
+ja: それは……
+en: Well, I...
+
+@4248 トウジ
+ja: おまえ……何してたんや！
+en: You... What the hell have you been doin'?!
+
+@4308 シンジ
+ja: …………
+en: ......
+
+@4416 トウジ
+ja: クソッ……放せや！！
+en: Damn it... Lemme go!!
+
+@4474 レイ
+ja: 碇君。中へ
+en: Ikari. Inside.
+
+@4544 トウジ
+ja: コラ転校生！　説明せんかい、おまえが捜査してんのやろ！！
+en: Hey, new kid! Start explainin'! You're the one workin' this case, ain'tcha?!
+
+@4635 レイ
+ja: 碇君
+en: Ikari.
+
+@4687 シンジ
+ja: ……ごめん
+en: ...Sorry.

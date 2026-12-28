@@ -1,0 +1,39 @@
+@1077 [subtitle]
+ja: うわぁぁぁぁぁぁッ！！
+en: Aaaaaaaaaaah!!
+
+@1312 [subtitle]
+ja: シンジ君！！
+en: Shinji!!
+
+@1455 [subtitle]
+ja: エントリープラグ射出！！
+en: Eject the Entry Plug!!
+
+@1531 [subtitle]
+ja: 初号機、応答ありません！
+en: No response from Unit-01!
+
+@1956 [subtitle]
+ja: あれは……！？
+en: What's that...?!
+
+@2485 [subtitle]
+ja: 死の遣いよ、汝には冥府が相応しい
+en: Messenger of death, your place is in the underworld.
+
+@3989 [subtitle]
+ja: ハァハァハァハァハァ……
+en: Huff... huff... huff... huff...
+
+@4119 [subtitle]
+ja: どうして……
+en: Why...?
+
+@4304 [subtitle]
+ja: どうしてこんな奴らと戦わなくちゃいけないんだよ
+en: Why do I have to fight these things
+
+@4355 [subtitle]
+ja: 誰かを……犠牲にしてまで……
+en: even if it means... sacrificing somebody...?

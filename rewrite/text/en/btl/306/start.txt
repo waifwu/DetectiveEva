@@ -1,0 +1,83 @@
+@3760 [subtitle]
+ja: どきなさい、バカシンジ！
+en: Out of the way, Stupid Shinji!
+
+@4412 [subtitle]
+ja: うおおおおおおおおおッ！！
+en: Yaaaaaaaah!!
+
+@5823 [subtitle]
+ja: 食らえ、エヴァ・ストラーイク！！
+en: Take this! Eva Striiiike!!
+
+@7432 [subtitle]
+ja: どう、これがセカンドチルドレンの私と
+en: How's that? This is what the Second Child
+
+@7533 [subtitle]
+ja: エヴァ弐号機の実力よ！
+en: and Eva Unit-02 can do!
+
+@7574 [subtitle]
+ja: す、すごい……
+en: W-wow...
+
+@7750 [subtitle]
+ja: ふふ～ん
+en: Heh heh heh.
+
+@7940 [subtitle]
+ja: あんたとはひと味もフタ味も違うのよ
+en: I'm in a whole different league from you.
+
+@7989 [subtitle]
+ja: わかった？
+en: Got it?
+
+@8761 [subtitle]
+ja: アスカ！　危ないっ！
+en: Asuka! Look out!
+
+@9256 [subtitle]
+ja: えっ！？
+en: Huh?!
+
+@9400 [subtitle]
+ja: うわぁぁぁぁぁぁぁぁ！！
+en: Aaaaaaaaah!!
+
+@10557 [subtitle]
+ja: 本日、午後５時５８分
+en: At 5:58 p.m. today,
+
+@10704 [subtitle]
+ja: 新吉祥寺区市街地に出現した死徒を排除するため
+en: NERV moved to eliminate the Angel that appeared in downtown New Kichijoji,
+
+@10754 [subtitle]
+ja: 緊急出動したエヴァンゲリオン初号機、弐号機ですが
+en: scrambling Evangelion Unit-01 and Unit-02,
+
+@11054 [subtitle]
+ja: 死徒の攻撃により２機とも行動不能状態に陥りました
+en: but the Angel's attack left both of them immobilized.
+
+@11737 [subtitle]
+ja: この３０分後
+en: Thirty minutes later,
+
+@11879 [subtitle]
+ja: 初号機はネルフ応急班の手により回収され
+en: Unit-01 was recovered by a NERV emergency crew,
+
+@11926 [subtitle]
+ja: 現在は可動状態にあるとのことですが
+en: and is now said to be operational.
+
+@12077 [subtitle]
+ja: 期待の新型機である弐号機は依然として現場に残され
+en: However, Unit-02, the much-anticipated new model, is still at the scene,
+
+@12129 [subtitle]
+ja: 無残な姿をさらしています
+en: its sorry state on display for all to see.

@@ -1,0 +1,703 @@
+@394 キール
+ja: それでは、これより『碇ゲンドウ死徒審判』を始める
+en: The Angel Trial of Gendo Ikari will now commence.
+
+@490 カヲル
+ja: その前に、本日の裁判に、サポート役をつけることをお許しいただきたい。本件に関して、重要な人物です
+en: Before we begin, may I ask the court's leave to have someone assist me today? A person of great importance to this case.
+
+@588 キール
+ja: よかろう、入廷したまえ
+en: Very well. Let them enter.
+
+@735 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@814 ミサト
+ja: …………
+en: ......
+
+@868 キール
+ja: 碇ゲンドウ、彼女の立会いを認めるか？
+en: Gendo Ikari, do you consent to her presence?
+
+@964 碇
+ja: 拒否できるのか？
+en: Can I refuse?
+
+@1022 キール
+ja: ……ゼーレ査察官・渚カヲル、準備は？
+en: ...SEELE Inspector Kaworu Nagisa, are you prepared?
+
+@1112 カヲル
+ja: 滞りなく
+en: Everything is in order.
+
+@1166 キール
+ja: ネルフ捜査官・碇シンジ
+en: NERV Investigator Shinji Ikari?
+
+@1227 シンジ
+ja: いつでもどうぞ
+en: Ready whenever you are.
+
+@1284 キール
+ja: うむ。では……開廷だ。被告人、証言台へ
+en: Good. Then... court is in session. Let the defendant take the stand.
+
+@1363 キール
+ja: 被告人、碇ゲンドウ。汝には黙秘権が認められている。話したくないこと、答えたくない質問に対しては沈黙をもって答えとすることも認められる。また、汝が当法廷において発言したことは、有利不利を問わず証拠となる。ただし、虚偽の発言を行った場合、偽証罪に問われることがある
+en: Defendant Gendo Ikari. You have the right to remain silent. Should you not wish to discuss a matter or answer a question, you may reply with silence. All you say here becomes evidence, for or against you. But a false statement may bring a charge of perjury.
+
+@1541 碇
+ja: 問題ない
+en: There is no problem.
+
+@1765 カヲル
+ja: 被告人、碇ゲンドウ。あなたは、おととい１０月２０日、深夜０時頃、エヴァンゲリオン初号機を使って加持リョウジを殺害した。間違いありませんか？
+en: Defendant Gendo Ikari. The day before yesterday, October 20, at around midnight, you used Evangelion Unit-01 to murder Ryoji Kaji. Is that correct?
+
+@1906 碇
+ja: 完璧だな
+en: Perfect.
+
+@1960 カヲル
+ja: えっ！？
+en: What?!
+
+@2012 碇
+ja: ゼーレの求めるシナリオとしては、１００点満点だ。しかし、残念だが、私は無実だ
+en: It is exactly the scenario SEELE wants. A perfect score. Unfortunately, I am innocent.
+
+@2100 カヲル
+ja: あなたは加持リョウジを殺害していないと言うのですね？
+en: So you claim that you did not murder Ryoji Kaji?
+
+@2174 碇
+ja: そうだ
+en: I do.
+
+@2227 カヲル
+ja: シンジ君、被告の主張に間違いはありませんか？
+en: Shinji, is the defendant's statement true?
+
+@2323 シンジ
+ja: ……ありません！　ネルフは、被告人・碇ゲンドウの無実を主張します！
+en: ...It is! NERV asserts the innocence of the defendant, Gendo Ikari!
+
+@2428 カヲル
+ja: フッ……それでは、尋問を始めましょう
+en: Heh... Then let us begin the examination.
+
+@2645 カヲル
+ja: 被害者の加持リョウジとあなたはどんな関係ですか？　また、加持リョウジを殺したいと思ったことはありますか？
+en: What was your relationship to the victim, Ryoji Kaji? And did you ever want to kill him?
+
+@2748 碇証言１
+ja: 加持は私の部下だ。有能な男を殺す理由はない
+en: Kaji was my subordinate. I had no reason to kill a capable man.
+
+@2818 カヲル
+ja: 被告人、１０月２０日の０時前後、あなたはどこで何をしていましたか？
+en: Defendant, where were you at around midnight on October 20, and what were you doing?
+
+@2902 碇証言２
+ja: 事件発生時刻の前後は仕事中だった……場所は職務上の秘密だ
+en: Around the time of the incident, I was at work... The location is confidential.
+
+@2979 カヲル
+ja: 殺害現場にあった巨大な手形は誰のものだと思いますか？
+en: A giant handprint was found at the murder scene. Whose do you think it is?
+
+@3056 碇証言３
+ja: 今回の事件に使われた凶器は、おそらくエヴァだ
+en: The murder weapon in this case was most likely an Eva.
+
+@3127 カヲル
+ja: あなたは、そのエヴァを使って被害者を殺しましたか？
+en: Did you use that Eva to kill the victim?
+
+@3203 碇証言４
+ja: 私にエヴァは動かせんよ
+en: I cannot operate an Eva.
+
+@3263 カヲル
+ja: あなたが死徒ならば、エヴァを操れるのではありませんか？
+en: If you were an Angel, you could control an Eva, couldn't you?
+
+@3341 碇証言５
+ja: 私はヒトだ。死徒ではない。故に私は加持を殺してはいない
+en: I am human, not an Angel. Therefore, I did not kill Kaji.
+
+@3417 カヲル
+ja: ……以上です
+en: ...That is all.
+
+@3471 碇
+ja: 待て。ひとつ聞かせて欲しい
+en: Wait. There is one thing I want to know.
+
+@3533 カヲル
+ja: どうぞ？
+en: Yes?
+
+@3585 碇
+ja: なぜ私はここにいるのだ？
+en: Why am I here?
+
+@3646 カヲル
+ja: ……そう来ますか。では、証拠として、被害者が残した留守電メッセージを提出します
+en: ...So that's how you want to play this. Very well. I submit into evidence the voicemail left by the victim.
+
+@3738 カヲル
+ja: 再生します
+en: I'll play it back.
+
+@3793 加持の声
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+en: Katsuragi, it's me. By the time you hear this, I'll probably have caused you a whole lot of trouble. I'm sorry. And...
+
+@3879 加持の声
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+en: It took me years, but I finally know who scarred you.
+
+@3943 加持の声
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+en: I'm sorry. So close all this time, and I never noticed...
+
+@4001 加持の声
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+en: Katsuragi, the truth lives right beside you. Don't hesitate. Just keep going.
+
+@4058 加持の声
+ja: それから、ペンペンによろしく。じゃっ！
+en: Oh, and say hi to Penpen for me. See ya!
+
+@4137 碇
+ja: これがどうした？
+en: What of it?
+
+@4194 カヲル
+ja: ……途中は省きますが、あなたの息子さんは、このメッセージをもって、あなたを重要参考人と考えたのです
+en: ...I'll spare you the steps in between, but it was this message that led your own son to consider you a person of interest.
+
+@4291 碇
+ja: 子供の探偵ごっこでもあるまいし、私を訴えるにはあまりにもお粗末だな
+en: This is not some children's detective game. Your case against me is far too flimsy.
+
+@4373 カヲル
+ja: そのお粗末な探偵ごっこのおかげで、死徒が見つかり、人類が救われて来たという事実をお忘れですか？
+en: Have you forgotten that it was those flimsy little detective games that found the Angels and saved humanity?
+
+@4450 碇
+ja: そうか……ならば、今回もおまえたちの負けだな
+en: Is that so... Then once again, you lose.
+
+@4521 カヲル
+ja: なぜです？
+en: Why is that?
+
+@4574 碇
+ja: あいつらは、私が無実だと言っているのだからな……以上だ
+en: Because those children say that I am innocent... That is all.
+
+@4701 アスカ
+ja: ……司令が全否定してるのに、なんの追求も無しにあっさり終わるなんて、不気味ね
+en: ...The Commander denies everything, and they wrap it up just like that, without even pushing him? That gives me a bad feeling.
+
+@4794 レイ
+ja: こちらの出方を伺っているのかも。碇君、気をつけて
+en: They may be waiting to see what we do. Ikari, be careful.
+
+@4874 シンジ
+ja: うん、わかってる
+en: Yeah, I know.
+
+@4955 キール
+ja: では、ネルフの捜査官、反対尋問を
+en: NERV's investigator may now cross-examine.
+
+@5044 シンジ
+ja: はい……
+en: Yes, sir...
+
+@5350 碇証言１
+ja: 加持は私の部下だ。有能な男を殺す理由はない
+en: Kaji was my subordinate. I had no reason to kill a capable man.
+
+@5419 碇証言２
+ja: 事件発生時刻の前後は仕事中だった……場所は職務上の秘密だ
+en: Around the time of the incident, I was at work... The location is confidential.
+
+@5495 碇証言３
+ja: 今回の事件に使われた凶器は、おそらくエヴァだ
+en: The murder weapon in this case was most likely an Eva.
+
+@5565 碇証言４
+ja: 私にエヴァは動かせんよ
+en: I cannot operate an Eva.
+
+@5624 碇証言５
+ja: 私はヒトだ。死徒ではない。故に私は加持を殺してはいない
+en: I am human, not an Angel. Therefore, I did not kill Kaji.
+
+@5836 碇証言１
+ja: 加持は私の部下だ。有能な男を殺す理由はない
+en: Kaji was my subordinate. I had no reason to kill a capable man.
+
+@5909 シンジ
+ja: 加持さんは有能な部下だったんですね？　加持さんの任務とは、具体的に何だったんですか？
+en: So Kaji was a capable subordinate? What exactly were his duties?
+
+@6002 碇
+ja: 機密事項だ。だが、有能だったことは間違いない
+en: That is classified. But he was certainly capable.
+
+@6076 シンジ
+ja: つまり、あなたにとって必要な人間だった。殺す理由などなかった。そういうことですね？
+en: Then he was someone you needed. You had no reason to kill him. Is that fair to say?
+
+@6168 碇
+ja: 問題ない
+en: I have no problem with that.
+
+@6249 カヲル
+ja: 問題アリ！
+en: I have a problem with that!
+
+@6306 カヲル
+ja: たしかに、加持リョウジはあなたにとって必要な存在だった。しかし、そう思っていたのはあなただけじゃない
+en: True, Ryoji Kaji was someone you needed. But you weren't the only one who needed him.
+
+@6408 シンジ
+ja: どういうこと？
+en: What do you mean?
+
+@6493 ミサト
+ja: 加持リョウジは、特務機関ネルフの特殊監査部に所属すると同時に、日本政府の内務省調査部に所属していた。つまり……二重スパイだったってことよ
+en: Ryoji Kaji worked for NERV's Special Inspections Department, and at the same time for the Japanese Interior Ministry's Investigation Bureau. Meaning... he was a double agent.
+
+@6655 アスカ
+ja: 加持さんが……ダブルスパイ？
+en: Kaji was... a double agent?
+
+@6745 カヲル
+ja: そうさ。加持リョウジは被告にとって都合の悪い情報を掴み、内閣に流そうとした……それを止めるために被告は被害者を殺害した
+en: That's right. Ryoji Kaji got hold of information damaging to the defendant and tried to leak it to the Japanese Cabinet... The defendant murdered him to put a stop to it.
+
+@6857 ミサト
+ja: それが、碇司令にとっての『殺す理由』よ
+en: And there you have Commander Ikari's reason to kill him.
+
+@6928 シンジ
+ja: 父さん……？
+en: Father...?
+
+@6985 碇
+ja: 問題ない
+en: There is no problem.
+
+@7042 ミサト
+ja: （なに、この余裕……）
+en: (Why is he so calm...?)
+
+@7104 碇
+ja: 加持が内閣のスパイであることは、ヤツが日本に来る前から知っていた。いや、それだけではない。ヤツがトリプルスパイであることもわかっていた
+en: I knew Kaji was a spy for the Cabinet before he ever came to Japan. And that is not all. I also knew he was a triple agent.
+
+@7246 シンジ
+ja: トリプルスパイ……？　ネルフと内閣、もうひとつは？
+en: A triple agent...? NERV, the Cabinet... and who else?
+
+@7322 碇
+ja: ゼーレだ
+en: SEELE.
+
+@7449 ミサト
+ja: 加持君が、ゼーレのスパイ……聞いてないわよ、そんなこと！
+en: Kaji, a spy for SEELE...? Nobody told me anything about that!
+
+@7528 碇
+ja: ヤツが外部組織のスパイだというのが殺害の理由であるのなら、内閣にも、あんたたちゼーレにも殺す理由はあるわけだ
+en: If he was killed for spying for an outside organization, then the Cabinet had reason to kill him too, and so did all of you at SEELE.
+
+@7635 ミサト
+ja: ……そんな……
+en: ...No...
+
+@7694 シンジ
+ja: お聞きの通り、加持さんを殺す動機を持っていると考えられるのは、被告人だけとは限りません！
+en: As you've heard, the defendant isn't the only one who could have had a motive to kill Kaji!
+
+@7815 カヲル
+ja: 異議アリ！
+en: Objection!
+
+@7872 カヲル
+ja: 確かに、加持リョウジ殺害の動機を持つ者は、被告人だけではありません。しかし、殺害当日、被害者は何を調べていたのか？　被告人、ご存知ですか？
+en: It's true that the defendant isn't the only one with a motive to murder Ryoji Kaji. But what was the victim investigating on the day he was killed? Defendant, do you happen to know?
+
+@7992 碇
+ja: セカンドインパクトと私についてだ
+en: Second Impact, and me.
+
+@8060 カヲル
+ja: 正確には『セカンドインパクトの真相』と……『葛城博士を殺した犯人』についてですよ
+en: To be precise, "the truth about Second Impact"... and "the one who killed Dr. Katsuragi."
+
+@8152 キール
+ja: 葛城博士を殺害した犯人……？
+en: The one who killed Dr. Katsuragi...?
+
+@8218 カヲル
+ja: そうです。セカンドインパクトを防ごうとした葛城博士を殺した、最初の死徒について……そして、その最重要容疑者は……被告人・碇ゲンドウだったんです！
+en: Yes. The victim was on the trail of the first Angel, which killed Dr. Katsuragi when he tried to prevent Second Impact... And the prime suspect was... the defendant, Gendo Ikari!
+
+@8364 ミサト
+ja: 加持君だけじゃなくて、お父さんまで……
+en: Not just Kaji, but Dad too...
+
+@8442 カヲル
+ja: そうです。あなたは愛する人間を２人も奪われた。同じ犯人によって……
+en: That's right. Two people you loved were taken from you. By the same killer...
+
+@8526 碇
+ja: 憶測の領域を出ていない
+en: That is nothing more than speculation.
+
+@8571 カヲル
+ja: しかし、これが事実だと仮定した場合、ネルフと内閣とゼーレ。もっとも都合が悪いのは？
+en: But let us assume that it is true. NERV, the Cabinet, and SEELE. Which of them would have the most to lose?
+
+@8663 碇
+ja: ネルフ……すなわち私だ
+en: NERV... That is to say, me.
+
+@8726 シンジ
+ja: ！！！
+en: !!!
+
+@8782 カヲル
+ja: お答えありがとうございます。以上です
+en: Thank you for your answer. That is all.
+
+@8852 シンジ
+ja: 父さん、どうしてあんな答えを……
+en: Father, why would you tell them that...?
+
+@9035 碇証言２
+ja: 事件発生時刻の前後は仕事中だった。場所は職務上の秘密だ
+en: Around the time of the incident, I was at work... The location is confidential.
+
+@9114 シンジ
+ja: 具体的に仕事は何をしていたんですか？
+en: What exactly were you working on?
+
+@9183 碇
+ja: 司令としての重要な仕事だ
+en: Important work. The work of a commander.
+
+@9247 シンジ
+ja: 具体的な場所は言えないということでしたが、屋内の仕事か、屋外の仕事か、お答えいただけませんか？
+en: You said you can't tell us exactly where. Could you at least tell us whether it was indoors or outdoors?
+
+@9345 碇
+ja: 屋内だ
+en: Indoors.
+
+@9400 シンジ
+ja: つまり、加持さんの殺害現場であるスイカ畑に行く事は不可能だったということですね？
+en: So it was impossible for you to go to the melon patch where Kaji was murdered. Is that right?
+
+@9491 碇
+ja: その通りだ
+en: Correct.
+
+@9573 カヲル
+ja: 我に異議アリ！
+en: I hereby object!
+
+@9632 カヲル
+ja: 現場に行かなくても、殺害する方法はあります！
+en: There are ways to kill someone without going to the scene!
+
+@9706 シンジ
+ja: 具体的にはどんな方法ですか？
+en: What ways, exactly?
+
+@9772 カヲル
+ja: 可能性はいくらでもある。むしろ、キミたちネルフが『屋内にいると殺害できない』と証明しなくてはならないはずだ。教えてくれないか、シンジ君。屋内にいたら殺害できない理由を
+en: There are any number of possibilities. If anything, it falls to you at NERV to prove that he couldn't have done it from indoors. So won't you tell me, Shinji? Why couldn't he have?
+
+@9906 碇
+ja: そんな証明は不可能で不毛だ
+en: Proving that is impossible. And pointless.
+
+@9971 シンジ
+ja: ちょっと、父さん……
+en: Father, hold on...
+
+@10058 キール
+ja: ゼーレの異議を認める。室内の仕事というだけで、屋外の被害者を殺せなかったとは断言できない
+en: SEELE's objection is sustained. The mere fact that he was working indoors does not establish that he could not have killed a victim outdoors.
+
+@10287 碇証言３
+ja: 今回の事件に使われた凶器は、おそらくエヴァだ
+en: The murder weapon in this case was most likely an Eva.
+
+@10361 シンジ
+ja: 確かに、現場に残された手形はエヴァのものですが、あの手形だけでどのエヴァのものか特定できますか？
+en: It's true that the handprint left at the scene is an Eva's. But can you tell from that handprint alone which Eva it was?
+
+@10460 碇
+ja: エヴァシリーズの手形はすべて同じだ。特定は難しい
+en: The Evas all have the same handprint. It would be difficult to tell.
+
+@10536 シンジ
+ja: それは、ネルフのエヴァに限定されたことですか？
+en: Is that only true of NERV's Evas?
+
+@10610 碇
+ja: ゼーレの乙型も同じ規格だ
+en: SEELE's Type-B is built to the same specifications.
+
+@10674 シンジ
+ja: つまり、あなたとは関係ないところでエヴァが加持さんを殺害する可能性があると？
+en: So an Eva could have killed Kaji without you having anything to do with it?
+
+@10789 カヲル
+ja: 異議アリ！
+en: Objection!
+
+@10846 カヲル
+ja: エヴァ初号機の右手には、被害者の殺害現場にあったスイカの種が握られていました！　その件をどう説明するつもりですか？
+en: A watermelon seed from the murder scene was found in Eva Unit-01's right hand! How do you explain that?
+
+@10955 シンジ
+ja: た、確かに、タネは持ってたけど……誰かが、タネを持って来てエヴァに握らせることだって考えられるよ！
+en: I-it's true, there was a seed in it... But somebody could have carried it over and planted it in the Eva's hand!
+
+@11056 カヲル
+ja: 仮にそうだとして、外部の人間がエヴァのケイジに入れるほど、ネルフの警備は甘いのかい？
+en: Suppose somebody did. Is NERV's security really so lax that an outsider could get into the Evas' Cage?
+
+@11149 碇
+ja: アリ１匹通しはしない
+en: Not even a mouse could get in.
+
+@11211 シンジ
+ja: えっ！
+en: What?!
+
+@11266 カヲル
+ja: つまり、内部の人間がやったことになる。あなたである可能性は非常に高い
+en: Which means it was an inside job. And there's a very good chance that the insider was you.
+
+@11377 キール
+ja: ゼーレの異議を認める。スイカの種は、エヴァ初号機が凶器であることを示す、もっとも有力な手がかりだとする
+en: SEELE's objection is sustained. The watermelon seed is accepted as the strongest evidence that Eva Unit-01 was the murder weapon.
+
+@11480 シンジ
+ja: 父さん……どうして余計なことを……
+en: Father... Why did you have to go and say that...?
+
+@11548 碇
+ja: 問題ない
+en: There is no problem.
+
+@11719 碇証言４
+ja: 私にエヴァは動かせんよ
+en: I cannot operate an Eva.
+
+@11782 シンジ
+ja: あなたは、本件の凶器であるエヴァは動かせない。それはなぜですか？
+en: The murder weapon in this case was an Eva, and you say you can't operate one. Why is that?
+
+@11865 碇
+ja: エヴァとシンクロできないからだ。操縦はおろか、指一本動かすことはできん
+en: Because I cannot synchronize with one. I could not get it to lift a finger, let alone pilot it.
+
+@11978 ミサト
+ja: 異議アリ！
+en: Objection!
+
+@12036 ミサト
+ja: 適格者以外にも、エヴァを動かすことは可能です！　ダミーシステムを使えば！
+en: It IS possible for someone who isn't a qualified pilot to operate an Eva! By using the Dummy System!
+
+@12124 シンジ
+ja: ダミーシステム……何ですか、それは！？
+en: The Dummy System... What's that?!
+
+@12196 ミサト
+ja: 適格者が存在しなくてもエヴァを操作することができるシステム。あなたも知ってるはずよ。ちなみに適格者のパーソナルを移植したダミープラグには、クローンが……
+en: It's a system that can operate an Eva with no qualified pilot at all. You should know that yourself. And incidentally, inside the Dummy Plug, which has a qualified pilot's personality transplanted into it, there are clones--
+
+@12362 ミサト
+ja: えっ……？
+en: Huh...?
+
+@12444 キール
+ja: それ以上の説明は不要だ。パイロットなしで操縦可能だというゼーレの主張を認める
+en: Any further explanation is unnecessary. The court accepts SEELE's claim that an Eva can be operated without a pilot.
+
+@12534 シンジ
+ja: …………
+en: ......
+
+@12589 碇
+ja: 先日の参号機暴走事件の直後から、ダミーシステムは封印されている
+en: The Dummy System has been sealed ever since Unit-03 went berserk the other day.
+
+@12697 カヲル
+ja: あなたが密かに封印を解くことは不可能ですか？
+en: Couldn't you have broken that seal in secret?
+
+@12770 碇
+ja: 可能だ。理論上は
+en: It is possible. In theory.
+
+@12830 シンジ
+ja: ……でも、エヴァが起動したという記録はＭＡＧＩには残っていませんでした。これは何を意味しているのですか？
+en: ...But there was no record in the MAGI of any Eva being activated. What does that mean?
+
+@12933 碇
+ja: 昨晩、エヴァは動いていないと言うことだ
+en: It means that no Eva moved that night.
+
+@13004 カヲル
+ja: 待った！
+en: Hold it!
+
+@13042 カヲル
+ja: ＭＡＧＩはコンピューターです。その記録を改ざんすることもできるのではありませんか？
+en: The MAGI are computers. Couldn't their records be tampered with?
+
+@13134 碇
+ja: ……可能だ。だが、私にはできん
+en: ...It is possible. But not for me.
+
+@13201 カヲル
+ja: 誰ならできますか？
+en: For whom, then?
+
+@13261 碇
+ja: ネルフ本部技術開発部技術局１課の赤木リツコ博士、ただ１人だ。だが、仮に私が犯人だとして、殺人の手助けをするほど彼女は愚かではない
+en: Dr. Ritsuko Akagi of Technical Bureau Section One, Technology Development Department, NERV HQ. No one else. But even if I were the killer, she would not be foolish enough to assist in a murder.
+
+@13378 ミサト
+ja: 異議アリ！
+en: Objection!
+
+@13436 ミサト
+ja: 司令のためなら、殺人の手助けぐらいするんじゃありませんか？
+en: Assist in a murder? Don't you think she'd do a little thing like that for you, Commander?
+
+@13516 碇
+ja: なぜだ？
+en: Why would she?
+
+@13573 ミサト
+ja: ご自分の胸に聞いてみたらいかがですか？　それとも、リツコに直接尋ねたほうがいいかしら？　ご子息の面前で、問題ないとおっしゃるなら、ですけど
+en: I think you know the answer to that perfectly well. Or would you rather we asked Ritsuko directly? Right here, in front of your son... if you have no problem with that, of course.
+
+@13693 碇
+ja: 赤木君が改ざんしたとして、彼女がその痕跡を残すと思うか？
+en: If Dr. Akagi did tamper with the records, do you think she would leave any trace of it?
+
+@13774 ミサト
+ja: ふっ……つまり、痕跡を残さずに消したということ。語るに落ちたわね、司令
+en: Heh... So she erased it all and covered her tracks. You've just given yourself away, Commander.
+
+@13860 碇
+ja: 痕跡を残さずにＭＡＧＩの記録を改ざんすることも理論上は可能だ、と言っているにすぎない
+en: I am merely saying that, in theory, it is possible to tamper with the MAGI's records without leaving a trace.
+
+@13980 カヲル
+ja: それで十分ですよ。ＭＡＧＩの記録を改ざんした可能性がある。すなわち、エヴァ初号機が起動した可能性がある。そうなりますよ
+en: That's all we need. The MAGI's records may have been tampered with. It follows that Eva Unit-01 may have been activated.
+
+@14090 碇
+ja: すべては可能性の話だ
+en: We are speaking only of possibilities.
+
+@14152 シンジ
+ja: 父さん、ボクの前で出来ない話って何なの？
+en: Father, what is it you can't say in front of me?
+
+@14223 碇
+ja: ……問題ない。審判を続けろ
+en: ...There is no problem. Continue the trial.
+
+@14288 シンジ
+ja: は、はい……
+en: Y-yes...
+
+@14479 碇証言５
+ja: 私はヒトだ。死徒ではない。故に私は加持を殺してはいない
+en: I am human, not an Angel. Therefore, I did not kill Kaji.
+
+@14558 シンジ
+ja: あなたは人間ですか
+en: Are you a human being?
+
+@14618 碇
+ja: 間違いなく人間だ
+en: Without question, I am human.
+
+@14704 ミサト
+ja: 異議アリ！
+en: Objection!
+
+@14762 ミサト
+ja: 被告人は純粋な人間ではありません！
+en: The defendant is not purely human!
+
+@14856 キール
+ja: どういうことかね？
+en: What do you mean by that?
+
+@14918 ミサト
+ja: 被害者の加持リョウジがドイツから日本に来た際、彼はある物も運んできました。それは、再生された『最初の人間・アダム』……そのアダムは今どこにあるのか？　確かな情報筋によれば、碇司令の手の中にあるはずです！
+en: When the victim, Ryoji Kaji, came to Japan from Germany, he brought something with him. The regenerated "first human, Adam"... So where is that Adam now? According to a reliable source, it should be in Commander Ikari's hands!
+
+@15071 シンジ
+ja: 被告人はネルフの司令官です。部下であった被害者が運んできた重要資料を所持していてもおかしくありません！
+en: The defendant is the commander of NERV, and the victim worked for him. There's nothing strange about him having important material the victim brought over!
+
+@15175 ミサト
+ja: その手の中じゃないわ！　文字通り、碇司令の手の中に融合して、新たな生物……死徒として変異しつつある、そう言ってるのよ！
+en: Not THAT kind of "in his hands"! I mean literally IN his hand! Adam has fused with it and is mutating into a new creature... into an Angel! That's what I'm telling you!
+
+@15285 碇
+ja: 拒否する
+en: I refuse.
+
+@15342 ミサト
+ja: あなたが死徒でないのなら、手袋を外せるはずよ！
+en: If you're not an Angel, you should be able to take off your gloves!
+
+@15416 碇
+ja: やけどの跡がかなりひどい。あまり見せたくない
+en: The burn scars are quite severe. I would rather not show them.
+
+@15491 ミサト
+ja: 見せなさいよ！
+en: Show us!
+
+@15549 碇
+ja: 私はヒトだ。それ以上でもそれ以下でもない
+en: I am human. Nothing more, nothing less.
+
+@15622 ミサト
+ja: 碇司令！
+en: Commander Ikari!
+
+@15714 キール
+ja: そこまでだ
+en: That will do.
+
+@15770 碇
+ja: …………
+en: ......

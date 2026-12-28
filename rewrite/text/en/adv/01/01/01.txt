@@ -1,0 +1,63 @@
+@359 シンジ
+ja: （怖いけど……行かなくちゃ！）
+en: (I'm scared... but I have to go!)
+
+@717 シンジ
+ja: （誰もいない……）
+en: (Nobody's here...)
+
+@791 シンジ
+ja: （何か知っていそうな人はいないみたいだ……）
+en: (Doesn't look like anyone here would know anything...)
+
+@888 シンジ
+ja: （話しかけられそうな人は……いないな）
+en: (Anyone I could talk to...? Nope, nobody.)
+
+@995 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+en: (Nobody here I can talk to... That guy I talked to earlier must go to my school, too.)
+
+@1097 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+en: (I'll stop people going by and show them the photo.)
+
+@1192 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+en: (Ayanami... Could it be...? No, I can think about that later. First I have to go after her. She ran off somewhere past SAYYOU, right?)
+
+@1269
+ja: 会話
+en: Talk
+
+@1431 シンジ
+ja: （血の跡がまだ乾いてない……あれはなんだったんだろう？）
+en: (The blood hasn't even dried yet... What was that thing?)
+
+@1524 シンジ
+ja: （早く後を追った方がいい気がする）
+en: (I think I'd better hurry and go after it.)
+
+@1615 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+en: (That's weird... She can't have gotten very far.)
+
+@1729 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+en: (Maybe if I show people the photo I just got, I'll come up with a lead.)
+
+@1832 シンジ
+ja: （今は聞き込みの方が優先だ）
+en: (I should ask around first.)
+
+@1922 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+en: (No need to look around here anymore. I should go after that Ayanami girl now.)
+
+@1982
+ja: 調べる
+en: Examine
+
+@2125 シンジ
+ja: （使えるものなんて持ってないよ）
+en: (I don't have anything I can use.)

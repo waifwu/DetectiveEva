@@ -1,0 +1,335 @@
+@5121 シンジ
+ja: （静かだ……誰もいない）
+en: (It's so quiet... Nobody's here.)
+
+@5203 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+en: Shinji, the Angel can wait. Right now, finding survivors comes first.
+
+@5246 シンジ
+ja: わかりました
+en: All right.
+
+@5322 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+en: (Maybe I should go back to where I found Aoi.)
+
+@5411 シンジ
+ja: 誰かいませんか！
+en: Is anybody here?!
+
+@5457 シンジ
+ja: （……反応なしっと）
+en: (...Nope. No answer.)
+
+@5579 ケンスケ
+ja: くそおおおぉぉぉ！　まさかパットだったなんて……僕の純真な心はズタズタだ！
+en: Damn iiiit! Padding! It was padding all along! My pure, innocent heart's been ripped to shreds!
+
+@5660 シンジ
+ja: 純真かな……？
+en: Pure...?
+
+@5712 ケンスケ
+ja: いや、待てよ！　パットはパットで……ありか！？
+en: No, wait! Maybe padding... has a charm all its own?!
+
+@5780 ケンスケ
+ja: 胸を大きく見せたいと言うあの綾波らしくない行為がギャップとなって……
+en: Ayanami, trying to make her chest look bigger... It's so unlike her, and that's exactly what makes it so...
+
+@5858 シンジ
+ja: （……もういいや。放っておこう）
+en: (...Forget it. I'll just leave him alone.)
+
+@5966 シンジ
+ja: （……もう放っておこう）
+en: (...I'm leaving him alone.)
+
+@6038 シンジ
+ja: （静かだ……人の気配もない）
+en: (It's so quiet... Not a soul around.)
+
+@6183 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@6288 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I can't be messing around here! I have to get to the science lab!)
+
+@6408 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+en: (10 o'clock... Damn. Can I really pull this off by then?)
+
+@6506 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+en: (No. I can't think like that. Ayanami's life depends on this.)
+
+@6614 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+en: (I'm going to get my hands on some proof, no matter what.)
+
+@6694 シンジ
+ja: （誰かから話を聞こう。それが１番の情報になる）
+en: (I should talk to somebody. That'll tell me more than anything else.)
+
+@6792 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@6893 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+en: (I've talked to just about everybody. Now I just need something to back up what they told me.)
+
+@7013 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@7113 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@7214 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@7301 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@7398 シンジ
+ja: （病院に行こう。本部の誰かに聞いてみよう……）
+en: (I'll head for the hospital. Maybe somebody at HQ can point me in the right direction...)
+
+@7446
+ja: 会話
+en: Talk
+
+@7790 シンジ
+ja: （特に目に付くものはないなぁ）
+en: (Nothing here really catches my eye.)
+
+@7894 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+en: (...Doesn't look like anyone's here. I have to find the survivors soon, or the Angel's going to...)
+
+@7990 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+en: (More people will die... No. I won't let that happen!)
+
+@8092 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+en: (Nothing much here. I should go back to where I found Aoi.)
+
+@8189 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
+en: (I don't see any leads on Ayanami or the Angel here... It might be faster to just ask somebody.)
+
+@8332 シンジ
+ja: （とりあえず、廊下に異常はなさそうだ）
+en: (Well, the hallway looks normal, at least.)
+
+@8405 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+en: (I wonder if Aoi's okay... She's supposed to be resting in the infirmary...)
+
+@8575 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@8680 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I don't have time to look around! I have to get to the science lab!)
+
+@8804 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+en: (Checking things one by one will take forever. I'll ask somebody about the case.)
+
+@8907 シンジ
+ja: （今は聴取に専念した方がいいよ）
+en: (I'd better stick to questioning people right now.)
+
+@8998 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@9100 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+en: (...This whole school seems to be full of security cameras.)
+
+@9172 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+en: (There's one hanging here, too. It's like a black eyeball with a piercing red light...)
+
+@9241 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+en: (...That's it! If one of the cameras caught Natsuko Kako...!)
+
+@9332 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+en: (Where do they keep the footage, though? I doubt it's in the AV room...)
+
+@9410 シンジ
+ja: （やっぱり、あそこになるのかな？）
+en: (I guess there's only one place it could be...)
+
+@9521 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@9621 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@9722 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@9809 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@9906 シンジ
+ja: （病院に行こう。本部の誰かに聞いてみよう……）
+en: (I'll head for the hospital. Maybe somebody at HQ can point me in the right direction...)
+
+@9954
+ja: 調べる
+en: Examine
+
+@10325 ケンスケ
+ja: おい碇、メガネ、ちゃんとアオイ先生に返したんだろうな？
+en: Hey, Ikari. The glasses. You did give them back to Ms. Aoi, right?
+
+@10426 シンジ
+ja: うん、返したよ。でも、メガネ使ってなかったよ。そんなに目が悪くないのかなぁ
+en: Yeah, I did. But she wasn't wearing them. Maybe her eyes aren't really that bad?
+
+@10496 ケンスケ
+ja: そんなことないさ。かなりのド近眼だぜ
+en: Are you kidding? She's super nearsighted!
+
+@10546 シンジ
+ja: もしかしたら、コンタクトに変えるつもりかもね
+en: Maybe she's thinking of switching to contacts.
+
+@10601 ケンスケ
+ja: ないない！　いいか、アオイ先生はな、昔、事故で失明寸前になって、大手術をしたんだ。だから、コンタクトは使えないんだ。だからこそ、アオイ先生の素顔というのは本当に貴重なんだよ
+en: No way! Listen. Years ago, Ms. Aoi was in an accident and nearly lost her sight. She had to have major surgery. That's why she can't wear contacts. And that's why a glimpse of Ms. Aoi without her glasses is such a rare treasure!
+
+@10734 シンジ
+ja: うーん……
+en: Hmm...
+
+@10909 ケンスケ
+ja: ああ、メガネも捨てがたいけど、素顔もイイよなぁ～
+en: Aah... The glasses are hard to beat, but she's sooo gorgeous without them, too...
+
+@10981 シンジ
+ja: そんなに違うかな？
+en: Does it really make that much difference?
+
+@11039 ケンスケ
+ja: バカ！　おまえは何にも分かってないな！　見ろ、この写真を！
+en: You idiot! You don't get it at all! Here, look at these photos!
+
+@11278 シンジ
+ja: これは……
+en: These are...
+
+@11331 ケンスケ
+ja: 昨日撮ったアオイ先生の写真だ。ほら、比べてみるとわかるだろ？　どっちもすばらしいって……
+en: The photos I took of Ms. Aoi yesterday. Look at them side by side. Now do you get it? They're both magnificent...
+
+@11423 シンジ
+ja: ……ううん……アレ？　これ……この奥に写ってるのって誰かな？
+en: ...Hmm... Huh? In this one... Who's that, way in the background?
+
+@11546 ケンスケ
+ja: さあ、誰かな？
+en: Huh. Who IS that? Beats me.
+
+@11601 シンジ
+ja: キミ、見てないの？　現場にいたんだろう？
+en: Didn't you see who it was? You were right there, weren't you?
+
+@11654 ケンスケ
+ja: 愛は盲目って言うだろう？　アオイ先生以外の女なんて、見えてても覚えてないって
+en: You know what they say: love is blind. Any woman who isn't Ms. Aoi goes in one eye and out the other.
+
+@11739 シンジ
+ja: ちょっと、拡大してみてよ
+en: Can you blow it up a little?
+
+@11800 ケンスケ
+ja: あ、ああ……
+en: Uh, sure...
+
+@11994 シンジ
+ja: この顔は……！！
+en: That face...!!
+
+@12051 ケンスケ
+ja: あれ、これ殺された子じゃないか！？
+en: Hey, isn't this the girl who was killed?!
+
+@12115 シンジ
+ja: 見つけた！！　これで、綾波さんを助けられるかもしれない！！
+en: This is it!! This could save Ayanami!!
+
+@12193 ケンスケ
+ja: 綾波を助ける？　どうなってんの？
+en: Save Ayanami? What's going on?
+
+@12256 シンジ
+ja: とにかく、この画像は証拠としてもらっていくよ！
+en: Never mind that now! I'm taking this picture as evidence!
+
+@12328 ケンスケ
+ja: 何言ってんだよ！　貴重なアオイ先生の写真を渡せるもんかよ！　そんな権利、オマエにはない！
+en: What are you talking about?! These are priceless photos of Ms. Aoi! No way am I giving them up! You don't have the right!
+
+@12404 シンジ
+ja: あるよ！　その証拠にコレがある！
+en: Yes, I do! And here's the proof!
+
+@12539 ケンスケ
+ja: そ、それは……！　幻のネルフ手帳！
+en: Th-that's...! The legendary NERV ID!
+
+@12588 シンジ
+ja: 苦情はネルフまでどうぞ！
+en: Direct all complaints to NERV!
+
+@12917 ミサト
+ja: ♪証言よ、審判に勝て！　どうもでした～
+en: ♪ O testimony, go win this trial! Thank you, thank you!
+
+@13006 キール
+ja: たっぷりフルコーラスを聞いてしまったが、この歌が本件とどう関係するというのだ……
+en: We have now endured every last verse of that song. And what bearing, precisely, does it have on this case...?
+
+@13095 ミサト
+ja: ふ、ふふっ……それは、審判の過程で明らかになるわ……
+en: H-heh heh... That will become clear in the course of the trial...
+
+@13170 カヲル
+ja: ミサトさん……憐れですね……そんな見え透いたウソで、時間稼ぎをするのはあなたの価値を下げるだけですよ？
+en: How pitiful, Misato... Such transparent lies, merely to stall for time. You only cheapen yourself, you know.
+
+@13270 ミサト
+ja: あたしの価値なんていくら下がったっていいわ！　この審判で勝てさえすれば安いものよ！　むしろおつりが来るわね！
+en: I don't care how cheap I get! As long as we win this trial, it's a bargain! Heck, I'd even come out ahead!
+
+@13373 レイ
+ja: …………
+en: ......
+
+@13426 ミサト
+ja: それはともかく、ちょっとだけ私の話を聞いてください。ある日、お隣のスミスさんちの庭に大きなクマが……
+en: Anyway, may I have your attention for just a minute? So one day, there's this huge bear in our neighbor Mr. Smith's yard...
+
+@13592 シンジ
+ja: あとは、死徒に襲われたネルフ隊員さんに、この写真を見せて、裏が取れれば、綾波さんを救えるはずだ。病院へ行かなきゃ……
+en: Now I just have to show this photo to the NERV guard the Angel attacked. If he can back me up on this, I should be able to save Ayanami. I have to get to the hospital...

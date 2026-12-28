@@ -1,0 +1,151 @@
+@227 シンジ
+ja: リツコさん……マヤさん……何してるんですか？
+en: Ritsuko... Maya... What are you doing?
+
+@321 マヤ
+ja: 今回の事件が解決するまで、初号機を封印するよう命令が出たの……
+en: We've been ordered to seal Unit-01 until this case is solved...
+
+@399 シンジ
+ja: ボク、エヴァに乗りたいんですけど……
+en: I'd like to get in the Eva...
+
+@470 リツコ
+ja: 今は、許可は出せないわ……
+en: I can't give you permission right now...
+
+@515 シンジ
+ja: そうですか……ミサトさんは……？
+en: Oh... What about Misato...?
+
+@563 リツコ
+ja: まだゼーレで事情聴取を受けてるわ
+en: She's still being questioned at SEELE.
+
+@627 シンジ
+ja: そうですか……でも、ミサトさんは、お父さんが生きてたんですよね？　よかったですね……
+en: Oh... At least her father turned out to be alive, right? I'm happy for her...
+
+@701 リツコ
+ja: …………
+en: ......
+
+@1895 マヤ
+ja: えっ！？　どうして、エヴァが！？？　信じられない……！
+en: What?! Why is the Eva...?! I don't believe it...!
+
+@1994 青葉
+ja: どうした？　あっ、エヴァが！？
+en: What's wrong? Wait, the Eva's...?!
+
+@2077 リツコ
+ja: どういうこと？　起動状況をモニタして！
+en: What's going on? Monitor its activation status!
+
+@2219 ３人
+ja: はい！
+en: Yes, ma'am!
+
+@2392 日向
+ja: エヴァ初号機のステータスを確認！！
+en: Checking Eva Unit-01's status!
+
+@2486 マヤ
+ja: うそ……シンクロ率が、２００％を超えてる……！？
+en: No way... The sync rate is over 200%...?!
+
+@4788 リツコ
+ja: これがシンクロ率４００％の正体……
+en: So this is what a 400% sync rate really means...
+
+@4879 アスカ
+ja: そんな……シンジはどうなったのよ？
+en: No... What happened to Shinji?
+
+@4943 リツコ
+ja: エヴァ初号機に取り込まれてしまったわ……
+en: He's been absorbed into Eva Unit-01...
+
+@5015 レイ
+ja: 碇君を救うことはできないの？
+en: Is there no way to save Ikari?
+
+@5108 リツコ
+ja: ……シンジ君は今、個としての自我境界線を失い、原始の状態……すなわち、生命のスープとなっているの
+en: ...Shinji has lost the ego boundary that made him an individual and returned to a primordial state... In other words, he's dissolved into the soup of life.
+
+@5188 リツコ
+ja: シンジ君を救う手立てはただひとつ。サルベージ……
+en: There's only one way to save him. Salvage...
+
+@5278 アスカ
+ja: サルベージ……？
+en: Salvage...?
+
+@5318 リツコ
+ja: エヴァとのシンクロ率を任意に変動させ、生命のスープの中で身体を再構築し、精神を定着させる作業よ
+en: We manipulate his sync rate with the Eva, rebuild his body from the soup of life, and anchor his mind in that body.
+
+@5417 冬月
+ja: 勝算はあるのかね？　ユイ君の時は、失敗に終わったのだよ
+en: What are our chances? When we tried it with Yui, we failed.
+
+@5514 リツコ
+ja: それは知っています。でも、碇司令を失った今、シンジ君まで失うわけにはいきません。時間をかけて、確実に彼を回収する方向で作業を……
+en: I know that. But now that we've lost Commander Ikari, we can't afford to lose Shinji, too. We'll take all the time we need and make sure we get him back...
+
+@5664 ミサト
+ja: そんなヒマはないわ
+en: There's no time for that.
+
+@5747 リツコ
+ja: ミサト？
+en: Misato?
+
+@5783 ミサト
+ja: 父の……葛城博士の死徒審判が、明日行われることに決まったわ。シンジ君の力が必要なの。時間がないのよ
+en: My father's... Dr. Katsuragi's Angel Trial has been set for tomorrow. I need Shinji's help. We're out of time.
+
+@5864 リツコ
+ja: でも、どうやったって明日には間に合わないわ。ムリよ
+en: But there's no way we can be ready by tomorrow. It's impossible.
+
+@5936 ミサト
+ja: それを可能にするのが科学でしょうに！　あんたのお得意な科学で、今すぐシンジ君をここに戻しなさいよ！
+en: Isn't that what science is for, making the impossible possible?! You're the great scientist, so get Shinji back here right now!
+
+@6185 ミサト
+ja: ！！！
+en: !!!
+
+@6244 リツコ
+ja: ……自分の都合で敵に回っておきながら、今度はシンジ君の力が必要だから無理やりにでもエヴァから連れ戻せ？　シンジ君はあなたのオモチャじゃないのよ！
+en: ...You turned on us when it suited you. Now you need Shinji's help, so I'm supposed to drag him out of the Eva by force? Shinji is not your toy!
+
+@6348 ミサト
+ja: リツコ……
+en: Ritsuko...
+
+@6385 リツコ
+ja: 辛いのは、あなただけじゃないわ！
+en: You're not the only one who's hurting!
+
+@6493 リツコ
+ja: あなただけじゃ……ないのよ……
+en: You're not... the only one...
+
+@6540 ミサト
+ja: ごめんなさい……あたし……
+en: I'm sorry... I...
+
+@6585 リツコ
+ja: ……やるだけは、やるわ
+en: ...I'll do what I can.
+
+@6643 ミサト
+ja: えっ……！？
+en: Really...?!
+
+@6681 リツコ
+ja: 暴走事件の直後から、将来的にサルベージが必要になった時に備えて、準備をすすめておいたのよ。それを使って、やるだけのことは、やってみるわ
+en: I started making preparations right after that Eva went berserk, in case we ever needed to attempt a salvage. I'll use what I've set up and try everything I can.

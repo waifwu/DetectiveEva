@@ -1,0 +1,227 @@
+@152 キール
+ja: それでは、碇ゲンドウの死徒審判を再開する
+en: The Angel Trial of Gendo Ikari will now resume.
+
+@245 カヲル
+ja: その必要はありません
+en: That won't be necessary.
+
+@306 キール
+ja: なに？
+en: What?
+
+@358 カヲル
+ja: 碇ゲンドウ氏の死徒審判の取り下げを求めます！
+en: I move that the charges against Mr. Gendo Ikari be withdrawn!
+
+@456 ミサト
+ja: ちょっと、どういうことなの！？
+en: Hey, what's going on?!
+
+@520 キール
+ja: 説明したまえ
+en: Explain yourself.
+
+@575 カヲル
+ja: 我々の捜査の過程で重大なミスがありました。碇ゲンドウ氏を死徒だとし、逮捕したのはボクの勇み足でした
+en: A grave error was made in the course of our investigation. In declaring Mr. Gendo Ikari an Angel and arresting him, I overstepped.
+
+@676 ミサト
+ja: ちょっと、あ、あんた本気で言ってるの？
+en: Wait, a-are you serious?
+
+@751 カヲル
+ja: ボクの仕事は無実の人間を殺すことじゃない！
+en: Killing innocent people is no part of my job!
+
+@804 ミサト
+ja: …………
+en: ......
+
+@857 キール
+ja: 渚カヲル、今ならまだ審判を再開できるが？
+en: Kaworu Nagisa, it is not yet too late. Shall the trial resume?
+
+@950 カヲル
+ja: その必要はありません
+en: That won't be necessary.
+
+@1009 キール
+ja: 碇シンジ、汝らの意見を聞かせて欲しい……
+en: Shinji Ikari, the court wishes to know where your side stands...
+
+@1102 シンジ
+ja: 異論はありません。もともとボクたちは被告の無罪を主張しているんですからね！
+en: We have no objection. After all, we've been saying from the start that the defendant is innocent!
+
+@1188 キール
+ja: ううむ……
+en: Hrrm...
+
+@1242 カヲル
+ja: どうされましたキール委員長。あるいは、碇ゲンドウ氏の審判を続けることで、別の何かを引き出そうとされているなんてことはありませんよね？
+en: Is something the matter, Chairman Keel? Surely there wasn't something else you hoped to get out of continuing Mr. Ikari's trial?
+
+@1357 キール
+ja: …………
+en: ......
+
+@1426 キール
+ja: ……渚カヲルの申し立てを認める。本件、死徒審判は無効。被告人・碇ゲンドウは無罪として、即時釈放とする
+en: ...Kaworu Nagisa's motion is granted. This Angel Trial is hereby void. The defendant, Gendo Ikari, is cleared of all charges and shall be released immediately.
+
+@1548 碇
+ja: …………
+en: ......
+
+@1626 シンジ
+ja: やったぁ！
+en: Yes!
+
+@1687 アスカ
+ja: やったわね、シンジ！
+en: You did it, Shinji!
+
+@1729 シンジ
+ja: うん！
+en: Yeah!
+
+@1806 ミサト
+ja: こんなの納得できません！　一体何があったって言うのよ！
+en: You can't expect me to accept this! What the hell happened?!
+
+@1889 カヲル
+ja: 何もなかった。故にこの審判は無効となったんですよ
+en: Nothing happened. That is precisely why this trial is now void.
+
+@1945 ミサト
+ja: 白々しい事を！　カヲル、シンジ君、あんたたち裏で取引したのね！　汚いわよ！
+en: Don't give me that! Kaworu, Shinji, you two made a backroom deal! That's playing dirty!
+
+@2014 カヲル
+ja: ミサトさん、審判は終わったんです。これ以上は見苦しいだけですよ。行きましょう
+en: Misato, the trial is over. Anything more would only be unseemly. Let's go.
+
+@2138 ミサト
+ja: …………
+en: ......
+
+@2268 シンジ
+ja: …………
+en: ......
+
+@2423 シンジ
+ja: 父さん……
+en: Father...
+
+@2479 碇
+ja: よくやったな、シンジ
+en: Well done, Shinji.
+
+@2536 シンジ
+ja: 父さん……ボクは……ボクは……
+en: Father... I... I...
+
+@2618 アスカ
+ja: あーあ、男のクセに泣いちゃってさ
+en: Oh, jeez. Crying your eyes out? And you call yourself a man.
+
+@2686 レイ
+ja: …………これが涙……私、泣いているの？
+en: ...Are these tears...? Am I... crying?
+
+@2754 アスカ
+ja: でも、よかったですね、司令
+en: But hey, I'm glad it worked out, Commander.
+
+@2835 碇
+ja: ああ……
+en: Yes...
+
+@2937 ミサト
+ja: 碇司令……あたしは諦めない……お父さんを殺し、加持君を殺した犯人を、必ず追い詰めてみせるわ！
+en: Commander Ikari... I'm not giving up... The one who killed my dad, and then Kaji... I'm going to hunt them down, no matter what!
+
+@3013 碇
+ja: それが君の仕事だ。これまで通り任務に精進し、犯人逮捕に全力を尽くしてくれ
+en: That is your job. Carry on with your duties as before. Do everything in your power to catch the killer.
+
+@3081 ミサト
+ja: ええ、そうします。ゼーレがなんと言おうと、犯人はあたしが見つけ出す……そして、この手で必ず……
+en: Oh, I will. Whatever SEELE says, I'm the one who's going to find the killer... And when I do, I swear, with my own two hands, I'll...
+
+@3158 碇
+ja: それがキミの仕事だ
+en: That is your job.
+
+@3199 ミサト
+ja: ……失礼します
+en: ...If you'll excuse me.
+
+@3287 冬月
+ja: それにしても、一体どんな手を使って、あの渚カヲルを引き下がらせたのかね……？
+en: Still, just what sort of trick did you use to get Kaworu Nagisa, of all people, to back down...?
+
+@3399 シンジ
+ja: ……父さん、『人類補完計画』って何なの……？
+en: ...Father, what is the Human Instrumentality Project...?
+
+@3507 碇・冬月
+ja: …………
+en: ......
+
+@3595 碇
+ja: 『人類補完計画』は……おまえが知る必要のないものだ
+en: The Human Instrumentality Project... is nothing you need to know about.
+
+@3667 シンジ
+ja: でも……
+en: But...
+
+@3701 碇
+ja: 仕事に戻れ。まだ真犯人は捕まっていない
+en: Get back to work. The real culprit is still at large.
+
+@3768 シンジ
+ja: …………
+en: ......
+
+@3854 アスカ
+ja: 何なの、アレ……誰のおかげで助かったと思ってんのよ！
+en: What is WITH him...? Who does he think saved his neck?!
+
+@3950 シンジ
+ja: ……父さんの言うとおりだよ。仕事に戻ろう……
+en: ...Father's right. Let's get back to work...
+
+@4019 アスカ
+ja: えっ？
+en: Huh?
+
+@4054 シンジ
+ja: 加持さんの事件に、セカンドインパクトや『人類補完計画』が深く関わってるのは間違いない。ボクたちが死徒にたどりつく事ができれば、必ず真実が見えてくるはずだよ
+en: Kaji's case has everything to do with Second Impact and the Human Instrumentality Project. I'm sure of it. If we can track down the Angel, the truth is bound to come to light.
+
+@4178 アスカ
+ja: シンジ……
+en: Shinji...
+
+@4235 レイ
+ja: あのマイクロチップ、碇司令に渡さなくてもいいの？
+en: The microchip. Shouldn't we give it to Commander Ikari?
+
+@4291 シンジ
+ja: ……なんとなくだけど、あれは大人には渡しちゃいけないような気がする……ボクたちだけでやるしかない
+en: ...I can't really say why, but I feel like we shouldn't give it to the adults... We'll just have to do this ourselves.
+
+@4386 アスカ
+ja: あんた、ずいぶんやる気じゃない？
+en: Well, look who's all fired up.
+
+@4434 シンジ
+ja: やる気にもなるよ……だって……
+en: Of course I am... After all...
+
+@4546 碇の声
+ja: よくやったな、シンジ
+en: Well done, Shinji.

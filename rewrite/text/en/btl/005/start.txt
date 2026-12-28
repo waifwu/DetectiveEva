@@ -1,0 +1,55 @@
+@1593 [help]
+ja: 「□ボタン」でビルに音叉を当て/死徒の位置を確認し接近したら、/「×ボタン」の音叉を至近距離で/当てて死徒を実体化させろ！
+en: Press □ to strike the fork on a building and/find the Angel's position. When you're right/next to it, press × to strike the fork/and make the Angel materialize!
+
+@1985 [radio]
+ja: 繰り返しになるけど　もう一度説明するわ
+en: I've told you this, but let me go over it again.
+
+@2080 [radio]
+ja: シンジくん　死徒が潜んでいそうな場所で
+en: Shinji, go wherever you think the Angel's hiding
+
+@2152 [radio]
+ja: 音叉を叩くのよ
+en: and strike the tuning fork.
+
+@2179 [radio]
+ja: ビルでも何でも叩けるものは
+en: A building, whatever. If you can hit it,
+
+@2245 [radio]
+ja: どんなものでも叩いて構わないから
+en: go ahead and strike the fork on it.
+
+@2281 [radio]
+ja: 音叉から発生する干渉波が
+en: The interference waves from the fork
+
+@2346 [radio]
+ja: 死徒を実体化してくれるわ
+en: will make the Angel materialize.
+
+@2378 [radio]
+ja: 実体化した死徒はレイが叩く
+en: Once it materializes, Rei will attack it.
+
+@2439 [radio]
+ja: はい
+en: Right.
+
+@2513 [radio]
+ja: シンジくん　レイの零号機の動きも考えながら
+en: Shinji, keep track of Rei's Unit-00, too,
+
+@2611 [radio]
+ja: 死徒を探し出すのよ！
+en: while you hunt down the Angel!
+
+@2655 [radio]
+ja: はい
+en: Right.
+
+@2715 [radio]
+ja: 　　　□ボタンでビルに音叉を当てる/　　　×ボタンでひざに音叉を当てる//ビルに当てた干渉波では死徒を実体化させる/ことはできないが位置を確認することができる//死徒に接近し至近距離でひざに音叉を当てて/死徒を実体化させることで零号機が攻撃する
+en: □ to strike the tuning fork on a building/× to strike the tuning fork on your knee//Striking a building won't make the Angel/materialize, but it does reveal its position.//Get right by the Angel, then strike your knee/to make it materialize so Unit-00 can attack.

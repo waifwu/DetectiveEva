@@ -1,0 +1,79 @@
+@241 シンジ
+ja: やったぁぁぁぁぁ！！
+en: We did iiiiit!!
+
+@346 アスカ
+ja: 何よ～！　何なのよぉ～っ！　どうして私、こんな目にばっかりぃ～っ！
+en: What the...?! What the heck IS thiiis?! Why does this stuff always happen to meee?!
+
+@437 加持
+ja: いいじゃないか、アスカよくがんばった。今の君は、輝いてるよ
+en: Hey, it's not so bad. You did great, Asuka. You're positively glowing right now.
+
+@500 アスカ
+ja: ああ～ん！　この体勢で言われても、嬉しくない～っ！！
+en: Waaah! That does NOT make me happy when I'm stuck like this!!
+
+@651 シンジ
+ja: しまった……！！
+en: Damn it...!!
+
+@754 アスカ
+ja: 何やってんのよ、バカシンジ！！　もう１回よ！
+en: What are you doing, Stupid Shinji?! One more time!
+
+@834 加持
+ja: ダメだ、アスカ！　それ以上投げれば、君も弐号機もバラバラになるぞ！
+en: No, Asuka! One more throw, and you and Unit-02 will both be torn apart!
+
+@901 アスカ
+ja: じゃあ、どうすればいいの！？
+en: Then what are we supposed to do?!
+
+@974 カヲル
+ja: シンジ君、どいて！
+en: Shinji, stand aside!
+
+@1016 シンジ・アスカ
+ja: えっ？
+en: Huh?
+
+@1253 シンジ
+ja: ……あれは？
+en: ...What's that?
+
+@1355 シンジ
+ja: みんなだ！　みんながいるよ！　加持さん！みんな無事です！
+en: It's them! Everybody's here! Kaji! They're all safe!
+
+@1438 加持
+ja: なんとか、間に合ったみたいだな……
+en: Looks like we made it in time. Just barely...
+
+@1523 トウジ
+ja: ……何しとったんや、ワシら……あっ、死徒に食われて……ん？
+en: ...What the heck were we doin'... Oh, right, that Angel ate us... Huh?
+
+@1604 レイ
+ja: 私……元に戻った？
+en: I'm... back to normal?
+
+@1738 ミサト
+ja: あらら？　なんて格好してるの、アスカ？
+en: Oh, my. What's with the pose, Asuka?
+
+@1814 ケンスケ
+ja: おおっ、エヴァが戦闘したんだ！！　ビデオに録らなきゃ！
+en: Whoa, the Eva's been in a battle!! I've gotta get this on video!
+
+@1918 アスカ
+ja: ちょっと、やめてったら！　イヤだったら。もう、見ちゃいや～～～ん！！
+en: Hey, cut it out! I mean it! Oh, don't looook!!
+
+@2008 リツコ
+ja: なんだか知らないけど……無様ね
+en: I don't know what this is all about, but... how pathetic.
+
+@2078 アスカ
+ja: もう、ボウリングはイヤ～～～！！
+en: No more bowliiiiing!!

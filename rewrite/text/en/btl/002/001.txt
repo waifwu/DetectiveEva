@@ -1,0 +1,27 @@
+@56 [radio]
+ja: シンジくん！
+en: Shinji!
+
+@138 [radio]
+ja: シンジくん大丈夫？
+en: Shinji, are you all right?
+
+@196 [radio]
+ja: あ、はい
+en: Uh, yes.
+
+@249 [radio]
+ja: シンジくんとりあえず歩くのよ
+en: For now, just think about walking.
+
+@297 [radio]
+ja: 左スティックを倒せば歩くはずよ
+en: Tilt the left stick and it should walk.
+
+@366 [radio]
+ja: 大きく倒すと走り出すわ
+en: Tilt it all the way and it'll run.
+
+@424 [radio]
+ja: 左スティックで『移動』ができます
+en: Use the left stick to move.

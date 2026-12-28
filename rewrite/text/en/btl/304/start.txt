@@ -1,0 +1,67 @@
+@4360 [subtitle]
+ja: 何これ！　エヴァ！？　誰が乗ってるのよ！
+en: What is this?! An Eva?! Who's piloting it?!
+
+@4482 [subtitle]
+ja: エヴァンゲリオン乙型……
+en: The Evangelion Type-B...
+
+@4578 [subtitle]
+ja: ゼーレ査察官専用のエヴァンゲリオンさ
+en: An Evangelion reserved for SEELE inspectors.
+
+@4858 [subtitle]
+ja: カヲルくん！
+en: Kaworu!
+
+@4924 [subtitle]
+ja: で、その乙型を持ち出して、何をしようっての？
+en: And just what are you gonna do with that Type-B of yours?
+
+@5023 [subtitle]
+ja: このボウリング場を、破壊するんだよ
+en: I'm going to destroy this bowling alley.
+
+@5112 [subtitle]
+ja: ええっ！？
+en: Whaaat?!
+
+@5202 [subtitle]
+ja: 何ですって！？
+en: What did you say?!
+
+@5289 [subtitle]
+ja: あんた、さっきと話が違うじゃないのよ！
+en: That's not what you told us before!
+
+@5439 [subtitle]
+ja: 違わないよ
+en: Oh, but it is.
+
+@5552 [subtitle]
+ja: 君たちの手柄は横取りしないといっただけさ
+en: I only said I wouldn't steal the credit.
+
+@5600 [subtitle]
+ja: 死徒がここにいることを確かめてくれたのは
+en: You confirmed that the Angel is here,
+
+@5648 [subtitle]
+ja: 君たちの手柄だよ
+en: and the credit for that is all yours.
+
+@5686 [subtitle]
+ja: 認めないわよ！　そんな屁理屈！
+en: I'm not buying it! You're just twisting words!
+
+@5771 [subtitle]
+ja: なんと言われようと
+en: Say what you will,
+
+@5871 [subtitle]
+ja: このボウリング場は限りなく怪しい
+en: this bowling alley could hardly be more suspicious.
+
+@5915 [subtitle]
+ja: まずはこの映像を見てくれ
+en: To begin with, take a look at this footage.

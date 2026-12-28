@@ -1,0 +1,39 @@
+@1419 [subtitle]
+ja: こ、この並びは……これって……！？
+en: Th-the way they're lined up... Is this...?!
+
+@1508 [subtitle]
+ja: 巨大ボウリング！！！
+en: Giant bowling!!
+
+@2533 [subtitle]
+ja: あの顔……綾波さん！？
+en: Those faces... Ayanami?!
+
+@2732 [subtitle]
+ja: それに、トウジやミサトさんも！
+en: And there's Toji! And Misato!
+
+@2895 [subtitle]
+ja: 死徒に取り込まれちゃったってわけ！？
+en: You mean the Angel absorbed them?!
+
+@3211 [subtitle]
+ja: なるほど。これで全てがつながったようだね
+en: I see. That would seem to tie everything together.
+
+@3425 [subtitle]
+ja: は、はい！
+en: H-hello?!
+
+@3489 [subtitle]
+ja: シンジ、すぐに本部へもどれ
+en: Shinji, return to HQ at once.
+
+@3616 [subtitle]
+ja: 父さんからだ。本部に戻れって
+en: That was Father. He wants us back at HQ.
+
+@3699 [subtitle]
+ja: 了解！　行くわよ！
+en: Got it! Let's go!

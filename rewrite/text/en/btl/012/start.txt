@@ -1,0 +1,3 @@
+@1421 [help]
+ja: 弐号機が体勢を崩しよろめいたときが/死徒に攻撃できる唯一のチャンス！/つかんだら□ボタンか×ボタンで攻撃！
+en: Your only chance to hit the Angel/is when Unit-02 staggers off balance!/Grab Unit-02, then attack with □ or ×!

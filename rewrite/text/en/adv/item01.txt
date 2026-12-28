@@ -1,0 +1,311 @@
+@236 [evidence]
+ja: 死徒に襲われたシンジを助けた女の子。/死徒との戦いで負傷し、病院へ搬送された。/しかし、その後に新吉祥寺の街で目撃。/クラスメイトからも確認が取れている。
+en: The girl who saved Shinji from an Angel attack./Wounded in the fight and taken to a hospital,/but later seen on the streets of New Kichijoji./Her classmates have confirmed it, too.
+
+@377 [evidence]
+ja: 相田ケンスケからもらった綾波レイの写真。/聞きこみ捜査に使えそうだ。
+en: Photo of Rei Ayanami, from Kensuke Aida./Should come in handy for asking around.
+
+@475 [evidence]
+ja: 第壱中学校指定の制服。/血まみれでボロボロになってしまっている。
+en: Regulation uniform of First Junior High./Soaked in blood and torn to shreds.
+
+@569 [evidence]
+ja: ネルフの捜査官であることを証明する手帳。/ネルフのマークが大きく描かれている。
+en: Proves that the bearer is a NERV investigator./It has a big NERV emblem on it.
+
+@672 [evidence]
+ja: 情報を記録しておける電子ファイル。/捜査でつかんだ情報は、全てここに記録/されていく。
+en: An electronic file for storing information./Everything the investigation turns up goes here.
+
+@781 [evidence]
+ja: 時計型の高性能トランシーバー。/ネルフ本部と連絡を取り合うことができる。/死徒を探知するレーダーも搭載する優れもの。
+en: High-performance wristwatch transceiver./Keeps you in contact with NERV HQ./A nifty gadget: it even has an Angel radar.
+
+@900 [evidence]
+ja: ロンギヌスガンについての詳細説明
+en: Detailed description of the Longinus Gun.
+
+@958 [evidence]
+ja: 大井サツキ（２３）Ｂ型　外国語担当教員。/ネルフでは、ＭＡＧＩシステム/カスパーの担当オペレーター。/音楽室前に隠れているところを発見。/
+en: Satsuki Ooi (23), blood type B./Teaches foreign languages./At NERV, operates Casper (MAGI System)./Found hiding outside the music room.
+
+@1070 [evidence]
+ja: 阿賀野カエデ（２２）Ａ型。家庭科担当教員。/ネルフでは、ＭＡＧＩシステム/バルタザールの担当オペレーター。/生徒玄関に隠れているところを発見。
+en: Kaede Agano (22), blood type A./Teaches home economics./At NERV, operates Balthasar (MAGI System)./Found hiding at the student entrance.
+
+@1183 [evidence]
+ja: 被害者：加古ナツコ（１４）。２年Ｂ組/心臓をひと突きされ即死。
+en: Victim: Natsuko Kako (14), Class 2-B./Stabbed once through the heart. Died instantly.
+
+@1231 [evidence]
+ja: /血液は死徒に吸い尽くされている。
+en: /The Angel drained all of her blood.
+
+@1266 [evidence]
+ja: /体から綾波レイの指紋が検出された。
+en: /Rei Ayanami's fingerprints were on the body.
+
+@1302 [evidence]
+ja: /被害者は日焼けした肌の持ち主だった。
+en: /The victim had tanned skin.
+
+@1339 [evidence]
+ja: /死体の左手に腕時計着用の日焼け跡がある。
+en: /Her left wrist had a tan line from a watch.
+
+@1423 [evidence]
+ja: 職員室から勝手に借りた工具一式。/ドライバーやレンチが入っている。/これを駆使すれば鍵くらい開けられそうだ。
+en: Set of tools "borrowed" from the faculty room./It includes screwdrivers and wrenches./With these, a lock should be a piece of cake.
+
+@1516 [evidence]
+ja: 死徒は人間のＤＮＡをコピーし、/体内で再生することで、/完璧なクローンとなることが可能。
+en: Angels copy human DNA./They reproduce it inside their own bodies./That's how they can become perfect clones.
+
+@1634 [evidence]
+ja: 北斗マリモ、３時２５分頃/ナツコの幽霊を目撃。/
+en: Marimo Hokuto, around 3:25:/Saw Natsuko's ghost./
+
+@1677 [evidence]
+ja: 大垣ナガラ、３時３３分/ナツコの幽霊を目撃。
+en: Nagara Ogaki, 3:33:/Saw Natsuko's ghost.
+
+@1753 [evidence]
+ja: 綾波レイが犯行を犯した現場を捉えた写真。/服には血液が付着しているが、破けている/部分は見られない。
+en: Photo that caught Rei Ayanami at the scene/of her crime. Her clothes have blood on them/but don't appear to be torn anywhere.
+
+@1848 [evidence]
+ja: メルキオール担当のオペレーター。/死徒に襲われ負傷してしまう。/
+en: Operator in charge of Melchior./Attacked and injured by the Angel./
+
+@1896 [evidence]
+ja: 昔、失明寸前の大事故に遭い、/それが原因で視力が低下してしまった。/コンタクトも着用できない。
+en: Years ago, a bad accident nearly blinded her,/and her eyesight has been poor ever since./She can't even wear contacts.
+
+@1991 [evidence]
+ja: メガネ着用のアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ３：３７。/理科室から外をうかがっている/様子を激写した、とのこと。/片隅に小さく、肌の白い加古ナツコが/写っている。これは確実な証拠となるだろう。
+en: Photo of Aoi wearing her glasses./Time stamp: April 3, 3:37 p.m./Apparently a candid shot of her peering out/of the science lab./In one corner, very small, is a pale-skinned/Natsuko Kako. This should be solid evidence.
+
+@2145 [evidence]
+ja: メガネをかけてないアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ５：０２。/話によれば、眼鏡をかけずに/本を読んでいたらしい……。
+en: Photo of Aoi without her glasses./Time stamp: April 3, 5:02 p.m./Apparently she was reading a book/without them...
+
+@2261 [evidence]
+ja: カバンの中には学用品の他/血で汚れてしまった制服や/下着などが入っている/色々な意味で、精神的に不衛生だ……。
+en: The bag holds school supplies, along with/a uniform, underwear, etc., stained with blood./Bad for my mental hygiene, in so many ways...
+
+@2349 [evidence]
+ja: １年Ａ組　香椎ユキ（１３）。/死徒が最初に擬態した人物。/綾波レイが死徒に襲われた彼女を/確認している。ネルフの隊員である姉がいる。
+en: Yuki Kashii (13), Class 1-A./The first person the Angel mimicked./Rei Ayanami saw the Angel attack her./Yuki's older sister works for NERV.
+
+@2466 [evidence]
+ja: 事件の概要：/理科の教師、那智キョウコ（２９）が、/音楽室にて何者かによって殺害された。/推定犯行時刻は本日１７時～１７時３０分。/首の骨を折られている。/目撃者は洞木ヒカリ。凶器不明。
+en: Summary of the case:/Victim: Kyoko Nachi (29), science teacher./Murdered in the music room. Killer unknown./Estimated time of death: today, 17:00-17:30./Her neck was broken./Eyewitness: Hikari Horaki./Murder weapon: unknown.
+
+@2602 [evidence]
+ja: 被害者はピアノを演奏中に襲われたものと/見られる。/現場に争った跡はなく、/室内は殺人現場にしては整然としすぎている。/ピアノには洞木ヒカリ所有の楽譜が/置かれている。
+en: Apparently attacked while playing the piano./No signs of a struggle at the scene./The room is far too tidy for a murder scene./On the piano: Hikari Horaki's sheet music.
+
+@2729 [evidence]
+ja: 事件の概要：/ネルフ鑑識課職員、香椎エリカ（２７）が、/視聴覚室にて何者かによって殺害された。/１９時３０分から２０時５０分。/首の骨を折られている。/目撃者は葛城ミサト・赤木リツコ。凶器不明。
+en: Summary of the case:/Victim: Erika Kashii (27), NERV Forensics./Murdered in the AV room. Killer unknown./Time of death: between 19:30 and 20:50./Her neck was broken./Eyewitnesses: Misato Katsuragi, Ritsuko Akagi./Murder weapon: unknown.
+
+@2871 [evidence]
+ja: 被害者は第１の事件・音楽室の映像を/解析中に殺された。/殺害後、犯人は証拠隠滅のために/映像装置・各種データを破壊。/現場の監視カメラも/同様に破壊されている。
+en: The victim was killed while analyzing footage/of the music room from the first case./The killer then destroyed the video equipment/and various files to get rid of the evidence./The security camera at the scene was/destroyed as well.
+
+@2993 [evidence]
+ja: 事件の概要：/第壱中学音楽教師・薩摩ミミ（２３）が、/教室にて何者かによって殺害された。/推定犯行時刻は/本日１６時１０分から１６時３０分。/首の骨を折られている。目撃者は洞木ヒカリ。/凶器不明。
+en: Summary of the case:/Victim: Mimi Satsuma (23)./Music teacher at First Junior High./Murdered in a classroom. Killer unknown./Estimated time of death: today, 16:10-16:30./Her neck was broken./Eyewitness: Hikari Horaki./Murder weapon: unknown.
+
+@3135 [evidence]
+ja: 被害者は目撃者である洞木ヒカリと/ピアノの練習の約束をしており、/殺される直前までピアノを弾いていた。/その際弾いていた曲は、洞木ヒカリが所有/していた楽譜によるものである。
+en: The victim had arranged to practice the piano/with the eyewitness, Hikari Horaki, and was/playing right up until she was killed./The piece she played was from sheet music/that belongs to Hikari Horaki.
+
+@3264 [evidence]
+ja: 洞木ヒカリが所有している古い楽譜。/タイトルも作曲者名もわからない。/譜面にはヒカリのものと思われる/書き込みが多数ある。
+en: Old sheet music belonging to Hikari Horaki./Title and composer are both unknown./Many handwritten notes, presumably Hikari's.
+
+@3372 [evidence]
+ja: 音楽室の監視カメラの映像が記録されていた。/第２の事件後、犯人によって破壊されており、/中身は確認できない。
+en: Held the music room's security camera footage./Destroyed by the killer after the second murder./There is no way to check its contents.
+
+@3471 [evidence]
+ja: 被害者・薩摩ミミの私物。/ヒカリとの練習のために/教室に持ち込んだもの。/ちなみに運んだのは相田ケンスケらしい。
+en: Personal property of the victim, Mimi Satsuma./Brought to the classroom for her practice/with Hikari. Apparently Kensuke Aida did/the actual carrying.
+
+@3573 [evidence]
+ja: 洞木ヒカリの楽譜のコピー。/被害者・薩摩ミミが、/自分でも弾いてみたいと思い、/コピーを頼んだらしい。
+en: Copy of Hikari Horaki's sheet music./Apparently the victim, Mimi Satsuma, wanted to/try playing it herself and asked for a copy.
+
+@3673 [evidence]
+ja: 何の変哲もないグランドピアノ。/許可があれば誰でも弾かせてもらえる。/洞木ヒカリや第１の被害者・那智キョウコも/放課後たまに弾いていたらしい。
+en: A perfectly ordinary grand piano./With permission, anyone can play it./It seems Hikari Horaki and the first victim,/Kyoko Nachi, sometimes played it after school.
+
+@3801 [evidence]
+ja: 新吉祥寺区の繁華街に突然現れた巨大建造物。/全長５０ｍ。/３本が一定の間隔を置いてならんでいる。/なめらかな感触をもつ/硬質の素材で作られており、/色は白。形はボウリングのピンに酷似。
+en: Giant structures that appeared out of nowhere/in downtown New Kichijoji. Height: 50 meters./There are three of them, evenly spaced./Made of a hard material, smooth to the touch./White, and shaped a lot like bowling pins.
+
+@3940 [evidence]
+ja: 新吉祥寺ボウルの店長/気弱そうな中年男性だ。/年齢は４０代だと予想される。
+en: Manager of New Kichijoji Bowl./A timid-looking middle-aged man./Probably in his forties.
+
+@4030 [evidence]
+ja: トウジたちが入ったレーンのベンチ付近には、/ボールすら置かれていない。
+en: At the lane Toji's group used, there's nothing/by the bench, not even a ball.
+
+@4107 [evidence]
+ja: スコアラーにはトウジ、ケンスケ、ヒカリの/名前が残っている。ここに来たのは間違いない。
+en: The names Toji, Kensuke and Hikari are still/in the scoring machine./There's no doubt that they were here.
+
+@4201 [evidence]
+ja: 青葉、日向、マヤの荷物は/そのまま残されている。
+en: The belongings of Aoba, Hyuga and Maya/are still here, just as they were left.
+
+@4273 [evidence]
+ja: 青葉たちの荷物は、ベンチに残されていた。/ごく普通の通勤用バッグなどで/大してめぼしいものはない。
+en: The group's things were left on the bench./Just ordinary work bags and such./Nothing worth noting, really.
+
+@4363 [evidence]
+ja: 青葉たちがスコアラーに入れた名前は/『ロンゲアオバ』、/『ヒュウガミサト』と『アカギマヤ』。/ミサト、リツコが消えたという/情報との関連は？
+en: Names Aoba's group put in the scoring machine:/"Longhair Aoba,"/"Misato Hyuga" and "Maya Akagi."/Is there a connection to the report that Misato/and Ritsuko have vanished?
+
+@4475 [evidence]
+ja: 受付ノートにはトウジと青葉の名前が/書かれている。
+en: The names Toji and Aoba are written/in the front desk sign-in book.
+
+@4544 [evidence]
+ja: 第１０レーンでボウリングをしてみても、/特に反応はなし。
+en: Tried bowling on Lane 10./Nothing unusual happened.
+
+@4633 [evidence]
+ja: エヴァ参号機　/口周りの拘束具が破壊されている。/口周りには血が付着。/右手で顔を押さえるような/姿勢をとっているのはなぜだろうか？
+en: Eva Unit-03./The restraints around its mouth are broken,/and there's blood around it, too./Why is it holding its right hand to its face/like that?
+
+@4754 [evidence]
+ja: ボディのあちこちに、/刃物による切り傷がある。/使用された凶器はエヴァ用の/両刃剣と思われる。
+en: There are blade wounds all over its body./Weapon: likely an Eva's double-bladed sword.
+
+@4855 [evidence]
+ja: 四号機。/胸のＳ２機関を破壊されると同時に、/大量の出血により絶命。/起動前に不意打ちを受けたものと思われる。
+en: Unit-04./The S2 Engine in its chest was destroyed,/and it died of massive blood loss./Probably caught off guard before activation.
+
+@4965 [evidence]
+ja: 参号機のプログレッシブナイフ。/大量の血液が付着していることから、/使用したものと考えられる。
+en: Unit-03's Progressive Knife./There's a lot of blood on it./It's safe to say it was used.
+
+@5060 [evidence]
+ja: エヴァ伍号機。/首を切断され、死亡していた。/その断面は荒く、刃物で切られたのではなく/強い力によって引きちぎられた/といった感じだ。
+en: Eva Unit-05./Found dead, its head severed./The stump is ragged, as if the head had been/torn off by some powerful force/rather than cut off with a blade.
+
+@5163 [evidence]
+ja: エヴァの中で眠ってしまったトウジは、/「どこかが痛いのだが、/どこが痛いのかわからない」/という悪夢を見ていた。
+en: Toji fell asleep inside the Eva and had/a nightmare: something hurt, but he couldn't/tell where.
+
+@5268 [evidence]
+ja: 六号機。/胸のＳ２機関を両刃剣で一突きされ、死亡。
+en: Unit-06./Killed by a single thrust of a double-bladed/sword through the S2 Engine in its chest.
+
+@5344 [evidence]
+ja: 現場の状況などから六号機は、/剣を構えて抵抗しようとしたことが伺える。/しかし、剣に血液が付着していないため、/敵へダメージは与えられなかったようだ。
+en: Judging by the scene, Unit-06 raised its sword/and tried to resist./But there's no blood on the blade, so it looks/like the enemy took no damage.
+
+@5470 [evidence]
+ja: 七号機のボディに刺さっているのは、/伍号機の剣だと考えられる。/材質は他の両刃剣と同じだ。
+en: The sword stuck in Unit-07's body/is thought to be Unit-05's./Made of the same material as the other/double-bladed swords.
+
+@5567 [evidence]
+ja: 七号機。/伍号機の剣が胸部を貫通し、/Ｓ２機関を破壊。殺害されている。/七号機の死体のそばには、/伍号機の死体が転がっている。/
+en: Unit-07./Murdered. Unit-05's sword pierced its chest/and destroyed the S2 Engine./Unit-05's corpse is lying beside Unit-07's.
+
+@5682 [evidence]
+ja: 七号機は、両刃剣で身を守ろうとしたが、/犯人の凶器が七号機の剣を貫通。/そのボディに突き刺さった。/剣の半分は格納庫の隅で発見されている。
+en: Unit-07 tried to shield itself with this sword,/but the killer's weapon went right through it/and on into Unit-07's body./Half of this sword was found in a corner/of the hangar.
+
+@5803 [evidence]
+ja: 八号機。/頭頂部から腹部まで切り裂かれている。/即死であっただろうと予測されている。/切り口から、両刃剣が凶器であることも/推測できる。
+en: Unit-08./Sliced open from the top of its head/down to its stomach./Death was presumably instantaneous./The cut points to a double-bladed sword/as the weapon.
+
+@5922 [evidence]
+ja: 八号機の剣には使った形跡はない。/起動する前に殺されてしまったのだろう。/事実なら、八号機は最初に殺されたと/推測できる。
+en: Unit-08's sword shows no signs of use./Unit-08 was probably killed before activation./If so, it must have been the first to die.
+
+@6035 [evidence]
+ja: 伍号機の死体が、七号機のそばに移動している。/誰も動かしていないはずだが。
+en: Unit-05's corpse has moved to Unit-07's side./Yet as far as anyone knows, nobody moved it.
+
+@6125 [evidence]
+ja: 参号機は歯を食いしばりすぎて/口周りの拘束具を破壊してしまったらしい。/その原因は？
+en: Unit-03 apparently clenched its teeth so hard/that it broke the restraints around its mouth./What could have made it do that?
+
+@6216 [evidence]
+ja: ボディには、特に傷が増えていたり、/容態が悪化しているところはない。
+en: Unit-03 has no new wounds to speak of,/and its condition hasn't gotten any worse.
+
+@6302 [evidence]
+ja: 九号機。/手足を引きちぎられ、出血多量で死亡。/胴体の噛み傷は、現在鑑識で歯形を鑑定中。
+en: Unit-09./Arms and legs torn off. Died of blood loss./There are bite wounds on the torso./Forensics is now analyzing the bite marks.
+
+@6398 [evidence]
+ja: 十号機。/両刃剣で胴体を切断され、死亡。
+en: Unit-10./Killed. Its torso was cut in two/with a double-bladed sword.
+
+@6469 [evidence]
+ja: 十号機の剣には、/犯人のものと見られる血液が付着。/襲われた際に抵抗して争ったものと見られる。
+en: The blood on Unit-10's sword is thought to be/the killer's. It looks like Unit-10 fought back/when it was attacked.
+
+@6570 [evidence]
+ja: 十号機殺害の凶器は、/死体の足元に落ちていた両刃剣。/現場の状況から、九号機のものと推定される。
+en: Unit-10 was killed with the double-bladed sword/found at its feet. Judging by the scene,/the sword was probably Unit-09's.
+
+@6669 [evidence]
+ja: 参号機の新しい傷は、/両刃剣でつけられたもの。/おそらくは十号機の剣によるものと思われる。
+en: Unit-03's new wounds were made/with a double-bladed sword,/most likely Unit-10's.
+
+@6760 [evidence]
+ja: 右頬が腫れているように見える。/殴られて腫れた、とも見えるが/このポーズ、マンガとかでは……
+en: The right cheek looks swollen./It could be from a punch./But this pose... In comics, that's usually...
+
+@6862 [evidence]
+ja: 初号機の掌に付着していたスイカの種。/加持のスイカのものである可能性は高い。
+en: Watermelon seed stuck to Unit-01's palm./Very likely from one of Kaji's watermelons.
+
+@6946 [evidence]
+ja: 南極調査隊が乗船した船の船員であった。/昔の新聞から確認が取れた。
+en: He was a sailor on the ship that carried/the Antarctic expedition./Confirmed by an old newspaper.
+
+@7026 [evidence]
+ja: ネルフの前身である組織、ゲルヒンの/清掃員をしていた経歴を持つ。
+en: Was once on the cleaning staff at Gehirn,/the organization that preceded NERV.
+
+@7103 [evidence]
+ja: シンジたちの担任の先生。/１５年前ミサトの担任もしていた。
+en: Homeroom teacher for Shinji's class,/and for Misato's 15 years ago.
+
+@7186 [evidence]
+ja: エヴァンゲリオン開発の第一人者で/現在もエヴァの維持などに関わる。/ネルフにとって最も重要な科学者と言える。/碇ゲンドウの愛人である。
+en: Leading authority on Evangelion development./Still involved in Eva maintenance, etc./Arguably NERV's most important scientist./Gendo Ikari's mistress.
+
+@7298 [evidence]
+ja: 拳銃、銃弾、書類など。/残念ながら、証拠になりそうなものはない。
+en: A pistol, a bullet, papers, etc./Sadly, none of it looks useful as evidence.
+
+@7390 [evidence]
+ja: ゼーレの中でも大きな権力を持つ人物/法廷では、裁判長とも言える立場にある。/みょうちくりんなゴーグルが死徒の証か……！？
+en: A man of great power, even within SEELE./In court, he's basically the presiding judge./Do those weird goggles prove he's an Angel...?!
+
+@7484 [evidence]
+ja: エヴァンゲリオン開発の第一人者で/現在もエヴァの維持などに関わる。/ネルフにとって最も重要な科学者と言える。/碇ゲンドウの愛人でもあった。/動機、技術の面からも犯行は可能だと思われる。
+en: Leading authority on Evangelion development./Still involved in Eva maintenance, etc./Arguably NERV's most important scientist./Was also Gendo Ikari's mistress./Given her motive and know-how, it seems/she could have committed the crime.
+
+@7677 [evidence]
+ja: ケンスケが撮影した綾波レイの写真。/妙に胸部を意識して撮っているようだ……
+en: Photo of Rei Ayanami, taken by Kensuke./It seems oddly focused on her chest...
+
+@7762 [evidence]
+ja: いつもよりバストが小さかった。/証拠になる証言か不安。
+en: Her bust was smaller than usual./Not sure this counts as evidence.
+
+@7847 [evidence]
+ja: 被害者は殺される直前まで/ピアノを弾いていたと思われる。/譜面台に洞木ヒカリの楽譜が置かれていた。
+en: The victim was apparently playing it right up/until she was murdered./Hikari Horaki's sheet music was on the stand.

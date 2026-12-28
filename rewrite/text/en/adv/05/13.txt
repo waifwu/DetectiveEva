@@ -1,0 +1,207 @@
+@128 青葉
+ja: 目標消失！
+en: Target lost!
+
+@200 日向
+ja: 死徒の反応、すべて消失しました
+en: The Angel's signal is completely gone.
+
+@264 ミサト
+ja: 逃げた……！？
+en: It got away...?!
+
+@320 リツコ
+ja: これは……まさか……
+en: This is... It can't be...
+
+@470 シンジ
+ja: どうして……
+en: What happened...?
+
+@626 ミサト
+ja: レイ、シンジ君、無事ね？
+en: Rei, Shinji, are you all right?
+
+@690 レイ
+ja: はい
+en: Yes.
+
+@741 シンジ
+ja: 大丈夫です……でも、死徒が……
+en: I'm fine... But the Angel...
+
+@788 ミサト
+ja: すぐに本部に戻ってちょうだい。リツコが何か掴んだわ
+en: Come back to HQ right away. Ritsuko's on to something.
+
+@860 シンジ
+ja: わかりました
+en: Okay.
+
+@918 レイ
+ja: 了解
+en: Understood.
+
+@1119 ミサト
+ja: ２人とも無事で何よりだわ。お疲れさま……と言いたいところだけど、ここからが本番よ
+en: I'm just glad you're both safe. I'd love to say "good work" and call it a day, but this is where it really starts.
+
+@1207 シンジ
+ja: 死徒の正体がわかったんですか？
+en: Did you find out what the Angel really is?
+
+@1271 ミサト
+ja: ええ。赤木博士、報告を
+en: We did. Dr. Akagi, your report.
+
+@1348 リツコ
+ja: はい。解析の結果、死徒は『空気の波』であることが判明
+en: Yes. Our analysis shows that the Angel is a wave traveling through the air.
+
+@1422 レイ
+ja: 空気の……波？
+en: A wave... traveling through the air?
+
+@1461 リツコ
+ja: そう。固体や液体ではなく、一定の波長を持った空気の震動。それが今回の死徒の正体よ
+en: That's right. Not a solid, not a liquid, but a vibration in the air with a fixed wavelength. That's what this Angel really is.
+
+@1550 シンジ
+ja: 音って言うのは、空気の波だって理科で習ったんですけど……それと同じようなものですか？
+en: In science class we learned that sound is a wave traveling through the air, too... Is it kind of the same thing?
+
+@1641 リツコ
+ja: そうね。そう考えてもらえばいいわ。耳には聞こえない、計器にも感知できない。そんな音として、空気に溶け込む。それが今回の死徒の能力なのよ。この死徒が姿をあらわすのは、自分の波長と干渉するような、特定の波長を持った空気の流れをぶつけられたときだけ
+en: Yes, you can think of it that way. It melts into the air as a sound no ear can hear and no device can detect. That's this Angel's power. It only shows itself when hit by another wave in the air, one with a specific wavelength that interferes with its own.
+
+@1811 ミサト
+ja: ……ホントになんでもありなのね。死徒って奴は
+en: ...There really is nothing these Angels can't do, huh?
+
+@1883 シンジ
+ja: その波長が、あの曲だっていうことなんですね？
+en: And that piece has the exact wavelength it takes, right?
+
+@1954 ミサト
+ja: つまり、あの曲が流れている間だけ実体化するということね
+en: In other words, it only materializes while that piece is playing.
+
+@2030 リツコ
+ja: そういうこと
+en: Exactly.
+
+@2085 シンジ
+ja: じゃ……死徒と戦うためには、誰かがずっと演奏を続けていなければならないってことですか
+en: Then... to fight the Angel, somebody has to keep playing the whole time?
+
+@2176 リツコ
+ja: 大丈夫。さっきのシンジ君の演奏を記録してあるわ。それをスピーカーで流し続け、実体化したところをエヴァで叩くのよ
+en: Don't worry. We recorded your performance earlier, Shinji. We'll keep playing it over the speakers, and once the Angel materializes, you hit it with the Evas.
+
+@2280 ミサト
+ja: あなたたちは、死徒が現れ次第応戦。……やれるわね？
+en: You two engage the Angel as soon as it appears. ...You can do that, right?
+
+@2354 シンジ
+ja: ……はい
+en: ...Yes.
+
+@2406 レイ
+ja: 問題ありません
+en: No problem.
+
+@2477 ミサト
+ja: よし！　死徒迎撃に向け、総員準備開始！！
+en: Good! All hands, begin preparations to intercept the Angel!
+
+@2546 青葉
+ja: 了解。初号機、零号機、共に出撃準備開始します
+en: Roger. Beginning launch preparations for Unit-01 and Unit-00.
+
+@2617 リツコ
+ja: マヤ。さっきの零号機の戦闘データ、解析を進めて
+en: Maya, start analyzing the combat data we just got from Unit-00.
+
+@2706 マヤ
+ja: 了解。マギ、データ解析、実行します
+en: Roger. Running the data analysis on the MAGI.
+
+@2792 ミサト
+ja: あなたたちのおかげで、洞木ヒカリちゃんの容疑も晴れたわ。これでもう、彼女の身は安全よ
+en: Thanks to you two, Hikari's in the clear, too. She's safe now.
+
+@2909 シンジ
+ja: よかった……
+en: Thank goodness...
+
+@2966 ミサト
+ja: あとは死徒を叩くだけ。頑張ってね
+en: Now all that's left is to take down the Angel. Good luck.
+
+@3031 シンジ
+ja: はい！
+en: Right!
+
+@5800 リツコ
+ja: シンジ君、これを使って死徒を誘き出すのよ
+en: Shinji, use this to lure out the Angel.
+
+@5874 シンジ
+ja: これは……この形は、音叉……？
+en: This looks like... a tuning fork...?
+
+@5921 リツコ
+ja: 零号機の戦闘データから、死徒が出現する際の周波数を解析したわ。この音叉を叩くと、干渉波が発生し、死徒が側にいた場合、強制的に実体化させることができます
+en: From Unit-00's combat data, I worked out the frequency at which the Angel appears. When you strike this tuning fork, it gives off interference waves. If the Angel is nearby, they'll force it to materialize.
+
+@6045 シンジ
+ja: これで……死徒を……
+en: So this is how... we fight the Angel...
+
+@6094 リツコ
+ja: 葛城一尉。再度エヴァの出撃を要請します！
+en: Captain Katsuragi, requesting redeployment of the Evas!
+
+@6168 ミサト
+ja: 了解……ったく、こんなのがあるんなら最初から出せっつーの
+en: Granted... Jeez, if you had something like this, you should've led with it!
+
+@6228 リツコ
+ja: たった今、できたのよ
+en: We only just finished it.
+
+@6270 ミサト
+ja: はいはい……
+en: Yeah, yeah...
+
+@6434 ミサト
+ja: 初号機・零号機、共に市街地へ移動。音叉で死徒の存在を探りつつ、実体化させ次第、攻撃に移ります
+en: Unit-01, Unit-00, both of you move downtown. Use the tuning fork to search for the Angel, force it to materialize, and attack the moment it does.
+
+@6538 シンジ
+ja: はい！
+en: Right!
+
+@6598 レイ
+ja: 了解
+en: Understood.
+
+@6927 トウジ
+ja: なんや……？
+en: What the...?
+
+@6982 ケンスケ
+ja: 非常警報だ！　敵が現れたんだよ！！
+en: It's the emergency alarm! The enemy's here!!
+
+@7049 トウジ
+ja: アイツが……戦うんか……
+en: So the new kid's... gonna fight...
+
+@7112 ケンスケ
+ja: こうしちゃいられないっ……！
+en: I can't just stand around here...!
+
+@7219 トウジ
+ja: おい！　どこ行くんや、コラ！！　待たんかい！
+en: Hey! Where d'ya think you're goin'?! Wait up, damn it!

@@ -1,0 +1,135 @@
+@217 シンジ
+ja: 死徒が１度接触したことのある人間に擬態することができる生物と仮定すると、今はあの被害者の女の子に擬態している可能性もあるってことか…何時でも外見を変えられるとなると厄介だな……
+en: Let's say the Angel can take the form of anyone it's come into contact with, even once. Then right now, it could look just like that girl, the victim... And if it can change what it looks like whenever it wants, that's really bad news...
+
+@530 ケンスケ
+ja: おっす！
+en: Yo!
+
+@570 シンジ
+ja: え？！
+en: Huh?!
+
+@610 ケンスケ
+ja: よう、また会ったな
+en: Hey, we meet again.
+
+@673 シンジ
+ja: ……どうして……ここに？
+en: ...What are you... doing here?
+
+@722 ケンスケ
+ja: どうしてって……ここ俺の学校だから
+en: What am I doing here...? Uh, this is my school.
+
+@792 シンジ
+ja: あ、そっか。あの……今……
+en: Oh, right. Um... Listen, right now...
+
+@860 ケンスケ
+ja: わかってるって。あれが学校にいるんだろう？　だってどう考えてもおかしいもんな。防護扉が全部閉まっちゃうし
+en: I know, I know. That thing's in the school, isn't it? I mean, something's obviously up. All the security doors slamming shut like that...
+
+@965 シンジ
+ja: わかってるなら早く逃げたほうが良いと思うよ
+en: Then I really think you should get out of here, fast.
+
+@1023 ケンスケ
+ja: どうして君は逃げないの？
+en: So how come YOU'RE not running?
+
+@1088 シンジ
+ja: それは……
+en: Well, that's...
+
+@1130 ケンスケ
+ja: はじめっから只者じゃないとは思ってたけど……わけありなんだな？
+en: I figured from the start you weren't just some regular guy... There's a story behind this, isn't there?
+
+@1197 シンジ
+ja: えーと……そんなワケでも……とにかく、話を聞かせてくれるかな？
+en: Umm... No, not really... Anyway, could you tell me a few things?
+
+@1283 ケンスケ
+ja: え？　ああ、いいよ？　何について？
+en: Huh? Oh, sure. About what?
+
+@1353 シンジ
+ja: そうだな、たとえば……あ、そうだ！　昨日の綾波さんのこととか……
+en: Let's see, like... Oh, right! What about Ayanami? Yesterday, I mean...
+
+@1487 ケンスケ
+ja: 綾波？　ああ、さっき見たよ。綾波は対死徒捜査官なんだろ？　だから、話を聞こうとしたら、無視されたんだよ……
+en: Ayanami? Oh yeah, I saw her a little while ago. She's an Anti-Angel Investigator, right? So I tried to get her story, and she totally ignored me...
+
+@1594 シンジ
+ja: 本当に綾波さんだったの？
+en: Was that really Ayanami?
+
+@1661 ケンスケ
+ja: クラスメイトなんだぜ。見間違うわけないだろう？
+en: She's in my class, man. You think I wouldn't recognize her?
+
+@1720 シンジ
+ja: どこかいつもと違ってるところはなかったかな？
+en: Was there anything different about her? Anything unusual?
+
+@1797 ケンスケ
+ja: さあ？　そういえば、何か変な気もしたなぁ……画像あるけど、見てみる？
+en: Beats me. Come to think of it, something did seem kind of off... I've got a picture. Wanna take a look?
+
+@1884 シンジ
+ja: ホント？　見る見る！
+en: You do? Yeah, let me see!
+
+@2063 ケンスケ
+ja: うう～ん……何が違ったのかなぁ……
+en: Hmmm... What was different about her...?
+
+@2239 シンジ
+ja: ……ううん……
+en: ...Hmm...
+
+@2301 ケンスケ
+ja: 綾波の胸を見て、何を想像してるんだ？
+en: You're looking at Ayanami's chest, huh? And just what are you imagining?
+
+@2373 シンジ
+ja: ボ、ボクは何も！
+en: N-nothing! Nothing at all!
+
+@2436 ケンスケ
+ja: 胸……！？　おお、そうかこれだ！　綾波の胸が小さすぎるんだ！
+en: Her chest...?! Ohh, that's it! Ayanami's chest is too small!
+
+@2520 シンジ
+ja: 小さすぎる？
+en: Too small?
+
+@2581 ケンスケ
+ja: ああ見えて、綾波は着やせするタイプなんだぜ。制服を横から見れば、そのふくらみは確認できる！
+en: You wouldn't know it, but Ayanami's clothes make her look thinner than she is. Look at that uniform from the side, and you can tell!
+
+@2662 シンジ
+ja: そ、そうなの……？
+en: Y-you can...?
+
+@2724 シンジ
+ja: と、とにかく、この画像、転送させてもらうよ
+en: A-anyway, I'm copying this picture over, okay?
+
+@3388 シンジ
+ja: ……ううん、やっぱり、本物の死徒を見つけない限り、綾波さんの無実を証明するのは厳しそうだな。それに、殺された子にそっくりな子をみたけど、色が白かった……ん、待てよ……？
+en: ...Hmm. Unless I find the real Angel, proving Ayanami's innocence really is going to be tough. And then there's that other girl I saw. She looked just like the girl who was killed, except she was pale... Wait a second...
+
+@3564 シンジ
+ja: 加古さんにそっくりで、色の白い子……そうだ！　事件のあと東校舎の２階！
+en: A pale girl who looked just like Natsuko Kako... That's right! It was after the murder, on the second floor of the East Building!
+
+@3679 シンジ
+ja: 確かめなきゃ……本人なのかどうか
+en: I have to find out... whether it was really her.
+
+@3718 シンジ
+ja: 加古ナツコのクラスは、たしか２－Ｂだ。先生かクラスメイトに話を聞いてみよう
+en: Natsuko Kako was in Class 2-B, I think. I'll talk to the teacher or her classmates.

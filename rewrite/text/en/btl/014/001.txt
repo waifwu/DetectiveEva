@@ -1,0 +1,11 @@
+@68 [radio]
+ja: 警戒心が強いなぁ・・・
+en: He's really skittish...
+
+@99 [radio]
+ja: 油断してるときに背後からそっと近づいて
+en: When he drops his guard, I'll sneak up behind him
+
+@138 [radio]
+ja: 飛びかかってみよう
+en: and try to pounce.

@@ -1,0 +1,43 @@
+@1026 アスカ
+ja: ウソっ！　また……
+en: You're kidding! Not again...
+
+@1091 ミサト
+ja: うかつだったわ……
+en: We let our guard down...
+
+@1285 ミサト
+ja: 見ての通り、被害者は九号機と十号機。参号機は……またも重傷を負いつつ、生き延びてるわ
+en: As you can see, the victims are Unit-09 and Unit-10. Unit-03... was badly wounded again, but it's still alive.
+
+@1383 シンジ
+ja: ……どうして？　どうしてこんなことが！？
+en: ...Why? Why did this happen?!
+
+@1459 リツコ
+ja: 基地の復旧作業で０時３０分から４０分の間、ケイジが無人になったわ。その隙を突かれたのよ
+en: Because of the repair work, the Cage was unmanned from 12:30 to 12:40 a.m. That window was all it took.
+
+@1558 アスカ
+ja: ケイジが無人って……なんでそんなことに
+en: The Cage was unmanned...? How could that even happen?
+
+@1609 リツコ
+ja: ネルフだって、人手が無尽蔵にあるわけじゃないわ。死徒の電磁波攻撃に加えて、昨夜の台風でも基地施設に大きな被害が出ていたのよ
+en: Even NERV doesn't have unlimited manpower. Between the electromagnetic waves the Angel hit us with and last night's typhoon, the base took heavy damage.
+
+@1702 シンジ
+ja: それじゃ、目撃者もいないんですか？
+en: So there aren't any witnesses, either?
+
+@1751 リツコ
+ja: そうね。もちろん、カメラも復旧してないわ
+en: No. And of course, the cameras aren't back up yet.
+
+@1827 カヲル
+ja: 破壊された死徒を過度に恐れるよりも、こちらの警備にボクたちをつけるべきでしたね
+en: You should have posted us on guard here instead of worrying so much about an Angel that was already destroyed.
+
+@1898 ミサト
+ja: いまさら言っても仕方ないわ。とにかく、現場検証をはじめてちょうだい
+en: Well, it's too late for that now. Just go ahead and start examining the scene.

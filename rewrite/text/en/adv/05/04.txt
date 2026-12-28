@@ -1,0 +1,287 @@
+@192 トウジ証言１
+ja: いいんちょは、確かにいつもピアノの練習しとるで
+en: Class Rep really does practice the piano all the time.
+
+@285 トウジ証言２
+ja: 本人も言うとる通りヘッタクソでなぁ。毎回おんなじとこで間違えよる。聴いとるこっちも気ィ抜けるわ
+en: Like she says herself, she's lousy at it. She always messes up in the same spot. Takes the wind right outta my sails, listenin' to that.
+
+@405 トウジ証言３
+ja: ……おまえを殴ったときもそうや。ちょうど、いいんちょのピアノが聴こえとったろ？
+en: ...Same thing happened when I hit you. You heard Class Rep's piano right then, didn't ya?
+
+@502 シンジ
+ja: …………
+en: ......
+
+@579 トウジ証言４
+ja: とにかく！　いいんちょの言うたことは全部ホンマのことや。絶対人殺しなんかしてへん、わかったか！
+en: Anyway! Everything Class Rep said is the honest truth. No way in hell she killed anybody. Got that?!
+
+@744 トウジ証言１
+ja: いいんちょは、確かにいつもピアノの練習しとるで
+en: Class Rep really does practice the piano all the time.
+
+@828 シンジ
+ja: 委員長も言ってたけど、練習、見に行ってるの？
+en: Class Rep mentioned that, too... Do you go and watch her practice?
+
+@906 トウジ
+ja: あーまぁ……たまにやな。なに、ヒマつぶしみたいなもんや
+en: Uh, well... just now and then. Y'know, kinda to kill time.
+
+@995 ヒカリ
+ja: ヒマつぶしで人のジャマしないでよ！
+en: Don't bother people just to kill time!
+
+@1046 トウジ
+ja: ええやないか、減るモンやなし！
+en: What's the big deal? Ain't like it costs ya anything!
+
+@1108 シンジ
+ja: …………
+en: ......
+
+@1212 トウジ証言２
+ja: 本人も言うとる通りヘッタクソでなぁ。毎回おんなじとこで間違えよる。聴いとるこっちも気ィ抜けるわ
+en: Like she says herself, she's lousy at it. She always messes up in the same spot. Takes the wind right outta my sails, listenin' to that.
+
+@1320 シンジ
+ja: た、確かに、いいとこで止まってたよね……
+en: Th-that's true... It did stop right when it was getting good.
+
+@1374 トウジ
+ja: せやろ？　毎回アレや。ホンマに練習しとんのかっちゅー話やねん
+en: Right? It's like that every time. Makes ya wonder if she's really practicin' at all.
+
+@1466 ヒカリ
+ja: してるわよ、失礼ねっ！
+en: I AM practicing, thank you very much!
+
+@1511 シンジ
+ja: ご、ごめん……
+en: S-sorry...
+
+@1618 トウジ証言３
+ja: ……おまえを殴ったときもそうや。ちょうど、いいんちょのピアノが聴こえとったろ？
+en: ...Same thing happened when I hit you. You heard Class Rep's piano right then, didn't ya?
+
+@1718 シンジ
+ja: そ、そう……だっけ
+en: D-did I...?
+
+@1788 ミサト
+ja: 殴った？　へぇ、ケンカでもしたの？
+en: You hit him? Well, well. Did you two have a fight?
+
+@1856 トウジ
+ja: いや……その……
+en: Uh... well... that's...
+
+@1898 シンジ
+ja: …………
+en: ......
+
+@1936 ミサト
+ja: ま、そこのところは後でゆっくり聞きましょ。ね、シンジ君
+en: Well, we can have a nice long talk about that later. Right, Shinji?
+
+@1997 シンジ
+ja: うっ……
+en: Uh-oh...
+
+@2101 トウジ証言４
+ja: とにかく！　いいんちょの言うたことは全部ホンマのことや。絶対人殺しなんかしてへん、わかったか！
+en: Anyway! Everything Class Rep said is the honest truth. No way in hell she killed anybody. Got that?!
+
+@2209 シンジ
+ja: ピアノの練習のことはわかったけど……それだけじゃ、彼女が殺してないって事実の証明にはならないと思う……
+en: I get the part about the piano practice... But I don't think that alone proves she didn't kill anyone...
+
+@2311 トウジ
+ja: なんやと！？　ジブンまでいいんちょを疑うんか！
+en: What?! Now even you think Class Rep did it?!
+
+@2368 シンジ
+ja: そ、そうじゃなくて、一般的な話の問題……！
+en: N-no, that's not it... I just mean in general...!
+
+@2440 トウジ
+ja: もっかいどついたろか、ワレェ！！
+en: You wanna get hit again, huh?!
+
+@2517 ミサト
+ja: はいはい、ロープロープ。興奮しないの
+en: Okay, okay, break it up, back to your corners. Simmer down, now.
+
+@2569 トウジ
+ja: 殺してへんっちゅーたら殺してへんのや！
+en: If I say she didn't kill nobody, she didn't kill nobody!
+
+@2742 ミサト
+ja: やれやれ……もういいわね、シンジ君？
+en: Sheesh... That's enough, right, Shinji?
+
+@2923 シンジ
+ja: すみません、もう少しだけ……
+en: Sorry, just a little more...
+
+@2971 ミサト
+ja: まだ聞くの？　はぁ……
+en: You want MORE? Sigh...
+
+@3111 シンジ
+ja: もう十分です……
+en: I've heard enough...
+
+@3168 ミサト
+ja: ま、言いたいことは言ってもらったわけだし、これでいいわね
+en: Well, he got to say his piece, so that should do it.
+
+@3246 トウジ
+ja: ほんなら、いいんちょは……
+en: So then, Class Rep can...
+
+@3306 ミサト
+ja: 悪いけど、彼女には一緒に来てもらうわ
+en: Sorry, but she's coming with us.
+
+@3374 ヒカリ
+ja: ……！！
+en: ...!!
+
+@3428 トウジ
+ja: なんでですか！　まだ信じてもらえへんのやったら、オレがなんぼでも……
+en: How come?! If you still don't believe me, I'll tell ya as many times as...
+
+@3511 ミサト
+ja: だ～か～ら～、そういう問題じゃないのよ。彼女には、保護が必要なの！
+en: Loooook, that's not the issue. She needs protection!
+
+@3592 トウジ
+ja: ……保護？
+en: ...Protection?
+
+@3629 ミサト
+ja: 犯人がまだ見つかっていない以上、第１発見者が狙われる危険性もあるじゃない。そのために、保護が必要なの
+en: The killer's still out there, and the one who found the body could end up a target. That's what the protection's for.
+
+@3729 ヒカリ
+ja: あたしが、狙われる……？
+en: Me...? A target...?
+
+@3807 レイ
+ja: 大丈夫。守るわ、私たちが
+en: It's all right. We'll protect you.
+
+@3886 ミサト
+ja: ……そーいうワケよ。わかった、少年？
+en: ...So that's the deal. Got it, young man?
+
+@3936 トウジ
+ja: …………
+en: ......
+
+@4008 ヒカリ
+ja: 鈴原……ありがとう。あたし、行ってくる
+en: Suzuhara... thank you. I'll go with them.
+
+@4059 トウジ
+ja: いいんちょが、そない言うなら……なんも言えへんよ
+en: If that's what you want, Class Rep... then I got nothin' to say.
+
+@4133 ミサト
+ja: ハイ、決まり。彼女のことはネルフが責任をもって保護します。キミはもう帰りなさい、なんなら送らせるわよ？
+en: Okay, it's settled. NERV will take full responsibility for protecting her. You go on home now. Want us to give you a ride?
+
+@4234 トウジ
+ja: いや……ええです、１人で帰れますよって
+en: Nah... that's okay. I can get home on my own.
+
+@4366 トウジ
+ja: ……頼むで、転校生
+en: ...I'm countin' on you, new kid.
+
+@4452 シンジ
+ja: う、うん……
+en: O-okay...
+
+@4605 ミサト
+ja: 表に車が待ってるわ。レイ、彼女を送ってあげて
+en: There's a car waiting out front. Rei, go with her, will you?
+
+@4675 レイ
+ja: 了解……行きましょう
+en: Understood... Let's go.
+
+@4752 ヒカリ
+ja: う、うん……
+en: A-all right...
+
+@4871 ミサト
+ja: やれやれ……
+en: Good grief...
+
+@4943 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@4982 ミサト
+ja: 我ながら、『身柄の保護が目的』だなんてよく言ったもんね。あれで納得してくれるんだから、可愛いもんだわ
+en: "She needs protection." I can't believe I said that with a straight face. And they actually bought it. How cute is that?
+
+@5064 シンジ
+ja: …………
+en: ......
+
+@5115 ミサト
+ja: シンジ君、捜査に余計な先入観は不要よ。まだ何もわかっていない以上、すべての可能性を考慮した上で捜査を進めて
+en: Shinji, don't go into an investigation with your mind made up. We still don't know a thing, so keep every possibility in mind as you go.
+
+@5215 シンジ
+ja: わかってます……
+en: I know...
+
+@5255 ミサト
+ja: よろしい。じゃ、現場検証に行ってらっしゃい
+en: Good. Now get going. You've got a crime scene to examine.
+
+@5308 シンジ
+ja: はい
+en: Right.
+
+@5462 シンジ
+ja: ……早く、死徒を見つけなきゃ
+en: ...I've got to find the Angel, and fast.
+
+@5660 捜査員Ａ
+ja: ご苦労様です。現時点で判明している事実を報告します
+en: Good evening. Here's what we've established so far.
+
+@5717 シンジ
+ja: お願いします
+en: Please, go ahead.
+
+@5756 捜査員Ａ
+ja: まず、被害者は那智キョウコ、２９歳。第壱中学の理科教師です
+en: First, the victim is Kyoko Nachi, 29, science teacher at First Junior High.
+
+@5817 シンジ
+ja: 那智先生……
+en: Ms. Nachi...
+
+@5856 捜査員Ａ
+ja: 遺体は首の骨を折られており、ほぼ即死と思われます。死亡時刻は１７時００分～１７時３０分ごろと見られます
+en: The victim's neck was broken, and death appears to have been almost instantaneous. We put the time of death between about 17:00 and 17:30.
+
+@5954 シンジ
+ja: つまり、殺されてすぐに、委員長に発見されたのか……
+en: So Class Rep found her right after she was killed...
+
+@6012 捜査員Ａ
+ja: 以上です。何かありましたら、声をかけてください
+en: That's all we have. If you need anything, please let me know.
+
+@6082 シンジ
+ja: はい。ありがとうございました
+en: Okay. Thank you very much.

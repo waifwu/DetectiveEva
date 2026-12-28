@@ -1,0 +1,359 @@
+@644 [subtitle]
+ja: 干渉中止、タンジェントグラフを逆転
+en: Stop the interference. Reverse the tangent graph.
+
+@777 [subtitle]
+ja: 加算数値をゼロに戻して！
+en: Reset the increments to zero!
+
+@822 [subtitle]
+ja: はい！
+en: Yes, ma'am!
+
+@912 [subtitle]
+ja: 旧エリアにデストルド反応
+en: Destrudo reaction in the old sector.
+
+@1055 [subtitle]
+ja: パターンセピア！
+en: Pattern sepia!
+
+@1095 [subtitle]
+ja: コアパルスにも変化が見られます！
+en: The core pulse is changing, too!
+
+@1248 [subtitle]
+ja: プラス０．３を確認！
+en: Plus 0.3 confirmed!
+
+@1291 [subtitle]
+ja: 現状維持を最優先、逆流を防いで！
+en: Maintain current levels, top priority. Prevent any backflow!
+
+@1409 [subtitle]
+ja: はい！
+en: Yes, ma'am!
+
+@1548 [subtitle]
+ja: プラス０．５、０．８……
+en: Plus 0.5... 0.8...
+
+@1593 [subtitle]
+ja: 変です、せきとめられません！
+en: Something's wrong. I can't hold it back!
+
+@1784 [subtitle]
+ja: これは、なぜ？
+en: But why?
+
+@1897 [subtitle]
+ja: 帰りたくないの？　シンジ君
+en: Don't you want to come home, Shinji?
+
+@1971 [subtitle]
+ja: ＭＡＧＩとの接続がシャットアウトされました
+en: The connection to the MAGI has been cut off.
+
+@2126 [subtitle]
+ja: ６６式メーサースキャナーに切り替え
+en: Switch to the Type 66 maser scanner.
+
+@2265 [subtitle]
+ja: 初号機の発する電磁波からログを拾って
+en: Pick up the log from the electromagnetic waves Unit-01 is giving off.
+
+@2316 [subtitle]
+ja: ６６式メーサースキャナー起動しました
+en: Type 66 maser scanner activated.
+
+@2437 [subtitle]
+ja: シンジ君はどうなるの？
+en: What's going to happen to Shinji?
+
+@2631 [subtitle]
+ja: あとはシンジ君が自らの意思で
+en: It's up to Shinji now. He'd have to use his own will
+
+@2759 [subtitle]
+ja: シンクロ率を変えるしか……
+en: to change his sync rate...
+
+@2805 [subtitle]
+ja: あたしやファーストだって
+en: Even First and I
+
+@2956 [subtitle]
+ja: １００％にするのがやっとなのよ！
+en: have to struggle just to hit 100%!
+
+@3005 [subtitle]
+ja: シンクロ率を自分で変えるなんてできっこないわ！
+en: Nobody can just change their sync rate at will!
+
+@3061 [subtitle]
+ja: わかってるわ……
+en: I know that...
+
+@3164 [subtitle]
+ja: じゃあ、事実上、シンジ君を救うのは……
+en: Then saving Shinji is practically...
+
+@3531 [subtitle]
+ja: エヴァが泣いている……悲しいの、碇君？
+en: The Eva is crying... Are you sad, Ikari?
+
+@3748 [subtitle]
+ja: 何よ……何なのよ！
+en: What's with you...? What is WITH you?!
+
+@3879 [subtitle]
+ja: つらいのは……
+en: You're not the only one who's hurting...
+
+@3919 [subtitle]
+ja: 泣きたいのはあんただけじゃないわよ……
+en: You're not the only one who wants to cry...
+
+@3971 [subtitle]
+ja: 加持さんが殺されて
+en: Kaji got killed,
+
+@4170 [subtitle]
+ja: ミサトだって私だって……
+en: and Misato and I are both...
+
+@4215 [subtitle]
+ja: でも、がんばって来たじゃないの！
+en: But we've been hanging in there, haven't we?!
+
+@4264 [subtitle]
+ja: 碇司令が殺されて
+en: Commander Ikari got killed,
+
+@4305 [subtitle]
+ja: リツコだってファーストだって……
+en: and now Ritsuko and First are both...
+
+@4354 [subtitle]
+ja: みんな辛いんだから……！
+en: Everybody's hurting, you know...!
+
+@4399 [subtitle]
+ja: バカ……
+en: Stupid...
+
+@4435 [subtitle]
+ja: バカァ……
+en: You're so stupid...
+
+@4560 [subtitle]
+ja: また涙……私……
+en: Tears again... I...
+
+@4701 [subtitle]
+ja: シンジ君、どうしてこんなことに……
+en: Shinji, how did it come to this...?
+
+@4851 [subtitle]
+ja: シンジ君……シンジ君……
+en: Shinji... Shinji...
+
+@5786 [subtitle]
+ja: アスカが泣いてる……
+en: Asuka's crying...
+
+@5879 [subtitle]
+ja: ボクは……どうなったんだろ……
+en: What... happened to me...?
+
+@5927 [subtitle]
+ja: シンジ……
+en: Shinji...
+
+@6015 [subtitle]
+ja: 碇君……
+en: Ikari...
+
+@6100 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@6189 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@6277 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@6420 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@6551 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@6638 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@7150 [subtitle]
+ja: カヲル君……
+en: Kaworu...
+
+@7440 [subtitle]
+ja: 何をしているんだい、シンジ君？
+en: What are you doing, Shinji?
+
+@7504 [subtitle]
+ja: さあ、帰ろう
+en: Come, let's go home.
+
+@8171 [subtitle]
+ja: カヲル君、ボクはどうなったの？
+en: Kaworu, what happened to me?
+
+@8505 [subtitle]
+ja: 心の壁を失ったんだよ
+en: You've lost the wall around your heart.
+
+@8945 [subtitle]
+ja: 心の壁……？
+en: The wall around my heart...?
+
+@9182 [subtitle]
+ja: 自我境界線を失った身体は形を失い
+en: With no ego boundary, your body lost its shape,
+
+@9339 [subtitle]
+ja: 器を失った魂は解放された
+en: and with no vessel, your soul was set free.
+
+@9384 [subtitle]
+ja: エントリープラグを満たしていたＬＣＬは
+en: The LCL that filled the Entry Plug
+
+@9543 [subtitle]
+ja: 化学変化を起こし、生命のスープと呼ばれる
+en: changed chemically, turning back into what they call the soup of life,
+
+@9700 [subtitle]
+ja: ヒトの原始の姿に戻った……
+en: the primordial form of humankind...
+
+@9900 [subtitle]
+ja: よく分からないけど……
+en: I don't really get it, but...
+
+@9989 [subtitle]
+ja: 死んだってこと？
+en: you mean I died?
+
+@10133 [subtitle]
+ja: このままなら、死んだも同然だね
+en: If you stay like this, you're as good as dead.
+
+@10423 [subtitle]
+ja: そっか……
+en: Oh...
+
+@10538 [subtitle]
+ja: でも、悪くないよ……
+en: But it's not so bad...
+
+@10686 [subtitle]
+ja: ここは温かくて、気持ちがいいんだ……
+en: It's warm here. It feels good...
+
+@10738 [subtitle]
+ja: イヤなこともつらいことも敵もいない……
+en: Nothing bad, nothing painful, no enemies...
+
+@10937 [subtitle]
+ja: でも、他に誰もいない
+en: But there's no one else, either.
+
+@11174 [subtitle]
+ja: そう……誰もいない……
+en: That's right... There's no one...
+
+@11400 [subtitle]
+ja: ミサトさんも、綾波さんも、アスカも……
+en: No Misato, no Ayanami, no Asuka...
+
+@11453 [subtitle]
+ja: 父さんも……
+en: Father's not here, either...
+
+@11493 [subtitle]
+ja: 父さんも！
+en: Father's not here!
+
+@11876 [subtitle]
+ja: うわぁぁぁぁぁぁぁぁぁぁッ！！
+en: AAAAAAAAAAAAAH!!
+
+@12544 [subtitle]
+ja: 帰ろう、シンジ君……
+en: Let's go home, Shinji...
+
+@12955 [subtitle]
+ja: イヤだ……イヤだよ！
+en: No... I don't want to!
+
+@13098 [subtitle]
+ja: 元の世界に帰って何になるんだよ！
+en: What's the point of going back to that world?!
+
+@13244 [subtitle]
+ja: 父さんのいない世界で
+en: In a world without Father,
+
+@13288 [subtitle]
+ja: ボクに何をしろって言うんだよ！
+en: what am I supposed to do?!
+
+@13337 [subtitle]
+ja: もう、どうしていいのかもわからないんだよ！
+en: I just don't know anymore!
+
+@13586 [subtitle]
+ja: ただ、生きればいい……
+en: All you have to do is live...
+
+@13913 [subtitle]
+ja: …………
+en: ......
+
+@14244 [subtitle]
+ja: ボクはキミを連れて帰る
+en: I'm taking you home.
+
+@14678 [subtitle]
+ja: イヤだ！　イヤだ！　イヤだ！
+en: No! No! NO!
+
+@14765 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@14939 [subtitle]
+ja: シンジ君！！！
+en: Shinji!!
+
+@15154 [subtitle]
+ja: くっ！
+en: Ngh!
+
+@15297 [subtitle]
+ja: どんなことをしてでも
+en: Whatever it takes.
+
+@15755 [subtitle]
+ja: カヲル君……
+en: Kaworu...
+
+@15924 [subtitle]
+ja: うおおおおおおッ！
+en: RAAAAAAAH!

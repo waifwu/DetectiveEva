@@ -1,0 +1,143 @@
+@1425 [subtitle]
+ja: むっきぃ～っ！！　アンタってマジムカツクっ！
+en: Grrraaah!! You make me SO mad!
+
+@1610 [subtitle]
+ja: 証拠ならあるじゃない！
+en: You want evidence? It's right here!
+
+@1991 [subtitle]
+ja: この五号機の剣が……
+en: This sword of Unit-05's...
+
+@2472 [subtitle]
+ja: アスカ！　危ないっ！
+en: Asuka! Look out!
+
+@2609 [subtitle]
+ja: えっ！？
+en: Huh?!
+
+@3325 [subtitle]
+ja: う、うああああああっ！！
+en: A-aaaaaaaah!!
+
+@4972 [subtitle]
+ja: な、何だこれっ！
+en: Wh-what is this?!
+
+@5419 [subtitle]
+ja: け、剣からパターン青を検出！
+en: P-Pattern Blue! It's coming from the sword!
+
+@5517 [subtitle]
+ja: それに、強力な電磁波も出ています！
+en: And it's giving off powerful electromagnetic waves!
+
+@5596 [subtitle]
+ja: 昨日の夜と同じ……
+en: Just like last night...
+
+@5687 [subtitle]
+ja: リツコさん！　リツコさんっ！
+en: Ritsuko! Ritsuko!!
+
+@5985 [subtitle]
+ja: 殺してやる……殺してやる……殺してやる……
+en: I'll kill you... I'll kill you... I'll kill you...
+
+@6615 [subtitle]
+ja: アスカ？　何をしてるの？
+en: Asuka? What are you doing?
+
+@6952 [subtitle]
+ja: 殺してやる……殺してやる……殺してやる
+en: I'll kill you... I'll kill you... I'll kill you,
+
+@7084 [subtitle]
+ja: 殺してやる、殺してやる、殺してやる
+en: I'll kill you, I'll kill you, I'll kill you,
+
+@7129 [subtitle]
+ja: 殺してやる殺してやる殺してやるっ！！！
+en: I'll kill you I'll kill you I'll kill you!!
+
+@7491 [subtitle]
+ja: アスカっ！？
+en: Asuka?!
+
+@7557 [subtitle]
+ja: 何をするんだアスカ！　やめてよ！
+en: What are you doing, Asuka?! Stop it!
+
+@7776 [subtitle]
+ja: 剣に化けた死徒に、操られている？
+en: The sword is an Angel in disguise... and it's controlling her?
+
+@8227 [subtitle]
+ja: 殺してやる殺してやる殺してやる
+en: I'll kill you I'll kill you I'll kill you
+
+@8317 [subtitle]
+ja: 殺してやる！！
+en: I'll kill you!!
+
+@8781 [subtitle]
+ja: 殺させない
+en: I won't let you kill him.
+
+@8860 [subtitle]
+ja: あんた、ウザイのよっ！！
+en: You are so damn ANNOYING!!
+
+@9525 [subtitle]
+ja: うっ！
+en: Ugh!
+
+@9924 [subtitle]
+ja: あー、あー、テス、テス！
+en: Hello, hello! Testing, testing!
+
+@10014 [subtitle]
+ja: シンジ君！　聞こえる！？
+en: Shinji! Can you hear me?!
+
+@10056 [subtitle]
+ja: ミサトさん！
+en: Misato!
+
+@10151 [subtitle]
+ja: シンジ君！　死徒の本体は、五号機の剣よ！
+en: Shinji! The real Angel is Unit-05's sword!
+
+@10255 [subtitle]
+ja: そいつを倒しなさい！
+en: Take it down!
+
+@10364 [subtitle]
+ja: で、でも、アスカがっ！
+en: B-but what about Asuka?!
+
+@10445 [subtitle]
+ja: 　弐号機を多少傷つけても、かまわないわ！
+en: It's okay if Unit-02 gets a little banged up!
+
+@10571 [subtitle]
+ja: その剣を攻撃して、破壊するの！
+en: Just go for that sword and smash it!
+
+@10614 [subtitle]
+ja: そうしないと、アスカが危険なのよ！
+en: If you don't, we could lose Asuka!
+
+@10862 [subtitle]
+ja: わ、わかりました！
+en: R-right!
+
+@11145 [subtitle]
+ja: このぉ～～～ッ！
+en: Damn youuu!!
+
+@11218 [subtitle]
+ja: アスカ！　正気に戻ってよ！
+en: Asuka! Snap out of it!

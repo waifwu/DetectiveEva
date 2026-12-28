@@ -1,0 +1,627 @@
+@186 シンジ
+ja: 見たところ、傷やなんかはなさそうですね
+en: They don't look damaged or anything.
+
+@237 リツコ
+ja: 少なくとも外見上は、ここに運び込まれたときと変わりはないわね
+en: From the outside, at least, they're the same as when they were brought in here.
+
+@352 シンジ
+ja: ……『ＫＡＷＯＲＵ』……カヲル？　何だろう？　これ
+en: ..."KAWORU"... Kaworu? What's this supposed to be?
+
+@433 アスカ
+ja: カヲルって言えば、あのゼーレの査察官よね
+en: Kaworu... That's the name of that SEELE inspector, right?
+
+@485 シンジ
+ja: なんでカヲル君の名前が？
+en: What's Kaworu's name doing here?
+
+@529 リツコ
+ja: ただの分類記号よ。気にすることはないわ
+en: It's just a classification code. Don't worry about it.
+
+@580 シンジ
+ja: そうですか……
+en: Oh... Okay.
+
+@619 リツコ
+ja: シンジ君、もういいかしら？　これ以上見ていても、手がかりは得られないと思うけど
+en: Are we done here, Shinji? You can keep looking, but I doubt you'll find any clues.
+
+@690 シンジ
+ja: そうですね。他の線を当たってみましょう。事件当時の様子を聞いてみたいんですが
+en: You're right. Let's try another angle. I'd like to ask what was going on last night when it happened.
+
+@760 リツコ
+ja: わかったわ。ミサトのところに戻りましょう
+en: All right. Let's go back to Misato.
+
+@921 ミサト
+ja: シンジ君、どこから調べてみる？
+en: Where do you want to start, Shinji?
+
+@1146 ミサト
+ja: それなら、冬月副司令に聞いてみましょう
+en: In that case, let's ask Deputy Commander Fuyutsuki.
+
+@1221 シンジ
+ja: はい。お願いします
+en: Yes, please.
+
+@1385 ミサト
+ja: ！！
+en: !!
+
+@1465 シンジ
+ja: どうかしたんですか？　ミサトさん
+en: Is something wrong, Misato?
+
+@1531 ミサト
+ja: し、シンジ君……それは、もう少し待ってくれる？
+en: Sh-Shinji... Could you hold off on that just a little longer?
+
+@1588 シンジ
+ja: それは……かまいませんけど、なぜですか？
+en: That's... fine, but why?
+
+@1687 ミサト
+ja: ……それは……ほら、彼の体調のこともあるし
+en: ...Well... You know, there's his condition to think about, and...
+
+@1758 シンジ
+ja: わかりました。それじゃ、先に事件発生当時の状況を聞いてみたいんですが
+en: Okay. Then could we start with what was going on last night?
+
+@1859 ミサト
+ja: それなら、冬月副司令がいいわね
+en: In that case, Deputy Commander Fuyutsuki's your man.
+
+@1908 シンジ
+ja: わかりました。お願いします
+en: All right. Thank you.
+
+@2109 冬月
+ja: 昨夜のこと？　私が知っていることを話せばいいのかね？
+en: Last night, you say? You'd like me to tell you what I know?
+
+@2188 シンジ
+ja: ええ。事件が起きた時間帯のことをお願いします
+en: Yes, please. Anything from around the time of the murders.
+
+@2405 冬月証言１
+ja: 事件が起きたのは、基地が停電している間だったと思う
+en: I believe the incident took place while the base was blacked out.
+
+@2479 冬月証言２
+ja: 停電が起きたのは、２３時５０分ごろだな。私は発令所に向かうエレベーターに乗っていた
+en: The blackout came at around 23:50. I was in the elevator on my way to the Command Center.
+
+@2568 シンジ
+ja: 誰か一緒でしたか？
+en: Was anyone with you?
+
+@2626 冬月証言３
+ja: 碇と一緒だったよ
+en: Ikari was with me.
+
+@2666 シンジ
+ja: 父さんと？
+en: You were with Father?
+
+@2720 冬月証言４
+ja: ああ。おかげで碇とエレベーターに何時間も閉じ込められてね……キミには悪いが、辛い数時間だったよ
+en: Thanks to the blackout, I was stuck in that elevator with Ikari for hours on end... No offense to you, but it was quite an ordeal.
+
+@2814 シンジ
+ja: いえ……気持ちはわかります。大変でしたね
+en: None taken... I know how you feel. That must have been rough.
+
+@2883 冬月証言５
+ja: だから、私も事件そのものは見ておらんのだよ……
+en: So, you see, I didn't actually witness the incident itself...
+
+@3003 冬月証言１
+ja: 事件が起きたのは、基地が停電している間だったと思う
+en: I believe the incident took place while the base was blacked out.
+
+@3079 シンジ
+ja: 基地全体が停電するなんてこと、ありえるんですか？　バックアップシステムなんかも、用意されてるんですよね
+en: Can a whole base even lose power like that? You must have backup systems and things, right?
+
+@3163 冬月
+ja: もちろんだよ。通常の状況では、今回のように完全に基地機能が停止することは考えられないな。あるとすれば……
+en: Of course. Under normal circumstances, a total shutdown like this one is unthinkable. The only possibility would be...
+
+@3265 シンジ
+ja: 死徒の能力……ということですか
+en: ...The power of an Angel?
+
+@3313 冬月
+ja: おそらくね
+en: Most likely.
+
+@3390 冬月証言２
+ja: 停電が起きたのは、２３時５０分ごろだな。私は発令所に向かうエレベーターに乗っていた
+en: The blackout came at around 23:50. I was in the elevator on my way to the Command Center.
+
+@3482 シンジ
+ja: その時に時計を見たんですか？
+en: Did you look at your watch when it happened?
+
+@3529 冬月
+ja: ０時からシンクロテストの予定だったのでね。それまでに発令所に入らなければならなかった。時間に間に合うかどうか、腕時計を確かめたんだ。停電が起きたのは、その少し後だった
+en: The sync test was set for midnight, and I had to be in the Command Center by then. I checked my watch to see if I'd make it in time. The blackout came shortly after that.
+
+@3700 冬月証言３
+ja: 碇と一緒だったよ
+en: Ikari was with me.
+
+@3742 シンジ
+ja: 副司令は、いつも父さんと一緒ですね
+en: You're always with Father, aren't you, Deputy Commander?
+
+@3792 冬月
+ja: 碇のサポートをするのが私の仕事だからね。何か不思議かな？
+en: It's my job to support Ikari. Does that strike you as odd?
+
+@3854 シンジ
+ja: いえ、特にそういう事はないです
+en: No, not really.
+
+@3941 冬月証言４
+ja: ああ。おかげで碇とエレベーターに何時間も閉じ込められてね……君には悪いが、辛い数時間だったよ
+en: Thanks to the blackout, I was stuck in that elevator with Ikari for hours on end... No offense to you, but it was quite an ordeal.
+
+@4038 シンジ
+ja: エレベーターの中で、何をしてたんですか？
+en: What did you do in the elevator?
+
+@4091 冬月
+ja: 特にこれといって何もしていないな。時々、ポツリポツリと話をする程度だ
+en: Nothing worth mentioning. We'd exchange a word or two now and then, that's all.
+
+@4175 シンジ
+ja: そうですか
+en: Oh, okay.
+
+@4252 冬月証言５
+ja: だから、私も事件そのものは見ておらんのだよ……
+en: So, you see, I didn't actually witness the incident itself...
+
+@4326 シンジ
+ja: 監視カメラの記録は残っていないんですか？
+en: Didn't the security cameras record anything?
+
+@4379 冬月
+ja: 停電の原因は、強烈な電磁波だったらしく、基地内のカメラシステムも死んでしまった。そのため、残念ながら記録も残っておらん
+en: The blackout was apparently caused by powerful electromagnetic waves, which killed the base's camera system as well. So I'm afraid there are no recordings, either.
+
+@4472 シンジ
+ja: ＭＡＧＩシステムとは接続されていなかったんですか？
+en: Weren't the cameras connected to the MAGI?
+
+@4530 冬月
+ja: 通信回路も焼ききられてしまったんだ。ギガトン級の核爆発に等しい電磁波だったようだからね
+en: The communication lines were burned out too. Those electromagnetic waves were apparently as strong as a gigaton-class nuclear explosion.
+
+@4623 シンジ
+ja: そうですか……
+en: Oh...
+
+@4765 冬月
+ja: これでいいかね？　まだ何か聞きたいことはあるかね？
+en: Will that do? Or is there anything else you'd like to ask?
+
+@4890 シンジ
+ja: すみません、もう少しだけ
+en: Sorry, just a few more questions.
+
+@4935 冬月
+ja: そうかね。しかし、手短に頼むよ
+en: Very well. But do keep it brief.
+
+@5034 シンジ
+ja: いえ。だいたいわかりました。ありがとうございます
+en: No, I think I've got the picture. Thank you very much.
+
+@5104 冬月
+ja: うむ。がんばってくれたまえ
+en: Good. Best of luck, then.
+
+@5249 シンジ
+ja: あの……ミサトさん？
+en: Um... Misato?
+
+@5336 ミサト
+ja: え？　何？
+en: Huh? What?
+
+@5388 シンジ
+ja: あの……そろそろ、参号機のパイロットに話を聞きたいんですが
+en: Well... If it's okay, I'd like to talk to Unit-03's pilot now...
+
+@5464 ミサト
+ja: …………
+en: ......
+
+@5521 アスカ
+ja: ミサト、さっきからどうしたのよ？　参号機のパイロットの話になると、急に黙り込んで？
+en: What's with you today, Misato? You clam up every time somebody mentions Unit-03's pilot.
+
+@5615 リツコ
+ja: ミサト……いつまでも隠しておくわけにもいかないわよ
+en: Misato... You can't keep it from them forever.
+
+@5687 ミサト
+ja: ……そうね
+en: ...You're right.
+
+@5768 ミサト
+ja: シンジ君、アスカ、驚かないで聞いてね。参号機のパイロットは……
+en: Shinji, Asuka, try not to be too shocked by this. Unit-03's pilot is...
+
+@5847 シンジ
+ja: 誰なんですか？
+en: Who is it?
+
+@5886 ミサト
+ja: 鈴原……トウジよ
+en: Toji... Suzuhara.
+
+@5941 アスカ
+ja: 鈴原トウジって……あの鈴原！？
+en: Toji Suzuhara... You mean OUR Suzuhara?!
+
+@6003 シンジ
+ja: まさか！　嘘でしょ！？　ミサトさん、同姓同名とか、別の鈴原トウジですよね！？
+en: No way! You're kidding! Misato, it's just somebody with the same name, right?! Some other Toji Suzuhara?!
+
+@6112 リツコ
+ja: いいえ。あなたたちの友達の、鈴原君よ。彼も、適格者の１人なの
+en: No. It's the Suzuhara you're friends with. He's a qualified pilot too.
+
+@6194 レイ
+ja: ……フォース・チルドレン
+en: ...The Fourth Child.
+
+@6254 シンジ
+ja: トウジは、トウジは無事なんですか！？　大丈夫なんですか！？
+en: Is Toji... Is Toji safe?! Is he all right?!
+
+@6315 リツコ
+ja: ……ええ、ただ……彼は、死徒である可能性が極めて高いわ。最悪の場合……
+en: ...Yes. But... it's extremely likely that he's an Angel. If worst comes to worst...
+
+@6398 シンジ
+ja: そんっ…………できません……
+en: N-no... Not that... I can't...
+
+@6477 アスカ
+ja: バカシンジ！　ナニ落ち込んでんのよ！　まだ鈴原が死徒だって決まったわけじゃないでしょ！
+en: Stupid Shinji! What are you falling apart for?! Nobody's proven that Suzuhara's an Angel yet!
+
+@6552 ミサト
+ja: それを確かめるのがあなたたちの仕事よ。トウジ君は医務室にいるわ。会いに行きましょう
+en: And finding out is your job. Toji's in the infirmary. Let's go see him.
+
+@6641 シンジ
+ja: ……はい
+en: ...Okay.
+
+@6677 ミサト
+ja: シンジ君。わかってると思うけど、相手が親友だからと言って、先入観は禁物よ
+en: Shinji. I'm sure you know this, but best friend or not, you can't go in with your mind made up.
+
+@6760 シンジ
+ja: ……はい
+en: ...Right.
+
+@6910 トウジ
+ja: どうぞ？　開いてるで？
+en: Yeah? Come on in, it's open!
+
+@7045 トウジ
+ja: あれ？　なんやみんな、見舞いに来てくれたんか？　悪いな、わざわざ
+en: Huh? What's this? The whole gang came to visit me? Aw, you guys didn't have to.
+
+@7156 シンジ
+ja: トウジ……よかった……
+en: Toji... Thank goodness...
+
+@7200 アスカ
+ja: まったく、一瞬でも心配した私がバカだったわ！　いったいぜんたい、あの事件の時、ナニがあったっていうわけ？　教えなさいよね？
+en: Sheesh, I was an idiot to worry about you, even for a second! So what on earth happened last night, huh? Spill it!
+
+@7293 トウジ
+ja: 事件？　事件いうてもなぁ……
+en: What happened? Uh, I dunno what to tell you...
+
+@7498 トウジ証言１
+ja: 大したことは覚えとらん。シンクロテストとかで、エヴァに乗せられたのはいいけど……
+en: I don't remember much. They stuck me in an Eva for a sync test or somethin', and that was fine, but...
+
+@7588 トウジ証言２
+ja: 周りが急に騒がしくなって、照明も落ちてな。何が起こったのかと思って、通信で聞いてみても答えが返って来いへん
+en: All of a sudden there was this big ruckus, and then the lights went out. I got on the comm to ask what was goin' on, but nobody answered.
+
+@7691 トウジ証言３
+ja: それで、しばらく待っとったけど、辺りが真っ暗だったせいかなあ。急に気が遠くなって、エヴァの中で寝てしもうた
+en: So I waited around a while. Then outta nowhere I started fadin' out, maybe 'cause it was so dark, and I fell asleep right there in the Eva.
+
+@7840 トウジ証言１
+ja: 大したことは覚えとらん。シンクロテストとかで、エヴァに乗せられたのはいいけど……
+en: I don't remember much. They stuck me in an Eva for a sync test or somethin', and that was fine, but...
+
+@7914 シンジ
+ja: 乗せられたのは何時ごろ？
+en: What time did they put you in?
+
+@7960 トウジ
+ja: たしか、夜の８時３０分ごろやな
+en: About 8:30 at night, I think.
+
+@8051 トウジ証言２
+ja: 周りが急に騒がしくなって、照明も落ちてな。何が起こったのかと思って、通信で聞いてみても答えが返って来いへん
+en: All of a sudden there was this big ruckus, and then the lights went out. I got on the comm to ask what was goin' on, but nobody answered.
+
+@8138 シンジ
+ja: 誰か、状況の説明とかしてくれなかったの？
+en: Didn't anybody tell you what was happening?
+
+@8192 トウジ
+ja: ぜんぜん。回線が死んどったみたいなんや
+en: Nope, nobody. I think the line was dead.
+
+@8287 トウジ証言３
+ja: それで、しばらく待っとったけど、辺りが真っ暗だったせいかなあ。急に気が遠くなって、エヴァの中で寝てしもうた
+en: So I waited around a while. Then outta nowhere I started fadin' out, maybe 'cause it was so dark, and I fell asleep right there in the Eva.
+
+@8397 アスカ
+ja: 寝てしまったって……あんた、何考えてんのよ
+en: You fell asleep...? What were you THINKING?
+
+@8452 シンジ
+ja: 寝てる間に、何かおかしなことはなかった？
+en: Did anything strange happen while you were asleep?
+
+@8506 トウジ
+ja: そういえば、なんか妙な夢をみたなあ……ものごっつイヤな感じの夢やった
+en: Come to think of it, I had this weird dream... A really, really nasty one.
+
+@8574 シンジ
+ja: どんな感じ？
+en: What was it like?
+
+@8614 トウジ
+ja: なんちゅーか、痛くて痛くて……そやけど、痛いところがどこだかわからなくて……大声でわめいてるような夢やった
+en: I dunno how to put it... It hurt, it hurt like crazy... but I couldn't tell where it hurt... The whole dream, I was just hollerin' my head off.
+
+@8701 シンジ
+ja: 痛い夢……
+en: A painful dream, huh...
+
+@8740 アスカ
+ja: 痛いのは夢じゃなく、あんたの存在そのものだわ
+en: It's not the dream that's painful. It's your entire existence.
+
+@8796 トウジ
+ja: ほっとけ！
+en: Aw, lay off!
+
+@9054 トウジ
+ja: どや？　役に立ったか？
+en: So? That any help?
+
+@9096 レイ
+ja: もう聞くことはない？
+en: Is there anything else to ask?
+
+@9206 シンジ
+ja: もう少しだけいいかな？
+en: Can I ask you just a few more things?
+
+@9251 トウジ
+ja: ええで。なんでも聞いたってや
+en: Sure. Ask me anything.
+
+@9346 シンジ
+ja: もういいよ。トウジ、ありがとう
+en: That's all. Thanks, Toji.
+
+@9393 トウジ
+ja: ええんや。ところでな、センセ
+en: No sweat. Hey, listen, Professor...
+
+@9439 シンジ
+ja: ……何？
+en: ...What?
+
+@9488 トウジ
+ja: ワシが死徒やないかって……参号機を使って、他のエヴァを殺したのはワシやないかって、そう思ってるんやろ？
+en: You're thinkin' I might be an Angel, ain't you? That maybe I used Unit-03 to kill the other Evas.
+
+@9597 シンジ
+ja: ！？　ま、まさか！　そんな……
+en: Wha--?! N-no way! That's not...
+
+@9644 トウジ
+ja: 隠さんでもええ。おまえはウソつくの下手やからな。すぐに顔に出る
+en: You don't gotta hide it. You're a lousy liar. It's always written all over your face.
+
+@9707 シンジ
+ja: …………
+en: ......
+
+@9743 トウジ
+ja: でもな、碇。信じてくれ。ワシは死徒やない。絶対に違う
+en: But Shinji, you gotta believe me. I ain't an Angel. I swear I'm not.
+
+@9831 アスカ
+ja: …………
+en: ......
+
+@9867 シンジ
+ja: …………
+en: ......
+
+@9903 トウジ
+ja: それは、きっとおまえが証明してくれる。ワシはそれを信じとる
+en: And you're gonna prove it for me. I know you will.
+
+@9964 シンジ
+ja: うん……とにかく、捜査を進めてみる
+en: Yeah... I'll keep digging and see what I can find.
+
+@10013 トウジ
+ja: 頼むで
+en: I'm countin' on you.
+
+@10217 アスカ
+ja: 台風、近づいてきてるみたいね
+en: Looks like the typhoon's getting closer.
+
+@10284 シンジ
+ja: そうだね
+en: Yeah.
+
+@10335 アスカ
+ja: ねえ、シンジ。鈴原のこと、どう考えてるの？
+en: Hey, Shinji. What do you think about Suzuhara?
+
+@10404 シンジ
+ja: 死徒かどうかってこと？
+en: You mean, whether he's an Angel?
+
+@10462 アスカ
+ja: そうよ。今の時点では、死徒ではないと言い切れないわよ？　ハッキリ言って、参号機は限りなく怪しいし
+en: Yeah. Right now, we can't say for sure that he's not, you know? I mean, let's face it, Unit-03 is as suspicious as it gets.
+
+@10562 レイ
+ja: でもまだ、死徒だとも言い切れないわ
+en: But we can't yet say for sure that he is, either.
+
+@10611 シンジ
+ja: うん……でも、さっきのトウジは、間違いなくいつものトウジだった。なんとかして、トウジは死徒じゃないってことが証明できれば……いいと……思うんだけど
+en: Yeah... But that was definitely the same old Toji back there. If I could just... find some way to prove he's not an Angel...
+
+@10731 アスカ
+ja: 難しいわね。ゼーレの連中が、そんな悠長なことを許してくれるか……って、何！　あれ！
+en: That's a tough one. I doubt SEELE's gonna let us take our sweet time... Hey, what's THAT?!
+
+@10853 シンジ
+ja: え？
+en: Huh?
+
+@12544 カヲル
+ja: フォース・チルドレンは地下の営倉に監禁しました。明日、輸送機が飛べるようになったらゼーレ本部に移送します
+en: The Fourth Child is locked in the underground brig. Tomorrow, once the transport planes can fly again, I will have him transferred to SEELE HQ.
+
+@12628 ミサト
+ja: ……書類がそろってる以上、認めるしかないわね
+en: ...The paperwork's all in order, so my hands are tied.
+
+@12703 シンジ
+ja: 待ってよ、カヲル君！
+en: Wait, Kaworu!
+
+@12745 カヲル
+ja: そうは行かないよ。死徒相手に悠長なことはしていられない
+en: I'm afraid I can't. One doesn't dawdle when dealing with an Angel.
+
+@12824 レイ
+ja: まだ、参号機が死徒だと決まったわけじゃない
+en: It hasn't yet been proven that Unit-03 is an Angel.
+
+@12877 カヲル
+ja: キミはあの状況を見て、まだ参号機が死徒じゃないと思うのかい？
+en: After everything you've seen, you still believe that Unit-03 is not an Angel?
+
+@12954 シンジ
+ja: 正直、確信はないよ。でも……捜査には慎重を期すべきだと思う
+en: Honestly, I can't be sure. But... I think we have to go about this carefully.
+
+@13015 カヲル
+ja: 気持ちはわかるよ。誰でも友達が死徒だなどと認めたくないものだ。でもね、真実というのは残酷なものだよ
+en: I understand how you feel. No one wants to accept that a friend is an Angel. But you see, the truth is a cruel thing.
+
+@13111 シンジ
+ja: たとえ参号機が死徒だとしても、トウジまで死徒だとは限らないじゃないか！
+en: Even if Unit-03 is an Angel, that doesn't mean Toji has to be one too!
+
+@13178 カヲル
+ja: だったら、それを証明してごらん。真犯人を挙げるんだよ。名探偵、碇シンジくん
+en: Then go ahead and prove it. Name the real culprit, Shinji Ikari, great detective that you are.
+
+@13350 カヲル
+ja: もっとも、今回ばかりは……キミでも無理じゃないかな
+en: Although this time... I suspect it's beyond even you.
+
+@13511 アスカ
+ja: なに、アイツ！　むかつく！
+en: What is his problem?! He makes me so mad!
+
+@13576 レイ
+ja: でも、彼の言うとおりだわ
+en: But he's right.
+
+@13635 アスカ
+ja: 何よ！　ファースト！　アイツの味方すんの！？
+en: What?! You're taking HIS side, First?!
+
+@13688 レイ
+ja: しないわ。でも、今回はどうやっても参号機が犯人にしか見えない
+en: I'm not. But this time, everything points to Unit-03.
+
+@13766 アスカ
+ja: う……
+en: Ugh...
+
+@13818 シンジ
+ja: ……とにかく、なんとか解決の糸口を見つけなきゃ
+en: ...Either way, we have to find some kind of lead.
+
+@14189 シンジ
+ja: ダメだ……どう考えても、参号機以外に犯人が思いつかないよ
+en: It's no use... I keep going over it, and I can't come up with anyone but Unit-03.
+
+@14270 シンジ
+ja: やっぱり、死徒審判に持ち込んで、そこで逆転を狙うしかないか……
+en: I guess all I can do is take it to an Angel Trial and try to turn things around there...
+
+@14387 シンジ
+ja: …………
+en: ......
+
+@14457 シンジ
+ja: まずい……眠ってる場合じゃないのに……眠っちゃだめだ
+en: Oh no... This is no time to sleep... I mustn't fall asleep.
+
+@14549 シンジ
+ja: 眠っちゃだめだ、眠っちゃだめだ、眠っちゃ……だめ……だ
+en: I mustn't fall asleep. I mustn't fall asleep. I mustn't... fall... asleep...
+
+@15107 シンジ
+ja: 夜の間に、こんなことが……
+en: All this happened overnight...?
+
+@15173 アスカ
+ja: どうなってんのよ、一体……
+en: What the heck is going on here...?
+
+@15239 ミサト
+ja: 犯行推定時刻は、深夜３時４５分以降。この時刻に、また強力な電磁波が検出され、監視システムも含めた基地の機能が一切停止しているわ
+en: We figure it happened sometime after 3:45 a.m. That's when we picked up powerful electromagnetic waves again, and everything on the base went down, the surveillance system included.
+
+@15355 シンジ
+ja: 最初の事件と同じ手口ですね
+en: That's exactly how it was done the first time.
+
+@15415 アスカ
+ja: という事は、同一犯の仕業？
+en: So it's the same killer?
+
+@15460 ミサト
+ja: それは、なんとも言えないわね。調べてみないと。さっそく現場検証を始めてちょうだい
+en: We can't say that yet. Not until we've looked into it. I want you to start examining the scene right away.

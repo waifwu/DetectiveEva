@@ -1,0 +1,395 @@
+@160 アスカ
+ja: あーあ！　中学２年の迷子だなんて、バッカみたい
+en: Sheesh! They're in eighth grade, and they go and get lost! How dumb can you get?
+
+@259 シンジ
+ja: バカみたいって？
+en: What do you mean, dumb?
+
+@320 アスカ
+ja: 私たちは対死徒の特別捜査官なのよ！　大きなお友だちを探すなんて、やってらんないわ！
+en: We're Special Anti-Angel Investigators! I'm not wasting my time hunting for a bunch of overgrown kids!
+
+@419 レイ
+ja: でも、任務だから
+en: But it's our mission.
+
+@480 アスカ
+ja: あんたって、ホントに優等生ね！　ムカツクったらありゃしない！
+en: You really are Little Miss Honor Student! Ugh, you drive me up the wall!
+
+@564 シンジ
+ja: ちょ、ちょっとアスカ……言いすぎだよ
+en: H-hey, Asuka... That's kind of harsh.
+
+@618 アスカ
+ja: だいたい、いなくなったのは、みんな中学２年なのよ？　いい加減、子供じゃないでしょ？
+en: I mean, everybody who went missing is in eighth grade, right? It's not like they're little kids anymore!
+
+@712 シンジ
+ja: ！？　……そうか……そういえばそうだね
+en: ...Wait... That's right. Now that you mention it...
+
+@803 レイ
+ja: どうしたの？
+en: What is it?
+
+@862 シンジ
+ja: 小さな子供が１人で逃げたならともかく、委員長たちが集団で、しかも誰にも見つからずに、ボウリング場から逃げられるかなぁ……？
+en: A little kid running off alone is one thing, but could Class Rep and the others slip out of the bowling alley as a group, without anyone seeing them...?
+
+@958 レイ
+ja: 無理ね
+en: Impossible.
+
+@1014 アスカ
+ja: そ、それよ！　私が言いたかったのは！　もう１度、ボウリング場へ戻るわよ
+en: Th-that's it! That's what I was trying to say! We're going back to the bowling alley!
+
+@1232 アスカ
+ja: どこよ！　どこに死徒がいるっていうのよ！
+en: Where?! Where's this Angel supposed to be?!
+
+@1327 レイ
+ja: わからないわ。反応が消えたから
+en: I don't know. The signal disappeared.
+
+@1395 アスカ
+ja: はぁ！？　それじゃ、何の役にも立たないじゃないの！　どうなってんのよ、この警報機！
+en: Huh?! Then it's completely useless! What's the deal with this alarm?!
+
+@1495 シンジ
+ja: 死徒が活動を休止したんだね。それでパターンを検知できなくなったんだ
+en: The Angel must have gone dormant. That's why we're not picking up its pattern anymore.
+
+@1564 アスカ
+ja: わかってるわよ！　んなこたぁ！
+en: Well, duh! I know that!
+
+@1657 レイ
+ja: これからどうするの？
+en: What do we do now?
+
+@1720 シンジ
+ja: そうだね……どうしよう
+en: Good question... What do we do?
+
+@1818 通行人Ａ
+ja: おい！　なんだありゃ！
+en: Hey! What the heck is that?!
+
+@1884 シンジ
+ja: え？
+en: Huh?
+
+@1973 通行人Ｂ
+ja: 何あれ！？　ピンが増えてる！
+en: What's going on?! There's more pins now!
+
+@2043 アスカ
+ja: 何ですってぇ？
+en: Wait, what?!
+
+@3083 アスカ
+ja: …………
+en: ......
+
+@3167 アスカ
+ja: …………
+en: ......
+
+@3251 シンジ
+ja: 留守かな？
+en: Maybe nobody's there?
+
+@3336 アスカ
+ja: んなわけないでしょ！　あーもう！　何やってんの！　早く出なさいよ！
+en: As if! Oh, come on! What are they doing?! Pick up already!
+
+@3463 カエデ
+ja: は、はい！　ネルフ本部です！
+en: H-hello! NERV HQ!
+
+@3530 アスカ
+ja: やっと出た～！　あんたら、いったいナニやってんのよ！
+en: Finally! What the heck are you people doing over there?!
+
+@3592 カエデ
+ja: ご、ごめんなさい！　ちょっとこっちも大混乱で……急に赤木博士がいなくなってしまったから
+en: S-sorry! It's total chaos on our end, too... Dr. Akagi's disappeared, just like that...
+
+@3718 シンジ
+ja: リツコさんが？
+en: Ritsuko's gone?
+
+@3761 カエデ
+ja: はい！　さっきまで自分の席にいたはずなのに、急に……
+en: Yes! I could've sworn she was at her desk a minute ago, and then all of a sudden...
+
+@3840 シンジ
+ja: どこに行ったんだろう……
+en: Where could she have gone...?
+
+@3888 カエデ
+ja: もう、大変なんです～！　それに、何故か葛城一尉とも連絡がつかないし……
+en: It's a nightmare! And for some reason, we can't reach Captain Katsuragi, either...
+
+@3977 シンジ
+ja: ミサトさんも？
+en: Misato, too?
+
+@4020 カエデ
+ja: あ、そうだ！　どこかで、青葉さんたちを見ませんでしたか？
+en: Oh, that reminds me! Have you seen Aoba and the others anywhere?
+
+@4101 アスカ
+ja: 青葉たちなら、ボウリング場にいるはずよ
+en: Aoba and those guys? They should be at the bowling alley.
+
+@4156 カエデ
+ja: よかった～！　それじゃ、本部に戻ってきてほしいって、伝えてもらえません？　もう、私たちだけじゃどうにもならなくて……
+en: Oh, thank goodness! Then could you tell them to come back to HQ? We just can't handle this by ourselves anymore...
+
+@4250 アスカ
+ja: わかったわかった！　伝えるわよ！　オーバー！
+en: Okay, okay! I'll tell them! Over and out!
+
+@4344 シンジ
+ja: リツコさんが消えたって……何があったんだろ？
+en: Ritsuko's disappeared... What could've happened?
+
+@4419 アスカ
+ja: 知らないわよ！　どっかでサボってんでしょ！　さあ、ボウリング場に戻るわよ！
+en: How should I know?! She's probably slacking off somewhere! Come on, back to the bowling alley!
+
+@5029 加持
+ja: あれ？　本部に戻ったって聞いたけど？
+en: Huh? I heard you'd gone back to HQ.
+
+@5097 シンジ
+ja: それが、トウジ……ボクの友達が行方不明になったらしくて
+en: Well, it's Toji... I mean, some friends of mine. It looks like they've gone missing.
+
+@5173 加持
+ja: 鈴原君たちか？
+en: You mean Suzuhara and his friends?
+
+@5230 シンジ
+ja: はい……見たんですか？
+en: Yes... Have you seen them?
+
+@5265 加持
+ja: ああ、ついさっきだ。ボウリング場に入っていくのを見たよ。まだボウリング場にいるんじゃないかな？
+en: Yeah, just a little while ago. I saw them go into the bowling alley. They're probably still in there.
+
+@5361 レイ
+ja: そのボウリング場の中から姿を消したって
+en: We were told they disappeared from inside the bowling alley.
+
+@5430 アスカ
+ja: まったく、子供じゃないんだから
+en: Sheesh. It's not like they're little kids.
+
+@5494 加持
+ja: いや、わからないぞ。何かの事件に巻き込まれた可能性もある
+en: Well, you never know. We can't rule out foul play.
+
+@5572 シンジ
+ja: 事件？
+en: Foul play?
+
+@5624 加持
+ja: それもボウリング場内じゃ可能性は低いか
+en: Though inside a bowling alley, I guess that's not too likely.
+
+@5707 アスカ
+ja: とりあえずボウリング場ね、行くわよ
+en: Well, the bowling alley it is. Let's go.
+
+@5774 シンジ
+ja: うん
+en: Okay.
+
+@5886 加持
+ja: トウジ君たちを見かけたら、オレも連絡する。君たちはボウリング場に行ってくれ
+en: If I spot Toji and the others, I'll call you. You go check the bowling alley.
+
+@5973 アスカ
+ja: ありがとう、加持さん！
+en: Thank you, Kaji!
+
+@6081 通行人
+ja: おいおい、何だよあれ？　ボウリング場の広告？
+en: Whoa, what's that? An ad for the bowling alley?
+
+@6121 通行人
+ja: 気合入ってるなぁ……
+en: They really went all out...
+
+@6173 通行人
+ja: あれは何のイベントですか？
+en: What's all that for? Some kind of event?
+
+@6228 通行人
+ja: あのピンにサイズ合わせたボールも見てみたいね……
+en: I'd love to see the ball that goes with pins that size...
+
+@6294 通行人
+ja: 新吉祥寺ボウルの宣伝？　あそこって人気あったっけ？
+en: An ad for New Kichijoji Bowl? Does anybody even go there?
+
+@6361 通行人
+ja: なんだ、あの無性に倒したくなる造形は！
+en: What is it about that shape that makes me want to knock it over so bad?!
+
+@6429
+ja: セリフ追加待ち
+en: (line to be added)
+
+@6525 アスカ
+ja: そうよ、そうよ！　中学生３人が見つからずに店外へ出るなんて不可能に等しいわ！
+en: Exactly! There's practically no way three junior high kids could get out of there without anybody seeing them!
+
+@6605 アスカ
+ja: ってことは、まだ店内にいるってことじゃない！　ファースト、あんたは気づかなかったの？
+en: Which means they're still inside! Didn't you figure that out, First?
+
+@6688 レイ
+ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
+en: It wasn't difficult. Even if I hadn't figured it out, someone would have, sooner or later...
+
+@6767 アスカ
+ja: 言ってくれるじゃない……
+en: Ooh, aren't we smug...
+
+@6821 シンジ
+ja: まぁ、ヒントが出てきてよかったよ
+en: Well, I'm just glad we've got a lead.
+
+@6933 シンジ
+ja: ３人がボウリング場の中にいたとすると、一体どこにいるんだろう？　ボクらがあそこにいた時間を考えるとなさそうだし……
+en: If they're still inside the bowling alley, then where are they? We were there so long, you'd think we would've run into them...
+
+@7031 レイ
+ja: 私たちを避ける理由もないわ
+en: And they have no reason to avoid us.
+
+@7086 アスカ
+ja: 面倒かけてくれるわ、まったく！
+en: I swear, those three are such a pain!
+
+@7185 アスカ
+ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
+en: We're going to the bowling alley. If First is right, those three never left!
+
+@7338 アスカ
+ja: ったく、何よこんな時に！
+en: Argh, now of all times!
+
+@7392 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+en: What can we do? It's not like Angels are going to work around our schedule.
+
+@7464 アスカ
+ja: わかってるわよ、んなこと！
+en: I know that!
+
+@7561 アスカ
+ja: こっちよ！
+en: This way!
+
+@7608 シンジ
+ja: アスカに任せよう
+en: We should let Asuka take the lead.
+
+@7728 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+en: What are Misato and Ritsuko up to at a time like this?!
+
+@7792 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+en: I'm worried about Misato, sure, but what really surprises me is Ritsuko being gone.
+
+@7871 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+en: Dr. Akagi is often at HQ even on her days off.
+
+@7931 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+en: Those two are pushing middle age! They've got no business getting lost like little kids!
+
+@8006 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+en: If you said that to their faces, they'd kill you, Asuka.
+
+@8109 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+en: Misato and Ritsuko can wait. Let's go tell Aoba and the others to get back to HQ before we do anything else.
+
+@8187 レイ
+ja: 場所はボウリング場よ
+en: They're at the bowling alley.
+
+@8264
+ja: セリフ追加待ち
+en: (line to be added)
+
+@8315
+ja: セリフ追加待ち
+en: (line to be added)
+
+@8347
+ja: 会話
+en: Talk
+
+@8523 シンジ
+ja: （加持さんだ。トウジ達のことを聞いてみよう）
+en: (It's Kaji. I should ask him about Toji and the others.)
+
+@8672 シンジ
+ja: （加持さんも、この塔の調査をしているのかな）
+en: (I wonder if Kaji's looking into these towers, too.)
+
+@8792 シンジ
+ja: （みんなあの巨大なピンを見上げてる……まぁ見ない方がおかしいか……）
+en: (Everybody's looking up at those giant pins... Well, it'd be weird if they weren't.)
+
+@8912 シンジ
+ja: （さて、通行人に話を聞いてみよう）
+en: (Okay, I'll try asking some people on the street.)
+
+@8947 シンジ
+ja: （なるべく、たくさんの場所に回って聞きたいけど……）
+en: (I should cover as much ground as I can...)
+
+@9012 シンジ
+ja: （そういえば、ボウリング場があるんだっけ？　そこにも行ってみよう）
+en: (Oh, right, there's the bowling alley, too. I should go check it out.)
+
+@9118
+ja: セリフ追加待ち
+en: (line to be added)
+
+@9197 シンジ
+ja: （巨大ボウリングピンは今も佇んでいる。死徒なのか、とも思ったけれど、ネルフシーバーの反応はない）
+en: (The giant bowling pins are still standing there. I thought they might be an Angel, but the transceiver isn't picking up a signal.)
+
+@9334 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+en: (There are a lot of people on the streets. If an Angel went on a rampage here, it'd be a disaster...)
+
+@9463 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+en: (None of these people know an Angel's shown up. I hope we can take care of it before there's a panic...)
+
+@9565
+ja: セリフ追加待ち
+en: (line to be added)
+
+@9616
+ja: セリフ追加待ち
+en: (line to be added)
+
+@9648
+ja: 調べる
+en: Examine

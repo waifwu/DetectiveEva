@@ -1,0 +1,283 @@
+@446 レイ
+ja: 碇君、まだ答えが出ていないわ
+en: Ikari, you haven't found the answer yet.
+
+@479 アスカ
+ja: そうそう、ファーストの言うとおりよ
+en: Yeah, what First said.
+
+@702 アスカ
+ja: エヴァの何がおかしいのか、説明してもらおうじゃない
+en: I want an explanation. What's so weird about the Evas?
+
+@768 シンジ
+ja: そうせかさないでよ
+en: Don't rush me like that.
+
+@819
+ja: 会話
+en: Talk
+
+@1148 シンジ
+ja: あれ、リツコさんは？
+en: Huh? Where's Ritsuko?
+
+@1189 マヤ
+ja: 今、ちょっと席を外してるけど、何か用？
+en: She's stepped out for a bit. Did you need something?
+
+@1255 シンジ
+ja: ええ。その……昨日の夜から今朝にかけて、エヴァが起動したかどうか、分かりますか？
+en: Yes. Um... Can you tell if any of the Evas were activated between last night and this morning?
+
+@1342 マヤ
+ja: それなら、ＭＡＧＩのログを調べれば、すぐに分かるわ。ちょっと待ってて……
+en: The MAGI's logs will tell us that right away. Just a second...
+
+@1471 マヤ
+ja: 出たわ。えっと……零号機、初号機、弐号機のどれも、１度も起動したという記録は見当たらないわ
+en: Here we go. Let's see... I can't find any record of Unit-00, Unit-01, or Unit-02 being activated even once.
+
+@1564 シンジ
+ja: そうか……よかった
+en: Okay... That's a relief.
+
+@1622 アスカ
+ja: 心配する必要なんてなかったのよ。大体、私たちが動かした覚えがないのに、誰がエヴァを動かせるっていうのよ？
+en: You were worrying over nothing. I mean, we sure don't remember moving them, and who else could have?
+
+@1721 シンジ
+ja: それはそうだけど……
+en: That's true, but...
+
+@1762 マヤ
+ja: 加持さんの事件の……捜査なのね？
+en: You're investigating... what happened to Kaji, aren't you?
+
+@1825 シンジ
+ja: はい……念のために聞きますけど、ボクたちが乗らずにエヴァを動かすことって、できるんですか？
+en: Yes... Just to be sure, is it possible to move an Eva without one of us in it?
+
+@1901 マヤ
+ja: ……ないわけじゃ……ないけど、ＭＡＧＩに記録が残ってない以上、エヴァが起動したとは考えられないわね
+en: ...It's not... impossible. But there's no record of it in the MAGI, so I don't see how an Eva could've been activated.
+
+@1997 シンジ
+ja: そうですか……
+en: Oh... okay.
+
+@2207 アスカ
+ja: とにかく、エヴァの無実は証明されたわけよね。となると、怪しいのは……あいつね。話を聞きに行きましょう
+en: Anyway, that proves the Evas are innocent. So if anybody looks shady, it's... him. Let's go hear what he's got to say.
+
+@2319 シンジ
+ja: …………
+en: ......
+
+@2372 アスカ
+ja: どうしたの、シンジ？
+en: What's wrong, Shinji?
+
+@2431 シンジ
+ja: うん、よくわからないけど……何か今、気になったんだ
+en: I'm not sure, but... something felt off just now.
+
+@2517 レイ
+ja: 私も
+en: I felt it too.
+
+@2568 アスカ
+ja: なによそれ。２人で感じ合っちゃって！　やらしいわね！
+en: Oh, so now you two are feeling things together? You perverts!
+
+@2643 シンジ
+ja: アスカ、待って！　そういうんじゃないんだ。何か、気になったんだよ……
+en: Asuka, wait! It's not like that. Something really did feel off...
+
+@2726 アスカ
+ja: じゃあ、何が気になったのか、教えなさいよ！
+en: Then tell me what it was!
+
+@2779 シンジ
+ja: うん。それはね……
+en: Okay. It's...
+
+@3151 シンジ
+ja: ……何もないな
+en: ...Nothing here.
+
+@3218 レイ
+ja: 私も違うと思う
+en: I don't think it's this one either.
+
+@3342 レイ
+ja: 零号機に問題はないわ
+en: There is nothing wrong with Unit-00.
+
+@3529 シンジ
+ja: ……何もないな
+en: ...Nothing here.
+
+@3597 アスカ
+ja: 私の弐号機におかしなところなんか無いわよ。とーぜんでしょ！
+en: There's nothing weird about MY Unit-02. Obviously!
+
+@3744 アスカ
+ja: 弐号機に問題なんてないわよ
+en: There's nothing wrong with Unit-02.
+
+@4000 シンジ
+ja: ……ううん、なんとなく気になるな
+en: ...Hmm. Something about it does feel off.
+
+@4077 アスカ
+ja: だから、具体的に教えてって言ってるでしょ？　初号機の何がヘンなのよ？
+en: And I keep telling you to be specific! What's weird about Unit-01?
+
+@4234 シンジ
+ja: ……ううん……特に変わった様子はないけど……あっ！　わかった！
+en: ...Hmm... I don't see anything out of the ordinary... Oh! I've got it!
+
+@4326 アスカ
+ja: ホント？
+en: Really?
+
+@4386 シンジ
+ja: 綾波さん、コレだよね？
+en: Ayanami, this is it, right?
+
+@4457 レイ
+ja: そうね
+en: Yes.
+
+@4517 アスカ
+ja: イラつく会話ね！　さっさと言いなさいよ！
+en: You two are driving me nuts! Spit it out already!
+
+@4592 シンジ
+ja: 何か変な感じがしたのは、エヴァの『手』だったんだ
+en: What felt off was the Eva's hand.
+
+@4691 アスカ
+ja: 普通の手にしか見えないけど？
+en: Looks like a perfectly normal hand to me.
+
+@4741 シンジ
+ja: 『手』そのものじゃないんだ。両手を比べて見てよ。左手は開いてるのに、右手は握ってる……エヴァの使用後は、いつも開いてるはずなのに……
+en: It's not the hand itself. Compare the two. The left one's open, but the right one's closed... After an Eva's been used, both hands are always supposed to be open...
+
+@4863 アスカ
+ja: ああっ……！
+en: Oh...!
+
+@4923 レイ
+ja: 初号機の右手を調べましょう
+en: Let's examine Unit-01's right hand.
+
+@4991 アスカ
+ja: そうね。マヤ、初号機の右手、開いてみて！
+en: Good idea. Maya, open Unit-01's right hand!
+
+@5071 マヤ
+ja: 了解
+en: Roger.
+
+@5282 シンジ
+ja: …………
+en: ......
+
+@5374 アスカ
+ja: ……何も、ない
+en: ...Nothing there.
+
+@5437 シンジ
+ja: ふう……よかった……
+en: Phew... Thank goodness...
+
+@5571 カヲル
+ja: 喜ぶのは早いんじゃないかな？
+en: Isn't it a little early to celebrate?
+
+@5620 一同
+ja: えっ……？
+en: What...?
+
+@5686 カヲル
+ja: 初号機の手のひら、真中あたり……！
+en: Look at Unit-01's palm, right around the center!
+
+@5781 シンジ
+ja: 手のひらの真中？
+en: The center of its palm?
+
+@5957 シンジ
+ja: こ、これは……スイカの種！？
+en: I-is that... a watermelon seed?!
+
+@6074 アスカ
+ja: スイカの種って……！　じゃあ、やっぱり初号機が……！
+en: A watermelon seed...! So it really WAS Unit-01...!
+
+@6188 カヲル
+ja: シンジ君、とても残念だけど、重要参考人としてキミを拘束する
+en: Shinji, I'm terribly sorry, but I'm detaining you as a person of interest.
+
+@6253 シンジ
+ja: 違う！　ボクはエヴァを動かしてなんかないよ！
+en: No! I never moved the Eva!
+
+@6311 カヲル
+ja: 話は、ゼーレ本部でゆっくりしようじゃないか
+en: Why don't we take our time and talk it over at SEELE HQ?
+
+@6368 アスカ
+ja: ま、待ってよ！　まだ調べなきゃならないことが……
+en: W-wait! We've still got things to investigate...
+
+@6428 カヲル
+ja: それは、キミが犯人でない場合だ
+en: That only applies if you aren't the killer, Shinji.
+
+@6479 シンジ
+ja: だから、ボクは犯人じゃないんだってば！
+en: I'm telling you, I didn't do it!
+
+@6565 マヤ
+ja: カヲル君。ＭＡＧＩには初号機の起動ログは残ってないのよ？　シンジ君にＭＡＧＩのログを書き換えることは不可能だわ
+en: Kaworu, the MAGI have no record of Unit-01 being activated. And there's no way Shinji could've altered their logs.
+
+@6687 レイ
+ja: いくらゼーレの査察官でも、証拠なしに碇君を拘束する権利はないはずよ
+en: Even a SEELE inspector has no right to detain Ikari without evidence.
+
+@6756 カヲル
+ja: ……しかし、シンジ君が犯人でないという証明もできない以上、このままというわけには行かない。査察官権限で、シンジ君には、謹慎を命じるよ
+en: ...But there's no proof that Shinji isn't the killer, either, so I can't very well leave it at that. By my authority as inspector, I'm placing him under house arrest.
+
+@6858 アスカ
+ja: そんな……！　シンジは大事な捜査官なのよ！
+en: You can't...! Shinji's a key investigator on this!
+
+@6914 マヤ
+ja: アスカ、気持ちはわかるけど、謹慎は妥当な判断よ
+en: Asuka, I know how you feel, but house arrest is a fair call.
+
+@6973 シンジ
+ja: ……わかった。あとは頼んだよ、アスカ、綾波さん……
+en: ...Okay. Asuka, Ayanami... it's up to you two now.
+
+@7034 アスカ
+ja: シンジ……
+en: Shinji...
+
+@7075 シンジ
+ja: ボクはウチにいるから……
+en: I'll be at home...
+
+@7122 レイ
+ja: 碇君……
+en: Ikari...
+
+@7162 シンジ
+ja: ボクは部屋にいるからね。ずっと
+en: I'll stay in my room. The whole time.

@@ -1,0 +1,267 @@
+@576 加持
+ja: お、また会ったな
+en: Hey there. We meet again.
+
+@634 アスカ
+ja: 加持さん！
+en: Kaji!
+
+@703 加持
+ja: 何かわかったことはあったのかい？
+en: Find out anything yet?
+
+@769 アスカ
+ja: 全然、っていうか、死徒じゃないなら私たちの出る幕じゃないんじゃない？
+en: Not a thing. I mean, if those pins aren't an Angel, then it's not really our job, is it?
+
+@868 加持
+ja: まあ、そう言うな。このところの死徒事件で、ほとんどの警官は殉職。人手不足なんだよ
+en: Don't be like that. With all these Angel cases lately, most of the cops have died in the line of duty. The force is short-handed.
+
+@958 シンジ
+ja: 加持さん、何か情報というか……そういうのって入ってきてないんですか？
+en: Kaji, haven't you, um... heard anything? Any kind of information?
+
+@1041 加持
+ja: あったら君たちに連絡してるさ。ん～全然関係ないけど、さっき葛城は見たな
+en: If I had, I'd have called you. Hmm... This has nothing to do with it, but I did see Katsuragi a little while ago.
+
+@1125 レイ
+ja: ミサト？
+en: Misato?
+
+@1153 加持
+ja: ああ、ちょっと声をかけたら、今忙しいからどっか行け！　って言われてね
+en: Yeah. I said hello, and she told me, "I'm busy right now! Get lost!"
+
+@1237 シンジ
+ja: 忙しい？　街中で仕事を？
+en: Busy? She was working? Out here in town?
+
+@1298 加持
+ja: よく分からないが、エビがどうとか言ってたな
+en: I didn't really get it, but she was saying something about shrimp.
+
+@1369 アスカ
+ja: エビ？
+en: Shrimp?
+
+@1422 シンジ
+ja: 食事中ってことかな？
+en: Maybe she was busy eating?
+
+@1481 加持
+ja: さあ。でも確かなのは、オレが嫌われてるってことだな
+en: Who knows. One thing's for sure, though: she can't stand me.
+
+@1630 加持
+ja: 疲れない程度に頑張るのが、仕事をする時のコツだぞ
+en: The trick to any job is to work hard, just not hard enough to get tired.
+
+@1704 シンジ
+ja: は、はぁ……
+en: O-okay...
+
+@1811 通行人
+ja: おいおい、何だよあれ？　ボウリング場の広告？
+en: Whoa, what's that? An ad for the bowling alley?
+
+@1851 通行人
+ja: 気合入ってるなぁ……
+en: They really went all out...
+
+@1903 通行人
+ja: あれは何のイベントですか？
+en: What's all that for? Some kind of event?
+
+@1958 通行人
+ja: あのピンにサイズ合わせたボールも見てみたいね……
+en: I'd love to see the ball that goes with pins that size...
+
+@2024 通行人
+ja: 新吉祥寺ボウルの宣伝？　あそこって人気あったっけ？
+en: An ad for New Kichijoji Bowl? Does anybody even go there?
+
+@2091 通行人
+ja: なんだ、あの無性に倒したくなる造形は！
+en: What is it about that shape that makes me want to knock it over so bad?!
+
+@2159
+ja: セリフ追加待ち
+en: (line to be added)
+
+@2255 アスカ
+ja: 街中探すなんて気が遠くなるわ……ったく、あの３人は何考えてんのかしら！？
+en: Search the whole town? That'll take forever... Sheesh, what are those three thinking?!
+
+@2333 シンジ
+ja: トウジとケンスケは何も考えてないかも……
+en: Toji and Kensuke might not be thinking at all...
+
+@2394 レイ
+ja: 委員長はそんなことないと思う
+en: I don't think that's true of Class Rep.
+
+@2450 シンジ
+ja: うん、それは僕も思うよ
+en: Yeah, me neither.
+
+@2503 アスカ
+ja: ま、いいわ。街を歩いてテキトーに探してみましょう
+en: Oh, well. Let's just walk around town and see what turns up.
+
+@2611 アスカ
+ja: 街を歩いてテキトーに探してみましょう
+en: Let's just walk around town and see what turns up.
+
+@2670 レイ
+ja: 今はそれしかないと思うわ
+en: I think that's all we can do for now.
+
+@2794 アスカ
+ja: そうよ、そうよ！　中学生３人が見つからずに店外へ出るなんて不可能に等しいわ！
+en: Exactly! There's practically no way three junior high kids could get out of there without anybody seeing them!
+
+@2874 アスカ
+ja: ってことは、まだ店内にいるってことじゃない！　ファースト、あんたは気づかなかったの？
+en: Which means they're still inside! Didn't you figure that out, First?
+
+@2957 レイ
+ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
+en: It wasn't difficult. Even if I hadn't figured it out, someone would have, sooner or later...
+
+@3036 アスカ
+ja: 言ってくれるじゃない……
+en: Ooh, aren't we smug...
+
+@3090 シンジ
+ja: まぁ、ヒントが出てきてよかったよ
+en: Well, I'm just glad we've got a lead.
+
+@3202 シンジ
+ja: ３人がボウリング場の中にいたとすると、一体どこにいるんだろう？　僕らがあそこにいた時間を考えるとなさそうだし……
+en: If they're still inside the bowling alley, then where are they? We were there so long, you'd think we would've run into them...
+
+@3299 レイ
+ja: 私たちを避ける理由もないわ
+en: And they have no reason to avoid us.
+
+@3354 アスカ
+ja: 面倒かけてくれるわ、まったく！
+en: I swear, those three are such a pain!
+
+@3453 アスカ
+ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
+en: We're going to the bowling alley. If First is right, those three never left!
+
+@3606 アスカ
+ja: ったく、何よこんな時に！
+en: Argh, now of all times!
+
+@3660 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+en: What can we do? It's not like Angels are going to work around our schedule.
+
+@3732 アスカ
+ja: わかってるわよ、んなこと！
+en: I know that!
+
+@3829 アスカ
+ja: こっちよ！
+en: This way!
+
+@3876 シンジ
+ja: アスカに任せよう
+en: We should let Asuka take the lead.
+
+@3996 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+en: What are Misato and Ritsuko up to at a time like this?!
+
+@4060 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+en: I'm worried about Misato, sure, but what really surprises me is Ritsuko being gone.
+
+@4139 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+en: Dr. Akagi is often at HQ even on her days off.
+
+@4199 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+en: Those two are pushing middle age! They've got no business getting lost like little kids!
+
+@4274 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+en: If you said that to their faces, they'd kill you, Asuka.
+
+@4377 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+en: Misato and Ritsuko can wait. Let's go tell Aoba and the others to get back to HQ before we do anything else.
+
+@4455 レイ
+ja: 場所はボウリング場よ
+en: They're at the bowling alley.
+
+@4532
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4583
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4615
+ja: 会話
+en: Talk
+
+@4777 シンジ
+ja: （加持さんだ、何か探してるみたいだけど……）
+en: (It's Kaji. He seems to be looking for something...)
+
+@4897 シンジ
+ja: （みんなあの巨大なピンを見上げてる……まぁ見ない方がおかしいか……）
+en: (Everybody's looking up at those giant pins... Well, it'd be weird if they weren't.)
+
+@5017 シンジ
+ja: （さて、通行人に話を聞いてみよう）
+en: (Okay, I'll try asking some people on the street.)
+
+@5052 シンジ
+ja: （なるべく、たくさんの場所に回って聞きたいけど……）
+en: (I should cover as much ground as I can...)
+
+@5117 シンジ
+ja: （そういえば、ボウリング場があるんだっけ？　そこにも行ってみよう）
+en: (Oh, right, there's the bowling alley, too. I should go check it out.)
+
+@5223
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5302 シンジ
+ja: （巨大ボウリングピンが見える……いったい、あれは何なんだろう？）
+en: (There they are, those giant bowling pins... What in the world could they be?)
+
+@5423 シンジ
+ja: （巨大ボウリングピンは今も佇んでいる。死徒なのか、とも思ったけれど、ネルフシーバーの反応はない）
+en: (The giant bowling pins are still standing there. I thought they might be an Angel, but the transceiver isn't picking up a signal.)
+
+@5560 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+en: (There are a lot of people on the streets. If an Angel went on a rampage here, it'd be a disaster...)
+
+@5689 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+en: (None of these people know an Angel's shown up. I hope we can take care of it before there's a panic...)
+
+@5791
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5842
+ja: セリフ追加待ち
+en: (line to be added)
+
+@5874
+ja: 調べる
+en: Examine

@@ -1,0 +1,31 @@
+@230 シンジ
+ja: ミサトさん！
+en: Misato!
+
+@285 ミサト
+ja: やられたわ。あたしたちが駆けつけたときには既にこの状態
+en: We were too late. The place was already like this when we got here.
+
+@360 レイ
+ja: 死徒は
+en: The Angel?
+
+@412 リツコ
+ja: たった今、反応は消失したそうよ。これも前と同じね
+en: I'm told the signal just disappeared. Same as last time.
+
+@468 ミサト
+ja: まったく、やってくれるわね！
+en: Damn it, that thing's making fools of us!
+
+@529 リツコ
+ja: イラ立っていても何も解決しないわよ、葛城一尉
+en: Getting worked up won't solve anything, Captain Katsuragi.
+
+@598 ミサト
+ja: わかってる。シンジ君、まずは第１発見者の私たちから、状況を説明するわ
+en: I know. Shinji, we're the ones who found the body, so let's start with what we saw.
+
+@681 シンジ
+ja: はい、お願いします
+en: Okay. Please, go ahead.

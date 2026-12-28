@@ -1,0 +1,155 @@
+@258 ヒカリ
+ja: 碇君！
+en: Ikari!
+
+@307 シンジ
+ja: あ……委員長
+en: Oh... Class Rep.
+
+@395 ヒカリ
+ja: おはよう。昨日はどうもありがとう……
+en: Good morning. Thank you so much for everything yesterday...
+
+@459 シンジ
+ja: いや……キミは、大丈夫？
+en: It was nothing... Are you okay?
+
+@518 ヒカリ
+ja: ちょっと夢見は悪かったけど、平気よ。あの……キョウコ先生のことで、何か私に手伝えることがあったら言ってね
+en: I had some bad dreams, but I'm fine. Um... If there's anything I can do to help with Ms. Kyoko's case, just let me know, okay?
+
+@616 シンジ
+ja: うん。もしかしたら話を聞きに行くかもしれない。そのときはよろしく
+en: Okay. I might have to come ask you some questions. I hope that's all right.
+
+@679 ヒカリ
+ja: ええ。私にできることは、それくらいだから……
+en: Sure. That's about the only thing I can do, anyway...
+
+@826 トウジ
+ja: …………
+en: ......
+
+@1078 シンジ
+ja: （事件の真っ最中でも、しっかり授業は受けさせられるんだもんなぁ……気になって集中なんかできなかったよ）
+en: (Even in the middle of a case, they still make me sit through every class... I was too worried to concentrate at all.)
+
+@1222 シンジ
+ja: ……よし、行こう
+en: ...Okay, let's go.
+
+@1308 トウジ
+ja: あー……ちょお～待ち、転校生
+en: Uhh... hold on a sec, new kid.
+
+@1370 シンジ
+ja: え……？
+en: Huh...?
+
+@1486 トウジ
+ja: …………
+en: ......
+
+@1537 シンジ
+ja: あの……ナニ？
+en: Um... What is it?
+
+@1592 トウジ
+ja: おう……まぁその、なんや……アレやな
+en: Yeah... Well, uh, y'know... It's about the thing.
+
+@1658 シンジ
+ja: アレ？
+en: What thing?
+
+@1709 トウジ
+ja: せやから、ほら、アレや
+en: C'mon, y'know, THAT thing.
+
+@1752 シンジ
+ja: どれ？
+en: Which thing?
+
+@1803 トウジ
+ja: だーっ！　わざとかジブン！！　わざとやな！？
+en: Gaaah! You doin' this on purpose?! You are, ain't ya?!
+
+@1872 シンジ
+ja: は！？
+en: Huh?!
+
+@1923 トウジ
+ja: もうええ！　帰る！！
+en: Forget it! I'm goin' home!!
+
+@2047 シンジ
+ja: ……？？　今のは、一体……
+en: ...?? What was that all about...?
+
+@2093 ケンスケ
+ja: トウジは不器用だからね
+en: Toji's just no good with words.
+
+@2193 シンジ
+ja: 不器用って……
+en: No good with words...?
+
+@2233 ケンスケ
+ja: 聞いたよ、昨日のこと。委員長が大変だったらしいじゃないか
+en: I heard about yesterday. Sounds like Class Rep had it pretty rough.
+
+@2293 シンジ
+ja: あ……うん……
+en: Oh... yeah...
+
+@2333 ケンスケ
+ja: 妹さんのことでは、お前のことを殴ったりしたけどさ。委員長が今日無事に学校に来てるの見て、トウジのヤツも思うところがあったんじゃないかなぁ？
+en: I know he hit you over his sister and all. But seeing Class Rep here at school today, safe and sound... I bet that gave him something to think about, you know?
+
+@2449 シンジ
+ja: …………
+en: ......
+
+@2502 ケンスケ
+ja: お礼のひとつも満足に言えない、とことん不器用なヤツだけどさ。悪いヤツじゃないんだ
+en: He can't even get out a decent thank-you. He's totally hopeless that way. But he's not a bad guy.
+
+@2589 シンジ
+ja: ……わかってるよ
+en: ...I know.
+
+@2646 ケンスケ
+ja: そう？　ならいいや
+en: Yeah? Good enough for me.
+
+@2713 シンジ
+ja: ……あの……
+en: ...Um...
+
+@2788 レイ
+ja: 碇君。行くわよ
+en: Ikari. We're going.
+
+@2827 シンジ
+ja: 綾波さん……わかった
+en: Ayanami... Okay.
+
+@2888 ケンスケ
+ja: 頑張れよ、碇。手伝えることがあったら何でも言ってくれよな
+en: Good luck, Ikari. If you need a hand with anything, just say the word.
+
+@2963 シンジ
+ja: ……ありがとう
+en: ...Thanks.
+
+@3124 シンジ
+ja: 監視カメラのデータがない以上、現場から何かをつかむしかないな
+en: Without the security camera data, we'll just have to find something at the crime scenes.
+
+@3185 レイ
+ja: そうね
+en: Yes.
+
+@3220 シンジ
+ja: ……少しでも気になることがあれば、そこから考えよう
+en: ...If anything seems even a little off, that's where we'll start.

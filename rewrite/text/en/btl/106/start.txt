@@ -1,0 +1,43 @@
+@990 [subtitle]
+ja: うわぁぁぁぁぁぁッ！！
+en: Aaaaaaaaaaah!!
+
+@1225 [subtitle]
+ja: シンジ君！！
+en: Shinji!!
+
+@1387 [subtitle]
+ja: エントリープラグ射出！！
+en: Eject the Entry Plug!!
+
+@1463 [subtitle]
+ja: 初号機、応答ありません！
+en: No response from Unit-01!
+
+@1874 [subtitle]
+ja: あれは……！？
+en: What's that...?!
+
+@2496 [subtitle]
+ja: 死の遣いよ、汝には冥府が相応しい
+en: Messenger of death, your place is in the underworld.
+
+@2839 [subtitle]
+ja: ……これが、サードチルドレンか
+en: ...So this is the Third Child.
+
+@4215 [subtitle]
+ja: や、やった……！
+en: I-I did it...!
+
+@5277 [subtitle]
+ja: よっしゃぁ！！
+en: All riiight!!
+
+@5671 [subtitle]
+ja: さすがは、おまえの息子、だな
+en: I'd expect no less from your son.
+
+@5875 [subtitle]
+ja: …………
+en: ......

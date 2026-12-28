@@ -1,0 +1,183 @@
+@566 カヲル
+ja: やれやれ……僕としたことが、ずいぶん回り道をしてしまったな。参号機が死徒であることは、最初からわかっていたはずなのに
+en: Dear, dear... How unlike me. I took the long way around, when I knew from the start that Unit-03 was an Angel.
+
+@671 カヲル
+ja: でも、これで決定だ。参号機は死徒だよ。伍号機の死徒が参号機を殺さず、死んだフリを決め込んでいたのも、それで説明がつく
+en: But this settles it. Unit-03 is an Angel. That also explains why Unit-05's Angel played dead instead of killing Unit-03.
+
+@797 シンジ
+ja: ちょ、ちょっと待ってよ！　まだ、参号機自体が死徒だと決まったわけでは……
+en: W-wait a second! That doesn't prove that Unit-03 itself is the Angel...
+
+@880 カヲル
+ja: それじゃあ、死徒は鈴原トウジかい？
+en: Then is Toji Suzuhara the Angel?
+
+@960 シンジ
+ja: そんなはずないだろう！
+en: Of course he isn't!
+
+@1018 カヲル
+ja: シンジ君。真実というのは、常に残酷なものだ。でも、僕らはそれから目をそむけず、白日の下に暴き出していかなければならない。なぜならば、それが僕らの仕事だからね
+en: The truth is always a cruel thing, Shinji. But we must not look away from it. We have to drag it out into the light of day. Because that is our job.
+
+@1143 シンジ
+ja: …………
+en: ......
+
+@1373 シンジ
+ja: 違うよ。死徒は、参号機じゃない
+en: No. The Angel isn't Unit-03.
+
+@1441 カヲル
+ja: シンジ君。この状況を見ても、まだそんなことを……
+en: Shinji. Even faced with all this, you still insist...
+
+@1534 リツコ
+ja: おふたりさん。報告を続けていいかしら？
+en: Gentlemen. May I continue with my report?
+
+@1600 カヲル
+ja: 失礼しました。続きをお願いします
+en: My apologies. Please go on.
+
+@1663 シンジ
+ja: すみません……
+en: Sorry...
+
+@1702 リツコ
+ja: 歯型そのものは参号機のものに間違いはないわ。ただ問題は、その歯形に、ちょっとした変化が見られるところよ
+en: The bite marks themselves are Unit-03's, no question. The issue is that the bite has changed slightly.
+
+@1811 リツコ
+ja: これが、以前フルメンテナンス時に撮影された参号機の右大臼歯
+en: This is Unit-03's right molar. The photo was taken a while ago, during full maintenance.
+
+@1903 リツコ
+ja: そしてこれが、九号機についていた歯形から再現した参号機の右大臼歯よ。ごらんのとおり、歯が削れて、大穴が開いているわ
+en: And this is the same molar, reconstructed from the bite marks on Unit-09. As you can see, the tooth is worn down, and there's a big hole in it.
+
+@2007 シンジ
+ja: ！！！
+en: !!!
+
+@2074 シンジ
+ja: そうだ！　これだ！
+en: Of course! That's it!
+
+@2136 アスカ
+ja: な、何よ！　バカシンジ！　いきなり大声だしたりして！
+en: Wh-what?! Don't just start yelling out of nowhere, Stupid Shinji!
+
+@2194 シンジ
+ja: ちょっと、これを見て欲しいんだ
+en: I want you all to take a look at this.
+
+@2570 カヲル
+ja: それが何を意味しているというんだい、シンジ君？
+en: And what is that meant to tell us, Shinji?
+
+@2625 リツコ
+ja: 適当なことをいってはぐらかせる場面ではないわ。慎重に証拠を選びなさい
+en: You can't bluff your way out of this with some random answer. Choose your evidence carefully.
+
+@2690 レイ
+ja: 今まで触れてこなかった謎があるはずよ……
+en: There must still be a mystery we haven't looked into...
+
+@2870 カヲル
+ja: それがなぜ死徒なんだい……？
+en: And what makes you think that's the Angel...?
+
+@2943 シンジ
+ja: え、えーと……その、それはボクのカンというか……
+en: W-well, um... I guess it's, uh... kind of a gut feeling...
+
+@3026 ミサト
+ja: シンジ君。もういいわ
+en: Shinji. That's enough.
+
+@3089 ミサト
+ja: あなたは、できるだけのことはやったわ。でもね、真実は、曲げることができないのよ。少なくとも、死徒捜査の世界ではね
+en: You did everything you could. But you can't bend the truth. Not when you're investigating Angels, anyway.
+
+@3199 シンジ
+ja: ……
+en: ......
+
+@3331 シンジ
+ja: 最初に参号機を見たときから気になってたんだ。でも、これでようやく全てがつながった気がするよ
+en: Something's been nagging at me ever since I first saw Unit-03. But now I feel like everything finally fits together.
+
+@3543 シンジ
+ja: カヲル君、この画像を見て、どう思う？
+en: Kaworu, what do you make of this picture?
+
+@3632 カヲル
+ja: ふむ……まるで、虫歯を痛がっている子供のようなポーズだね
+en: Hmm... It's posed just like a child with a toothache.
+
+@3707 シンジ
+ja: そう！　その通りなんだよ！　虫歯を痛がってるみたいなんだよ！　リツコさん！　エヴァも虫歯になることがあるんですか？
+en: Yes! Exactly! It looks like it has a toothache! Ritsuko! Can Evas get cavities, too?
+
+@3817 リツコ
+ja: 理論上はありうるけど……エヴァの健康管理は完璧なはずよ。口腔内に虫歯菌１匹入れる隙はないわ。それを潜り抜けて入り込むことができるのは……
+en: In theory, yes... But the Evas' health care is supposed to be flawless. Not a single cavity-causing bacterium could get into their mouths. The only thing that could slip past all that would be...
+
+@3953 リツコ
+ja: 死徒……ぐらい……！
+en: ...an Angel...!
+
+@4016 ミサト
+ja: 死徒！？
+en: An Angel?!
+
+@4090 レイ
+ja: 虫歯が死徒、ということ？
+en: You mean the cavity is an Angel?
+
+@4155 アスカ
+ja: うっそぉ！？
+en: No WAY!
+
+@4193 シンジ
+ja: ありえない話じゃないよ。相手は死徒だからね
+en: It's not impossible. We're dealing with an Angel, after all.
+
+@4261 カヲル
+ja: なんでもあり……ということか
+en: So anything goes... is that it?
+
+@4307 シンジ
+ja: そう。虫歯菌型の死徒が何らかのきっかけで参号機の奥歯に住み着き、そこから参号機をコントロールしていたとしたら……
+en: Right. Say an Angel took the form of a cavity germ. Say it somehow made its home in Unit-03's back tooth, and it's been controlling Unit-03 from in there...
+
+@4410 ミサト
+ja: 全てのつじつまが合うわ。赤木博士！　ただちに参号機の歯科検診を行います！　準備を！
+en: Then it all adds up! Dr. Akagi! We're giving Unit-03 a dental checkup, effective immediately! Get everything ready!
+
+@4498 リツコ
+ja: 了解！
+en: Right away!
+
+@4570 ミサト
+ja: 今日がわたしたちの、虫歯予防デーよ！
+en: Today, we celebrate our Independence Day... from cavities!
+
+@4699 カヲル
+ja: 結論は出たようですね。参号機はまちがいなく死徒です。これによって、参号機とその操縦者の身柄は、ゼーレに移管されることになります
+en: We seem to have reached our conclusion. Unit-03 is without a doubt an Angel. Accordingly, Unit-03 and its pilot will be transferred to SEELE's custody.
+
+@4815 ミサト
+ja: ……仕方ないわね
+en: ...We have no choice.
+
+@4876 アスカ
+ja: バカシンジ！　あんた、それでいいの？
+en: Stupid Shinji! Are you just gonna let this happen?
+
+@4947 シンジ
+ja: ボクに……これ以上何ができるっていうんだよ
+en: What else... am I supposed to do?

@@ -1,0 +1,179 @@
+@1500 シンジ
+ja: アスカ、よくこの状態から脱出できたね……
+en: I'm amazed you got yourself out of a mess like that, Asuka...
+
+@1552 アスカ
+ja: ヒドい目にあったわ……
+en: It was horrible...
+
+@1648 カエデ
+ja: あ～あ……これ、赤木博士が見たらなんて言うかな？
+en: Oh, boy... What would Dr. Akagi say if she saw this?
+
+@1728 サツキ
+ja: なんか、すごく冷たい声で……『ぶざまね』とか言いそうよね
+en: Probably something like "How pathetic," in a really icy voice...
+
+@1788 カエデ
+ja: うううう、そんな感じかも～！
+en: Ooooh, I can just hear it!
+
+@1884 冬月
+ja: うぉっほん！　そこ！　何を話しているのかね？
+en: Ahem! You two! What are you talking about over there?
+
+@1985 サツキ・カエデ
+ja: ご、ごめんなさいっ！
+en: S-sorry, sir!
+
+@2077 レポーター
+ja: この件に対する、ネルフ副司令のコメントです
+en: Here is what NERV's Deputy Commander had to say on the matter.
+
+@2193 冬月の声
+ja: ……恥をかかせおって
+en: ...Those two have made us a laughingstock.
+
+@2285 アスカ
+ja: もう、あんたのせいで、せっかくのデビュー戦がめちゃめちゃになっちゃったじゃない！
+en: Argh, this is all your fault! My big debut, totally ruined!
+
+@2381 シンジ
+ja: ナニ言ってんだよ。アスカがマヌケなことしただけじゃないか！
+en: What are you talking about? You're the one who did something dumb, Asuka!
+
+@2442 アスカ
+ja: マヌケ？　どうしてグズのあんたがそんなこと言えるのよ。ずうずうしいわね！
+en: Dumb?! Where does a slowpoke like you get off saying that? You've got some nerve!
+
+@2510 シンジ
+ja: なんだよ！　焦って倒そうとするから、大変なことになるんだろ？
+en: Oh, come on! We're in this mess because you were in such a rush to beat the Angel!
+
+@2632 レポーター
+ja: 午後７時３分をもって、ネルフは作戦遂行を一時中断。現在は第２次作戦の準備を行っているとの情報が入っています。この件に関する、副司令のコメントです
+en: As of 7:03 p.m., NERV has suspended its operation. We have received word that it is now preparing for a second one. Here is what the Deputy Commander had to say on the matter.
+
+@2773 冬月の声
+ja: 重ね重ね恥をかかせおって
+en: Those two have made us a laughingstock yet again.
+
+@2831 レポーター
+ja: 死徒は、現在、沈黙を守っていますが、予断を許さない状況が続いています。以上、現場からお伝えしました
+en: The Angel is quiet for now, but the situation remains volatile. Reporting live from the scene.
+
+@2990 アスカ
+ja: 何だかんだ言って、死徒にもダメージがあったってこと？
+en: So after all that, the Angel did take some damage, too?
+
+@3070 サツキ
+ja: 多少はね
+en: A little, yes.
+
+@3126 加持
+ja: ま、立て直しの時間が得られただけでも、もうけもんじゃないか
+en: Well, hey, we bought ourselves some time to regroup. I'd call that a win.
+
+@3207 冬月
+ja: そうも言ってはおれん。囚われた人たちの生命反応が、時間を追うごとに弱まっているとのことだ
+en: We can't afford to be so complacent. I'm told the captives' life signs grow weaker with every passing hour.
+
+@3297 加持
+ja: ……命を食われてるってことですか？
+en: ...You mean it's feeding on their lives?
+
+@3345 冬月
+ja: 一刻も早く、救出しなければ
+en: We must rescue them. There isn't a moment to lose.
+
+@3411 シンジ
+ja: そんなぁ……！　助ける方法はないんですか？
+en: No...! Isn't there any way to save them?
+
+@3463 加持
+ja: なくもないな。これはさっき、俺とサツキちゃん、カエデちゃんが立てた作戦なんだが……名付けて、ナカヤマ作戦
+en: There just might be. It's a plan I worked out with Satsuki and Kaede a little while ago... I call it Operation Nakayama.
+
+@3592 シンジ・アスカ
+ja: ナカヤマ作戦？
+en: Operation Nakayama?
+
+@3672 加持
+ja: 今から説明するよ。モニターを見てくれ
+en: Let me walk you through it. Take a look at the monitor.
+
+@3740 加持
+ja: 死徒を打ち破り、体内に取り込まれた１０人を救うには、１０本の塔への同時荷重攻撃が有効だと考えられる
+en: To beat the Angel and save the ten people it's absorbed, we figure our best bet is one heavy blow to all ten towers at the same time.
+
+@3842 アスカ
+ja: 具体的には、どうするの？　加持さん！
+en: So what exactly do we do, Kaji?!
+
+@3906 加持
+ja: サツキちゃん。説明を頼むよ
+en: Satsuki, would you explain?
+
+@3966 アスカ
+ja: ……何よ！　加持さんたら
+en: ...Hmph! Oh, come ON, Kaji!
+
+@4059 サツキ
+ja: は、はい！　死徒の周囲にＡＴフィールドを展開し、死徒の発するアンチＡＴフィールドを中和。むき出しとなった死徒の体表に、陽電子の塊をぶつけます
+en: R-right! We deploy an A.T. Field around the Angel and neutralize the Anti-A.T. Field it's giving off. Then we hit its exposed surface with a mass of positrons.
+
+@4237 シンジ
+ja: 陽電子？
+en: Positrons?
+
+@4287 加持
+ja: 死徒の体内は、負のエネルギーを持つ電子で満たされているそうだ。そうだろ？　カエデちゃん？
+en: Apparently, the inside of the Angel's body is full of electrons with negative energy. Isn't that right, Kaede?
+
+@4400 カエデ
+ja: は、はい……
+en: Th-that's right...
+
+@4453 アスカ
+ja: むむむむむむむむ……
+en: Grrrrrr...
+
+@4515 冬月
+ja: ＜ディラックの海＞か……作戦はわかった。だが、死徒を破壊するための陽電子を、どうやって塊にするつもりかね
+en: A "Sea of Dirac," eh... I understand the plan. But we'd need a mass of positrons to destroy the Angel. How do you propose to create one?
+
+@4598 加持
+ja: そこで、葛城のオモチャを使います。例のポジトロンハンマーですよ
+en: That's where Katsuragi's little toy comes in. The Positron Hammer.
+
+@4660 冬月
+ja: しかし、市内のどこかに偽装配備された新兵器のありかを知る唯一の人間は……
+en: But the new weapon is camouflaged somewhere in the city, and the only person who knows where...
+
+@4727 加持
+ja: ええ……死徒の中です
+en: Yes... She's inside the Angel.
+
+@4790 シンジ
+ja: そ、それじゃ、どうしたら……
+en: S-so what do we do...?
+
+@4855 碇
+ja: シンジ
+en: Shinji.
+
+@4906 シンジ
+ja: な、なに？
+en: Wh-what?
+
+@4941 碇
+ja: ハンマーを探せ
+en: Find the hammer.
+
+@4995 シンジ
+ja: さ、探せって……言われても
+en: F-find it... How am I supposed to...?
+
+@5180 カヲル
+ja: シンジ君。今回もキミの力を見せて欲しいな。僕のためにも……
+en: Shinji. Once again, I'd like you to show me what you can do. For my own sake, as well...

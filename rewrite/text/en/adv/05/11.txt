@@ -1,0 +1,451 @@
+@229 レイ
+ja: 私たちが見つけ出さなければならないのは、死徒の正体。そして、死徒が姿を現す条件ね
+en: We have to find out what the Angel really is. And what makes it appear.
+
+@301 シンジ
+ja: うん。これまでの死徒の反応は、常に学校全体に出ていた。ターゲットは絞れず、犯行が起こった後はすぐに消え去っている……
+en: Right. Every time so far, the Angel's signal covered the whole school. We couldn't narrow down the target, and right after the crime, it vanished...
+
+@390 レイ
+ja: ３つの事件が同一犯であるなら、すべての事件に死徒が出現するための必要条件が揃っていたことになる
+en: If it was the same killer in all three cases, then whatever the Angel needs to appear was there every time.
+
+@484 シンジ
+ja: それが何か、なんだよな……
+en: The question is, what is it...?
+
+@543 レイ
+ja: 消去法でいきましょう。ピアノは？
+en: Let's go by process of elimination. The piano?
+
+@606 シンジ
+ja: 違うよね。これは、第１の事件にしか該当しない。第２の事件にはピアノそのものが存在しないし、第３の事件ではキーボードしかなかった
+en: No. That only fits the first case. In the second there was no piano at all, and in the third there was just a keyboard.
+
+@716 シンジ
+ja: 楽譜もそうだね。第１の事件には該当するけど、第２の事件には存在しないし、第３の事件に関わったのはコピーだけだ
+en: Same goes for the sheet music. It fits the first case, but in the second it wasn't there, and in the third only a copy was involved.
+
+@816 レイ
+ja: ゼーレが言うように、委員長を犯人としても……第２の事件にアリバイがある
+en: Suppose it was Class Rep, as SEELE says... But she has an alibi for the second case.
+
+@899 シンジ
+ja: 他は……他には何がある？
+en: What else... What else is there?
+
+@942 レイ
+ja: ありがちなのは時間や場所……でも、この場合どちらも違うわ。場所はすべて異なる……
+en: Usually it would be the time or the place... But here it's neither. The places are all different...
+
+@1029 シンジ
+ja: うん……第１の事件が起こったのは１７時００分～１７時３０分ごろ。第２の事件は１９時３０分から２０時５０分ごろ。第３の事件は１６時１０分から１６時３０分ごろ。見事にバラバラだ
+en: Yeah... The first case was around 17:00 to 17:30. The second, around 19:30 to 20:50. The third, around 16:10 to 16:30. The times are all over the map, too.
+
+@1176 レイ
+ja: ……そうね
+en: ...Yes.
+
+@1213 シンジ
+ja: 厄介なのは、第２の事件なんだ。第１の事件と第３の事件については、まだ共通したものがある。けど、その条件じゃ第２の事件には当てはまらない
+en: The tricky one is the second case. The first and the third do have some things in common. But none of that fits the second one.
+
+@1326 レイ
+ja: 逆に考えてみたらどうかしら
+en: What if we thought about it the other way around?
+
+@1395 シンジ
+ja: ？
+en: ?
+
+@1427 レイ
+ja: まず、第１、第３の事件に共通するものを挙げて、それが本当に第２の事件に当てはまらないか、考えてみるの
+en: First, we list what the first and third cases have in common. Then we see whether any of it fits the second after all.
+
+@1524 シンジ
+ja: そうか……じゃ、まずは……
+en: I get it... Okay, to start with...
+
+@1568 レイ
+ja: 被害者が第壱中学の教員であること
+en: The victim was a teacher at First Junior High.
+
+@1631 シンジ
+ja: ちがうよ。第２の被害者・香椎エリカはネルフの鑑識職員だ
+en: No. The second victim, Erika Kashii, was with NERV Forensics.
+
+@1689 レイ
+ja: 洞木ヒカリが第１発見者であること
+en: The first to find the body was Hikari Horaki.
+
+@1737 シンジ
+ja: それも違う。第２の事件の第１発見者はミサトさんとリツコさんだ
+en: Not that, either. In the second case, Misato and Ritsuko were the first to find the body.
+
+@1798 レイ
+ja: 被害者が、委員長の楽譜の曲を弾いていたこと
+en: The victim was playing the piece from Class Rep's sheet music.
+
+@1851 シンジ
+ja: それもちがうなぁ。第２の被害者・香椎エリカは何の曲も弾いていないよ
+en: That's not it, either. The second victim, Erika Kashii, wasn't playing anything at all.
+
+@1930 レイ
+ja: ……ダメね
+en: ...None of it works.
+
+@1983 シンジ
+ja: いや……待って
+en: No... Wait.
+
+@2036 レイ
+ja: どうかした？
+en: What is it?
+
+@2089 シンジ
+ja: 綾波さん。香椎さんが調べていたのは、音楽室の監視カメラの映像だ。しかも、那智先生が殺されたときの
+en: Ayanami. Ms. Kashii was going through the security camera footage from the music room. And it was from when Ms. Nachi was killed.
+
+@2168 レイ
+ja: それが？
+en: What about it?
+
+@2204 シンジ
+ja: 彼女がどこまで解析作業を進めていたかはわからない。だけど……もし、殺される直前の、那智先生の演奏シーンがそこにあったとしたら？
+en: We don't know how far she'd gotten with the analysis. But... what if the footage showed Ms. Nachi playing, right before she was killed?
+
+@2313 レイ
+ja: 少なくとも、第２の事件でも、あの楽譜の曲が流れていたことになる
+en: Then the piece from that sheet music, at least, was playing at the second crime scene, too.
+
+@2376 シンジ
+ja: そうだ……もし、あの曲……楽譜やピアノじゃない、あの曲のメロディこそが死徒の出現条件だったとしたら、すべての事件に共通点が生まれる！
+en: That's it... What if it's that piece...? Not the sheet music, not the piano. If it's the melody that makes the Angel appear, then all the cases do have something in common!
+
+@2473 レイ
+ja: ……いえ、ダメよ
+en: ...No. That doesn't work.
+
+@2528 シンジ
+ja: どうして？
+en: Why not?
+
+@2564 レイ
+ja: 委員長はいつもあの曲を練習していたのよ。メロディが必要条件なら、何故彼女は生きているの？
+en: Class Rep was always practicing that piece. If the melody is all it takes, why is she alive?
+
+@2655 シンジ
+ja: …………
+en: ......
+
+@2705 レイ
+ja: ……これも、ダメね
+en: ...So that doesn't work, either.
+
+@2761 シンジ
+ja: いや、待って！　綾波さん、これを見て
+en: No, wait! Ayanami, take a look at this.
+
+@3109 レイ
+ja: ……だから？
+en: ...So?
+
+@3154 シンジ
+ja: ごめん、これじゃないや……
+en: Sorry, this isn't it...
+
+@3205 シンジ
+ja: ……もう１度、気を取り直して
+en: ...Okay, let me pull myself together and try again.
+
+@3330 レイ
+ja: …………
+en: ......
+
+@3372 シンジ
+ja: ……あ、綾波さん？
+en: ...A-Ayanami?
+
+@3418 レイ
+ja: 碇君、疲れているのよ。本部に戻って休んだ方がいいわ
+en: Ikari, you're tired. You should go back to HQ and rest.
+
+@3482 シンジ
+ja: きゅ、急に何を……僕は疲れてなんていないよ
+en: Wh-where did that come from...? I'm not tired at all.
+
+@3540 レイ
+ja: 後は、私に任せて
+en: Leave the rest to me.
+
+@3652 ミサト
+ja: シンジ君？
+en: Shinji?
+
+@3678 シンジ
+ja: あ、ミサトさん
+en: Oh, Misato.
+
+@3706 ミサト
+ja: シンジ君、もういいわ。あなたは帰ってきて
+en: Shinji, that's enough. I want you to come back.
+
+@3747 シンジ
+ja: え？
+en: Huh?
+
+@3808 シンジ
+ja: （その後、僕はすぐにネルフの一員ではなくなった。解任させられたんだ）
+en: (It wasn't long before I was out of NERV. They let me go.)
+
+@3863 シンジ
+ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
+en: (All I heard was a rumor that Ayanami solved the case... But it has nothing to do with me anymore.)
+
+@4014 シンジ
+ja: 問題は、委員長の書き込みだ。そして、トウジが言ってたこと……
+en: The important part is what Class Rep wrote on it. And what Toji said...
+
+@4090 レイ
+ja: 彼が言っていたのは、委員長のピアノが下手だってことくらいだったと思うけど
+en: I think all he said was that Class Rep is bad at the piano.
+
+@4158 シンジ
+ja: もうひとつ言ってたよ。『いつも同じところで間違える』って
+en: He said one more thing. That she "always messes up in the same spot."
+
+@4232 レイ
+ja: どういうこと？
+en: What do you mean?
+
+@4271 シンジ
+ja: この書き込みは、ちょうど曲が転調する直前のところ。委員長がいつも間違えるところにあるんだ
+en: She wrote this right here, just before the key change. That's exactly the spot where she always messes up.
+
+@4346 レイ
+ja: そうね
+en: Yes.
+
+@4381 シンジ
+ja: つまり、委員長が現時点で弾けるのはここまでってことなんだ
+en: In other words, this is as far as Class Rep can play right now.
+
+@4441 レイ
+ja: …………
+en: ......
+
+@4477 シンジ
+ja: でも、那智先生や薩摩先生は、委員長よりピアノが上手かった。全曲通して弾くことも容易かっただろう
+en: But Ms. Nachi and Ms. Satsuma were better at the piano than Class Rep. It must have been easy for them to play the piece all the way through.
+
+@4570 レイ
+ja: その演奏を映像で観た香椎エリカも、当然全曲を耳にできたはず……
+en: And Erika Kashii saw that performance on the footage. So she must have heard the whole piece, too...
+
+@4633 シンジ
+ja: 委員長が弾けなかった、つまり彼女が聞けなかった部分のメロディ……これが死徒の出現条件だったんだ！！
+en: The part of the melody Class Rep couldn't play, the part she never got to hear... THAT's what makes the Angel appear!
+
+@4939 ミサト
+ja: なるほどね……ちょっと信じ難いオチではあるけど……
+en: So that's what it all comes down to, huh... Kind of hard to believe, but...
+
+@4996 リツコ
+ja: それでも、今のところそれ以外に、すべての事件に共通する条件は見当たらないわ
+en: Even so, it's the only factor we've found so far that all the cases have in common.
+
+@5065 ミサト
+ja: とにかく、その曲を弾けば死徒を炙り出せるってわけね。すぐにでもエヴァを出撃させましょう
+en: Anyway, we play that piece and we can smoke out the Angel, right? Let's launch the Evas right now.
+
+@5155 リツコ
+ja: 気が早すぎるわ
+en: You're getting ahead of yourself.
+
+@5209 ミサト
+ja: なんでよ。早いとこブッ倒してケリつけましょ
+en: Oh, come on. Let's just flatten the thing and get this over with.
+
+@5277 リツコ
+ja: なら聞くけど、その曲を弾いた場合、死徒はどのタイミングで、どんな形状で出現するの。攻撃特性は。行動パターンは
+en: Then let me ask you this. If someone plays that piece, at what point does the Angel appear, and in what form? What are its attack characteristics? Its behavior patterns?
+
+@5378 ミサト
+ja: そんなの、臨機応変に対処すればいいじゃない。いつものことよ
+en: We can just play that by ear. Same as always.
+
+@5439 リツコ
+ja: 馬鹿言わないでちょうだい。確かにシンジ君たちが考えたように、その曲が死徒の出現条件かもしれない。だけど、別の可能性だって考えられるわ
+en: Don't be ridiculous. Yes, that piece may be what makes the Angel appear, just as Shinji and Rei worked out. But there are other possibilities, too.
+
+@5572 シンジ
+ja: 別の、可能性……？
+en: Other... possibilities?
+
+@5613 リツコ
+ja: 例えば、『音』そのものが死徒だった場合
+en: For example, that the "sound" itself is the Angel.
+
+@5698 ミサト
+ja: 音……？
+en: The sound...?
+
+@5734 リツコ
+ja: あの曲が死徒を呼び出す呪文のような役割を果たすのなら、現れた死徒を叩けばいいわ。だけど、メロディそのものが死徒だとしたら？　エヴァはどうやって対抗するの。今の仕様だと、そんな戦いは想定外よ
+en: If the piece works like a spell that summons the Angel, we only have to strike it when it appears. But what if the melody itself is the Angel? Then how do the Evas fight it? Their current specs don't allow for a battle like that.
+
+@5875 ミサト
+ja: …………
+en: ......
+
+@5927 レイ
+ja: それなら、どうするの
+en: Then what do we do?
+
+@5986 ミサト
+ja: 赤木博士。現時点で考えられる可能性をすべて想定し、エヴァにその仕様を組み込むのにどれくらいかかる？
+en: Dr. Akagi. Say you plan for every possibility we can think of right now. How long would it take to outfit the Evas for all of them?
+
+@6101 リツコ
+ja: フル稼働で進めても、最低８時間は欲しいわ
+en: Even going full tilt, I'd need at least eight hours.
+
+@6153 ミサト
+ja: それじゃダメ。ヒカリちゃんの拘留期限に間に合わない。彼女がゼーレに連行されてから死徒の正体を暴いたんじゃ遅いのよ。その間に何されるかわかったもんじゃないわ
+en: No good. We can't hold on to Hikari that long. If we only expose the Angel after SEELE's taken her away, it'll be too late. There's no telling what they'd do to her in the meantime.
+
+@6279 リツコ
+ja: なら、先に死徒が洞木ヒカリさんではないことを見せつけてしまえばいい
+en: Then we simply have to show them, before that happens, that Hikari Horaki isn't the Angel.
+
+@6359 ミサト
+ja: ……言うと思った
+en: ...I knew you'd say that.
+
+@6417 シンジ
+ja: どういうことですか？
+en: What do you mean?
+
+@6494 ミサト
+ja: いい、シンジ君。あなたの推理をそのまま伝えたところで、ゼーレは信用しないわ。彼らを納得させるには、何としても拘留期限までに死徒を出現させ、それがヒカリちゃんじゃないことを示さなければならない
+en: Listen, Shinji. SEELE won't buy it if all we give them is your theory. To convince them, we have to make the Angel appear while Hikari's still in our custody, no matter what it takes, and show them it isn't her.
+
+@6638 リツコ
+ja: 正体がどうであれ、あの曲を奏でることで、何らかの死徒の痕跡を見つけ出すことはできるわ。条件さえわかっていれば、ＭＡＧＩも対応できる
+en: Whatever it really is, if we play that piece, we'll be able to find some trace of the Angel. As long as we know what makes it appear, the MAGI can work with that, too.
+
+@6751 レイ
+ja: ……つまり、実験するのね。私たちが
+en: ...In other words, an experiment. Performed by us.
+
+@6834 シンジ
+ja: ！
+en: !
+
+@6884 ミサト
+ja: あなたたちのどちらかが、問題の曲を奏でる。そして、もう片方はエヴァで待機し、現れた死徒から演奏者を守る……
+en: One of you plays the piece. The other stands by in an Eva, and when the Angel appears, protects whoever's playing...
+
+@6986 リツコ
+ja: 拘留時間が切れる前に、必要最低限の装備はしておくわ。ただ、相手がどう来るかわからない以上、かなり危険であることは否めない。下手をすれば、演奏した瞬間に息絶えているかもしれないわね
+en: I'll have the bare minimum of equipment ready before the custody period ends. But since we don't know how the Angel will come at us, this will be very dangerous. There's no getting around that. If it goes badly, you could be dead the moment you start playing.
+
+@7124 シンジ
+ja: …………
+en: ......
+
+@7194 ミサト
+ja: あなたたちの委員長を助けるには、それしかない。この方法が嫌なら、私たちは彼女を犠牲にするしかなくなるわ
+en: It's the only way to save your class rep. If you won't do it, we'll have to sacrifice her.
+
+@7293 レイ
+ja: 碇君。私にはあの曲は弾けない。やるとしたら、あなたが弾くしかない
+en: Ikari. I can't play that piece. If we do this, you have to be the one to play it.
+
+@7374 シンジ
+ja: ボクが……
+en: Me...
+
+@7587 シンジ
+ja: （こうしてる間にも、どんどん時間は過ぎていく……迷ってるヒマはないんだ。ボクがやらなきゃ、委員長が……）
+en: (The clock's ticking even while I stand here... There's no time for second thoughts. If I don't do it, Class Rep will...)
+
+@7715 ミサト
+ja: シンジ君
+en: Shinji.
+
+@7772 シンジ
+ja: やります。ボクが、あの曲を弾きます！
+en: I'll do it. I'll play that piece!
+
+@7889 ミサト
+ja: 実験のための装備を整えるのには？
+en: How long to get the equipment ready for the experiment?
+
+@7954 リツコ
+ja: ６時間もらうわ。それでなんとかしてみせる
+en: Give me six hours. I'll manage it somehow.
+
+@8006 ミサト
+ja: 了解。では、本日０６００時に死徒具現化実験を開始します。場所は第壱中学校音楽室。全生徒には休校の連絡を出し、音楽室を封鎖して作戦を実行。総員第二種警戒態勢を維持。整備班は赤木博士の指示に従い、作戦実行時間までにエヴァの調整を終えること
+en: All right. The Angel materialization experiment starts at 0600 hours today in First Junior High's music room. Tell all students school is closed. Seal the room. All hands, stay on Level Two alert. Maintenance, Dr. Akagi's in charge. Get the Evas ready by 0600.
+
+@8155 リツコ
+ja: 了解しました
+en: Understood.
+
+@8249 ミサト
+ja: シンジ君とレイは、時間まで休んでて。寝不足の身体で死徒の相手はヘビーすぎるでしょ
+en: Shinji, Rei, go rest up until it's time. An Angel's way too much to take on without enough sleep, right?
+
+@8337 レイ
+ja: 了解
+en: Understood.
+
+@8405 シンジ
+ja: ……わかりました
+en: ...All right.
+
+@8478 ミサト
+ja: しっかり寝とくのよ
+en: Get some real sleep, okay?
+
+@8675 レイ
+ja: じゃ、私は部屋に戻るわ。碇君も早く休んだ方がいい
+en: I'm going back to my room, then. You should get some rest soon, too, Ikari.
+
+@8747 シンジ
+ja: あ……、うん
+en: Oh... Okay.
+
+@8816 レイ
+ja: 怖いの？
+en: Are you scared?
+
+@8868 シンジ
+ja: ……綾波さんは、怖くないの
+en: ...Aren't you scared, Ayanami?
+
+@8927 レイ
+ja: 何故？
+en: Why?
+
+@8977 シンジ
+ja: 何故って……死ぬかもしれないのに
+en: Why...? We could die.
+
+@9039 レイ
+ja: あなたは死なないわ。私が守るもの
+en: You won't die. I'll protect you.
+
+@9102 シンジ
+ja: …………
+en: ......
+
+@9137 レイ
+ja: 演奏はあなたに任せる。私は私の役目を果たすだけ
+en: The playing is up to you. I will simply do my part.
+
+@9251 シンジ
+ja: ……やるしか、ないんだ
+en: ...I have to do this. There's no other way.

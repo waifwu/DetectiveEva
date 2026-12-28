@@ -1,0 +1,123 @@
+@388 シンジ
+ja: いよいよだ……
+en: This is it...
+
+@427 カヲル
+ja: キミの弾くチェロが聴けるなんて、思いがけない幸運だな
+en: To think I'd get to hear you play the cello. What an unexpected stroke of luck.
+
+@540 シンジ
+ja: あまり、上手くないけど
+en: I'm not very good, though.
+
+@598 カヲル
+ja: 音は人の心を写す鏡さ。キミの奏でる音楽は、どんな心を見せてくれるのか……楽しみにしているよ
+en: Sound is a mirror that reflects the human heart. What kind of heart will your music show me...? I look forward to finding out.
+
+@796 青葉
+ja: 第壱中学校、封鎖完了
+en: First Junior High is sealed off.
+
+@884 日向
+ja: 同じく、作戦現場の防音準備完了しました
+en: Soundproofing at the operation site is complete, too.
+
+@952 ミサト
+ja: 零号機は？
+en: What about Unit-00?
+
+@1023 リツコ
+ja: 間もなく搬送完了。対音波防御システムも搭載済みよ
+en: It'll be in place shortly. The sonic defense system is already installed, too.
+
+@1079 ミサト
+ja: 了解
+en: Got it.
+
+@1175 ミサト
+ja: シンジ君、そろそろよ。準備に入って
+en: Shinji, it's almost time. Get ready.
+
+@1224 シンジ
+ja: はい
+en: Okay.
+
+@1290 ミサト
+ja: レイ、準備はいい？
+en: Rei, everything ready?
+
+@1330 レイ
+ja: 問題ありません
+en: No problems.
+
+@1369 ミサト
+ja: よろしく頼むわね
+en: I'm counting on you.
+
+@1408 レイ
+ja: 了解
+en: Understood.
+
+@1465 ミサト
+ja: 頑張ってね……２人とも……
+en: Good luck... both of you...
+
+@1752 シンジ
+ja: ……行きます
+en: ...Here goes.
+
+@1790 レイ
+ja: …………
+en: ......
+
+@2023 ミサト
+ja: そろそろだわ
+en: Any moment now.
+
+@2099 青葉
+ja: パターン青！　学校全域に死徒の反応出ています
+en: Pattern Blue! We're getting an Angel signal from the entire school!
+
+@2197 リツコ
+ja: センサーを音楽室に集中させて
+en: Focus the sensors on the music room.
+
+@2277 マヤ
+ja: 了解
+en: Roger.
+
+@2447 シンジ
+ja: （まだか……どこで現れるんだ……）
+en: (Still nothing...? When's it going to show itself...?)
+
+@2629 マヤ
+ja: 音楽室内部に、異常な高エネルギー反応を確認！　急速に上昇を続けています！
+en: Abnormally high energy reading inside the music room! It's still rising fast!
+
+@2714 リツコ
+ja: これだわ
+en: This is it.
+
+@2767 ミサト
+ja: レイ、来るわよ！
+en: Rei, here it comes!
+
+@2844 カヲル
+ja: 嘆きと悲しみ……そして、その中でかすかに光る希望。キミの旋律は、確かに届いたようだ
+en: Grief and sorrow... and within them, a faint glimmer of hope. It seems your melody has indeed been heard.
+
+@2979 カヲル
+ja: シンジ君。キミはまさに人類の希望……そして、ボクの希望を賭けるに足る存在なのかも知れない
+en: Shinji. You truly are the hope of humanity... and perhaps someone worth pinning my own hopes on.
+
+@3216 レイ
+ja: ……来た
+en: ...It's here.
+
+@3385 日向
+ja: 死徒、出現！
+en: Angel sighted!
+
+@3440 ミサト
+ja: レイ！！
+en: Rei!!

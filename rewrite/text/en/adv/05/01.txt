@@ -1,0 +1,279 @@
+@564 シンジ
+ja: そういえば……この先、音楽室だっけ。誰が弾いてるんだろ？
+en: Oh, right... The music room's just up ahead. I wonder who's playing?
+
+@977 シンジ
+ja: ――――！！？
+en: Wha--?!
+
+@1088 シンジ
+ja: いいとこだったのに……
+en: And it was just getting good...
+
+@1132 ケンスケ
+ja: 何が？
+en: What was?
+
+@1245 シンジ
+ja: えっ？　あの……
+en: Huh? Uh...
+
+@1286 ケンスケ
+ja: もしかして捜査中？　だったら協力は惜しまないぜ！
+en: Are you on a case, by any chance? Because if you are, I'm at your service!
+
+@1358 シンジ
+ja: ち、違うよ！
+en: N-no, I'm not!
+
+@1414 ケンスケ
+ja: なんだ……
+en: Aw, man...
+
+@1486 シンジ
+ja: それより、何か用？　ボク、もう帰ろうと……
+en: Anyway, did you need something? I was about to head home...
+
+@1556 ケンスケ
+ja: ああ、だったらちょうどいいや。ちょっと付き合ってくれよ
+en: Oh, perfect. Then come with me for a minute.
+
+@1630 シンジ
+ja: 付き合うって……？
+en: Come with you where...?
+
+@1688 ケンスケ
+ja: いいから、いいから
+en: Never mind, just come on.
+
+@1745 シンジ
+ja: わっ……！
+en: Whoa...!
+
+@2269 シンジ
+ja: ……くっ！！
+en: ...Ngh!!
+
+@2318 トウジ
+ja: すまんな、転校生。ワシはおまえを殴らないかん。殴っとかな気が済まへんのや！
+en: Sorry, new kid. I had to hit you. I wasn't gonna feel right till I did!
+
+@2388 ケンスケ
+ja: 悪いね。この間の騒ぎで、あいつの妹さん、ケガしちゃってさ。ま、そういうワケだから
+en: Sorry. His kid sister got hurt in all that mess the other day. So, yeah... that's what this is about.
+
+@2460 シンジ
+ja: ……僕だって、乗りたくて乗ってるわけじゃないのに……
+en: ...It's not like I'm piloting that thing because I want to...
+
+@2518 トウジ
+ja: …………
+en: ......
+
+@2640 トウジ
+ja: せやったら、おまえは、なんで戦うんや！
+en: Then what the hell are you fightin' for?!
+
+@2804 シンジ
+ja: ……どうして、ボクはエヴァに乗ってるんだろ……
+en: ...Why am I piloting the Eva...?
+
+@3195 シンジ
+ja: ……痛い……
+en: ...It hurts...
+
+@3305 カヲル
+ja: ♪♪♪
+en: ♪♪♪
+
+@3376 シンジ
+ja: ……カヲル君……
+en: ...Kaworu...
+
+@3431 カヲル
+ja: 音楽はいいね
+en: Music is a wonderful thing.
+
+@3484 シンジ
+ja: えっ？
+en: Huh?
+
+@3519 カヲル
+ja: 歌は心を潤してくれる。リリンの生み出した文化の極みだよ
+en: Song enriches the soul. It is the pinnacle of the culture the Lilin created.
+
+@3593 シンジ
+ja: …………
+en: ......
+
+@3644 カヲル
+ja: ……その頬、どうかしたのかい？
+en: ...What happened to your cheek?
+
+@3707 シンジ
+ja: え……、あ、いや……
+en: Huh...? Oh, uh... it's nothing...
+
+@3794 カヲル
+ja: キミが戦う限り、こんなふうに傷ついていくのは避けられないことなのかな……ずいぶんと痛そうだ
+en: As long as you fight, I suppose there's no way to keep from getting hurt like this... It looks quite painful.
+
+@3926 シンジ
+ja: ……あ、あの……この前は、ごめんなさい……
+en: ...U-um... I'm sorry about last time...
+
+@3994 カヲル
+ja: 何を謝っているんだい？
+en: What are you apologizing for?
+
+@4037 シンジ
+ja: 綾波さんの審判のとき、ボクはキミの敵だったっていうか……キミの仕事を邪魔するようなことをしてしまって……
+en: At Ayanami's trial, I was sort of your enemy... I mean, I ended up getting in the way of your work...
+
+@4136 カヲル
+ja: だったら、ボクも謝らなくてはいけないね。キミの同僚を誤認逮捕した挙句、法廷でもキミを攻め続けたんだから
+en: Then I must apologize, too. I wrongly arrested your colleague, and then I attacked you at every turn in court.
+
+@4219 シンジ
+ja: ……違うんだ、そんなつもりじゃないんだよ
+en: ...No, no. That's not why I said it.
+
+@4286 カヲル
+ja: ふふっ……心の壁というやつだね
+en: Heh... So this is what they call the wall around the heart.
+
+@4349 シンジ
+ja: 心の壁？
+en: The wall around the heart?
+
+@4385 カヲル
+ja: 法廷は法廷、仕事は仕事、学校は学校さ。キミはキミのやるべきことをやり、ボクはボクのやるべきことをした。それだけじゃないか。法廷で敵対したからといって、日常の中においてまで、ボクたちが対立する理由なんてあるのかな？
+en: Court is court, work is work, and school is school. You did what you had to, and I did what I had to. That's all it was. We were opponents in court, but out here, in everyday life, do we have any reason to be at odds?
+
+@4538 シンジ
+ja: カヲル君……
+en: Kaworu...
+
+@4591 カヲル
+ja: 碇シンジ君、君はとても優しいんだね
+en: Shinji Ikari, you're very kind, aren't you?
+
+@4655 シンジ
+ja: そんなこと……あの……シンジでいいよ
+en: No, I'm not... Um... You can just call me Shinji.
+
+@4720 カヲル
+ja: ありがとう、シンジ君
+en: Thank you, Shinji.
+
+@4779 シンジ
+ja: …………
+en: ......
+
+@4935 カヲル
+ja: ああ、いい曲だね
+en: Ah, what a lovely piece.
+
+@4975 シンジ
+ja: うん……
+en: Yeah...
+
+@5235 日向
+ja: パターン青！　死徒出現！
+en: Pattern Blue! An Angel has appeared!
+
+@5311 ミサト
+ja: どこ？
+en: Where?
+
+@5393 青葉
+ja: 第壱中学校、敷地内です
+en: First Junior High, on the school grounds.
+
+@5451 ミサト
+ja: ポイント絞って！
+en: Narrow it down!
+
+@5490 青葉
+ja: ダメです！
+en: I can't!
+
+@5527 ミサト
+ja: どうして、こんな近くでしょうに！？
+en: Why not?! It's practically next door!
+
+@5593 日向
+ja: ……いや、特定できないんじゃありません！学校全体が、死徒の波長に覆われてるんです！
+en: ...No, wait, this is as narrow as it gets! The whole school is blanketed in the Angel's waves!
+
+@5681 ミサト
+ja: 学校全体って……そんなデッカイ死徒が、誰にも気づかれずに現れたっていうの！？
+en: The whole school... You mean an Angel THAT huge showed up without anyone noticing?!
+
+@5766 ミサト
+ja: 外の映像見せて！
+en: Give me a visual from outside!
+
+@5823 マヤ
+ja: 出ます
+en: On screen.
+
+@5986 ミサト
+ja: 校舎の中だっていうの！？
+en: So it's inside the building?!
+
+@6064 日向
+ja: 校庭のカメラ、市街の監視カメラには、目標らしきものは見当たりません
+en: No sign of the target on the schoolyard cameras or the city security cameras.
+
+@6144 ミサト
+ja: 姿なき暗殺者？
+en: What is this, an invisible assassin?
+
+@6232 冬月
+ja: 今度のは、ずいぶん早く来たね。前回が１５年のブランク。今回はたったの３週間だ
+en: This one was awfully quick to arrive. The last came after a 15-year gap. This time, a mere three weeks.
+
+@6334 ミサト
+ja: ……まったく、死徒ってヤツは、常識外のことをしてくれるわね……
+en: ...Unbelievable. These Angels never do play by the rules, do they...
+
+@6412 碇
+ja: サードチルドレンを使え
+en: Use the Third Child.
+
+@6455 ミサト
+ja: はい。マヤ！　シンジ君につないで！
+en: Yes, sir. Maya! Patch me through to Shinji!
+
+@6690 シンジ
+ja: どうしたんですか、ミサトさん？
+en: Misato? What is it?
+
+@6737 ミサト
+ja: 死徒よ
+en: It's an Angel.
+
+@6787 シンジ
+ja: 死徒……！　また事件ですか？
+en: An Angel...! Another case?
+
+@6833 ミサト
+ja: まだ、何が起きたかはわかってないの。すぐに学校に戻って捜査を始めて
+en: We don't know what's happened yet. Get back to the school right away and start investigating.
+
+@6913 シンジ
+ja: ……了解
+en: ...Got it.
+
+@6993 カヲル
+ja: 事件だね？
+en: A case, is it?
+
+@7030 シンジ
+ja: うん。ボク、行くよ
+en: Yeah. I've got to go.
+
+@7071 カヲル
+ja: ああ、がんばって、シンジ君
+en: Right. Good luck, Shinji.

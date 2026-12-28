@@ -1,0 +1,119 @@
+@134 シンジ
+ja: …………
+en: ......
+
+@181 カヲル
+ja: 美しい景色だね
+en: What a beautiful view.
+
+@268 シンジ
+ja: カヲル君……
+en: Kaworu...
+
+@306 カヲル
+ja: あの工事現場は、この世界の縮図だよ
+en: That construction site is this world in miniature.
+
+@373 シンジ
+ja: ……僕が壊したんだ……
+en: ...I'm the one who wrecked it...
+
+@416 カヲル
+ja: そこに再生へのエネルギーが生まれる
+en: And from that springs the energy for rebirth.
+
+@483 シンジ
+ja: えっ……
+en: What...?
+
+@519 カヲル
+ja: ヒトも、街も、あの夕日も、決して停滞することを許されない。ゆえに破壊と再生を繰り返す
+en: People, cities, that setting sun... None of them is ever permitted to stand still. And so they go through destruction and rebirth, again and again.
+
+@610 シンジ
+ja: …………
+en: ......
+
+@646 カヲル
+ja: キミは守ったんだよ。この街を
+en: You protected it, you know. This city.
+
+@710 シンジ
+ja: わからないよ……ねえ、どうしてカヲル君は死徒と戦ってるの？　どうしてエヴァに乗るの？
+en: I don't know about that... Hey, Kaworu, why do you fight the Angels? Why do you pilot the Eva?
+
+@801 カヲル
+ja: ……それは、自分自身への質問だよね？
+en: ...That's a question you're really asking yourself, isn't it?
+
+@851 シンジ
+ja: カヲル君……
+en: Kaworu...
+
+@906 カヲル
+ja: 何かをするときに、“どうして”は必要なのかな？
+en: When you do something, do you really need a "why"?
+
+@961 シンジ
+ja: ……わからないよ……わからないけど……
+en: ...I don't know... I don't know, but...
+
+@1012 カヲル
+ja: 必要なんだね。シンジ君、キミは今日の戦いで、命令違反をしたよね。鈴原と相田、あの２人は、キミの“どうして”には、ならないのかな？
+en: So you do need one. Shinji, in today's battle, you disobeyed orders. Toji Suzuhara and Kensuke Aida... Couldn't those two be your "why"?
+
+@1123 シンジ
+ja: …………
+en: ......
+
+@1176 カヲル
+ja: あるいは……
+en: Or perhaps...
+
+@1232 シンジ
+ja: あるいは……？
+en: Or...?
+
+@1288 カヲル
+ja: こんなふうに、夕日をながめるため。そんな“どうして”があっても、悪くはないよね
+en: To gaze at the sunset, like this. A "why" like that wouldn't be so bad either, would it?
+
+@1376 シンジ
+ja: カヲル君……
+en: Kaworu...
+
+@1431 カヲル
+ja: …………
+en: ......
+
+@1631 委員１
+ja: 碇君、ネルフとエヴァ、もう少し上手く使えんのかね
+en: Ikari, can't you put NERV and the Evas to better use than this?
+
+@1687 委員２
+ja: 零号機と初号機の修理代、ならびに兵装ビルの補修……国が１つ傾くよ
+en: The repairs to Unit-00 and Unit-01, and to the armament buildings as well... It's enough to bankrupt a nation.
+
+@1751 委員３
+ja: オモチャに金をつぎ込むのもいいが、肝心なことを忘れちゃ困る。君の仕事はそれだけではないだろう？
+en: Pour money into your toys if you like, but don't forget what matters most. There's more to your job than toys, isn't there?
+
+@1830 委員４
+ja: アメリカやドイツでも、死徒の襲撃が報告されているとはいえ、それは理由にならんよ
+en: Angel attacks have been reported in America and Germany as well, but that is no excuse.
+
+@1919 キール
+ja: 左様。人類補完計画。我々にとって、この計画こそが、この絶望的状況下における唯一の希望なのだ
+en: Precisely. The Human Instrumentality Project. In these desperate circumstances, that project alone is our hope.
+
+@2011 碇
+ja: 承知しております
+en: I am well aware of that.
+
+@2069 キール
+ja: いずれにせよ、死徒再来によるスケジュールの遅延は認められない。予算については一考しよう
+en: In any event, no delay in the schedule due to the return of the Angels will be tolerated. As to the budget, we shall give it some thought.
+
+@2159 碇
+ja: ご安心を。計画は順調です
+en: Rest assured. The project is proceeding smoothly.

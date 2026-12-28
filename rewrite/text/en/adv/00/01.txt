@@ -1,0 +1,27 @@
+@111
+ja: ゲームショウバージョンとして、バトルパートでは最初の死徒戦を、アドベンチャーパートは第壱章の序盤をお楽しみいただけます
+en: This event demo features the first Angel battle in Battle mode, and the opening of Chapter 1 in Adventure mode.
+
+@430 [subtitle]
+ja: 父さん……父さん……父さん……
+en: Father... Father... Father...
+
+@583 [subtitle]
+ja: シンジ……
+en: Shinji...
+
+@665 [subtitle]
+ja: ……父さん……
+en: ...Father...
+
+@901 [subtitle]
+ja: 父さん、父さん……父さん！？
+en: Father, Father... Father?!
+
+@1569 シンジ
+ja: ……ッ！！
+en: ...!!
+
+@1637 シンジ
+ja: 父さん……ボクに何をさせるつもりなんだよ……こんな夢にまで出てきて……
+en: Father... What are you trying to make me do...? Now you're even showing up in my dreams...

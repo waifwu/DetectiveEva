@@ -1,0 +1,87 @@
+@285 シンジ
+ja: ……いたっ！！
+en: ...There she is!
+
+@695 ２人
+ja: うわあっ！
+en: Whoa!
+
+@975 トウジ
+ja: いてててて……どこ見てんねん！
+en: Ow, ow, ow... Watch where you're goin'!
+
+@1068 シンジ
+ja: あっ、ごめん！
+en: Oh, sorry!
+
+@1169 トウジ
+ja: この鈴原トウジ様をど突き飛ばしといて、その心無いゴメン……何様や！
+en: You go and knock down the great Toji Suzuhara, and all I get is a half-hearted "sorry"...? Who d'ya think you are?!
+
+@1252 シンジ
+ja: ご、ごめんなさい！　ボクは碇シンジ。ちょっと人を探してて、急いでたんだ……
+en: I-I'm sorry! I'm Shinji Ikari. I was looking for somebody, and I was in a hurry...
+
+@1469 シンジ
+ja: あっ！！
+en: There!
+
+@1551 トウジ
+ja: なんや、綾波に何か用か？
+en: Huh? Whaddaya want with Ayanami?
+
+@1613 シンジ
+ja: アヤナミ？
+en: Ayanami?
+
+@1654 トウジ
+ja: そうや。綾波レイは、ワシのクラスメイトや。あいつがどうしたんじゃ？
+en: Yeah. Rei Ayanami. She's in my class. What about her?
+
+@1752 シンジ
+ja: 説明してるヒマはないんだ。ごめん！
+en: I don't have time to explain. Sorry!
+
+@1882 トウジ
+ja: こ、コラ、待たんかい！
+en: H-hey! Get back here!
+
+@2564 シンジ
+ja: （話しかけられそうな人は……いないな）
+en: (Anyone I could talk to...? Nope, nobody.)
+
+@2673 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+en: (Nobody here I can talk to... That guy I talked to earlier must go to my school, too.)
+
+@2777 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+en: (I'll stop people going by and show them the photo.)
+
+@2872 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+en: (Ayanami... Could it be...? No, I can think about that later. First I have to go after her. She ran off somewhere past SAYYOU, right?)
+
+@2949
+ja: 会話
+en: Talk
+
+@3094 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+en: (That's weird... She can't have gotten very far.)
+
+@3210 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+en: (Maybe if I show people the photo I just got, I'll come up with a lead.)
+
+@3315 シンジ
+ja: （今は聞き込みの方が優先だ）
+en: (I should ask around first.)
+
+@3405 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+en: (No need to look around here anymore. I should go after that Ayanami girl now.)
+
+@3465
+ja: 調べる
+en: Examine

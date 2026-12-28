@@ -1,0 +1,707 @@
+@836 リツコ
+ja: まったく……あなたの無茶には呆れるわ！
+en: Honestly... I can't believe how reckless you are!
+
+@909 ミサト
+ja: うぇ～ん、悪かったってばぁ
+en: Waaah, come on! I said I was sorry!
+
+@958 リツコ
+ja: 付き合わされるこっちの身にもなってちょうだい。あんなやり方はこれっきりよ！
+en: Try being the one who has to play along. That is the last time we do anything like that!
+
+@1031 ミサト
+ja: わかってるって！　今度、なんかオゴるから
+en: I know, I know! I'll buy you dinner sometime, okay?
+
+@1087 リツコ
+ja: 結構よ。ビールとインスタント食品で生きてる人とは味覚が合わないわ
+en: No, thank you. You live on beer and instant meals. We do not have the same taste in food.
+
+@1172 ミサト
+ja: ムッ。それとこれとは別でしょ！？
+en: Hey! That's got nothing to do with this!
+
+@1224 リツコ
+ja: 同じです
+en: It has everything to do with it.
+
+@1264 ミサト
+ja: 何よぉ！
+en: What's THAT supposed to mean?!
+
+@1381 シンジ
+ja: ……ミサトさん……
+en: ...Misato...
+
+@1511 レイ
+ja: やめておいた方がいいわ
+en: I would advise against it.
+
+@1562 シンジ
+ja: え……？
+en: Huh...?
+
+@1605 レイ
+ja: 巻き込まれたいの？
+en: Do you want to be dragged into that?
+
+@1654 シンジ
+ja: ………………
+en: ......
+
+@2015
+ja: （また死徒なのか……でも、一体どこに？）
+en: (Another Angel... But where could it be?)
+
+@2126 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+en: Two people dead yesterday alone... Damn it, I swear I'll find that Angel.
+
+@2197 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+en: Ikari, don't rush. It's good that you're determined, but there are things we have to do first.
+
+@2279 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+en: ...You're right. Okay, let's start with the two murder scenes from yesterday.
+
+@2412 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+en: Ayanami, we have to hurry! There's going to be another victim!
+
+@2471 レイ
+ja: どうしてそうだとわかるの？
+en: How do you know that?
+
+@2526 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+en: This Angel's shown up twice already. And both times, somebody ended up dead.
+
+@2600 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+en: It's probably after somebody this time, too!
+
+@2663 レイ
+ja: もしそうなら……
+en: If that's true...
+
+@2713 シンジ
+ja: ………………
+en: ......
+
+@2803 シンジ
+ja: 急ごう、綾波さん
+en: Let's hurry, Ayanami.
+
+@2852 レイ
+ja: うん
+en: Yes.
+
+@2973 ミサト
+ja: あれ？　あなた達、現場検証にいったんじゃないの？
+en: Huh? I thought you two went to examine the scene.
+
+@3044 シンジ
+ja: いや……ちょっと気になることがあって……
+en: Well... something was bothering me...
+
+@3110 レイ
+ja: 鈴原君がこっちに来たみたいだったから？
+en: Because it looked like Suzuhara came this way?
+
+@3176 シンジ
+ja: う…うん
+en: Y-yeah.
+
+@3227 ミサト
+ja: はぁ、またあの子なわけ。でも幸いにして誰も来てないわ
+en: Sigh... That kid again? Well, luckily, nobody's shown up here.
+
+@3300 シンジ
+ja: ……そうですか。あ、それと委員長の様子は？
+en: ...Okay. Oh, and how's Class Rep doing?
+
+@3368 ミサト
+ja: 奥でぐっすり眠っている。薬がよく効いてるし、しばらくは目を覚まさないでしょうね
+en: Sound asleep in the back. That medicine really knocked her out, so she probably won't be up for a while.
+
+@3454 ミサト
+ja: こっちは私達にまかせてシンジ君たちは現場へ向かって
+en: We'll handle things here. Shinji, you two get to the scene.
+
+@3526 シンジ
+ja: わかりました。それじゃ２－Ａの教室に向かいます
+en: Got it. We'll head for the 2-A classroom, then.
+
+@3616 レイ
+ja: 私達は現場検証に行きましょう
+en: Let's go examine the scene.
+
+@3672 シンジ
+ja: ２－Ａの教室だったね
+en: Class 2-A, right?
+
+@3795 ミサト
+ja: シンジ君、分かってるわね？　１２時間よ。それまでに進展がなければもう何もできないわ
+en: Shinji, you know the deal, right? 12 hours. If we haven't gotten anywhere by then, there's nothing more we can do.
+
+@3878 シンジ
+ja: わかっています
+en: I know.
+
+@3927 リツコ
+ja: もう１度、現場を見てみるといいわ。３件を照らし合わせることで、何かわかるかもしれない
+en: You should take another look at the scenes. Comparing all three might tell you something.
+
+@4010 レイ
+ja: 行きましょう、碇君
+en: Let's go, Ikari.
+
+@4061 シンジ
+ja: うん
+en: Okay.
+
+@4147 ミサト
+ja: 調査だけに頭を傾けないでね。構内には、まだ死徒がいるかもしれないんだから
+en: Don't get so caught up in the investigation that you forget everything else. The Angel could still be on school grounds.
+
+@4225 シンジ
+ja: 了解しました
+en: Got it.
+
+@4272 レイ
+ja: 早く現場検証に行きましょう
+en: Let's get going. We have scenes to examine.
+
+@4327 シンジ
+ja: ああ
+en: Yeah.
+
+@4377
+ja: 会話
+en: Talk
+
+@4502
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+en: (No sign of the Angel here. I'll try looking somewhere else.)
+
+@4618 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+en: (This isn't one of yesterday's murder scenes. Looking around here can wait.)
+
+@4739 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+en: Huff... huff... huff... Not here. Where...? Where is it?
+
+@4810 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+en: Ikari, calm down... Rushing around and searching blindly is inefficient.
+
+@4856 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+en: I know that, but... somebody else might die. How am I supposed to stay calm? We have to hurry!
+
+@5014 シンジ
+ja: （委員長は……奥のベッドかな。今はそっとしておくべきだよね）
+en: (Class Rep is... in the bed at the back, I guess. We should let her rest for now.)
+
+@5098 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+en: (Right now, I should be looking into the new victim.)
+
+@5214 シンジ
+ja: （委員長は薬の効果でぐっすり眠っている）
+en: (Thanks to the medicine, Class Rep is fast asleep.)
+
+@5274 ミサト
+ja: 彼女のことは私たちに任せなさい
+en: Don't worry. We'll look after her.
+
+@5329 リツコ
+ja: 薬が切れたら、じきに目覚めるわ。それまでに、どうにかすることね
+en: Once the medicine wears off, she'll be awake before long. I suggest you have this settled by then.
+
+@5400 シンジ
+ja: はい
+en: Right.
+
+@5444
+ja: 調べる
+en: Examine
+
+@5811 カヲル
+ja: ですから、これ以上は無駄だと言っているんです
+en: As I've been telling you, there's no point in continuing this.
+
+@5865 ミサト
+ja: それはそっちの言い分でしょ。捜査は終わってないし、彼女にはまだ聞かなきゃならないこともあるの
+en: That's YOUR opinion. The investigation isn't over, and there are still things I need to ask her.
+
+@5943 カヲル
+ja: そうして彼女を解き放って、第４の事件が起こったらどうするんです？　あなたに責任が取れるんですか
+en: And if you set her free and there is a fourth murder, what then? Are you prepared to answer for it?
+
+@6139 シンジ
+ja: 待ってよカヲル君！
+en: Wait, Kaworu!
+
+@6197 ミサト
+ja: シンジ君遅い！
+en: Shinji, you're late!
+
+@6236 シンジ
+ja: すいません。カヲル君、どうして……？
+en: Sorry. Kaworu, why...?
+
+@6303 カヲル
+ja: シンジ君、今はもう日常じゃない。仕事でここに来た以上、ボクはキミと対立することを恐れないよ
+en: Shinji, we've left everyday life behind. I came here on business, and I'm not afraid to be at odds with you.
+
+@6380 シンジ
+ja: わかってる。けど、まだ委員長が死徒だと決まったわけじゃない
+en: I know. But nobody's proven that Class Rep's the Angel yet.
+
+@6441 カヲル
+ja: 現時点で最も可能性が高いのは事実。それはキミも承知のはずだ
+en: At this point, she is the most likely candidate. That is a fact, and I'm sure you know it, too.
+
+@6518 シンジ
+ja: それだけで逮捕するなんて、強引すぎるよ！
+en: You can't arrest her just for that! That's going way too far!
+
+@6585 カヲル
+ja: ゼーレは君たちを信頼していたよ。だからこそ、今日まで待った。その結果が……３人もの犠牲者だ
+en: SEELE had faith in all of you. That's exactly why we waited until today. And the result is... three victims.
+
+@6677 シンジ
+ja: それは……
+en: That's...
+
+@6714 カヲル
+ja: キミの捜査能力を疑うわけじゃない。シンジ君、死徒はあまりに強大だ。ヒトの能力では超えられない壁がある。ボクたちゼーレはそれを知っているんだ。つまり、そういうことさ
+en: I don't doubt your skill as an investigator. But the Angels are far too powerful, Shinji. There is a wall that humans, for all their abilities, cannot climb. We at SEELE know that. That is all there is to it.
+
+@6844 ミサト
+ja: 聞き捨てならないわね。この前の事件では誤認逮捕で散々だったのはそっちじゃない！
+en: I can't let that one slide. In the last case, YOU were the ones who made fools of yourselves with a false arrest!
+
+@6915 カヲル
+ja: ごもっとも。けれど、彼女が潔白だと証明できない以上、あなたたちにもボクの行動を制限する権限はないはずだ
+en: Quite right. But as long as you can't prove she's innocent, I don't believe you have any authority to restrict my actions.
+
+@7016 ミサト
+ja: シンジ君……何かないの？
+en: Shinji... have you got anything?
+
+@7095 シンジ
+ja: …………
+en: ......
+
+@7147 レイ
+ja: 碇君
+en: Ikari.
+
+@7181 シンジ
+ja: 待ってよ……そんなこと、急に言われても……
+en: Wait... You can't just spring that on me...
+
+@7251 カヲル
+ja: 簡単なことだよ、シンジ君。よく考えてみるんだ……彼女の行動を
+en: It's simple, Shinji. Think carefully... about her actions.
+
+@7313 シンジ
+ja: 委員長の、行動？
+en: Class Rep's... actions?
+
+@7353 カヲル
+ja: 第１の事件、そして第３の事件。彼女はいずれも第１発見者として事件に関わった。まして被害者と彼女は親密な関係にあり、被害者が警戒する理由はない。死体に抵抗の跡がなかったのも、犯人が親しい人物だったからだとすれば、納得がいく
+en: The first case, and then the third. Both times, she was the first to find the body. She was also close to the victims, so they had no reason to be wary of her. If the culprit was someone they knew well, the lack of any struggle makes sense.
+
+@7511 レイ
+ja: ……やはり、そこが根拠になるのね
+en: ...So those are your grounds. I thought so.
+
+@7592 カヲル
+ja: 前回の事件のように、死徒が彼女に擬態しているのか、それとも別の方法で彼女に干渉しているのかは不明だ。けれど、どんな荒唐無稽な方法であったとしても、死徒にそれができないと言える根拠は、ヒトにはない。そうじゃないかい？
+en: Has the Angel taken her form, as in the last case, or is it influencing her in some other way? I can't say. But however absurd the method, humans have no grounds for saying it's beyond an Angel. Don't you agree?
+
+@7748 ミサト
+ja: 異議あり！　第２の事件における彼女のアリバイはどう解釈するの。無視するつもり！？
+en: Objection! How do you explain her alibi for the second case? Or were you just going to ignore it?!
+
+@7841 カヲル
+ja: ここは法廷じゃありませんよ、ミサトさん。……第２の事件については、確かにおっしゃる通りですが
+en: This isn't a courtroom, Misato. ...Though I admit you have a point about the second case.
+
+@7919 ミサト
+ja: だったら……
+en: In that case...
+
+@7978 カヲル
+ja: ええ。逮捕拘留後、じっくりこちらで尋問し、真実を暴きます
+en: Yes. So we'll place her under arrest, take our time questioning her, and uncover the truth.
+
+@8059 ミサト
+ja: そんな！
+en: You can't do that!
+
+@8113 シンジ
+ja: （どうすればいい……どうすれば……）
+en: (What should I do...? What should I do...?)
+
+@8193 ミサト
+ja: ……シンジ君。あなたはどうなの？　彼女が本当に潔白だと、信じてる？
+en: ...Shinji. What about you? Do you believe she's really innocent?
+
+@8258 シンジ
+ja: …………
+en: ......
+
+@8377 ミサト
+ja: シンジ君、捜査に余計な先入観は不要よ
+en: Shinji, don't go into an investigation with your mind made up.
+
+@8445 ヒカリ
+ja: あたしに優しくしてくれたから？　あたしが悪いの？　あたしが……
+en: Because they were kind to me? Is it my fault? Is it my...
+
+@8524 レイ
+ja: ……希望的観測ね
+en: ...Wishful thinking.
+
+@8581 カヲル
+ja: キミは本当に、優しいね
+en: You really are kind.
+
+@8642 トウジ
+ja: 頼むで、転校生
+en: I'm countin' on you, new kid.
+
+@8749 シンジ
+ja: （逃げちゃダメだ……逃げちゃダメだ、逃げちゃダメだっ！）
+en: (I mustn't run away... I mustn't run away. I mustn't run away!)
+
+@8826 カヲル
+ja: シンジ君。キミはどう思う？　彼女を死徒だと思うかい？
+en: Shinji. How do you see it? Do you think she's an Angel?
+
+@8916 シンジ
+ja: ……ボクは……
+en: ...I...
+
+@9153 シンジ
+ja: 彼女が……死徒かもしれない
+en: She... might be an Angel.
+
+@9215 ミサト
+ja: シンジ君！？
+en: Shinji?!
+
+@9268 シンジ
+ja: だって、確かに今の時点で１番怪しいのは彼女だ！　それに、これだけ捜査しても死徒の正体はまったくわからない。現場だって何度も調べたんだ！　もう……どうしようもないじゃないか……
+en: I mean, it's true! Right now, she's the prime suspect! And after all this investigating, we still have no idea what the Angel really is. We've been over the scenes again and again! There's... nothing more we can do...
+
+@9403 レイ
+ja: 碇君……それでいいの？
+en: Ikari... Is that really what you want?
+
+@9462 シンジ
+ja: ……委員長を信じたいとは思うよ。だけど、それでもし第４の犠牲者が出てしまったら、ボクは……
+en: ...I want to believe in Class Rep. But if that leads to a fourth victim, then I...
+
+@9556 カヲル
+ja: ありがとう、シンジ君。その賢明な判断に感謝するよ
+en: Thank you, Shinji. I appreciate your sound judgment.
+
+@9629 ミサト
+ja: シンジ君！
+en: Shinji!
+
+@9682 シンジ
+ja: …………
+en: ......
+
+@9751 カヲル
+ja: 洞木ヒカリを逮捕します。問題ありませんね？
+en: I'm placing Hikari Horaki under arrest. I trust there are no objections?
+
+@9821 ミサト
+ja: 現場の捜査員がこう言ってる以上、あたしには何も言えないわ
+en: If the investigator on the case says so, then there's nothing more I can say.
+
+@9881 カヲル
+ja: 結構。では、彼女の身柄を拘束します
+en: Excellent. Then we're taking her into custody.
+
+@10076 カヲル
+ja: では、失礼
+en: Now, if you'll excuse me.
+
+@10187 トウジ
+ja: いいんちょ……！　どこ連れてく気や！？　クソッ、放せや！！　いいんちょー！！
+en: Class Rep...! Where're you takin' her?! Damn it, lemme go!! Class Rep!!
+
+@10341 シンジ
+ja: 委員長はそのまま、２度と帰ってこなかった
+en: And Class Rep never came back.
+
+@10393 シンジ
+ja: ゼーレが彼女をどうしたのか、ボクは知らない。聞こうとも思わなかった
+en: I don't know what SEELE did with her. I didn't even want to ask.
+
+@10458 シンジ
+ja: 誰とも顔を合わせたくない……合わせられない
+en: I don't want to face anyone... I can't face anyone.
+
+@10511 シンジ
+ja: 最初からわかってたんだ。ボクには、エヴァに乗る資格はない。ボクは……やさしくなんかないって
+en: I knew it from the start. I don't deserve to pilot the Eva. I'm... not kind at all.
+
+@10588 シンジ
+ja: ボクは、捜査官を辞めることにした。ミサトさんも、リツコさんも、綾波さんも、……父さんも、何も言わなかった
+en: I decided to quit being an investigator. Misato, Ritsuko, Ayanami... and Father. None of them said a word.
+
+@10672 シンジ
+ja: そこから先のことは、ボクはもう、何も知らない……
+en: As for what happened after that... I don't know anything about it.
+
+@10849 シンジ
+ja: ボクは、委員長を信じる！　彼女は死徒じゃない……そんなはずないんだ！
+en: I believe in Class Rep! She's not an Angel... She can't be!
+
+@10932 ミサト
+ja: よく言った、シンジ君！
+en: Well said, Shinji!
+
+@11009 カヲル
+ja: ……困ったな。いつまでもここで堂々巡りしているわけにはいかないんだ
+en: ...This is awkward. I can't stay here arguing in circles forever.
+
+@11092 ミサト
+ja: あ～ら、気が合うじゃない。あたしもそう思ってたとこよ
+en: Ooh, look at that, we agree on something. I was just thinking the same thing.
+
+@11188 シンジ
+ja: ミサトさん……
+en: Misato...
+
+@11243 ミサト
+ja: 任せときなさいって！
+en: Just leave it to me!
+
+@11322 カヲル
+ja: ミサトさん。こんなことは言いたくないですが、あまり強情だと、こちらも手段を選べなくなりますよ
+en: Misato. I don't like having to say this, but if you're going to be so stubborn, I'll be forced to use whatever means are necessary.
+
+@11415 ミサト
+ja: 脅しのつもりかしら。結構ね。でも……たった今、重大なことを思い出したところなの
+en: Is that supposed to be a threat? How lovely. But as it happens... I just this second remembered something very important.
+
+@11501 カヲル
+ja: 重大なこと……？
+en: Something important...?
+
+@11558 ミサト
+ja: そうよ。さあ、目ン玉ひん剥いてよく見るがいいわ！！
+en: That's right. Now pop those peepers open and take a good look!!
+
+@11695 シンジ
+ja: （ミ、ミサトさん……？　カヲル君の目の前に左腕なんて掲げて、一体何がしたいんだろう）
+en: (M-Misato...? She's holding her left arm up in front of Kaworu's face. What is she trying to do?)
+
+@11790 カヲル
+ja: ……何の真似ですか
+en: ...What is the meaning of this?
+
+@11852 ミサト
+ja: よく見ろって言ったでしょ。ほら、ココよ
+en: I told you to take a good look. See? Right HERE.
+
+@11941 シンジ
+ja: （腕に一体何があるんだろう……ん？　何か少し肌の色が違う場所が……）
+en: (What is there to see on her arm...? Hm? There's a spot where the skin's a slightly different color...)
+
+@12025 シンジ
+ja: あ……傷だ
+en: Oh... It's a scratch.
+
+@12083 ミサト
+ja: そのとーーーーーりっ！！
+en: Biiiiiingo!!
+
+@12167 カヲル
+ja: かすり傷が、何だって言うんです？
+en: And what does a little scratch have to do with anything?
+
+@12215 ミサト
+ja: ふっふっふっふ……ところがこれが大問題なのよ。実は、この傷はね……
+en: Heh heh heh heh... Ah, but this is a very big deal. You see, this scratch...
+
+@12301 ミサト
+ja: さっき洞木ヒカリをここに連行した際、抵抗した彼女にやられたものなのよ！！
+en: ...is what Hikari Horaki gave me earlier, when I brought her in here and she resisted!!
+
+@12434 シンジ
+ja: 抵抗……？
+en: She resisted...?
+
+@12489 レイ
+ja: そのかすり傷が……？
+en: That little scratch...?
+
+@12552 ミサト
+ja: そうよ！！
+en: That's right!!
+
+@12629 カヲル
+ja: ……ミサトさん、いいかげんにしてください。僕もそうヒマじゃないんです
+en: ...Misato, that's quite enough. I don't have time for this.
+
+@12714 ミサト
+ja: ごあいさつね。だけど……この傷を受けたあたしが、公務執行妨害で彼女を現行犯逮捕していたと知っても、そんな余裕面していられるかしら
+en: Well, aren't you charming. But let's see how smug you look when I tell you this: I arrested her on the spot for this scratch! Obstructing an officer, caught in the act!
+
+@12810 シンジ
+ja: 逮捕！？
+en: Arrested her?!
+
+@12865 カヲル
+ja: おやおや。その場逃れの言い訳にしても、これは苦しすぎますね
+en: My, my. Even as last-minute excuses go, that's quite a stretch.
+
+@12947 ミサト
+ja: 悪かったわね……リツコ！
+en: Well, excuuuse me... Ritsuko!
+
+@13075 ミサト
+ja: 私がヒカリちゃんを逮捕した現場に、あなたもいたわよね
+en: You were there too when I arrested Hikari, weren't you?
+
+@13133 リツコ
+ja: ……ええ
+en: ...Yes.
+
+@13188 ミサト
+ja: ちゃんと時間も取ってもらってたわよね。ねっ、リツコ
+en: And you wrote down the time for me, didn't you? Right, Ritsuko?
+
+@13245 リツコ
+ja: ……そう、だったわね
+en: ...I... suppose I did.
+
+@13306 ミサト
+ja: 何時だったかしら。ねぇ、リ・ツ・コ！
+en: What time was it again? Come on, Rit-su-ko!
+
+@13401 リツコ
+ja: ……１６時４３分
+en: ...16:43.
+
+@13460 ミサト
+ja: ちなみに逮捕した場合、どうなるんだったかしら、リッちゃん♪
+en: And just for the record, what happens when we arrest somebody, Rits? ♪
+
+@13521 リツコ
+ja: ……起訴するまで４８時間以内は、彼女の身柄を我々ネルフが拘束できます
+en: ...NERV may hold her in custody for up to 48 hours before charges are filed.
+
+@13608 ミサト
+ja: だそうよ。お・わ・か・り？　渚カヲル査察官
+en: There you have it. Do you un-der-stand, Inspector Kaworu Nagisa?
+
+@13661 シンジ
+ja: まさか……本当に……？
+en: No way... She really did...?
+
+@13744 カヲル
+ja: ……そんな逮捕が、本当に認められると思いますか？
+en: ...Do you honestly think an arrest like that will hold up?
+
+@13800 ミサト
+ja: 認めてもらわなきゃ困るわ。現行犯逮捕だもの
+en: It had better. She was caught in the act.
+
+@13872 カヲル
+ja: …………ふむ
+en: ...Hmm.
+
+@13931 ミサト
+ja: これは法に則った正当な行為よ。よって、洞木ヒカリの身柄はネルフが拘束します。こちらの逮捕が先である以上、あなたが彼女を逮捕することは不可能です
+en: This is a legitimate action, in accordance with the law. NERV is therefore holding Hikari Horaki in custody. And since our arrest came first, you cannot arrest her.
+
+@14049 シンジ
+ja: ミサトさん……かっこいい
+en: Misato... That was so cool.
+
+@14179 カヲル
+ja: ふふ……なるほど、そう来ますか。レベルは低いが、確かに合法で、この場合最も有効なやり方だ
+en: Heh... I see. So that's how you want to play it. A cheap trick, but a legal one, and in this case the most effective there is.
+
+@14276 ミサト
+ja: ひとこと余計よ
+en: You could've left out the "cheap" part.
+
+@14315 カヲル
+ja: わかりました。この場は退いておきましょう……ただ、さすがにこんな無茶なやり方では、上層部は納得しないでしょうね
+en: Very well. I'll withdraw for now... But I doubt my superiors will be satisfied with a stunt this reckless.
+
+@14421 ミサト
+ja: ……だから？
+en: ...Meaning?
+
+@14478 カヲル
+ja: 譲歩できるのは、１２時間。それ以上は認められません。１２時間後には、ゼーレはあらゆる権限を発動し、洞木ヒカリの引渡しを要求します
+en: I can grant you 12 hours. No more. When they are up, SEELE will exercise its full authority and demand that Hikari Horaki be handed over.
+
+@14589 シンジ
+ja: １２時間……
+en: 12 hours...
+
+@14646 カヲル
+ja: それが、ボクが退く条件です。いかがですか
+en: That is my condition for withdrawing. What do you say?
+
+@14717 ミサト
+ja: 承知するしかなさそうね
+en: Looks like we don't have much choice.
+
+@14781 カヲル
+ja: 結構。では、１２時間後にまたお会いしましょう。……シンジ君、キミの捜査に期待するよ
+en: Excellent. Then we'll meet again in 12 hours. ...Shinji, I have high hopes for your investigation.
+
+@14963 リツコ
+ja: ……葛城一尉
+en: ...Captain Katsuragi.
+
+@15036 ミサト
+ja: 言わないで。無茶は承知の上よ
+en: Don't say it. I know it was reckless.
+
+@15100 シンジ
+ja: でも……これで委員長は、助かったんだ
+en: But... now Class Rep is safe.
+
+@15166 レイ
+ja: 喜ぶのはまだ早いわ。私たちが１２時間以内に彼女の潔白を証明できなければ、次はない
+en: It's too early to celebrate. If we can't prove her innocence within 12 hours, we won't get another chance.
+
+@15276 ミサト
+ja: レイの言う通りよ。いくら私でも、次にアイツらが来たときは、おとなしく引き渡すしかないわ
+en: Rei's right. When those guys come back, even I'll have no choice but to hand her over quietly.
+
+@15368 シンジ
+ja: はい……
+en: Right...
+
+@15419 ミサト
+ja: シンジ君、レイ。時間がないわ。早速捜査を開始してちょうだい。なんとしても死徒の正体を暴くのよ！
+en: Shinji, Rei. We don't have much time. Start investigating right away. Whatever it takes, find out what that Angel really is!
+
+@15498 シンジ
+ja: わかりました！
+en: We're on it!
+
+@15553 レイ
+ja: 了解
+en: Understood.

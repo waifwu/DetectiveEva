@@ -1,0 +1,35 @@
+@83 [radio]
+ja: あとは…
+en: What else...
+
+@163 [radio]
+ja: そうそう　Ｌ１ボタンとＲ１ボタンでターゲットを
+en: Oh, right! You can use the L1 and R1 buttons
+
+@239 [radio]
+ja: ロックすることができるから試してみて
+en: to lock on to a target. Give it a try.
+
+@277 [radio]
+ja: そんなところかな
+en: I guess that's about it.
+
+@319 [radio]
+ja: あなたの活躍に人類の未来がかかってるんだから
+en: The future of mankind is riding on you,
+
+@394 [radio]
+ja: 気楽にやりなさい
+en: so just relax and take it easy.
+
+@422 [radio]
+ja: わかった？
+en: Got it?
+
+@475 [radio]
+ja: は……はい
+en: O-okay...
+
+@542 [radio]
+ja: 死徒を倒せ！
+en: Defeat the Angel!

@@ -1,0 +1,443 @@
+@379 シンジ
+ja: 学校……？　あいつ、ここに逃げ込んだのかな？
+en: The school...? Did that thing run inside?
+
+@508 ミサト
+ja: いたぁ～！！　いたいたいた～！！
+en: There you aaare!! Finally, finally, finally!!
+
+@630 シンジ
+ja: ……葛城さん！　どうしてここに！？
+en: ...Ms. Katsuragi! What are you doing here?!
+
+@714 ミサト
+ja: どうしても何も、死徒は見失うし、病院にも現場にもあなたはいないし
+en: What do you think I'm doing here? I lost the Angel, you weren't at the hospital, you weren't at the crime scene...
+
+@791 シンジ
+ja: すみません
+en: I'm sorry.
+
+@841 ミサト
+ja: まあ、そんなことはどうでもいいわ。それよりシンジ君こそ、どうしてここに？
+en: Oh, never mind that now. What are YOU doing here, Shinji?
+
+@922 シンジ
+ja: 犯人が……ここに逃げ込んだみたいなんです
+en: The killer... I think it ran inside the school.
+
+@987 ミサト
+ja: えっ！？　死徒が！！　……って、あなた何をしてたの！？？
+en: What?! The Angel?! ...Hold on, what have you been up to?!
+
+@1061 シンジ
+ja: さっきの女の子……僕をかばってケガをしたんです……だから僕、せめて、犯人がどこにいるかだけでも突き止めて、警察に……
+en: That girl back there... She got hurt protecting me... So I figured I could at least find out where the killer is and tell the police...
+
+@1165 ミサト
+ja: ……あたしはてっきり、パニックになってその場を逃げ出したのかと思ったわ
+en: ...And here I thought you'd panicked and run for it.
+
+@1245 シンジ
+ja: い、いえ、正直言って、それもあるんですが……あ！　そうだ！　あの怪物、また人間に変装しているはずです。しかも綾波さんに
+en: W-well, to be honest, that was part of it... Oh, right! That monster must be disguised as a human again. And this time, as Ayanami!
+
+@1350 ミサト
+ja: はぁ！？　……この短時間で、そこまで突き止めたって言うの！？
+en: Excuse me?! ...You figured all that out, that fast?!
+
+@1425 シンジ
+ja: え、ええ……まあ
+en: Y-yeah... I guess.
+
+@1478 ミサト
+ja: へえ……
+en: Well, well...
+
+@1528 シンジ
+ja: ……？
+en: ...?
+
+@1576 ミサト
+ja: なるほどね……シンジ君……キミは希望ね
+en: Now I get it... Shinji... You're our best hope.
+
+@1625 シンジ
+ja: 葛城さん……？
+en: Ms. Katsuragi...?
+
+@1718 ミサト
+ja: さてと！　急がなくちゃ。来て、こっちよ
+en: All right! We'd better hurry. Come on, this way.
+
+@2033 シンジ
+ja: こっちって、そこは職員室ですよ
+en: This way? But that's the faculty room.
+
+@2095 ミサト
+ja: 説明はあとよ！　いいからいらっしゃい
+en: I'll explain later! Just come with me.
+
+@2222 シンジ
+ja: それよりはやく警察に連絡してください
+en: But you have to call the police first! Please, hurry!
+
+@2377 ミサト
+ja: 警官は全滅したわ
+en: The police have been wiped out.
+
+@2448 シンジ
+ja: …………！
+en: ......!
+
+@2659 シンジ
+ja: これは……！？　あの、葛城さん
+en: What is this...?! Um, Ms. Katsuragi?
+
+@2706 ミサト
+ja: ミサト、でいいわよ
+en: Just call me Misato.
+
+@2832 シンジ
+ja: あの……
+en: Um...
+
+@2887 ミサト
+ja: なに？
+en: What?
+
+@2922 シンジ
+ja: 説明してもらえますか？　一応……
+en: Could you explain this to me? If it's not too much trouble...
+
+@2984 ミサト
+ja: 学校は世を忍ぶ仮の姿。あたしも、普段はガッコのセンセイ
+en: The school is but a front to fool the world! By day I, too, play the humble schoolteacher...
+
+@3057 ミサト
+ja: しかして、その実体は……
+en: But in truth, I am...
+
+@3117 ミサト
+ja: 特務機関ネルフ戦術作戦部作戦局第一課所属、葛城ミサト一尉様なのでありま～す！
+en: The great Captain Misato Katsuragi! Special agency NERV, Tactical Operations Department, Operations Bureau, Section One! Reporting for duuuty!
+
+@3301 シンジ
+ja: …………？
+en: ......?
+
+@3370 シンジ
+ja: ……はあ
+en: ...Uh-huh.
+
+@3518 ミサト
+ja: 死徒をせん滅し、人類を守るために作られた国連直属の非公開組織よ
+en: NERV's a secret organization that answers straight to the UN. It was created to destroy the Angels and protect mankind.
+
+@3595 シンジ
+ja: 国連……シト……？
+en: The UN... Angels...?
+
+@3649 ミサト
+ja: なんか反応悪いわね…
+en: Tough crowd...
+
+@3704 シンジ
+ja: どんな反応を期待していたんですか？
+en: What kind of reaction were you hoping for?
+
+@3767 ミサト
+ja: 『ああ～ん！　ミサトさんってば美しい上にそ～んな重大なお仕事をしている立派な人だったんですね～！　ビュリホ～！　ワンダホ～！　そこにしびれて憧れます～！』てな感じかなー
+en: "Ooooh, Misato! You're gorgeous AND you have suuuch an important job?! You're incredible! Byootiful! Wonderfuuul! You give me chiiills! I wanna be just like you!" You know, something like that.
+
+@3897 シンジ
+ja: …………
+en: ......
+
+@3947 ミサト
+ja: ……やーねえ、冗談よ
+en: ...Oh, come on, I'm kidding.
+
+@4002 シンジ
+ja: えと……父は何のためにボクを呼んだんですか？
+en: Um... What did my father call me here for?
+
+@4069 ミサト
+ja: それは、お父さんに直接会って聞いたほうがいいわね
+en: You should ask him that yourself, face to face.
+
+@4670 碇
+ja: 久しぶりだな
+en: It has been a while.
+
+@4834 シンジ
+ja: 父さん……
+en: Father...
+
+@5174 冬月
+ja: また委員会から催促だ
+en: The Committee is pressing us again.
+
+@5275 碇
+ja: うるさい奴らだ。言われなくても、死徒の捜査は開始する
+en: Tiresome people. We need no prompting to begin the Angel investigation.
+
+@5522 シンジ
+ja: シトの捜査……？
+en: Angel investigation...?
+
+@5559 碇
+ja: 今、この街を騒がせている通り魔……
+en: The killer now stalking the streets of this city...
+
+@5608 碇
+ja: いや、人類の敵、死の闇から使われし謎の殺人生命体……それが死徒だ
+en: No. The enemy of mankind. An unknown life-form, sent forth from the darkness of death to kill... That is an Angel.
+
+@5673 シンジ
+ja: 死徒……謎の殺人生命体……
+en: Angels... Unknown life-forms that kill...
+
+@5717 碇
+ja: おまえには、その捜査官として死徒を追ってもらう
+en: As the investigator on this case, you will hunt the Angel down.
+
+@5773 シンジ
+ja: えっ……捜査？　父さんはこのためにボクを呼んだの？
+en: What...? Me, investigate? Is that why you called me here, Father?
+
+@5927 碇
+ja: そうだ
+en: Yes.
+
+@6061 シンジ
+ja: そんなのってないよ！　何を今更なんだよっ！　父さんはボクが要らないんじゃなかったの？
+en: You can't do this to me! Why now, after all this time?! I thought you didn't need me, Father!
+
+@6230 碇
+ja: 必要だから呼んだまでだ
+en: I called you because I have a use for you.
+
+@6370 シンジ
+ja: 謎の殺人鬼の捜査なんて無理だよ！　できるわけないよ！
+en: Investigate some mysterious killer? That's impossible! There's no way I can do that!
+
+@6523 碇
+ja: お前が１番適任だ
+en: No one is better suited for it.
+
+@6662 シンジ
+ja: 何年も会ってないのに、どうしてそんなことが言えるんだよっ！
+en: You haven't even seen me in years! How can you say that?!
+
+@6790 シンジ
+ja: このテスト……
+en: This test...
+
+@6828 碇
+ja: お前が４週間前に受けたテストだ。採点の結果は、お前が全世界トップだった
+en: You took it four weeks ago. Your score was the highest in the world.
+
+@6896 シンジ
+ja: あんなクイズ、誰だって解けるよ
+en: That was just some quiz. Anyone could've aced it.
+
+@7038 碇
+ja: ただのテストではない。テストの問題は、実際の事件、それも迷宮入りした事件ばかりだ。正解は我々も知らない
+en: It was no mere test. The questions were real cases, every one of them unsolved. Even we did not know the answers.
+
+@7122 シンジ
+ja: だったら、採点なんて……
+en: Then how could you even grade it...?
+
+@7165 碇
+ja: おまえのおかげで３７９４件の未解決事件の犯人が逮捕された。警察からの感謝状も出ている
+en: Thanks to you, the culprits in 3,794 unsolved cases have been arrested. We even have a letter of thanks from the police.
+
+@7336 シンジ
+ja: そんなのまぐれだよ！
+en: That was just luck!
+
+@7407 ミサト
+ja: まぐれで出せる数字じゃないわ。司令のおっしゃる通り、あなたには力があるの。選ばれし者、サードチルドレンなのよ
+en: Nobody gets numbers like that by luck. The Commander's right. You have a gift. You're one of the chosen, the Third Child.
+
+@7494 シンジ
+ja: そんなこと言われたって……
+en: You can say that all you want, but...
+
+@7632 碇
+ja: やるなら早くしろ。でなければ、帰れ
+en: If you are going to do it, do it now. If not, leave.
+
+@7778 シンジ
+ja: …………
+en: ......
+
+@8056 日向
+ja: 未確認生命体反応を確認。分析パターン青。死徒です！
+en: Unidentified life-form detected. Pattern Blue. It's an Angel!
+
+@8142 ミサト
+ja: 場所は？
+en: Where?
+
+@8178 日向
+ja: 第壱中学の中です！
+en: Inside First Junior High!
+
+@8220 ミサト
+ja: 絞り込んで！
+en: Narrow it down!
+
+@8423 ミサト
+ja: 監視カメラは？
+en: What about the security cameras?
+
+@8481 マヤ
+ja: 間もなく出ます。メインモニターです！
+en: Coming up any second. Watch the main monitor!
+
+@8531 マヤ
+ja: 現場映像、メインモニターに出ます
+en: Visual from the scene, on screen now.
+
+@8739 一同
+ja: ！？……
+en: ...?!
+
+@8877 ミサト
+ja: あれは……レイ！？
+en: Is that... Rei?!
+
+@8916 一同
+ja: ！！？
+en: ?!
+
+@9383 碇
+ja: どういうことだ！
+en: What is the meaning of this?!
+
+@9442 マヤ
+ja: 監視カメラ破損！
+en: Security camera destroyed!
+
+@9502 ミサト
+ja: 非常用シャッター！　全校舎封鎖して！
+en: Emergency shutters! Seal off the whole school!
+
+@9646 日向
+ja: やってます！
+en: Already on it!
+
+@9774 シンジ
+ja: ……ああっ……
+en: ...Oh no...
+
+@9833 リツコ
+ja: シンジ君、時間がないわ
+en: Shinji, there's no time.
+
+@9877 シンジ
+ja: 無理だよっ！
+en: I can't do it!
+
+@9935 ミサト
+ja: やりなさい、シンジ君……何のためにここに来たの？
+en: Do it, Shinji... What did you come here for?
+
+@10005 シンジ
+ja: …………
+en: ......
+
+@10055 ミサト
+ja: ダメよ、逃げちゃ。お父さんから……何より自分から
+en: You mustn't run away. Not from your father... and above all, not from yourself.
+
+@10112 シンジ
+ja: …ミサトさん…意味がわからないんですけど……
+en: ...Misato... I have no idea what that means...
+
+@10312 碇
+ja: 病院のレイはどうなっている？
+en: What is the status of the Rei in the hospital?
+
+@10377 マヤ
+ja: 傷の処置は完了。病室内で待機中です
+en: Her wounds have been treated. She's on standby in her room.
+
+@10442 碇
+ja: 上に居るのはレイに擬態した死徒でまちがいないんだな？
+en: Then the one up there is an Angel mimicking Rei. Is that certain?
+
+@10520 ミサト
+ja: シンジ君の調査結果からは、その可能性が高いと推測されます
+en: Based on Shinji's findings, that's very likely, sir.
+
+@10579 碇
+ja: 警備部員を向かわせろ。校内で阻止する
+en: Send in the security team. The Angel must not leave the school.
+
+@10630 ミサト
+ja: 無茶です！　相手は死徒ですよ？　通常兵器では手が出せません！　隊員たちに死ねというようなものです！
+en: That's crazy! This is an Angel, sir! Conventional weapons can't touch it! You might as well order those men to die!
+
+@10710 碇
+ja: ほかに手がない
+en: There is no other way.
+
+@10866
+ja: また人が死ぬ……
+en: More people will die...
+
+@10935 シンジ
+ja: ……
+en: ......
+
+@10998 ミサト
+ja: 司令！
+en: Commander!
+
+@11060 碇
+ja: 早くしろ
+en: Do it now.
+
+@11136
+ja: また人が死ぬ……
+en: More people will die...
+
+@11207 シンジ
+ja: 人が死ぬ……ボクが行かないと、また人が死ぬ……
+en: People will die... If I don't go, more people will die...
+
+@11293 ミサト
+ja: ……シンジ君？
+en: ...Shinji?
+
+@11430 シンジ
+ja: 逃げちゃ駄目だ。逃げちゃ駄目だ。逃げちゃ駄目だ。逃げちゃ駄目だ……
+en: I mustn't run away. I mustn't run away. I mustn't run away. I mustn't run away...
+
+@11557 ミサト
+ja: シンジ君……？
+en: Shinji...?
+
+@11612 シンジ
+ja: わかったよ父さん。ボクが捜査するよ！
+en: All right, Father. I'll take the case!
+
+@11701 碇
+ja: ……現時刻を以って、碇シンジを対死徒特別捜査官に任命する
+en: ...Shinji Ikari. As of this moment, I appoint you Special Anti-Angel Investigator.
+
+@11762 シンジ
+ja: …………
+en: ......
+
+@11797 碇
+ja: 本件の担当はお前だ。直ちに捜査にかかれ
+en: This case is yours. Begin your investigation at once.
+
+@11849 シンジ
+ja: りょ、了解……
+en: Y-yes, sir...

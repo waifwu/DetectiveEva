@@ -1,9 +1,8 @@
-# Only the program is kept here. The game's own files, and what was made from them, are copyrighted.
+# The program and its English text and pictures are kept here. The game's own files are copyrighted.
 /*
 !/.gitignore
 !/rewrite/
 /rewrite/research/decompiled/
-/rewrite/text/en/
 
 # Leftovers of test runs
 /rewrite/output/

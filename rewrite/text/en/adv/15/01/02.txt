@@ -1,0 +1,223 @@
+@151 シンジ
+ja: ……ここが現場か
+en: ...So this is the crime scene.
+
+@214 レイ
+ja: 碇君、大丈夫？
+en: Ikari, are you all right?
+
+@271 シンジ
+ja: うん。捜査を始めるよ
+en: Yeah. I'm starting the investigation.
+
+@337 アスカ
+ja: シンジ……
+en: Shinji...
+
+@722 アスカ
+ja: シンジ、何か見つかった？　私に出来ることがあったら、何でも……
+en: Shinji, did you find anything? If there's something I can do, anything at all...
+
+@772 シンジ
+ja: 別に大丈夫だよ。僕だけで十分
+en: I'm fine. I don't need anyone else for this.
+
+@829 アスカ
+ja: あ、あんたね……
+en: Y-you know what, Shinji...
+
+@879 レイ
+ja: 今は、碇君に任せましょう
+en: Let's leave it to Ikari for now.
+
+@1028 マヤ
+ja: ＭＡＧＩのデータベースが必要になったら言ってね
+en: If you need the MAGI database, just say so, okay?
+
+@1070 シンジ
+ja: ありがとうございます。でも、すぐに片付くと思いますから……
+en: Thank you. But I think I'll have this wrapped up soon...
+
+@1141 マヤ
+ja: シンジ君……いえ、何でもないわ。頑張ってね
+en: Shinji... Never mind. Hang in there, okay?
+
+@1280 シンジ
+ja: （鑑識の人はまだいない）
+en: (Nobody from Forensics is here yet.)
+
+@1310 シンジ
+ja: （ボクの調査の邪魔にならないようにしてくれたのだろうか？）
+en: (Maybe they're staying away so they don't get in my way?)
+
+@1480 マヤ
+ja: 部屋全体に化学調査が入るわ。これで、また色々とわかると思う
+en: We're having the whole room chemically analyzed. That should tell us a lot more.
+
+@1527 シンジ
+ja: そうですか。お願いします
+en: Okay. Thank you.
+
+@1579 マヤ
+ja: レイから連絡が行ったと思うけど、病院で司令と面会できるわ……
+en: Rei must have told you already, but you can see the Commander at the hospital...
+
+@1627 シンジ
+ja: わかってます……
+en: I know...
+
+@1748 シンジ
+ja: （鑑識官が大勢いるが、顔見知りはいない）
+en: (There are a lot of forensics people, but no one I know.)
+
+@1823
+ja: 会話
+en: Talk
+
+@2033 シンジ
+ja: （ガレキが散乱して、廃墟のような有様だ）
+en: (There's rubble everywhere. The place is in ruins.)
+
+@2170 シンジ
+ja: （鑑識官が何人か作業している）
+en: (A few people from Forensics are working.)
+
+@2203 シンジ
+ja: （これから、もっと増えるだろう）
+en: (There'll probably be more of them soon.)
+
+@2336 シンジ
+ja: （さっきより大勢の鑑識官が作業している）
+en: (There are even more forensics people at work than before.)
+
+@2374 シンジ
+ja: （僕が歩き回ったら邪魔になるだろう……）
+en: (I'd only be in the way if I walked around here...)
+
+@2436
+ja: 調べる
+en: Examine
+
+@2887 リツコ
+ja: 碇司令の死因は……圧死よ。かなり巨大で重く平たいものに、まんべんなく押さえつけられて……
+en: Commander Ikari... was crushed to death. Something huge, heavy and flat pressed down evenly on his whole body...
+
+@2989 シンジ
+ja: …………
+en: ......
+
+@3052 リツコ
+ja: 身体に刺さっている鉄骨や、体表のコンクリート片は、崩れた壁や天井のものよ……壁を壊し、碇司令を……被害者を襲ったのではなく、建物ごと押し潰したと考えられるわ
+en: The steel beam in his body and the bits of concrete on his skin are from the collapsed wall and ceiling... Whatever it was, it didn't break through the wall and attack the Commander... the victim. More likely it crushed him, building and all.
+
+@3188 シンジ
+ja: …………
+en: ......
+
+@3251 リツコ
+ja: 現場の様子を外から見れば、よく分かると思うわ。必要なら監視モニターで見てみて
+en: I think you'll see it clearly if you look at the scene from outside. Use the monitors if you need to.
+
+@3347 シンジ
+ja: …………
+en: ......
+
+@3478 シンジ
+ja: （もう、声も聞けないのか）
+en: (So I'll never even hear his voice again...)
+
+@3509 シンジ
+ja: （あんなに嫌いだった声だけど、今はそれでも……）
+en: (I hated that voice so much. But right now, I'd still...)
+
+@3574 リツコ
+ja: シンジ君？　大丈夫？
+en: Shinji? Are you all right?
+
+@3602 シンジ
+ja: ……はい
+en: ...Yes.
+
+@3756 シンジ
+ja: ……丸みのあるもの……
+en: ...Something rounded...
+
+@3862 シンジ
+ja: 例えば建造物破壊用の鉄球
+en: A wrecking ball, for example.
+
+@3892 シンジ
+ja: 地下に持ち込むことが出来れば使用が可能だが、そこまでネルフの眼は悪くない
+en: It would work if you could get one underground, but NERV isn't blind enough to miss that.
+
+@3946 シンジ
+ja: これは消える
+en: That one's out.
+
+@3970 シンジ
+ja: 球状の死徒の襲来か
+en: An attack by a spherical Angel?
+
+@3997 シンジ
+ja: いや、昨夜には死徒が出た記録がない
+en: No, there's no record of an Angel appearing last night.
+
+@4032 シンジ
+ja: これも消える
+en: That's out, too.
+
+@4102 アスカ
+ja: し、シンジ……？
+en: Sh-Shinji...?
+
+@4128 シンジ
+ja: ＭＡＧＩの故障……いや、その可能性も極めて……
+en: A MAGI malfunction... No, the odds of that are also extremely...
+
+@4349 シンジ
+ja: この壊れ方……たぶん……
+en: The way the building caved in... I think...
+
+@7129 シンジ
+ja: …………
+en: ......
+
+@7211 シンジ
+ja: 殺害方法がわかりました
+en: I know how he was killed.
+
+@7255 一同
+ja: ええっ？
+en: You do?!
+
+@7343 シンジ
+ja: 犯人は、この建物の外からやってきた。そして、丸くて平たくて重いものを押し付け、被害者を圧殺しました……
+en: The killer came from outside the building. They pressed something round and flat and heavy against it, and crushed the victim to death...
+
+@7472 アスカ
+ja: なんなの、それは？
+en: Okay, so what is it?
+
+@7558 シンジ
+ja: オシリだよ
+en: A butt.
+
+@7596 一同
+ja: オシリ！？
+en: A BUTT?!
+
+@7635 シンジ
+ja: 監視モニターを見てください
+en: Please look at the monitors.
+
+@7764 シンジ
+ja: 建物の壊れた形は、オシリの形としか考えようがありません
+en: The damage to the building is in the shape of a butt. There's no other way to see it.
+
+@7849 マヤ
+ja: でも、こんな巨大なオシリって……
+en: But whose butt could be that big...?
+
+@7899 シンジ
+ja: エヴァです。今から、それを確かめて来ます
+en: An Eva's. I'm going to go and confirm that now.

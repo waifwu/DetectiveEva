@@ -1,0 +1,59 @@
+@229 シンジ
+ja: あっ！　キミ、ちょっと待って！
+en: Oh! Hey, you! Wait a second!
+
+@353 店員
+ja: 待つのはキミだ！
+en: No, YOU wait a second!
+
+@410 シンジ
+ja: えっ？
+en: Huh?
+
+@475 店員
+ja: キミ、あの子と知り合いなんだね？
+en: You know that girl, don't you?
+
+@540 シンジ
+ja: あ、えっと……知り合いって言うか……
+en: Oh, um... I wouldn't exactly say I know her...
+
+@620 店員
+ja: だったら、代金を払ってもらうよ！　あの子、学校の制服を万引きして行ったんだ！　この血まみれの制服を置いて！
+en: Close enough! You're paying for her! That girl shoplifted a school uniform! And left this blood-soaked one behind!
+
+@799 シンジ
+ja: これは……！
+en: This is...!
+
+@1186 シンジ
+ja: まさか、犯人があの子のフリをして……
+en: Don't tell me whoever did this is pretending to be her...
+
+@1266 店員
+ja: だから、犯人はあの子なんだって！
+en: I'm telling you, SHE'S the one who did this!
+
+@1331 シンジ
+ja: はい、きっとそうです！　ありがとうございました！
+en: Yes, I'm sure you're right! Thank you very much!
+
+@1507 店員
+ja: ちょ、ちょっと！　代金は！
+en: H-hey! What about my money?!
+
+@1750 店員
+ja: あっ、キミ！　制服の代金払ってよ！
+en: Hey, you! Pay for that uniform!
+
+@1822 シンジ
+ja: ご、ごめんなさい！
+en: S-sorry!
+
+@2142
+ja: 会話
+en: Talk
+
+@2215
+ja: 調べる
+en: Examine

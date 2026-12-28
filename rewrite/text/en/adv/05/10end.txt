@@ -1,0 +1,27 @@
+@140 シンジ
+ja: そしてボクは、エヴァでピアノを破壊した
+en: And so I took the Eva and destroyed the piano.
+
+@220 シンジ
+ja: ……けど、ピアノは、エヴァの前で虚しく崩れ落ちただけで、死徒たる証など何も示さなかった
+en: ...But the piano just fell to pieces in front of the Eva, all for nothing. There was no sign at all that it was an Angel.
+
+@295 シンジ
+ja: ボクの推理は……外れたんだ
+en: My theory... was wrong.
+
+@387 シンジ
+ja: 役立たずのボクを見限ったゼーレは、強引に委員長を連れ去ってしまった。ボクは、ただ見送ることしかできなかった
+en: SEELE wrote me off as useless and took Class Rep away by force. All I could do was watch her go.
+
+@533 シンジ
+ja: それを知ったトウジは、泣きながらボクを殴った。何度も、何度も。……とても、痛かった
+en: When Toji found out, he hit me, crying the whole time. He hit me over and over. ...It really hurt.
+
+@625 シンジ
+ja: クラスメイトを助けることもできないボクに、捜査官なんて務まるはずがない。ボクはすっかり自信を失い、辞職を願い出た。……もちろん、受理された
+en: If I can't even save a classmate, how could I ever be an investigator? I lost all faith in myself and handed in my resignation. ...They accepted it, of course.
+
+@726 シンジ
+ja: そして今日……ボクは、この学校……この街から、すべてから、逃げ出すことを選んだ。きっともう、戻ることはないと思う
+en: And today... I chose to run away. From this school... from this city, from everything. I don't think I'll ever come back.

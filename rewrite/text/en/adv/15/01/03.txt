@@ -1,0 +1,83 @@
+@341 ネルフ隊員
+ja: 現場検証は先ほど全て終了しました。執務室は崩落の危険があるので、現在封鎖中です
+en: We finished examining the scene a short while ago. The office could collapse, so it's sealed off.
+
+@427 シンジ
+ja: ……そうですか、わかりました
+en: ...Oh. I understand.
+
+@783 シンジ
+ja: （調べなきゃ……僕が。調べなきゃ……）
+en: (I have to look into this... It has to be me. I have to look into this...)
+
+@890 シンジ
+ja: （ケイジに行こう）
+en: (I'll go to the Cage.)
+
+@917 シンジ
+ja: （証拠は、そこにあるはずだ）
+en: (The evidence should be there.)
+
+@992
+ja: 病院に行っているので本来よばれない
+en: (I'm supposed to be at the hospital right now.)
+
+@1053
+ja: （話をしている場合じゃない……、はやくエヴァに乗って証明しないと）
+en: (This is no time to talk... I have to get in the Eva right away and prove it.)
+
+@1111
+ja: 会話
+en: Talk
+
+@1243 シンジ
+ja: 現場に行こう……仕事をしなくちゃ
+en: I'll go to the scene... I have to do my job.
+
+@1347 シンジ
+ja: （廊下がいつもより長く感じる……）
+en: (The corridor feels longer than usual...)
+
+@1382 シンジ
+ja: （気のせいだ、きっと……）
+en: (I'm just imagining things. I must be...)
+
+@1483 シンジ
+ja: （廊下がいつもより長く感じる……）
+en: (The corridor feels longer than usual...)
+
+@1518 シンジ
+ja: （気のせいだ、きっと……）
+en: (I'm just imagining things. I must be...)
+
+@1638 シンジ
+ja: （廊下をすれ違う人は、必ずボクに目を向ける）
+en: (Everyone I pass in the corridor looks right at me.)
+
+@1679 シンジ
+ja: （初号機が父さんを殺したっていう情報が、もう流れ始めているのだろう）
+en: (The news that Unit-01 killed Father must be getting around already.)
+
+@1732 シンジ
+ja: （つまり、この視線は、ボクが碇ゲンドウを殺したんじゃないか、という疑惑の視線）
+en: (So that's what those looks mean. They suspect me of killing Gendo Ikari.)
+
+@1790 シンジ
+ja: （違う。僕じゃない）
+en: (They're wrong. It wasn't me.)
+
+@1841 シンジ
+ja: （今、それを証明してやるよ）
+en: (And now I'll prove it to them.)
+
+@1874 シンジ
+ja: （エヴァに乗れば、全部わかるんだ）
+en: (Once I get in the Eva, everything will be clear.)
+
+@1976 シンジ
+ja: （エヴァに乗れば、全部わかるんだ）
+en: (Once I get in the Eva, everything will be clear.)
+
+@2041
+ja: 調べる
+en: Examine

@@ -1,0 +1,51 @@
+@109 レイ
+ja: 体験版“名探偵エヴァンゲリオン”をプレイしていただき、誠にありがとうございます
+en: Thank you very much for playing the "Detective Evangelion" demo.
+
+@163 レイ
+ja: ゲームショウ体験版はここまでとなります
+en: The event demo ends here.
+
+@241 アスカ
+ja: ちょっと！　何勝手に進めてるのよ！　私が全然出てないじゃない！
+en: Hey! Who said you could wrap things up?! I wasn't in it at all!
+
+@309 レイ
+ja: ……そう？
+en: ...Weren't you?
+
+@331 アスカ
+ja: 優等生のくせに、私より目立とうったってそうはいかないわよ！
+en: Listen, Miss Honor Student, if you think you're going to outshine ME, you can forget it!
+
+@397 レイ
+ja: でも……出てないのは事実だから
+en: But... you weren't in it. That's a fact.
+
+@450 アスカ
+ja: ムッキー！　あんたマジむかつくわ！
+en: Grrr! You seriously tick me off!
+
+@504 レイ
+ja: それでは、続きは製品版でお楽しみ下さい。本日は誠にありがとうございました
+en: Please enjoy the rest in the full version. Thank you very much for joining us today.
+
+@600 アスカ
+ja: ちょ、ちょっと……人の話を聞きなさいよ！
+en: H-hey... Listen when I'm talking to you!
+
+@658 アスカ
+ja: ……あ
+en: ...Oh.
+
+@699 アスカ
+ja: ……コホン
+en: ...Ahem.
+
+@742 アスカ
+ja: とゆうわけで、製品版での私の活躍をお楽しみにね！
+en: So there you have it, everybody! Get ready to see me shine in the full version!
+
+@815 アスカ
+ja: ファースト！　こら！　待てっていってるでしょ！
+en: Hey, First! I said WAIT!

@@ -1,0 +1,259 @@
+@593 通行人
+ja: おいおい、何だよあれ？　ボウリング場の広告？
+en: Whoa, what's that? An ad for the bowling alley?
+
+@633 通行人
+ja: 気合入ってるなぁ……
+en: They really went all out...
+
+@685 通行人
+ja: あれは何のイベントですか？
+en: What's all that for? Some kind of event?
+
+@740 通行人
+ja: あのピンにサイズ合わせたボールも見てみたいね……
+en: I'd love to see the ball that goes with pins that size...
+
+@806 通行人
+ja: 新吉祥寺ボウルの宣伝？　あそこって人気あったっけ？
+en: An ad for New Kichijoji Bowl? Does anybody even go there?
+
+@873 通行人
+ja: なんだ、あの無性に倒したくなる造形は！
+en: What is it about that shape that makes me want to knock it over so bad?!
+
+@941
+ja: セリフ追加待ち
+en: (line to be added)
+
+@1020 徳さん
+ja: 最近ね、変な噂を耳にしたんだよ
+en: You know, I heard a strange rumor the other day.
+
+@1082 シンジ
+ja: 変な噂……？
+en: What kind of rumor...?
+
+@1111 徳さん
+ja: ええ。なんでも、セカンドインパクトは人為的に引き起こされたもので、その引き金を引いた人物は永遠の命を得た、とか
+en: Well, they say Second Impact was man-made, and that whoever pulled the trigger gained eternal life.
+
+@1213 シンジ
+ja: 永遠の命？
+en: Eternal life?
+
+@1265 アスカ
+ja: ものすご～くデマっぽいわね
+en: That sounds SO made up.
+
+@1301 徳さん
+ja: まぁ、噂だからからね
+en: Well, it's only a rumor, after all.
+
+@1401 徳さん
+ja: 永遠の命なんて、誰も信じませんよねえ
+en: Eternal life... Nobody'd believe in a thing like that, now, would they?
+
+@1466 アスカ
+ja: 信じてるやつの顔が見てみたいわね
+en: I'd love to meet the sucker who does.
+
+@1594 アスカ
+ja: そうよ、そうよ！　中学生３人が見つからずに店外へ出るなんて不可能に等しいわ！
+en: Exactly! There's practically no way three junior high kids could get out of there without anybody seeing them!
+
+@1674 アスカ
+ja: ってことは、まだ店内にいるってことじゃない！　ファースト、あんたは気づかなかったの？
+en: Which means they're still inside! Didn't you figure that out, First?
+
+@1757 レイ
+ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
+en: It wasn't difficult. Even if I hadn't figured it out, someone would have, sooner or later...
+
+@1836 アスカ
+ja: 言ってくれるじゃない……
+en: Ooh, aren't we smug...
+
+@1890 シンジ
+ja: まぁ、ヒントが出てきてよかったよ
+en: Well, I'm just glad we've got a lead.
+
+@2002 シンジ
+ja: ３人がボウリング場の中にいたとすると、一体どこにいるんだろう？　僕らがあそこにいた時間を考えるとなさそうだし……
+en: If they're still inside the bowling alley, then where are they? We were there so long, you'd think we would've run into them...
+
+@2099 レイ
+ja: 私たちを避ける理由もないわ
+en: And they have no reason to avoid us.
+
+@2154 アスカ
+ja: 面倒かけてくれるわ、まったく！
+en: I swear, those three are such a pain!
+
+@2253 アスカ
+ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
+en: We're going to the bowling alley. If First is right, those three never left!
+
+@2406 アスカ
+ja: ったく、何よこんな時に！
+en: Argh, now of all times!
+
+@2460 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+en: What can we do? It's not like Angels are going to work around our schedule.
+
+@2532 アスカ
+ja: わかってるわよ、んなこと！
+en: I know that!
+
+@2629 アスカ
+ja: こっちよ！
+en: This way!
+
+@2676 シンジ
+ja: アスカに任せよう
+en: We should let Asuka take the lead.
+
+@2796 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+en: What are Misato and Ritsuko up to at a time like this?!
+
+@2860 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+en: I'm worried about Misato, sure, but what really surprises me is Ritsuko being gone.
+
+@2939 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+en: Dr. Akagi is often at HQ even on her days off.
+
+@2999 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+en: Those two are pushing middle age! They've got no business getting lost like little kids!
+
+@3074 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+en: If you said that to their faces, they'd kill you, Asuka.
+
+@3177 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+en: Misato and Ritsuko can wait. Let's go tell Aoba and the others to get back to HQ before we do anything else.
+
+@3255 レイ
+ja: 場所はボウリング場よ
+en: They're at the bowling alley.
+
+@3332
+ja: セリフ追加待ち
+en: (line to be added)
+
+@3383
+ja: セリフ追加待ち
+en: (line to be added)
+
+@3415
+ja: 会話
+en: Talk
+
+@3578 シンジ
+ja: （ん？　あの人どこかで見たような）
+en: (Hm? I feel like I've seen that man somewhere.)
+
+@3693 シンジ
+ja: （みんなあの巨大なピンを見上げてる……まぁ見ない方がおかしいか……）
+en: (Everybody's looking up at those giant pins... Well, it'd be weird if they weren't.)
+
+@3813 シンジ
+ja: （さて、通行人に話を聞いてみよう）
+en: (Okay, I'll try asking some people on the street.)
+
+@3848 シンジ
+ja: （なるべく、たくさんの場所に回って聞きたいけど……）
+en: (I should cover as much ground as I can...)
+
+@3913 シンジ
+ja: （そういえば、ボウリング場があるんだっけ？　そこにも行ってみよう）
+en: (Oh, right, there's the bowling alley, too. I should go check it out.)
+
+@4019
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4098 シンジ
+ja: （あそこにいるのは……名前なんていったけな）
+en: (That man over there... What was his name again?)
+
+@4209 シンジ
+ja: （巨大ボウリングピンは今も佇んでいる。死徒なのか、とも思ったけれど、ネルフシーバーの反応はない）
+en: (The giant bowling pins are still standing there. I thought they might be an Angel, but the transceiver isn't picking up a signal.)
+
+@4346 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+en: (There are a lot of people on the streets. If an Angel went on a rampage here, it'd be a disaster...)
+
+@4475 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+en: (None of these people know an Angel's shown up. I hope we can take care of it before there's a panic...)
+
+@4577
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4628
+ja: セリフ追加待ち
+en: (line to be added)
+
+@4660
+ja: 調べる
+en: Examine
+
+@4818 徳さん
+ja: おや、あなたはいつかの……
+en: Well, well. Aren't you that boy from a while back...?
+
+@4869 シンジ
+ja: えっと……あなたは確か……
+en: Um... And you are... wait...
+
+@4899 徳さん
+ja: その女の子が何処に行ったか聞かれた者だよ
+en: You asked me which way that girl there went, remember?
+
+@4956 レイ
+ja: ……私？
+en: ...Me?
+
+@4998 シンジ
+ja: ああ、あの時の
+en: Oh, right. That was you.
+
+@5043 アスカ
+ja: 何よ、この黒いオッサン。シンジの知り合い？
+en: Who's the old guy with the tan? You know him, Shinji?
+
+@5102 シンジ
+ja: うん、まぁ、そんな感じかな
+en: Yeah, well, sort of.
+
+@5132 徳さん
+ja: 今日も何かお探しのようですが、どうかされたんですか？
+en: Out searching for something again, are you? What's going on?
+
+@5196 シンジ
+ja: えっと……あの塔について調べてるんですよ
+en: Um... We're looking into those towers.
+
+@5233 徳さん
+ja: ああ、突然現れたやつね。あれ見てるとボウリングやりたくなるんだよね
+en: Ah, those things that popped up out of nowhere. They sure make you want to go bowling, don't they?
+
+@5304 シンジ
+ja: ええ、僕たちもボウリング場に行ってみようかと思ってます
+en: Yes, we're thinking of going to the bowling alley, too.
+
+@5348 徳さん
+ja: そうなのかい？　ボウリング場は、藤急の近くにあるよ
+en: That right? Well, the bowling alley's over by Tohkyu.
+
+@5411 シンジ
+ja: わかりました。ありがとうございます
+en: All right. Thank you.

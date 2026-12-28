@@ -1,0 +1,83 @@
+@1740 [subtitle]
+ja: ちょっとシンジ！　もうやめなさいよ！
+en: Hey, Shinji! Knock it off already!
+
+@1939 [subtitle]
+ja: エントリープラグが！
+en: The Entry Plug!
+
+@2986 [subtitle]
+ja: シンジ君がいない……！？
+en: Shinji's not in there...?!
+
+@3094 [subtitle]
+ja: リツコ、シンジは……シンジはどうなったの？
+en: Ritsuko, what happened...? What happened to Shinji?
+
+@3221 [subtitle]
+ja: …………
+en: ......
+
+@3965 [subtitle]
+ja: シンジ君……
+en: Shinji...
+
+@4207 [subtitle]
+ja: シンジ……！
+en: Shinji...!
+
+@4741 [subtitle]
+ja: 信じられない……あんたが帰って来るなんて！
+en: I can't believe it... You actually came back!
+
+@4909 [subtitle]
+ja: カヲル君は？
+en: Where's Kaworu?
+
+@4978 [subtitle]
+ja: カヲル？　あいつがここにいるわけないでしょ？
+en: Kaworu? Why would he be here?
+
+@5107 [subtitle]
+ja: カヲル君がボクを迎えに来てくれたんだよ……
+en: Kaworu came to get me...
+
+@5259 [subtitle]
+ja: 彼はここには来てないわ
+en: He hasn't been here.
+
+@5365 [subtitle]
+ja: ハァ……まったく、どんな夢見てたのかしら？
+en: Sheesh... What kind of dream were you having?
+
+@5506 [subtitle]
+ja: こっちの気も知らないで……
+en: You've got no idea what you put us through...
+
+@5551 [subtitle]
+ja: そうか、あれはボクの願望だったのか……
+en: Oh... So that was just me wishing...
+
+@5701 [subtitle]
+ja: 碇君……おかえりなさい
+en: Ikari... Welcome home.
+
+@5807 [subtitle]
+ja: ……ただいま
+en: ...Yeah. I'm home.
+
+@5930 [subtitle]
+ja: シンジ……勝手に盛り上がるのはいいけど
+en: Shinji... Go ahead, have your little moment, but
+
+@6074 [subtitle]
+ja: わかってる？　あんた……素っ裸だってコト
+en: you do realize you're... stark naked, right?
+
+@6414 [subtitle]
+ja: えっ！？
+en: Huh?!
+
+@6484 [subtitle]
+ja: うわわっ……うあああ～～～！
+en: Wh-whoa...! Aaaaaaah!

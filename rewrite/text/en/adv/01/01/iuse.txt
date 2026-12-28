@@ -1,0 +1,19 @@
+@76 シンジ
+ja: （使えるようなものは持ってないよ）
+en: (I don't have anything that would help.)
+
+@232 シンジ
+ja: あの、この子、見ませんでしたか？
+en: Um, have you seen this girl?
+
+@325 通行人
+ja: さあ、見なかったね……
+en: No, can't say that I have...
+
+@405 通行人
+ja: なかなかカワイイ子だね。見たら覚えてると思うけどなぁ……
+en: She's pretty cute. I think I'd remember if I'd seen her...
+
+@502 通行人
+ja: 第壱中学の制服だね。学校にいるんじゃないの？
+en: That's a First Junior High uniform. Wouldn't she be at school?

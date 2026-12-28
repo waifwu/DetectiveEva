@@ -1,0 +1,51 @@
+@547 レイ
+ja: ……いよいよね
+en: ...It's almost time.
+
+@625 アスカ
+ja: シンジ、寝不足みたいだけど、大丈夫？　また私を想ってエッチなことでも考えてたんでしょ？
+en: Shinji, you look like you hardly slept. Are you okay? I bet you were lying there having dirty thoughts about me again.
+
+@742 シンジ
+ja: ……そうだよ
+en: ...Yeah, I was.
+
+@795 アスカ
+ja: ええっ！？
+en: Whaaat?!
+
+@847 シンジ
+ja: ウソだよ、アスカ。考え事はしてたんだけど、ボクが考えてたのは『どうしてボクらは死徒と戦ってるのか』ってことなんだ
+en: I'm kidding, Asuka. I did have something on my mind, though: why we're fighting the Angels.
+
+@950 アスカ
+ja: あんた、まだそんなこと……
+en: You're still hung up on that...?
+
+@1010 シンジ
+ja: うん。でも、答えが出たよ
+en: Yeah. But I've found the answer.
+
+@1069 アスカ
+ja: 答えって？
+en: And the answer is?
+
+@1121 シンジ
+ja: ふふっ、ナイショ
+en: Heh heh, it's a secret.
+
+@1176 アスカ
+ja: ……ナニよソレ～！
+en: ...What kind of answer is THAT?!
+
+@1237 レイ
+ja: ……今日の碇君、いつもと少し違う
+en: ...You are a little different today, Ikari.
+
+@1301 シンジ
+ja: そうかな？
+en: Am I?
+
+@1374 シンジ
+ja: 時間だ。行こう
+en: It's time. Let's go.

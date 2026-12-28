@@ -1,0 +1,107 @@
+@137 シンジ
+ja: ……いない……どこに行ったんだ……
+en: ...Not here... Where did she go...?
+
+@283 シンジ
+ja: ……いない……どこに行ったんだ……
+en: ...Not here... Where did she go...?
+
+@1319 シンジ
+ja: あの……今、こっちにキミと同じ制服を着た女の子が来なかったかな？
+en: Um... Did a girl just come this way? She was wearing the same uniform as you.
+
+@1413 ヒカリ
+ja: え、制服？　ああウチの学校の生徒なら、綾波さんが向うへ行ったけど……
+en: Huh? My uniform? Oh, somebody from our school? Well, Ayanami went off that way...
+
+@1499 シンジ
+ja: アヤナミ……
+en: Ayanami...
+
+@1558 ヒカリ
+ja: ところであなた、誰？
+en: And you are...?
+
+@1621 シンジ
+ja: あっ……ボクは、碇シンジ……
+en: Oh... I'm Shinji Ikari...
+
+@1688 ヒカリ
+ja: 碇シンジ？　ああ、先生から聞いてるわ。明日からウチのクラスに来る転校生さんね？　あたしは洞木ヒカリよ。よろしくね
+en: Shinji Ikari? Oh, our teacher told me about you. You're the new student joining our class tomorrow, right? I'm Hikari Horaki. Nice to meet you.
+
+@1796 シンジ
+ja: よ、よろしく……！
+en: N-nice to meet you...!
+
+@1858 ヒカリ
+ja: それより、放送聞いたでしょう？　一緒に避難しましょう！
+en: Anyway, you heard the broadcast, didn't you? Come on, let's get to a shelter together!
+
+@1938 シンジ
+ja: あ……ボ、ボクはちょっと用事が……キミは早く逃げてください！　じゃあ……それじゃ！
+en: Oh... I-I've got something I have to do... But you need to get to safety, quick! Well... um, bye!
+
+@2095 ヒカリ
+ja: ちょ、ちょっと！　キミ！？
+en: W-wait a minute! Hey!
+
+@2280 シンジ
+ja: （あの子を見かけた人がいないかこの辺を調べてみよう）
+en: (Maybe somebody here saw that girl. I'll take a look around.)
+
+@2377 シンジ
+ja: （話しかけられそうな人は……いないな）
+en: (Anyone I could talk to...? Nope, nobody.)
+
+@2486 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+en: (Nobody here I can talk to... That guy I talked to earlier must go to my school, too.)
+
+@2590 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+en: (I'll stop people going by and show them the photo.)
+
+@2685 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+en: (Ayanami... Could it be...? No, I can think about that later. First I have to go after her. She ran off somewhere past SAYYOU, right?)
+
+@2762
+ja: 会話
+en: Talk
+
+@2948 シンジ
+ja: （あの子、さっきの子と制服が同じだ。話を聞けば、なにかわかるかも……）
+en: (That girl has the same uniform as the girl I was chasing. If I talk to her, maybe I'll find something out...)
+
+@3076 シンジ
+ja: （話を聞けば、なにかわかるかも……）
+en: (If I talk to her, maybe I'll find something out...)
+
+@3184 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+en: (That's weird... She can't have gotten very far.)
+
+@3300 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+en: (Maybe if I show people the photo I just got, I'll come up with a lead.)
+
+@3405 シンジ
+ja: （今は聞き込みの方が優先だ）
+en: (I should ask around first.)
+
+@3495 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+en: (No need to look around here anymore. I should go after that Ayanami girl now.)
+
+@3555
+ja: 調べる
+en: Examine
+
+@3733 シンジ
+ja: （使えるものなんて持ってないよ）
+en: (I don't have anything I can use.)
+
+@3802 シンジ
+ja: （使えるものなんて持ってないよ）
+en: (I don't have anything I can use.)

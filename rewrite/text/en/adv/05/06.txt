@@ -1,0 +1,227 @@
+@254 ミサト証言１
+ja: 被害者は香椎エリカ、２７歳。ネルフ鑑識課の職員よ。死因は……見ての通り、首の骨を折られて即死
+en: The victim is Erika Kashii, 27, from NERV Forensics. Cause of death... as you can see, her neck was broken. She died instantly.
+
+@352 ミサト証言２
+ja: 私たちは死徒の反応を感知してからすぐに、この視聴覚室を目指したわ。入ってみたら、出迎えてくれたのは死体だったってワケ
+en: As soon as we picked up the Angel's signal, we headed for this AV room. We walked in, and guess what was waiting for us. A body.
+
+@534 リツコ証言１
+ja: 死亡推定時刻は、１９時３０分から２０時５０分の間よ
+en: The estimated time of death is between 19:30 and 20:50.
+
+@653 リツコ証言２
+ja: 破損されたのは、彼女が調べていた監視カメラのデータと映像装置一式ね
+en: The security camera data she was examining was destroyed, along with all of the video equipment.
+
+@877 ミサト証言１
+ja: 被害者は香椎エリカ、２７歳。ネルフ鑑識課の職員よ。死因は……見ての通り、首の骨を折られて即死
+en: The victim is Erika Kashii, 27, from NERV Forensics. Cause of death... as you can see, her neck was broken. She died instantly.
+
+@984 シンジ
+ja: 那智先生と同じか……
+en: Same as Ms. Nachi...
+
+@1028 ミサト
+ja: 手口からみて、同一犯の仕業ね
+en: Going by the M.O., it's the same killer.
+
+@1076 シンジ
+ja: 彼女は、ここに１人だったんですか？
+en: Was she alone in here?
+
+@1127 ミサト
+ja: ええ。彼女は１人で例の音楽室の映像をチェックしていたらしいわ。他の職員にも確認は取ってあるわよ
+en: Yeah. Apparently she was checking that music room footage by herself. We've confirmed it with the rest of the staff, too.
+
+@1412 ミサト証言２
+ja: 私たちは死徒の反応を感知してからすぐに、この視聴覚室を目指したわ。入ってみたら、出迎えてくれたのは死体だったってワケ
+en: As soon as we picked up the Angel's signal, we headed for this AV room. We walked in, and guess what was waiting for us. A body.
+
+@1531 シンジ
+ja: そのとき、何か死徒の形跡はなかったんですか？
+en: Wasn't there any trace of the Angel when you walked in?
+
+@1587 ミサト
+ja: 残念ながら。姿も気配も匂いも、何ひとつ感じられなかったわ
+en: Unfortunately not. We couldn't see it, sense it, or smell it. Not a thing.
+
+@1649 シンジ
+ja: 一体、どこに消えたんだろう……
+en: Where on earth did it disappear to...?
+
+@1912 リツコ証言１
+ja: 死亡推定時刻は、１９時３０分から２０時５０分の間よ
+en: The estimated time of death is between 19:30 and 20:50.
+
+@1998 シンジ
+ja: もう割り出したんですか？
+en: You've already worked that out?
+
+@2044 リツコ
+ja: 彼女がこの場所で１人になったのが１９時３０分のことらしいの。それから私たちがここに来るまで、視聴覚室には誰も来なかったという話よ
+en: I'm told she was left alone here at 19:30, and that no one came to the AV room after that until we arrived.
+
+@2168 レイ
+ja: カギは？
+en: Was it locked?
+
+@2206 リツコ
+ja: かかっていなかったわ
+en: No, it wasn't.
+
+@2453 リツコ証言２
+ja: 破損されたのは、彼女が調べていた監視カメラのデータと映像装置一式ね
+en: The security camera data she was examining was destroyed, along with all of the video equipment.
+
+@2547 シンジ
+ja: データって……まさか……
+en: The data...? Don't tell me...
+
+@2593 リツコ
+ja: 残念ながら、ご推察の通りよ。音楽室の映像データは、これで永遠にお蔵入りね
+en: Unfortunately, it's exactly what you're thinking. No one's ever going to see that music room footage now.
+
+@2663 シンジ
+ja: バックアップは取ってないんですか？
+en: Wasn't there a backup?
+
+@2714 リツコ
+ja: もちろん取ってあったわ。ただ、そこに転がってる壊れたディスクの中だけど
+en: Of course there was. On that broken disc lying over there.
+
+@2809 レイ
+ja: 証拠隠滅のつもりかしら
+en: An attempt to destroy the evidence, perhaps?
+
+@2854 リツコ
+ja: わからないけどね。そうだとしたら、結構な知能犯ってことになるわね
+en: I can't say. But if it was, we've got a rather clever criminal on our hands.
+
+@3172 ミサト
+ja: どう？　まだ聞きたいことはある？
+en: Well? Is there anything else you want to ask?
+
+@3341 シンジ
+ja: すみません、もう少しだけ……
+en: Sorry, just a little more...
+
+@3389 ミサト
+ja: わかったわ
+en: All right.
+
+@3577 シンジ
+ja: いえ、大体わかりました。ありがとうございます
+en: No, I think I've got the general picture. Thank you.
+
+@3666 ミサト
+ja: しっかし、弱ったわね……データがなくなっちゃったんじゃ、捜査もまた振り出しからよ
+en: Still, this puts us in a bind... Without that data, the investigation's back to square one.
+
+@3799 リツコ
+ja: 仕切り直しね。現場の保存だけしたら、後は明日に持ち越しましょう
+en: Time to regroup. Let's just secure the scene and leave the rest for tomorrow.
+
+@3898 ミサト
+ja: そうね。まぁ、考えようによっては、良かったこともないとは言えないわ
+en: Yeah. Well, depending on how you look at it, it's not all bad news.
+
+@4006 シンジ
+ja: え？
+en: Huh?
+
+@4084 ミサト
+ja: あなたのクラスの委員長さんの嫌疑は晴れたってことよ
+en: I mean your class rep's in the clear.
+
+@4157 レイ
+ja: 彼女は私が本部に送り届けたわ。犯行がその後に起こったということは……
+en: I escorted her to HQ. The crime took place after that, which means...
+
+@4240 シンジ
+ja: そうか……委員長にはアリバイがあるんだ
+en: Oh, right... Class Rep has an alibi.
+
+@4308 ミサト
+ja: そういうコト。さ、本部に戻って、彼女を家に帰してあげましょ。あの熱血少年もこれで安心でしょうよ
+en: Exactly. Come on, let's get back to HQ and send her home. That should set our young hothead's mind at ease, too.
+
+@4523 ミサト
+ja: さてと……すっかり遅くなっちゃったわね。シンジ君とレイはもう帰っていいわ。捜査は明日よ
+en: Well, now... Look how late it's gotten. Shinji, Rei, you two can go home. We'll pick this up again tomorrow.
+
+@4614 レイ
+ja: 了解
+en: Understood.
+
+@4666 シンジ
+ja: あの、ミサトさんは？
+en: Um, what about you, Misato?
+
+@4708 ミサト
+ja: オトナはまだやることがあんの。遠慮しないで帰りなさい
+en: Grown-ups still have things to do. Don't worry about me, just go home.
+
+@4781 シンジ
+ja: はい……お疲れさまでした
+en: Okay... Good night, then.
+
+@4942 カヲル
+ja: お疲れさま、シンジ君
+en: You must be tired, Shinji.
+
+@5018 シンジ
+ja: カヲル君……
+en: Kaworu...
+
+@5104 カヲル
+ja: 大変だったね。聞いたよ、姿なき死徒だって？
+en: What a day you've had. An unseen Angel, I hear?
+
+@5172 シンジ
+ja: うん……でも、きっと見つけてみせるよ
+en: Yeah... But I'll find it. You'll see.
+
+@5237 カヲル
+ja: 頼もしいな。けど……せっかくの容疑者を解放するのは、ちょっと感心できないね
+en: That's reassuring. But... I can't say I approve of letting a perfectly good suspect go.
+
+@5321 シンジ
+ja: 容疑者……まさか、委員長のこと？　彼女にはちゃんとアリバイがあるんだ。拘束する理由はないよ
+en: Suspect... You don't mean Class Rep? She has a solid alibi. We've got no reason to hold her.
+
+@5416 カヲル
+ja: そうかな？　第２の殺人のときはそうかもしれないけど、最初の殺人に対してのアリバイは、まだ立証されていないはずだ
+en: Is that so? It may hold for the second murder, but her alibi for the first has yet to be established.
+
+@5518 シンジ
+ja: ２つの事件は同一人物の犯行だよ。彼女は……違う
+en: Both cases are the work of the same person. And it's... not her.
+
+@5573 カヲル
+ja: それも、今の段階では確実じゃない。シンジ君、希望的観測だけでは裁きは覆せないよ
+en: That isn't certain at this stage, either. Shinji, wishful thinking alone won't sway a court.
+
+@5659 シンジ
+ja: …………
+en: ......
+
+@5739 カヲル
+ja: キミは本当に、やさしいね。けど……その優しさが、その頬の痛みと引き換えにしたものなら、少々問題だな
+en: You really are kind. But... if that kindness was bought with the pain in your cheek, then we have a slight problem.
+
+@5896 シンジ
+ja: 違う……
+en: No...
+
+@6049 トウジ
+ja: ……頼むで、転校生
+en: ...I'm countin' on you, new kid.
+
+@6137 シンジ
+ja: そんなんじゃない。委員長の疑いは晴れたんだ。だから帰した、それだけだ
+en: It's not like that. Class Rep was cleared. So we let her go. That's all.
+
+@6241 シンジ
+ja: ボクは……優しくなんか、ない
+en: I'm... not kind at all.

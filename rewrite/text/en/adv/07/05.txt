@@ -1,0 +1,179 @@
+@540 カヲル
+ja: どうやら、今回もキミの推理が正しかったようだね。キミの観察力と分析能力は、敬意に値するよ
+en: It seems that your deduction was right once again. Your powers of observation and analysis are worthy of my respect.
+
+@655 シンジ
+ja: い、いや……そんなことは……っていうか、ホントにこの事件、これで終わりなのかな……
+en: N-no, I wouldn't say that... I mean, is this really the end of the case...?
+
+@747 カヲル
+ja: どういうことだい？
+en: What do you mean?
+
+@808 シンジ
+ja: いや、まだ少しひっかかることがあって……たとえば、最初の事件の時、伍号機はなぜ途中で殺人をやめたのか……とか
+en: Well, a few things still don't add up... Like, in the first incident, why did Unit-05 just stop killing halfway through...?
+
+@974 アスカ
+ja: あいたたた……
+en: Ow, ow, ow...
+
+@1053 シンジ
+ja: あ。ごめんね、アスカ。大丈夫だった？
+en: Oh. Sorry, Asuka. Are you okay?
+
+@1143 アスカ
+ja: 大丈夫じゃないわよ！　あんた、もう少し上手く死徒を退治できなかったの！？
+en: No, I am NOT okay! Couldn't you have taken out that Angel a little more cleanly?!
+
+@1230 レイ
+ja: でも碇くんがいなかったら、あなたは死んでいた
+en: But without Ikari, you would be dead.
+
+@1304 アスカ
+ja: な、何よ！　ファースト！　いつでもバカシンジの味方ばっかり！　あんたたち、マジでデキてるんじゃないの！？
+en: Wh-what?! You're always sticking up for Stupid Shinji, First! Are you two seriously an item or something?!
+
+@1407 レイ
+ja: 違うわ
+en: We are not.
+
+@1490 ミサト
+ja: はいはーい、あんたたちー。いつまでも青春してないで、さっさとお仕事済ませちゃいなさーい！
+en: All righty, you guys! Save the teen drama for later and finish up your work, chop-chop!
+
+@1601 アスカ
+ja: わ、わかったわよ……
+en: O-okay, okay...
+
+@1688 ミサト
+ja: ケガのないように、気を付けて作業するのよ？　事件は解決したけど、家に帰るまでが捜査ですからね～
+en: And be careful while you're at it. No getting hurt, okay? The case is solved, but the investigation isn't over until you're home safe!
+
+@1787 アスカ
+ja: 遠足じゃないっての！
+en: This isn't a field trip!
+
+@1891 シンジ
+ja: 本当に、解決したのかな……
+en: Is it really solved...?
+
+@1936 シンジ
+ja: そうだよ、まだ気になることが……
+en: No... There's still something that doesn't sit right...
+
+@2342 シンジ
+ja: カヲル君には黙ってたけど、少なくとも四号機殺しの凶器は、伍号機の剣じゃない。参号機のナイフなんだ。それは一体、何を意味するのか……
+en: I didn't tell Kaworu this, but Unit-04, at least, wasn't killed with Unit-05's sword. The weapon was Unit-03's knife. What could that mean...?
+
+@2441 シンジ
+ja: つまり、犯人は１人とは限らないってことか……？
+en: So there may have been more than one killer...?
+
+@2586 シンジ
+ja: 伍号機は、なぜ殺されなきゃならなかったんだ？　しかも、素手で首を引きちぎられて……それに、その犯人は誰？
+en: Why did Unit-05 have to be killed? Its head was torn off, and with bare hands, too... And who did it?
+
+@2672 シンジ
+ja: つまり、犯人は１人とは限らないってことか……？
+en: So there may have been more than one killer...?
+
+@2800 シンジ
+ja: いや、やっぱり気のせいか
+en: No, I guess I'm just imagining things.
+
+@2929 リツコ
+ja: ミサト、悪いけど、まだみんなを帰すわけにはいかないわ。もうひと仕事してもらわないと
+en: Sorry, Misato, but we can't send them home just yet. There's one more job we need them for.
+
+@3032 ミサト
+ja: あ、そっか
+en: Oh, that's right.
+
+@3088 レイ
+ja: 仕事？
+en: A job?
+
+@3147 リツコ
+ja: １時間後に、量産機の補充が２機届くことになっているの。念のため、今夜いっぱい警備をお願い
+en: Two replacement mass-production units are due in an hour. And just to be safe, I'd like you all on guard duty through the night.
+
+@3265 アスカ
+ja: え～！？　私たちが！？
+en: WHAT?! Us?!
+
+@3308 ミサト
+ja: まあ、そういわずに手伝ってよ。基地のほうも今、復旧作業で大変なんだから
+en: Come on, don't be like that. Help us out here. The base is swamped with repair work right now.
+
+@3417 シンジ
+ja: わかりました。それじゃボクは……
+en: Okay. Then I'll...
+
+@3731 シンジ
+ja: ここで量産機が来るのを待ってればいいんですね？
+en: So I just wait here for the mass-production units to come, right?
+
+@3813 リツコ
+ja: そうよ。でも、待つまでもなさそう
+en: Yes. Though it looks like you won't have to wait at all.
+
+@3863 シンジ
+ja: え？
+en: Huh?
+
+@5328 シンジ
+ja: もう少し、死徒の死体を調べてみたいんですが
+en: I'd like to examine the Angel's remains a little more.
+
+@5424 カヲル
+ja: シンジ君は慎重だね。常に捜査に完全を期すその姿勢には、感服するしかないよ
+en: You're so careful, Shinji. Always striving for perfection in your investigations... I can't help but admire that.
+
+@5536 シンジ
+ja: いや……ちょっと気になることがあって
+en: Well... there's just something bothering me.
+
+@5634 リツコ
+ja: そう。それじゃ、レイとアスカは、ケイジへの機材搬入を手伝って
+en: All right. Rei, Asuka, you two help bring the equipment into the Cage.
+
+@5726 レイ
+ja: わかったわ
+en: Understood.
+
+@5816 アスカ
+ja: はいはい。やればいいんでしょ
+en: Yeah, yeah. I'll do it, okay?
+
+@5914 カヲル
+ja: ボクも手伝おう。シンジ君の捜査を妨げたくはないからね
+en: I'll help too. I wouldn't want to get in the way of Shinji's investigation.
+
+@6018 シンジ
+ja: さて……何を見てみようか
+en: Okay... What should I look at?
+
+@6242 シンジ
+ja: 量産機をケイジに入れる前に、もう１度参号機を調べてみたいんですが
+en: Before the mass-production units go into the Cage, I'd like to examine Unit-03 one more time.
+
+@6333 リツコ
+ja: 参号機を？
+en: Unit-03?
+
+@6413 カヲル
+ja: シンジ君。参号機とその搭乗者は死徒じゃないと言い出したのは、キミだったんじゃないのかい？
+en: Shinji. Wasn't it you who first claimed that Unit-03 and its pilot weren't Angels?
+
+@6491 シンジ
+ja: うん。だけど、どうしても気になることがあって
+en: Yeah. But there's something I just can't get out of my head.
+
+@6547 リツコ
+ja: わかったわ。それなら、私も行くわ
+en: All right. In that case, I'll come with you.
+
+@6597 シンジ
+ja: はい、お願いします
+en: Okay, thank you.

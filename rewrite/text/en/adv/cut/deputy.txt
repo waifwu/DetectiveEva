@@ -1,0 +1,95 @@
+@116 日向
+ja: ゼーレが本格的に動き始めたようだけど、大丈夫なのかい、シンジ君
+en: It looks like SEELE's really on the move now. Are you going to be all right, Shinji?
+
+@166 シンジ
+ja: ミサトさんのお父さんが犯人……
+en: Misato's father as the killer...
+
+@200 シンジ
+ja: まだ、何とも言えませんよ。情報が少なすぎます
+en: I can't say yet. There's too little to go on.
+
+@241 シンジ
+ja: 碇ゲンドウを殺す理由を持っている人間は、多方面に多く存在するみたいですから……
+en: After all, plenty of people on all sides seem to have had a reason to kill Gendo Ikari...
+
+@323 冬月
+ja: それは君の父が優秀すぎたからだよ
+en: That is because your father was too brilliant for his own good.
+
+@405 日向
+ja: 副司令！
+en: Deputy Commander!
+
+@427 冬月
+ja: 任務以外で話すのは始めてだったか、碇シンジ君？
+en: Is this the first time we've talked about anything but duty, Shinji Ikari?
+
+@493 シンジ
+ja: そうかもしれません
+en: I think it might be.
+
+@544 冬月
+ja: 天才は敵を作る。碇はその言葉に当てはまる男だった
+en: They say genius makes enemies. Ikari was a case in point.
+
+@586 冬月
+ja: それだけに組織の内、もちろん外にも敵は多かった
+en: So he had plenty of them, inside the organization and, of course, outside it.
+
+@651 冬月
+ja: 今までこうならなかったのが不思議なくらいだ
+en: Frankly, it's a wonder it didn't come to this sooner.
+
+@691 シンジ
+ja: 大勢から恨みを買っていた、と言うことですか
+en: You mean a lot of people held a grudge against him?
+
+@754 冬月
+ja: 恨みではない
+en: Not a grudge.
+
+@778 冬月
+ja: 近いもので言えば、妬みや羨み。そこから派生する敵視
+en: Something more like jealousy, or envy. And the hostility that grows out of it.
+
+@845 冬月
+ja: 人間、何か攻撃対象があった方が生きやすいからな
+en: People find life easier when they have something to attack.
+
+@910 冬月
+ja: 碇は、その恰好の的だったわけだ
+en: And Ikari made the perfect target.
+
+@944 シンジ
+ja: 損な役回りですね
+en: He got stuck with a thankless role, didn't he?
+
+@994 冬月
+ja: どう考えてもな
+en: Any way you look at it.
+
+@1019 冬月
+ja: だが、それがあいつの仕事だった。日本……いや、世界の憎まれ役だな
+en: But that was his job. To be the man all Japan... no, all the world loves to hate.
+
+@1093 冬月
+ja: 君は、碇のことが嫌いだったかね？
+en: And you? Did you dislike him?
+
+@1152 シンジ
+ja: ……わかりません
+en: ...I don't know.
+
+@1202 冬月
+ja: 眠ったあいつと会えば、何か分かるかもしれん
+en: Perhaps you'll know more once you've seen him, now that he's at rest.
+
+@1265 冬月
+ja: 碇に、会ってやってくれ。あいつも、それを望んでいるだろう
+en: Do go and see Ikari. I'm sure he would want that, too.
+
+@1312 シンジ
+ja: ……はい
+en: ...I won't.

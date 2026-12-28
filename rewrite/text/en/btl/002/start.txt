@@ -1,0 +1,3 @@
+@2454 [help]
+ja: Ｌ２ボタン・Ｒ２ボタンでつかんでから/□ボタンで「投げる」ことができます
+en: Press L2 or R2 to grab,/then press □ to throw.

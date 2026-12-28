@@ -1,0 +1,539 @@
+@293 アスカ
+ja: ……かなり状況は厳しいといわざるを得ないわね。司令が話をすればするほど状況が悪化してる
+en: ...Gotta say, it's looking pretty bad. The more the Commander talks, the worse it gets.
+
+@392 シンジ
+ja: どうして父さんは、自分を追い込むようなことを言うんだ……
+en: Why does Father keep talking himself into a corner...?
+
+@475 レイ
+ja: 碇司令は、普通に答えているだけ。無実だからこそ、何でも答えているのよ
+en: Commander Ikari is simply answering the questions. He answers them all because he is innocent.
+
+@541 アスカ
+ja: でも、このまま決め手がなければ、負けちゃうわよ。誰か、碇司令の無実を証明してくれる人はいないの？　ほら、刑事ドラマには必ず出てくるでしょ、アリバイ証人とか、なんとか……
+en: But if we don't come up with something decisive, we're going to lose. Isn't there anybody who can prove he's innocent? You know, there's always one in the cop shows, an alibi witness or whatever...
+
+@657 シンジ
+ja: アリバイ……
+en: An alibi...
+
+@730 キール
+ja: ネルフの捜査官、まだ無罪を主張するだけの根拠があるのか？
+en: NERV investigator, have you any further grounds for maintaining his innocence?
+
+@911 シンジ
+ja: ……ありません
+en: ...No, I don't.
+
+@977 アスカ
+ja: ちょっとシンジ……マジで言ってんの？
+en: Hey, Shinji... Are you serious?
+
+@1029 シンジ
+ja: 疑わしきは罰せず。それが裁判の掟だよ。それを……信じるしかない
+en: Innocent until proven guilty. That's the rule in court. All we can do... is believe in that.
+
+@1094 アスカ
+ja: あんた……！
+en: You...!
+
+@1171 カヲル
+ja: では、審判を！
+en: Then, Chairman Keel... your verdict!
+
+@1261 キール
+ja: 被告人・碇ゲンドウは有罪……そして死徒とし、ここに処刑する
+en: The defendant, Gendo Ikari, is guilty... As an Angel, he shall be executed here and now.
+
+@1336 シンジ
+ja: ええっ……！
+en: What...?!
+
+@1412 碇
+ja: シンジ……おまえには失望した
+en: Shinji... I am disappointed in you.
+
+@1460 シンジ
+ja: ちょっと待ってよ父さん……
+en: Wait a minute, Father...
+
+@1790 シンジ
+ja: あります……あります！
+en: I do... Yes, I do!
+
+@1868 カヲル
+ja: シンジ君、悪あがきはよしたほうがいい
+en: Shinji, you really should give up this hopeless struggle.
+
+@1929 シンジ
+ja: 悪あがきなんかじゃないよ……証人が……父さんの無実を証明できる証人がいるんだ！
+en: It's not hopeless... There's a witness... a witness who can prove that Father's innocent!
+
+@2035 キール
+ja: なに？　では、その証人を召喚したまえ。ただし、これが出鱈目であった場合、尋問は即刻終了し、審判を下す。よいな
+en: What? Then summon this witness. But should this prove to be nonsense, the examination ends at once, and I shall pass judgment. Is that clear?
+
+@2132 シンジ
+ja: ……わかりました
+en: ...I understand.
+
+@2208 アスカ
+ja: シンジ、証人って……あんたちゃんとアテがあるの？
+en: Shinji, what witness...? You do have somebody in mind, right?
+
+@2287 レイ
+ja: ここで間違えたら、すべてが終わるわ……
+en: If you make a mistake here, everything is over...
+
+@2362 シンジ
+ja: 分かってるよ。証人は……証人は……
+en: I know. The witness is... The witness is...
+
+@2741 キール
+ja: ……その人物が何を証明するのだ？
+en: ...And what is this person supposed to prove?
+
+@2770 シンジ
+ja: す、すみません……冗談です
+en: S-sorry... I was joking.
+
+@2796 アスカ
+ja: まったく、何やってんのよ……！
+en: Jeez, what are you doing...?!
+
+@2824 シンジ
+ja: ご、ごめん
+en: S-sorry.
+
+@2982 シンジ
+ja: この人です！
+en: This is my witness!
+
+@3079 キール
+ja: この人物が、何を証明するというのだ？
+en: And what, may I ask, is this person going to prove?
+
+@3146 シンジ
+ja: 父さんの無実を……
+en: That Father's innocent...
+
+@3204 キール
+ja: だから、その無実をどうやって証明するのかと聞いている
+en: I am asking HOW this person is going to prove it.
+
+@3279 シンジ
+ja: それは……話を聞いてから考えるというのでは……
+en: Well... I thought we could just listen first, and then figure that part out...
+
+@3351 キール
+ja: 尋問を終了する
+en: The examination is over.
+
+@3434 アスカ
+ja: ナニやってんのよ、バカシンジ！
+en: What are you DOING, Stupid Shinji?!
+
+@3511 シンジ
+ja: だって……
+en: But...
+
+@3591 カヲル
+ja: では、審判を！
+en: Then, Chairman Keel... your verdict!
+
+@3660 キール
+ja: 被告人・碇ゲンドウは有罪……そして死徒とし、ここに処刑する
+en: The defendant, Gendo Ikari, is guilty... As an Angel, he shall be executed here and now.
+
+@3764 シンジ
+ja: ええっ……！
+en: What...?!
+
+@3818 碇
+ja: シンジ……おまえには失望した
+en: Shinji... I am disappointed in you.
+
+@3881 シンジ
+ja: ちょっと待ってよ父さん……
+en: Wait a minute, Father...
+
+@4303 シンジ
+ja: 赤木リツコ博士こそ、被告人の無実を証明できる人物です！
+en: Dr. Ritsuko Akagi is the one who can prove the defendant's innocence!
+
+@4403 キール
+ja: 根拠はあるのかね
+en: On what grounds?
+
+@4460 シンジ
+ja: 確信はできませんが、自信はあります……
+en: I can't guarantee anything, but I'm confident she can...
+
+@4528 キール
+ja: よかろう。証人を証言台へ
+en: Very well. Let the witness take the stand.
+
+@4766 リツコ
+ja: 私は……
+en: I...
+
+@4846 ミサト
+ja: ちょっと待った！
+en: Hold it right there!
+
+@4906 リツコ
+ja: ミサト……！？
+en: Misato...?!
+
+@4963 ミサト
+ja: キール委員長、赤木博士の証言は、証拠になりえません
+en: Chairman Keel, Dr. Akagi's testimony can't be accepted as evidence.
+
+@5061 キール
+ja: どういうことだ？
+en: And why is that?
+
+@5119 ミサト
+ja: 赤木博士は被告人と親しくしており、被告に有利な虚偽の証言をする可能性が極めて高いと考えられます！
+en: Dr. Akagi is on close terms with the defendant. It's extremely likely that she'll give false testimony in his favor!
+
+@5217 リツコ
+ja: ちょっと、ミサト、あなた自分が何を言ってるかわかってるの？
+en: Misato, do you have any idea what you're saying?
+
+@5296 ミサト
+ja: わかってるわよ……でも、ここまで来て、真犯人を逃すわけにはいかない。なりふりかまってられないのよ
+en: I do... But I've come this far, and I can't let the real culprit get away. I can't worry about how it looks anymore.
+
+@5393 キール
+ja: 分かるように説明したまえ
+en: Explain it in terms the court can understand.
+
+@5455 ミサト
+ja: はい……リツコは、赤木博士は……碇司令の愛人なんです！
+en: Yes... Ritsuko... Dr. Akagi... is Commander Ikari's mistress!
+
+@5620 シンジ
+ja: そんな！　リツコさんが、父さんの……愛人……
+en: No way! Ritsuko is Father's... mistress...
+
+@5796 アスカ
+ja: え、あんたナニ驚いてんの？　そんなのみんな知ってたわよ。ねえ、ファースト
+en: Huh? What are you so shocked about? Everybody knew that. Right, First?
+
+@5887 レイ
+ja: あの人は司令に利用されているだけ
+en: The Commander is only using her.
+
+@5976 キール
+ja: 被告人、今の愛人発言を認めるかね？
+en: Does the defendant admit to this alleged affair?
+
+@6065 碇
+ja: 赤木博士に対し、恋愛感情を抱いたことはない
+en: I have never had romantic feelings for Dr. Akagi.
+
+@6160 ミサト
+ja: 見え透いたウソはやめて！
+en: Spare us the obvious lies!
+
+@6220 碇
+ja: ウソなど言っていない
+en: I am not lying.
+
+@6303 シンジ
+ja: キール委員長！　被告本人が愛人関係を否定している以上、赤木博士の証言を聞く必要があります！
+en: Chairman Keel! The defendant himself denies the affair, so the court needs to hear Dr. Akagi's testimony!
+
+@6397 キール
+ja: うむ。赤木博士の証言を認める
+en: Hm. The court will allow Dr. Akagi's testimony.
+
+@6461 ミサト
+ja: くっ……！
+en: Ngh...!
+
+@6540 リツコ
+ja: ミサト……あなたが私にしたことがどういうことなのか、教えてあげるわよ……
+en: Misato... I'm going to show you exactly what you've done to me...
+
+@6778 リツコ証言１
+ja: 碇司令にはアリバイがあります。証拠もあります
+en: Commander Ikari has an alibi. And there is evidence of it.
+
+@6850 リツコ証言２
+ja: 時々、野獣のようになりますが、彼は犯人ではありません
+en: At times he turns into a beast, but he is not the killer.
+
+@6908 リツコ
+ja: 以上です
+en: That is all.
+
+@7099 リツコ証言１
+ja: 碇司令にはアリバイがあります。証拠もあります
+en: Commander Ikari has an alibi. And there is evidence of it.
+
+@7173 シンジ
+ja: 証人にお尋ねします。被告にはアリバイとその証拠があるそうですが、詳しく話していただけますか？
+en: I have a question for the witness. You say the defendant has an alibi, and that there's evidence of it. Could you give us the details?
+
+@7272 リツコ
+ja: ええ……良いですよね、司令？
+en: Yes... You don't mind, do you, Commander?
+
+@7343 碇
+ja: 私の許可を得る必要はない
+en: You do not need my permission.
+
+@7408 リツコ
+ja: ……昨日のその時間、私たちは新吉祥寺区のラブホテルにいました
+en: ...That night, at the time in question, we were at a love hotel in the New Kichijoji district.
+
+@7565 シンジ
+ja: ラブホテルというのは、その……あの……
+en: By "love hotel," you mean, um... the kind that...
+
+@7637 リツコ
+ja: そう、大人が使うホテルよ。２時間４８００円税込み。なんなら領収書も証拠として提出できるわ
+en: That's right, a hotel for grown-ups. 4,800 yen for two hours, tax included. I can even submit the receipt as evidence, if you like.
+
+@7733 シンジ
+ja: ね、念のためお聞きしますが、あなたと被告は、そこでナニを……
+en: J-just for the record, what exactly were you and the defendant... d-doing there...?
+
+@7833 リツコ
+ja: ふふっ……シンジ君、あなたはまだ子供だから分からないかもしれないけど、口では言えないようなコトよ……
+en: Heh heh... You're still a child, Shinji, so you may not understand... But it's the sort of thing I couldn't possibly say out loud...
+
+@7960 キール
+ja: 具体的な証言を要求する
+en: The court demands specific testimony.
+
+@8024 リツコ
+ja: 男って……バカな生き物ね。いいわ。教えてあげる。証拠として、この音声データを提出するわ！
+en: Men... are such fools. All right. I'll tell you. I submit this audio recording as evidence!
+
+@8287 ミサトの声
+ja: で、人類補完計画、どこまで進んでるの？
+en: So how far along is the Human Instrumentality Project?
+
+@8341 加持の声
+ja: それが知りたくて、オレと逢ってるのか？
+en: Is that why you're seeing me? To find that out?
+
+@8396 ミサトの声
+ja: それもあるわ、正直ね。ネルフ、そして碇司令の本当の目的は何？
+en: That's part of it, honestly. What are NERV and Commander Ikari really after?
+
+@8461 加持の声
+ja: こっちが知りたいさ……
+en: I'd like to know that myself...
+
+@8523 ミサトの声
+ja: んんっ……
+en: Mmm...
+
+@8564 ミサトの声
+ja: うげっ！！　やだ、ヘンなもの入れないでよ。こんなときにもう。何……
+en: Ugh!! Hey, don't go sticking weird things in there. Now, of all times? What is...
+
+@8632 加持の声
+ja: プレゼントさ。８年ぶりの
+en: A present. First one in eight years.
+
+@8680 ミサトの声
+ja: えっ……
+en: Huh...?
+
+@8719 加持の声
+ja: 最後かも知れないがな……
+en: Might be the last one, though...
+
+@8809 ミサト
+ja: 何よこれ！　リツコ、どういうつもりよ！
+en: What IS this?! Ritsuko, what do you think you're doing?!
+
+@8881 リツコ
+ja: 碇司令のアリバイを証明するためよ
+en: Proving Commander Ikari's alibi.
+
+@8997 シンジ
+ja: あ、あの……これを、リツコさんは父さんと２人で録音してたってことですか？
+en: U-um... So you and Father were recording this? The two of you, together?
+
+@9086 リツコ
+ja: ええ。トリプルスパイである加持君の行動を調べていたの。ちょうどこれは、ミサトと加持君がホテルに入ってから１時間４５分後の２３時３０分頃。その後、１５分ほどで２人はホテルを出て行ったわ。私と碇司令はしばらく休憩した後、０時３０分過ぎにホテルを出たの。領収書もあるわ
+en: Yes. We were tracking Kaji, the triple agent. This was around 23:30, an hour and 45 minutes after he and Misato checked in. They left about 15 minutes later. Commander Ikari and I rested a while, then left just after half past midnight. And I have the receipt.
+
+@9270 ミサト
+ja: リツコ、あんたって女は……
+en: Ritsuko, what kind of woman are you...?
+
+@9336 リツコ
+ja: 知らなかったの？　私、前からこういう女だったわよ？
+en: Didn't you know? I've always been this kind of woman.
+
+@9413 シンジ
+ja: ミサトさん、今のリツコさんの証言に間違いはありませんか？
+en: Misato, is what Ritsuko just said true?
+
+@9494 ミサト
+ja: 間違い……ありません
+en: It's... true.
+
+@9556 シンジ
+ja: つまり、これで被告人にアリバイがあることが証明されたわけです
+en: Then this proves that the defendant has an alibi.
+
+@9641 ミサト
+ja: くっ……！
+en: Ngh...!
+
+@9723 カヲル
+ja: 待った！
+en: Hold it!
+
+@9779 カヲル
+ja: 司令執務室の入室記録、さらには赤木博士がラボで研究をしていたというアリバイの証拠は、どう説明するつもりですか？
+en: Then how do you explain the entry log for the Commander's office? And Dr. Akagi's own alibi, the evidence that she was doing research in her lab?
+
+@9886 シンジ
+ja: あっ……そうだった……
+en: Oh... That's right...
+
+@9944 リツコ
+ja: さっき司令が言ったとおりよ。『痕跡を残さずに細工した』。それだけのこと
+en: It's just as the Commander said earlier. They were "tampered with, without leaving a trace." That's all there is to it.
+
+@10031 カヲル
+ja: …………
+en: ......
+
+@10087 シンジ
+ja: ……これで、すべて納得していただけましたか？
+en: ...So, does that clear everything up?
+
+@10141 碇
+ja: 異議あり
+en: Objection.
+
+@10197 シンジ
+ja: え！
+en: What?!
+
+@10271 碇
+ja: 私と赤木リツコの間に愛情などない。昨日もホテルなどには行ってない
+en: There is no love between Ritsuko Akagi and me. Nor did I go to any hotel that night.
+
+@10337 リツコ
+ja: 碇司令！？
+en: Commander Ikari?!
+
+@10394 カヲル
+ja: せっかく証明されたアリバイを、あなた自身が否定すると言うのですか？
+en: Your alibi has finally been proved, and you yourself deny it?
+
+@10478 碇
+ja: そうだ。しかし、私は加持を殺してはいない
+en: Yes. However, I did not kill Kaji.
+
+@10550 シンジ
+ja: 父さん、そんなムリが通るわけないだろ！
+en: Father, there's no way anyone's going to accept that!
+
+@10620 碇
+ja: だが、それが真実だ
+en: Nevertheless, it is the truth.
+
+@10762 キール
+ja: 静粛に！
+en: Order in the court!
+
+@10811 キール
+ja: 被告人が否定している以上、アリバイは認められない。ネルフの捜査官、まだ何か続ける材料はあるのかね？
+en: Since the defendant himself denies it, the alibi cannot be accepted. NERV investigator, have you anything further to present?
+
+@10912 シンジ
+ja: ……ううん……
+en: ...Hmm...
+
+@10971 キール
+ja: ないのかね？
+en: You have nothing?
+
+@11029 シンジ
+ja: ……ううん……あるようなないような……
+en: ...Hmm... I sort of do, and I sort of don't...
+
+@11100 カヲル
+ja: シンジ君、時間稼ぎをしても、真実は変わらないよ
+en: Shinji, stalling for time won't change the truth.
+
+@11175 シンジ
+ja: ううん……真実はキミと共にいる……
+en: Hmm... The truth lives right beside you...
+
+@11245 ミサト
+ja: えっ……？
+en: What...?
+
+@11302 シンジ
+ja: 加持さんはミサトさんに言ったんだ……真実はキミと共にいるって……それが何なのか……ううん……ダメだ、分からないよ……
+en: That's what Kaji told Misato... "The truth lives right beside you"... But what is it...? Hmm... No, I can't figure it out...
+
+@11412 カヲル
+ja: キール委員長、もういいでしょう。審判を……
+en: Chairman Keel, I think we've heard enough. Your verdict...
+
+@11485 キール
+ja: うむ……では……
+en: Hm... In that case...
+
+@11527 キール
+ja: 一時、休廷とする！
+en: The court will take a recess!
+
+@11581 一同
+ja: ええ～～～ッ！？
+en: WHAAAT?!
+
+@11722 リツコ証言２
+ja: 時々、野獣のようになりますが、彼は犯人ではありません
+en: At times he turns into a beast, but he is not the killer.
+
+@11825 シンジ
+ja: 時々野獣になる、というのは例えばどんな時です？
+en: You say he turns into a beast at times. When, for example?
+
+@11901 リツコ
+ja: ……そうね。主に夜……私と２人きりの時……と言えばわかってもらえるかしら？
+en: ...Let me see. Mostly at night... when he's alone with me... Is that clear enough for you?
+
+@11984 シンジ
+ja: それだけではちょっと……
+en: That's not really enough to go on...
+
+@12072 キール
+ja: あー……碇シンジ。この件についてはそれ以上の追求を禁じる
+en: Ahem... Shinji Ikari. You are forbidden to pursue this matter any further.
+
+@12152 シンジ
+ja: そんな！　なぜですか！
+en: What?! Why not?!
+
+@12215 キール
+ja: 教育上不適切な表現が続出する恐れがあるからだ
+en: Because I fear it would lead to a great deal of language unsuitable for young ears.
+
+@12289 シンジ
+ja: え、えと……それはつまり……
+en: Uh, um... What does that mean, exactly...?
+
+@12355 キール
+ja: ……察してくれたまえ
+en: ...Kindly use your imagination.
+
+@12417 シンジ
+ja: わ、わかりました
+en: A-all right.

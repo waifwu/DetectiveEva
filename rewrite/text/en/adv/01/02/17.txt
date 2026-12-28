@@ -1,0 +1,231 @@
+@492 シンジ
+ja: （静かだ……誰もいない）
+en: (It's so quiet... Nobody's here.)
+
+@574 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+en: Shinji, the Angel can wait. Right now, finding survivors comes first.
+
+@617 シンジ
+ja: わかりました
+en: All right.
+
+@693 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+en: (Maybe I should go back to where I found Aoi.)
+
+@782 シンジ
+ja: 誰かいませんか！
+en: Is anybody here?!
+
+@828 シンジ
+ja: （……反応なしっと）
+en: (...Nope. No answer.)
+
+@908 シンジ
+ja: （静かだ……人の気配もない）
+en: (It's so quiet... Not a soul around.)
+
+@1048 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@1153 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I can't be messing around here! I have to get to the science lab!)
+
+@1401 シンジ
+ja: 実験というのは、具体的にどういった内容のものなんですか？
+en: What exactly do they do in these experiments?
+
+@1475 カエデ
+ja: 基本的にはペーパーテストみたいなものをやるだけです
+en: It's basically just a written test.
+
+@1546 シンジ
+ja: テスト？
+en: A test?
+
+@1596 カエデ
+ja: 世界の未解決事件そのもの。マルドゥック式テストとほとんど同じ内容だと思うけど
+en: Actual unsolved cases from around the world. I think it's pretty much the same as the Marduk Test.
+
+@1680 シンジ
+ja: あのテストか……でも、なんでそのせいで具合が悪くなったりするんですか？
+en: Oh, that test... But why would that make her feel sick?
+
+@1761 カエデ
+ja: 単に解けないのよ。でも彼女、絶対にギブアップしないから……
+en: She just can't solve them. But she never, ever gives up, so...
+
+@1836 シンジ
+ja: なるほど……寝不足ですか
+en: Oh... So she's not getting enough sleep.
+
+@1894 カエデ
+ja: そうなんです
+en: That's right.
+
+@1976 シンジ
+ja: （あのテスト……そこまで難しかったか？）
+en: (That test... Was it really that hard?)
+
+@2084 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+en: (Natsuko Kako was in Class 2-B. I'll talk to her classmates or her teacher.)
+
+@2185 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+en: (I've talked to just about everybody. Now I just need something to back up what they told me.)
+
+@2305 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@2405 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@2506 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@2593 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@2690 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@2742
+ja: 会話
+en: Talk
+
+@2886 シンジ
+ja: （特に目に付くものはないなぁ）
+en: (Nothing here really catches my eye.)
+
+@2990 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+en: (...Doesn't look like anyone's here. I have to find the survivors soon, or the Angel's going to...)
+
+@3086 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+en: (More people will die... No. I won't let that happen!)
+
+@3188 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+en: (Nothing much here. I should go back to where I found Aoi.)
+
+@3285 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
+en: (I don't see any leads on Ayanami or the Angel here... It might be faster to just ask somebody.)
+
+@3406 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+en: (I wonder if Aoi's okay... She's supposed to be resting in the infirmary...)
+
+@3571 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+en: (The tools should be in the faculty room. I'm worried about Aoi, so I'd better go grab them, fast!)
+
+@3676 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+en: (I don't have time to look around! I have to get to the science lab!)
+
+@3802 シンジ
+ja: （カエデさんに話を聞いてみよう）
+en: (I'll see what Kaede can tell me.)
+
+@3888 シンジ
+ja: （綾波さんは体が丈夫じゃない。だけど、アオイさんを襲った彼女は健康そうだった……やっぱり、その時の彼女は死徒だと考えられるが、まだ断定は出来ない、か……）
+en: (Ayanami's kind of frail. But the Ayanami who attacked Aoi looked healthy... So she probably was the Angel, like I thought, but I can't be sure yet...)
+
+@4040 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+en: (I have to get to Class 2-B!)
+
+@4142 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+en: (...This whole school seems to be full of security cameras.)
+
+@4214 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+en: (There's one hanging here, too. It's like a black eyeball with a piercing red light...)
+
+@4283 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+en: (...That's it! If one of the cameras caught Natsuko Kako...!)
+
+@4374 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+en: (Where do they keep the footage, though? I doubt it's in the AV room...)
+
+@4452 シンジ
+ja: （やっぱり、あそこになるのかな？）
+en: (I guess there's only one place it could be...)
+
+@4563 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+en: (Now what do I do...? I've talked to pretty much everyone, and I can't think of anywhere else to look...)
+
+@4663 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+en: (Oh, that's right. I haven't seen Aoi yet. I'll try the science lab.)
+
+@4764 シンジ
+ja: （理科室に行ってみよう）
+en: (I'll try the science lab.)
+
+@4851 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+en: (I'm running out of time. Aoi will have to be the last one I talk to.)
+
+@4948 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+en: (I'll go to NERV's hospital. I should be able to get there from HQ...)
+
+@5000
+ja: 調べる
+en: Examine
+
+@5245 シンジ
+ja: 昨日の事件のこと、もう聞いても大丈夫ですか？
+en: Do you feel up to talking about what happened yesterday?
+
+@5328 カエデ
+ja: 私とサツキは、街で発生した事件の現場で採取された、死徒の細胞を持って、理科室へ向かうところでした
+en: Satsuki and I were on our way to the science lab with some of the Angel's cells. The ones collected at the crime scene in town.
+
+@5424 シンジ
+ja: 分析はリツコさんの担当じゃないんですか？
+en: Isn't Ritsuko in charge of the analysis?
+
+@5476 カエデ
+ja: 調べるものが多かったので、アオイも同時に分析してたんです。でも、階段に差し掛かったとき、アオイの叫び声が聞こえて、急いで美術室のほうへ行ったんです
+en: There was a lot to go through, so Aoi was working on it, too. But when we got to the stairs, we heard Aoi scream, and we rushed over toward the art room.
+
+@5596 シンジ
+ja: そこに、死徒がいた……
+en: And the Angel was there...
+
+@5655 カエデ
+ja: 死徒っていうか……綾波レイが立ってたんです。すでに、ナツコちゃんは床に倒れてて、アオイが襲われそうになってました。だから、私とサツキは綾波レイに体当たりを……その後のことは覚えていません……
+en: The Angel... I mean, it was Rei Ayanami standing there. Natsuko was already on the floor, and Aoi was about to be attacked. So Satsuki and I tackled her... I don't remember anything after that...
+
+@5782 シンジ
+ja: 犯人はおそらく、綾波さんのクローンになった死徒です。どんなささいなことでもいいです。気になったことはありませんでしたか？
+en: The killer was probably the Angel. It had turned itself into a clone of Ayanami. Did anything seem off to you? Anything at all, no matter how small.
+
+@5874 カエデ
+ja: ……どうだったかしら？　ただ、とても元気そうだったって言うか……健康そうな感じがしたわね
+en: ...I'm not sure... It's just that she seemed so full of life... or, well, healthy.
+
+@5950 シンジ
+ja: 健康そう？　いつもは違うんですか？
+en: Healthy? Isn't she usually?
+
+@6015 カエデ
+ja: レイは、ネルフ本部で色々な実験の被験者となってるの。だから、けっこう具合が悪そうにしてることが多いの……気のせいかしらね？
+en: Rei is a test subject in all kinds of experiments at NERV HQ. So a lot of the time, she looks pretty unwell... Maybe I was just imagining it?

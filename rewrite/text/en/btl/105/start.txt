@@ -1,0 +1,119 @@
+@1098 [subtitle]
+ja: これは……
+en: This is...
+
+@1308 [subtitle]
+ja: 巨大ロボット……！？
+en: ...a giant robot?!
+
+@1672 [subtitle]
+ja: 汎用人型決戦兵器・人造人間エヴァンゲリオン
+en: The ultimate multipurpose humanoid weapon: the artificial human Evangelion.
+
+@1779 [subtitle]
+ja: その初号機よ
+en: And this is Unit-01.
+
+@1817 [subtitle]
+ja: エヴァンゲリオン、初号機……
+en: Evangelion Unit-01...
+
+@1916 [subtitle]
+ja: 父がこれを作ったんですか？
+en: Did my father build this?
+
+@2128 [subtitle]
+ja: そうよ。そして、それにあなたが乗るの
+en: That's right. And you're going to pilot it.
+
+@2446 [subtitle]
+ja: えっ、ボクが！？　そんなのムリです！
+en: What, me?! There's no way I can do that!
+
+@2774 [subtitle]
+ja: あなたならできる……
+en: If anyone can do it, you can...
+
+@2885 [subtitle]
+ja: いいえ、あなただからできるのよ、シンジ君
+en: No, it's more than that. You can do it because of who you are, Shinji.
+
+@2937 [subtitle]
+ja: ボクだから、って……どういうことなんですか？
+en: Because of who I am...? What do you mean by that?
+
+@3164 [subtitle]
+ja: 話してる時間はないわ。とにかく乗りなさい
+en: There's no time to talk. Just get in.
+
+@3324 [subtitle]
+ja: 今、死徒を倒せるのはこの初号機と、シンジ君……
+en: Right now, the only ones who can beat that Angel are Unit-01 here...
+
+@3379 [subtitle]
+ja: あなたしかいないのよ
+en: ...and you, Shinji.
+
+@3657 [subtitle]
+ja: ボクが……あの死徒と戦う……
+en: Me... fight that Angel...
+
+@3812 [subtitle]
+ja: 死徒の正体を暴いたのに、ここで逃げちゃうの？
+en: You unmasked the Angel, and now you're going to run away?
+
+@4111 [subtitle]
+ja: ……いえ。乗ります
+en: ...No. I'll get in.
+
+@4197 [subtitle]
+ja: 乗って……戦います！
+en: I'll get in... and I'll fight!
+
+@4239 [subtitle]
+ja: おっけー！！
+en: All right!!
+
+@4337 [subtitle]
+ja: リツコ！　シンジ君をエヴァに乗せるわ！
+en: Ritsuko! I'm putting Shinji in the Eva!
+
+@4495 [subtitle]
+ja: 起動準備よろしく！
+en: Get it ready for activation!
+
+@4768 [subtitle]
+ja: ……死徒を倒せば……みんなが喜んでくれる
+en: ...If I beat the Angel... everyone's going to be happy with me.
+
+@4889 [subtitle]
+ja: 父さんも、きっとボクのことを……
+en: And Father, too... I'm sure he'll...
+
+@5365 [subtitle]
+ja: 初期コンタクト、全て問題なし
+en: Initial contact, all clear.
+
+@5476 [subtitle]
+ja: 双方向回線開きます
+en: Opening two-way channel.
+
+@5594 [subtitle]
+ja: シンクロ率、４１．３％
+en: Sync rate, 41.3%.
+
+@5698 [subtitle]
+ja: 凄いわね
+en: Amazing.
+
+@5761 [subtitle]
+ja: ハーモニクス、全て正常値。暴走、ありません
+en: Harmonics all normal. No sign of the Eva going berserk.
+
+@5885 [subtitle]
+ja: いけるわ
+en: This will work.
+
+@5976 [subtitle]
+ja: 発進準備！
+en: Prepare to launch!

@@ -1,0 +1,31 @@
+@90 シンジ
+ja: …………
+en: ......
+
+@135 アスカ
+ja: な、何よ……何か言いなさいよ
+en: Wh-what...? Say something, will you?
+
+@190 シンジ
+ja: 父さんを殺したのは、僕かもしれない
+en: I might be the one who killed Father.
+
+@247 レイ
+ja: えっ？
+en: What?
+
+@315 アスカ
+ja: あっ、ちょっ、待ちなさいよ！
+en: Hey, w-wait! Get back here!
+
+@399 シンジ
+ja: 答えてよ……父さん。僕が父さんを殺したの……？
+en: Answer me... Father. Did I kill you...?
+
+@459 シンジ
+ja: （室内はひんやりとしている）
+en: (It's chilly in here.)
+
+@490 シンジ
+ja: （狭く、寒く、苦しい）
+en: (Cramped and cold. I can hardly breathe.)

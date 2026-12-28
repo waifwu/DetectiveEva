@@ -1,0 +1,91 @@
+@197 トウジ
+ja: 来たか、シンジ……
+en: There you are, Shinji...
+
+@258 シンジ
+ja: ……ボクに、何か用……？
+en: ...Did you... want something from me...?
+
+@324 ケンスケ
+ja: ……鈴原が、助けてもらったお礼、したいんだってさ
+en: ...Toji here says he wants to thank you for saving him.
+
+@398 シンジ
+ja: そんな、お礼だなんて……
+en: Oh, no, you don't need to thank me...
+
+@463 トウジ
+ja: シンジ……２発もド突いたりして悪かった。ワシを殴ってくれ！
+en: Shinji... I'm sorry I slugged ya, and twice, too. So go on, hit me back!
+
+@542 シンジ
+ja: えっ、そんなこと、できないよ
+en: What? I can't do that...
+
+@590 トウジ
+ja: 頼むから。せやないと、ワシの気持ちが済まん……
+en: C'mon, please. I ain't gonna feel right till ya do...
+
+@667 ケンスケ
+ja: こういう恥ずかしいヤツなんだよ。ま、それで丸く収まるなら殴ったら？
+en: Yeah, he's embarrassing like that. Hey, if it'll settle things, go ahead and hit him.
+
+@750 シンジ
+ja: ……わかった……行くよ……
+en: ...All right... Here goes...
+
+@797 トウジ
+ja: 手加減なしや
+en: And don't hold back.
+
+@837 シンジ
+ja: ……ッ！！
+en: ...Ngh!!
+
+@1040 トウジ
+ja: ウッ……！
+en: Ugh...!
+
+@1108 ケンスケ
+ja: アイタタタタ……
+en: Ooh... Ouch, ouch, ouch...
+
+@1212 シンジ
+ja: ご、ごめん……
+en: S-sorry...
+
+@1274 トウジ
+ja: 謝るのはワシや。おまえが……シンジがどういう思いで戦っとるか、わかった。シンジのこと、とやかく言うヤツがおったら、ワシがパチキかましたる
+en: I'm the one who oughta be sorry. Now I know what you... what you're goin' through when you fight, Shinji. If anybody's got somethin' to say about ya, I'll headbutt 'em!
+
+@1396 ケンスケ
+ja: それから、今度遊びに行こうぜ。シンジの歓迎会
+en: And let's all go hang out sometime. We'll make it your welcome party, Shinji.
+
+@1515 トウジ
+ja: じゃあな！
+en: See ya!
+
+@1594 ケンスケ
+ja: じゃあな！
+en: See you!
+
+@1706 シンジ
+ja: あっ……
+en: Oh...
+
+@1729 シンジ
+ja: （いっちゃった……）
+en: (They're gone...)
+
+@1776 シンジ
+ja: （でも……歓迎会、か……少し楽しみだな……）
+en: (But... a welcome party, huh...? I'm kind of looking forward to it...)
+
+@1830
+ja: （……あっ、そうだ。ケイジでミサトさんが待ってるんだった）
+en: (...Oh, right. Misato's waiting for me at the Cage.)
+
+@1888
+ja: （何を言われるか、だいたいわかるけど……行かなくちゃ）
+en: (I've got a pretty good idea what she's going to say... But I have to go.)
