@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detective Evangelion</title>
+  <meta name="description" content="The PlayStation 2 game Detective Evangelion, in your browser. In English and Japanese.">
+  <meta name="theme-color" content="#05090c">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/web/front.css">
+  <script type="module" src="/web/front.mjs"></script>
+</head>
+<!-- Every text stands here in both languages, and front.css shows those of the page's own. -->
+<body>
+  <div class="sky"></div>
+  <main class="front">
+    <h1 class="title"><img id="art" src="/en/tex/cg/997.png" width="640" height="480" alt="Detective Evangelion" fetchpriority="high"></h1>
+
+    <a class="play" id="play" href="/play" autofocus><span lang="en">Play</span><span lang="ja">ゲーム開始</span></a>
+
+    <nav class="suspects" aria-label="Detective Evangelion">
+      <a href="#about"><span lang="en">About</span><span lang="ja">作品紹介</span></a>
+      <a href="#controls"><span lang="en">Controls</span><span lang="ja">操作方法</span></a>
+      <a href="#downloads"><span lang="en">Downloads</span><span lang="ja">ダウンロード</span></a>
+      <a href="#more"><span lang="en">Play more</span><span lang="ja">ほかの作品</span></a>
+    </nav>
+
+    <div class="suspect" id="suspect"></div>
+
+    <div class="file" id="file" hidden>
+      <section data-name="about" aria-labelledby="about-title">
+        <h2 id="about-title" tabindex="-1"><span lang="en">About</span><span lang="ja">作品紹介</span></h2>
+        <img class="scene" src="/tex/cg/065.png" width="640" height="480" alt="" loading="lazy">
+        <div lang="en">
+          <p class="lead">Detective Evangelion is an adventure game for the PlayStation 2. This version runs in your browser.</p>
+          <h3>The case</h3>
+          <p>Angels can take human shape, and somebody has been murdered. Gendo Ikari makes his son Shinji a Special Anti-Angel Investigator. You search the scene, question witnesses and gather evidence, then prove in SEELE's courtroom who the Angel is. When an Angel is cornered, it fights back.</p>
+          <h3>In this version</h3>
+          <ul>
+            <li>The whole story: six chapters, 49 cutscenes in 3D and 17 fights</li>
+            <li>English and Japanese text, which you can switch at any moment. The voices are Japanese</li>
+            <li>40 save files, a quick save, hints, and a flowchart that takes you back to any step you have reached</li>
+            <li>Keyboard, mouse, touch or gamepad</li>
+            <li>What was cut from the original, in EXTRA: deleted scenes, unused places and pictures, four prototype fights and 1,303 recordings that were never played</li>
+          </ul>
+          <h3>How it works</h3>
+          <p>The program is new, and written in JavaScript. It plays the original's own scripts, pictures, voices and 3D models, and its fights follow the original's code. The English was translated for this version.</p>
+          <p class="rights">This is an unofficial fan version. Detective Evangelion belongs to GAINAX, khara and BROCCOLI.</p>
+        </div>
+        <div lang="ja">
+          <p class="lead">PlayStation 2用アドベンチャーゲーム『名探偵エヴァンゲリオン』を、ブラウザで遊べるようにしたものです。</p>
+          <h3>事件</h3>
+          <p>人の姿をとる死徒。そして起きた殺人事件。碇ゲンドウは、息子のシンジを対死徒捜査官に任命します。現場を調べ、証人に話を聞き、証拠を集めて、ゼーレの法廷で誰が死徒なのかを証明してください。追いつめられた死徒は、戦いを挑んできます。</p>
+          <h3>この版について</h3>
+          <ul>
+            <li>物語をすべて収録：全六章、3Dのイベントシーン49本、戦闘17戦</li>
+            <li>文字は日本語と英語。いつでも切り替えられます。音声は日本語です</li>
+            <li>セーブファイル40個、クイックセーブ、ヒント、到達した場面へ戻れるフローチャート</li>
+            <li>キーボード、マウス、タッチ、コントローラーに対応</li>
+            <li>EXTRAには、原作で使われなかった場面、場所、画像、試作の戦闘4つ、再生されない音声1,303個も収録</li>
+          </ul>
+          <h3>しくみ</h3>
+          <p>プログラムはJavaScriptで新しく書いたものです。原作のスクリプト、画像、音声、3Dモデルをそのまま使い、戦闘は原作のプログラムに沿って動きます。</p>
+          <p class="rights">非公式のファンによる版です。『名探偵エヴァンゲリオン』の権利は、GAINAX、カラー、ブロッコリーにあります。</p>
+        </div>
+      </section>
+
+      <section data-name="controls" aria-labelledby="controls-title">
+        <h2 id="controls-title" tabindex="-1"><span lang="en">Controls</span><span lang="ja">操作方法</span></h2>
+        <p lang="en">In the game, H shows these keys again. It also has the buttons of a gamepad, and lets you change them.</p>
+        <p lang="ja">ゲーム中にHキーを押すと、この一覧をいつでも見られます。コントローラーのボタンの確認と変更もそこでできます。</p>
+        <div class="keys" id="keys"></div>
+      </section>
+
+      <section data-name="downloads" aria-labelledby="downloads-title">
+        <h2 id="downloads-title" tabindex="-1"><span lang="en">Downloads</span><span lang="ja">ダウンロード</span></h2>
+      </section>
+
+      <section data-name="more" aria-labelledby="more-title">
+        <h2 id="more-title" tabindex="-1"><span lang="en">Play more</span><span lang="ja">ほかの作品</span></h2>
+        <p lang="en">More Evangelion games that run in your browser.</p>
+        <p lang="ja">ブラウザで遊べる、ほかのエヴァンゲリオンのゲームです。</p>
+        <ul class="games">
+          <li><a href="https://ayanami.date/">
+            <img src="/web/front/steel.jpg" width="480" height="300" alt="" loading="lazy">
+            <strong lang="en">Girlfriend of Steel</strong><strong lang="ja">鋼鉄のガールフレンド</strong>
+            <span lang="en">Visual novel, the Special Edition of 2006</span><span lang="ja">2006年の特別編。アドベンチャーゲーム</span>
+          </a></li>
+          <li><a href="https://second.ayanami.date/">
+            <img src="/web/front/steel-2nd.jpg" width="480" height="300" alt="" loading="lazy">
+            <strong lang="en">Girlfriend of Steel 2nd</strong><strong lang="ja">鋼鉄のガールフレンド2nd</strong>
+            <span lang="en">Visual novel from 2003</span><span lang="ja">2003年のアドベンチャーゲーム</span>
+          </a></li>
+          <li><a href="https://rei.ayanami.date/">
+            <img src="/web/front/raising.jpg" width="480" height="300" alt="" loading="lazy">
+            <strong lang="en">Ayanami Raising Project</strong><strong lang="ja">綾波育成計画</strong>
+            <span lang="en">The PC, PlayStation 2 and DS versions in one game</span><span lang="ja">PC版、PlayStation 2版、DS版を一つにまとめたゲーム</span>
+          </a></li>
+          <li><a href="https://secret.ayanami.date/">
+            <img src="/web/front/secret.jpg" width="480" height="300" alt="" loading="lazy">
+            <strong lang="en">Secret of Evangelion</strong><strong lang="ja">シークレット・オブ・エヴァンゲリオン</strong>
+            <span lang="en">Visual novel from 2006</span><span lang="ja">2006年のアドベンチャーゲーム</span>
+          </a></li>
+          <li><a href="https://eva.ayanami.date/">
+            <img src="/web/front/eva2.jpg" width="480" height="300" alt="" loading="lazy">
+            <strong lang="en">Neon Genesis Evangelion 2</strong><strong lang="ja">新世紀エヴァンゲリオン2</strong>
+            <span lang="en">The PSP and PlayStation 2 versions in one game</span><span lang="ja">PSP版とPlayStation 2版を一つにまとめたゲーム</span>
+          </a></li>
+        </ul>
+      </section>
+    </div>
+
+    <a class="back" href="#"><span lang="en">Back</span><span lang="ja">戻る</span></a>
+    <footer class="foot">
+      <p>(C) GAINAX·khara</p>
+      <p>(C) BROCCOLI</p>
+      <a class="switch" id="switch" href="?ja">日本語</a>
+    </footer>
+  </main>
+</body>
+</html>

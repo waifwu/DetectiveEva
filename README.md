@@ -40,17 +40,17 @@ GAME_DIR="/path/to/Meitantei Evangelion" node server.mjs
 node server.mjs
 ```
 
-Then open http://localhost:8130. `PORT` sets another port. The server only answers the computer it runs on.
+Then open http://localhost:8130. That is the front page, with Play, About, Controls, Downloads (still empty) and links to other Evangelion games. The game itself is at http://localhost:8130/play. `PORT` sets another port. The server only answers the computer it runs on.
 
 | Address | What it does |
 |---|---|
-| http://localhost:8130/?ja | Starts in Japanese |
-| http://localhost:8130/?all | Opens every chapter and all of EXTRA, without changing your own record |
-| http://localhost:8130/?plain | Simple menus instead of the game's animated windows. Fights are skipped and count as won |
+| http://localhost:8130/play?ja | Starts in Japanese |
+| http://localhost:8130/play?all | Opens every chapter and all of EXTRA, without changing your own record |
+| http://localhost:8130/play?plain | Simple menus instead of the game's animated windows. Fights are skipped and count as won |
 
 ## Keys
 
-The help in the game (H) lists all of them, also for a gamepad, whose buttons can be changed there.
+Controls on the front page lists all of them. So does the help in the game (H), also for a gamepad, whose buttons can be changed there.
 
 | In the story | |
 |---|---|
@@ -99,7 +99,7 @@ They need the game's files, too, and `data/packs` besides.
 | Folder | What is in it |
 |---|---|
 | `engine` | The story, the windows and the fights, without a screen |
-| `web` | The page: drawing, sound, input, menus |
+| `web` | The front page, and the game's page: drawing, sound, input, menus |
 | `formats` | Readers for the game's file formats |
 | `text` | The English text and pictures |
 | `test` | Tests, and pages that show single figures, scenes and windows |
@@ -108,7 +108,7 @@ They need the game's files, too, and `data/packs` besides.
 
 ## Known limits
 
-- Tried in Chrome, and in Safari on a simulated iPhone. Not tried in Firefox, on a real phone or with a real gamepad.
+- Tried in Chrome, and in Safari on a simulated iPhone (without the front page). Not tried in Firefox, on a real phone or with a real gamepad.
 - In long fights, fighters can end up some centimetres away from where the original has them.
 - Some of the deleted scenes have no picture, because the disc doesn't have it either.
 

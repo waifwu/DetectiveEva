@@ -1,0 +1,460 @@
+/*
+ * The front page. Direction: the title picture of the game (cg/997), as the game has it. Its four figures stand in their
+ * four panels like suspects in a line-up, and each is the way into a section.
+ * - Light: only what is chosen has any. The sky behind a figure turns ice blue, the figure stays black.
+ * - Lettering: white capitals with a hard shadow, and a blue glow on the chosen one, like the title menu (window 043).
+ * - File: the teal plate with cut corners and a pewter edge of the game's own windows (style.css has the same one).
+ * - No frames around what has the focus: it glows, as in the game.
+ */
+
+:root {
+  --night: #05090c;
+  --storm: #26363f;
+  --teal: #0c2a30;
+  --teal-high: #14424a;
+  --pewter: #8f9c92;
+  --ink: #f1f5ef;
+  --quiet: #b3c0b8;
+  --ice: #a5e6f6;
+  --glow: #2fb4e6;
+  --type: "Times New Roman", Times, "Liberation Serif", Tinos, serif;
+  --lineup: url("/en/tex/cg/997.png"); /* the figures. In the Japanese picture the logo hides their heads */
+  --light: radial-gradient(ellipse 85% 75% at 50% 30%, #aaa7a2, #83817d 55%, #35383a); /* grey: the blue is the sky's own */
+  --who: 0;
+  color-scheme: dark;
+}
+
+:root:lang(ja) { --type: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", "MS PMincho", serif; }
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+[hidden] { display: none !important; }
+
+/* Each text stands here twice. The switch is always in the other language. */
+:root:lang(en) .front [lang="ja"]:not(.switch),
+:root:lang(ja) .front [lang="en"]:not(.switch) { display: none; }
+
+body {
+  min-height: 100dvh;
+  background: var(--night);
+  color: var(--ink);
+  font: 1.125rem/1.55 var(--type);
+}
+
+:root:lang(ja) body { font-size: 1.0625rem; line-height: 1.8; }
+
+/* Beside the picture, on wide screens, its sky goes on: the same picture, as wide as the window and out of focus */
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -4rem;
+    background: var(--lineup) 50% / 100% 100%;
+    filter: blur(2.5rem) brightness(0.75) saturate(0.45);
+  }
+}
+
+/* Where the logo isn't in the middle of the window, its colours don't belong into the sky */
+.open .sky { background: linear-gradient(#1b2a33, var(--storm) 9rem, #141f26 60%, var(--night)); }
+.open .sky::before { content: none; }
+
+@media (max-aspect-ratio: 1/1) {
+  .sky { background: linear-gradient(#16222a, #2b3c46 18rem, #18242b 32rem, var(--night)); }
+  .sky::before { content: none; }
+}
+
+/* What can be chosen: the lettering of the title menu */
+.play, .suspects a {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-shadow: 0.05em 0.07em 0.08em #000, 0 0 0.3em rgb(0 0 0 / 0.7);
+  white-space: nowrap;
+}
+
+:root:lang(ja) :is(.play, .suspects a) { letter-spacing: 0.08em; }
+.play:focus, .suspects a:focus { outline: 0; }
+
+.play:hover,
+.suspects a:is(:hover, :focus-visible),
+.front:not(:has(.suspects a:is(:hover, :focus-visible), .switch:focus-visible)) .play {
+  text-shadow: 0 0 0.12em #fff, 0 0 0.3em var(--ice), 0 0 0.55em var(--glow), 0 0 0.9em var(--glow);
+}
+
+/* The four of them */
+.suspects a {
+  --i: 0;
+  --left: calc(5 / 640 * 100%);
+
+  &:nth-child(2) { --i: 1; }
+  &:nth-child(3) { --i: 2; }
+  &:nth-child(4) { --i: 3; }
+
+  /* Light on the sky behind the figure. What is black stays black */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--light);
+    mix-blend-mode: color-dodge;
+    mask-image: linear-gradient(transparent, #000 20%);
+    opacity: 0;
+    transition: opacity 0.25s;
+  }
+
+  &:is(:hover, :focus-visible)::before { opacity: 1; }
+}
+
+/* ---- The title picture ---- */
+
+:root:not(.open) {
+  .suspect, .back { display: none; }
+
+  .front {
+    position: relative;
+    isolation: isolate;
+    width: min(100vw, 100dvh * 4 / 3);
+    aspect-ratio: 4 / 3;
+    margin-inline: auto;
+    top: max(0px, (100dvh - 100vw * 3 / 4) / 2);
+    container-type: inline-size;
+  }
+
+  .title img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  }
+
+  .play {
+    position: absolute;
+    left: 50%;
+    top: 58%;
+    z-index: 1;
+    padding: 0.15em 0.6em;
+    font-size: 7cqw;
+    line-height: 1.1;
+    translate: -50% -50%;
+  }
+
+  .suspects a {
+    position: absolute;
+    left: calc((5 + 157.5 * var(--i)) / 640 * 100%);
+    top: calc(236 / 480 * 100%);
+    bottom: 0;
+    width: calc(157.5 / 640 * 100%);
+    display: grid;
+    place-items: end center;
+    padding-bottom: 9cqw;
+    font-size: 3cqw;
+    line-height: 1.2;
+
+    > span { position: relative; }
+  }
+
+  .foot {
+    position: absolute;
+    inset: auto 0 2cqw;
+    justify-content: center;
+    font-size: max(0.75rem, 1.5cqw);
+  }
+
+  .foot a { position: fixed; top: 1rem; right: 1.25rem; font-size: 1rem; }
+}
+
+.foot {
+  display: flex;
+  gap: 0.25rem 2.5em;
+  color: var(--quiet);
+  text-shadow: 0 1px 2px #000;
+}
+
+.foot a {
+  padding: 0.35rem 0.5rem;
+  color: var(--ink);
+  font-weight: 700;
+
+  &:is(:hover, :focus-visible) { outline: 0; text-shadow: 0 0 0.3em var(--ice), 0 0 0.7em var(--glow); }
+}
+
+/* The lights go along the row once, and end on PLAY */
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.open) .suspects a::before { animation: inspect 0.7s calc(0.35s + var(--i) * 0.28s) ease-out; }
+  :root:not(.open) .play { animation: arrive 0.6s 1.4s backwards ease-out; }
+}
+
+@keyframes inspect { 35% { opacity: 0.9; } }
+@keyframes arrive { from { opacity: 0; } }
+
+/* The Japanese logo is higher */
+:root:lang(ja):not(.open) .play { top: 61.5%; font-size: 5.5cqw; }
+
+/* ---- The same on a screen that is held upright: the logo, and the four in two rows ---- */
+
+@media (max-aspect-ratio: 1/1) {
+  :root:not(.open) {
+    .front {
+      top: 0;
+      width: min(100vw, max(26rem, 50dvh), 40rem);
+      min-height: 100dvh;
+      aspect-ratio: auto;
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      padding-top: 3rem;
+    }
+
+    .title img {
+      position: static;
+      display: block;
+      height: auto;
+      aspect-ratio: 640 / 250;
+      object-fit: cover;
+      object-position: top;
+      mask-image: linear-gradient(#000 88%, transparent), linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+      mask-composite: intersect;
+    }
+
+    .play {
+      position: static;
+      justify-self: center;
+      margin-block: 1rem 1.25rem;
+      font-size: clamp(2.5rem, 13cqw, 4.5rem);
+      translate: none;
+    }
+
+    .suspects {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-content: start;
+      gap: 0.25rem;
+      padding-inline: 0.25rem;
+    }
+
+    .suspects a {
+      --tall: 160; /* so many rows of the picture, from its row 247 on: over that is the logo */
+      position: relative;
+      inset: auto;
+      isolation: isolate;
+      width: auto;
+      aspect-ratio: 157 / var(--tall);
+      padding-bottom: 1rem;
+      background: var(--lineup) calc((5 + 157.5 * var(--i)) / 483 * 100%) calc(247 / (480 - var(--tall)) * 100%) / calc(640 / 157 * 100%) auto;
+      font-size: clamp(1.25rem, 5.6cqw, 2rem);
+    }
+
+    .foot { position: static; padding: 1rem; font-size: 0.8125rem; }
+    .foot a { position: absolute; top: 0.5rem; right: 0.75rem; }
+  }
+
+  /* On a long phone there is room for more of them */
+  @media (min-height: 50rem) { :root:not(.open) .suspects a { --tall: 185; } }
+
+  :root:lang(ja):not(.open) .title img { aspect-ratio: 640 / 268; }
+  :root:lang(ja):not(.open) .play { font-size: clamp(2.25rem, 11cqw, 4rem); }
+}
+
+/* ---- One of them, and the file ---- */
+
+.open {
+  scrollbar-gutter: stable;
+
+  .title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+  .front {
+    display: grid;
+    grid-template: "suspect play back" auto "suspect tabs tabs" auto "suspect file file" 1fr "suspect foot foot" auto / minmax(0, 30vw) minmax(0, 1fr) auto;
+    max-width: 90rem;
+    min-height: 100dvh;
+    margin-inline: auto;
+    padding: 1.25rem 1.5rem 0 0;
+  }
+
+  /* As high as the window. The figure stands on its lower edge */
+  .suspect {
+    grid-area: suspect;
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    margin-top: -1.25rem;
+    overflow: hidden;
+    isolation: isolate;
+
+    &::before, &::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      aspect-ratio: 157 / 238;
+      mask-image: linear-gradient(transparent 1%, #000 11%), linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+      mask-composite: intersect;
+    }
+
+    &::before { background: var(--lineup) calc((5 + 157.5 * var(--who)) / 483 * 100%) 100% / calc(640 / 157 * 100%) auto; }
+    &::after { background: var(--light); mix-blend-mode: color-dodge; }
+  }
+
+  .play { grid-area: play; justify-self: start; padding: 0.1em 0.3em; font-size: 2.5rem; line-height: 1.2; }
+  .back { grid-area: back; }
+  .foot { grid-area: foot; padding: 1rem 0.5rem 1.25rem; font-size: 0.875rem; align-items: center; }
+  .foot a { margin-left: auto; font-size: 1rem; }
+
+  /* The four are the tabs of the file now */
+  .suspects {
+    grid-area: tabs;
+    display: flex;
+    gap: 0.25rem;
+    margin-top: 0.75rem;
+  }
+
+  .suspects a {
+    --cut: 0.7rem;
+    position: relative;
+    padding: 0.45rem clamp(0.9rem, 1.6vw, 1.4rem) 0.4rem clamp(0.7rem, 1.3vw, 1.1rem);
+    background: #0a1c21;
+    clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%);
+    color: var(--quiet);
+    font-size: clamp(0.9rem, 0.5rem + 1vw, 1.125rem);
+    text-shadow: none;
+
+    &::before { content: none; }
+    &:is(:hover, :focus-visible) { color: #fff; text-shadow: 0 0 0.3em var(--ice), 0 0 0.7em var(--glow); }
+    &[aria-current="true"] { background: linear-gradient(#d5ddd3, var(--pewter)); color: #06242b; text-shadow: none; }
+  }
+}
+
+.back {
+  align-self: center;
+  padding: 0.35rem 0.6rem;
+  font-weight: 700;
+
+  &:is(:hover, :focus-visible) { outline: 0; text-shadow: 0 0 0.3em var(--ice), 0 0 0.7em var(--glow); }
+}
+
+.file {
+  --cut: 1.5rem;
+  --shape: polygon(0 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%);
+  grid-area: file;
+  position: relative;
+  isolation: isolate;
+  padding: 2rem clamp(1.25rem, 3vw, 2.75rem) 2.5rem;
+  background: linear-gradient(165deg, #d5ddd3, #66736c 40%, #9aa79c);
+  clip-path: var(--shape);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    z-index: -1;
+    background: linear-gradient(var(--teal-high), var(--teal) 22rem);
+    clip-path: var(--shape);
+  }
+
+  section::after { content: ""; display: block; clear: both; }
+
+  h2 { margin-bottom: 0.6em; font-size: clamp(2rem, 1.2rem + 2vw, 3rem); line-height: 1.1; }
+  h2:focus { outline: 0; }
+  h3 { margin: 1.6em 0 0.3em; color: var(--ice); font-size: 1.375rem; line-height: 1.25; }
+  p, ul { max-width: 38rem; }
+  p + p { margin-top: 0.8em; }
+}
+
+.lead { font-size: 1.3125rem; line-height: 1.45; }
+.rights { margin-top: 2em !important; color: var(--quiet); font-size: 1rem; }
+
+.scene {
+  float: right;
+  width: min(42%, 22rem);
+  height: auto;
+  margin: 0.25rem 0 1rem 2rem;
+  clip-path: polygon(1rem 0, 100% 0, 100% calc(100% - 1rem), calc(100% - 1rem) 100%, 0 100%, 0 1rem);
+}
+
+.file [data-name="about"] li {
+  position: relative;
+  padding-left: 1.25em;
+
+  & + li { margin-top: 0.35em; }
+  &::before { content: ""; position: absolute; left: 0.1em; top: 0.5em; width: 0.5em; height: 0.5em; background: var(--pewter); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+}
+
+/* Controls */
+
+.keys { margin-top: 1.75rem; columns: 24rem; column-gap: 3rem; }
+.keys table { width: 100%; margin-bottom: 2rem; border-collapse: collapse; break-inside: avoid; }
+.keys caption { padding-bottom: 0.4rem; color: var(--ice); font-size: 1.375rem; font-weight: 700; text-align: left; }
+.keys :is(th, td) { padding: 0.35rem 0; vertical-align: top; line-height: 1.4; }
+.keys th { width: 10.5rem; padding-right: 0.75rem; font-weight: 400; text-align: left; }
+.keys tr + tr :is(th, td) { border-top: 1px solid rgb(143 156 146 / 0.3); }
+
+kbd {
+  display: inline-block;
+  min-width: 1.9em;
+  padding: 0.05em 0.45em;
+  background: linear-gradient(#e4e9e1, #a9b4aa);
+  clip-path: polygon(0.3em 0, 100% 0, 100% calc(100% - 0.3em), calc(100% - 0.3em) 100%, 0 100%, 0 0.3em);
+  color: #10262b;
+  font: 700 0.9375em/1.5 var(--type);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Play more */
+
+.file .games {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
+  gap: 1.75rem 1.5rem;
+  max-width: none;
+  margin-top: 1.5rem;
+}
+
+.games a { display: block; line-height: 1.35; }
+.games img { display: block; width: 100%; height: auto; margin-bottom: 0.6rem; filter: brightness(0.82); transition: filter 0.2s; clip-path: polygon(0.9rem 0, 100% 0, 100% calc(100% - 0.9rem), calc(100% - 0.9rem) 100%, 0 100%, 0 0.9rem); }
+.games strong { display: block; font-size: 1.25rem; }
+.games span { display: block; color: var(--quiet); font-size: 1rem; }
+
+.games a:is(:hover, :focus-visible) {
+  outline: 0;
+
+  img { filter: brightness(1.12); }
+  strong { text-shadow: 0 0 0.3em var(--ice), 0 0 0.7em var(--glow); }
+}
+
+/* A narrow screen: the figure is a band above the file */
+@media (max-width: 52rem) {
+  .open {
+    .front {
+      grid-template: "play back" auto "tabs tabs" auto "file file" 1fr "foot foot" auto / minmax(0, 1fr) auto;
+      padding: 0.5rem 0.5rem 0;
+    }
+
+    .suspect {
+      grid-area: 1 / 1 / 3 / -1;
+      position: relative;
+      height: 11rem;
+      margin: -0.5rem -0.5rem 0;
+      mask-image: linear-gradient(#000 60%, transparent);
+
+      &::before, &::after { inset: -2rem 0 auto; width: 17rem; margin-inline: auto; }
+    }
+
+    .play, .back, .suspects { position: relative; z-index: 1; }
+    .back { align-self: start; margin-top: 0.4rem; }
+    .suspects { align-self: end; margin-top: 3.5rem; }
+    .suspects a { flex: 1 1 auto; padding: 0.55rem 0.5rem 0.5rem; font-size: clamp(0.8125rem, 3.4vw, 1.125rem); letter-spacing: 0; text-align: center; }
+    .file { padding: 1.5rem 1.1rem 2.25rem; }
+    .scene { float: none; display: block; width: 100%; margin: 0 0 1.25rem; }
+    .keys th { width: 7.5rem; }
+  }
+}
+
+::view-transition-group(suspect) { animation-duration: 0.45s; }

@@ -40,6 +40,7 @@ const TYPES = {
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.png': 'image/png',
+  '.jpg': 'image/jpeg',
   '.flac': 'audio/flac',
   '.opus': 'audio/ogg',
   '.webm': 'audio/webm',
@@ -101,6 +102,10 @@ async function respond(request, response) {
     return;
   }
   if (pathname === '/') {
+    response.writeHead(200, { 'content-type': TYPES['.html'], 'cache-control': 'no-cache' }).end(await readFile(join(FOLDERS.web, 'front.html')));
+    return;
+  }
+  if (pathname === '/play') {
     const page = withPreloads(await readFile(join(FOLDERS.web, 'index.html'), 'utf8'), { isEnglish: !searchParams.has('ja') });
     response.writeHead(200, { 'content-type': TYPES['.html'], 'cache-control': 'no-cache' }).end(page);
     return;

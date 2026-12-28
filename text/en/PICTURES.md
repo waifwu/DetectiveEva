@@ -1,6 +1,6 @@
 # English pictures
 
-The server lists the PNGs under `pictures/` each time the page loads. The [English game](http://localhost:8130/) uses those files. [Japanese mode](http://localhost:8130/?ja) reads the extracted game files directly. Both use the same saves.
+The server lists the PNGs under `pictures/` each time the page loads. The [English game](http://localhost:8130/play) uses those files. [Japanese mode](http://localhost:8130/play?ja) reads the extracted game files directly. Both use the same saves.
 
 The scene lettering adds 20 event pictures, 26 backgrounds, two portraits, one menu sheet and 23 model textures. The gallery also has four matching thumbnails for pictures 128, 142, 313 and 316.
 
