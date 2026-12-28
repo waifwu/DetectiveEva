@@ -1,11 +1,8 @@
-# The program and its English text and pictures are kept here. The game's own files are copyrighted.
-/*
-!/.gitignore
-!/rewrite/
-/rewrite/research/decompiled/
+# Decompiled code of the original game
+/research/decompiled/
 
 # Leftovers of test runs
-/rewrite/output/
-/rewrite/t/
-/rewrite/.playwright-cli/
+/output/
+/t/
+/.playwright-cli/
 .DS_Store
