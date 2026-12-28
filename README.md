@@ -114,4 +114,4 @@ They need the game's files, too, and `data/packs` besides.
 
 ## Rights
 
-The game, its story, art, sound and characters belong to their owners. The English text and pictures in `text/en` are based on them. three.js is under the MIT licence, see [`web/vendor/three/LICENSE`](web/vendor/three/LICENSE).
+The game, its story, art, sound and characters belong to their owners. The English text and pictures in `text/en` are based on them, and so is the icon in `web/icon`, which is drawn from the game's own save icon. three.js is under the MIT licence, see [`web/vendor/three/LICENSE`](web/vendor/three/LICENSE).

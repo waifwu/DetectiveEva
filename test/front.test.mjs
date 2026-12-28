@@ -53,6 +53,19 @@ test('its pictures and files are all there', () => {
   for (const image of all(html, /(<img[^>]*>)/g)) assert.match(image, /width="\d+" height="\d+" alt="/);
 });
 
+test('the front page and the game have the same icons, in the sizes they name', () => {
+  const iconsOf = (page) => all(page, /(<link rel="(?:icon|apple-touch-icon)"[^>]*>)/g);
+  const icons = iconsOf(html);
+  assert.deepEqual(iconsOf(read('../web/index.html')), icons);
+  assert.equal(icons.length, 3);
+  for (const icon of icons) {
+    const [, name, size] = icon.match(/href="\/web\/icon\/(\w+-(\d+)\.png)"/);
+    const png = readFileSync(join(FOLDERS.web, 'icon', name));
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [Number(size), Number(size)], name);
+    assert.ok(!icon.includes('sizes') || icon.includes(`sizes="${size}x${size}"`), icon);
+  }
+});
+
 test('the pages of the help with keys have what the table of the controls needs', () => {
   const pages = PAGES.filter(({ lines }) => lines.every(({ keys }) => keys));
   assert.equal(pages.length, 3);
