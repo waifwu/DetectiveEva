@@ -583,4 +583,13 @@ test('the program', async (t) => {
     assert.match(text, /1 model,[^]*Failed: chr\/305/);
     assert.deepEqual(readdirSync(join(folder, 'some', 'chr')), ['306.glb']);
   });
+
+  await t.test('leaves no half file behind when it can not write a model', () => {
+    const place = join(folder, 'taken');
+    mkdirSync(join(place, 'win', '051.glb', 'something'), { recursive: true }); // so nothing can take its name
+    const { status, text } = run('win/051', '--out', place, ...game);
+    assert.equal(status, 1);
+    assert.match(text, /win\/051 {2}failed: /);
+    assert.deepEqual(readdirSync(join(place, 'win')), ['051.glb']);
+  });
 });

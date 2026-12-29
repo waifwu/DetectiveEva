@@ -60,7 +60,7 @@ export class StripedAngelMind extends ComputerMind {
       fight: { update: (dt) => this.#fight(dt) },
       decide: { update: () => this.#decide() },
       feeler: { enter: () => this.stand(), update: () => this.#reachOut(), exit: () => this.#takeFeelerIn() },
-      suck: { enter: () => { this.#hasThrown = false; }, update: (dt) => this.#suck(dt) },
+      suck: { enter: () => { this.#hasThrown = false; }, update: (dt) => this.#suck(dt), exit: () => this.#letGo() },
       house: { enter: () => this.#faceHouse(), update: () => this.#suckHouse() },
       change: { enter: () => this.#change(), update: () => this.#waitForCloud() },
       flee: { enter: () => this.#runOff(), update: () => this.#flee() },
@@ -319,6 +319,15 @@ export class StripedAngelMind extends ComputerMind {
       this.#nextBlow = PERIOD;
       this.#steppedBack = false;
     }
+  }
+
+  /**
+   * The original has nothing here. If a car that she has thrown hits it now and it runs away, she stays without her mind
+   * there for good.
+   */
+  #letGo() {
+    this.owner.hasVictim = false;
+    if (this.target) this.target.mindOff = false;
   }
 
   /** She hangs in front of it, and comes to the right distance. */

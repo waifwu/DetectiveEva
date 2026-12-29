@@ -441,6 +441,19 @@ test('a line on its way begins anew in the other language, and what stands there
   runUntil(story, () => story.variables.number(41) === 6);
 });
 
+test('a line that came at once is typed when it begins anew', () => {
+  const text = 'What is that thing over there, and why in the world is it coming straight at us, so fast and in broad daylight?';
+  useTexts(book({ [placeOf(LINE, '……')]: text }));
+  const { story } = tell(LINE);
+  runUntil(story, () => story.window.lines.join('').length === 4);
+  story.press();
+  runUntil(story, () => story.window.waiting); // before it moves up
+  useTexts(null);
+  story.changeLanguage();
+  story.update();
+  assert.equal(story.window.lines.join('').length, 1);
+});
+
 test('a line changes its language at any step without losing its place in the script', () => {
   const en = book({ [placeOf(LINE, '……')]: '...What is that over there?' });
   for (let steps = 1; steps < 200; steps += 7) {

@@ -483,36 +483,38 @@
   #settings-form label { grid-template-columns: 1fr; gap: 0.25rem; }
 }
 
-/* Upright phones: menus go under the picture, at a size a thumb can use. */
+/* Upright phones: menus go under the picture, at a size a thumb can use. Where the page lies there is no room under it. */
 @media (max-width: 40rem) and (orientation: portrait) {
-  .menu { position: static; width: auto; aspect-ratio: auto; padding: 0.5rem; font-size: 1.05rem; --px: 0.8px; }
-  .menu:empty { padding: 0; } /* or a window that is nearly square would scroll */
-  .menu > *, .choices.starts { position: static; translate: none; width: auto; max-width: none; max-height: none; }
-  .menu button { min-height: 48px; }
-  .files, .evidence { grid-template-columns: 1fr; }
-  .files .list { max-height: 14rem; }
-  .files .list button, .files .text, .evidence p, .looking-tools { font-size: 1rem; }
-  .card h2 { font-size: 1.2rem; }
-  .card > p, .card .row button { font-size: 1rem; }
-  .files img, .evidence img { width: 9rem; }
-  .title button { font-size: 1.4rem; }
-  .game-over { gap: 1rem; padding: 1rem 0; overflow-x: clip; }
-  .rights { font-size: 0.8rem; }
-  .extras { display: grid; }
-  .extra, .viewer { position: static; padding: 0.6rem; }
-  .extra .top button, #gallery :is(.caption, .count), .viewer { font-size: 1rem; }
-  .extras > .notice { position: static; translate: none; width: auto; max-width: none; margin-top: 0.6rem; }
-  .extra .top { flex-wrap: wrap; gap: 0.5rem; }
-  #gallery { grid-template: auto auto auto / 1fr 1fr; }
-  #gallery .caption { grid-area: 1 / 1 / 2 / 3; padding-right: 4rem; }
-  #gallery .count { grid-area: 1 / 1 / 2 / 3; }
-  #gallery .grid { grid-area: 2 / 1 / 3 / 3; }
-  #gallery .before { grid-area: 3 / 1; }
-  #gallery .after { grid-area: 3 / 2; }
-  #gallery .turn { min-height: 48px; }
-  .tunes { grid-auto-flow: row; grid-template: none; }
-  .tunes button { font-size: 1rem; min-height: 48px; white-space: normal; }
-  .pieces button { font-size: 1rem; min-height: 48px; }
-  .pieces h2 { font-size: 1.1rem; }
-  .viewer { flex-wrap: wrap; justify-content: center; }
+  :where(:root:not(.turned)) {
+    .menu { position: static; width: auto; aspect-ratio: auto; padding: 0.5rem; font-size: 1.05rem; --px: 0.8px; }
+    .menu:empty { padding: 0; } /* or a window that is nearly square would scroll */
+    .menu > *, .choices.starts { position: static; translate: none; width: auto; max-width: none; max-height: none; }
+    .menu button { min-height: 48px; }
+    .files, .evidence { grid-template-columns: 1fr; }
+    .files .list { max-height: 14rem; }
+    .files .list button, .files .text, .evidence p, .looking-tools { font-size: 1rem; }
+    .card h2 { font-size: 1.2rem; }
+    .card > p, .card .row button { font-size: 1rem; }
+    .files img, .evidence img { width: 9rem; }
+    .title button { font-size: 1.4rem; }
+    .game-over { gap: 1rem; padding: 1rem 0; overflow-x: clip; }
+    .rights { font-size: 0.8rem; }
+    .extras { display: grid; }
+    .extra, .viewer { position: static; padding: 0.6rem; }
+    .extra .top button, #gallery :is(.caption, .count), .viewer { font-size: 1rem; }
+    .extras > .notice { position: static; translate: none; width: auto; max-width: none; margin-top: 0.6rem; }
+    .extra .top { flex-wrap: wrap; gap: 0.5rem; }
+    #gallery { grid-template: auto auto auto / 1fr 1fr; }
+    #gallery .caption { grid-area: 1 / 1 / 2 / 3; padding-right: 4rem; }
+    #gallery .count { grid-area: 1 / 1 / 2 / 3; }
+    #gallery .grid { grid-area: 2 / 1 / 3 / 3; }
+    #gallery .before { grid-area: 3 / 1; }
+    #gallery .after { grid-area: 3 / 2; }
+    #gallery .turn { min-height: 48px; }
+    .tunes { grid-auto-flow: row; grid-template: none; }
+    .tunes button { font-size: 1rem; min-height: 48px; white-space: normal; }
+    .pieces button { font-size: 1rem; min-height: 48px; }
+    .pieces h2 { font-size: 1.1rem; }
+    .viewer { flex-wrap: wrap; justify-content: center; }
+  }
 }

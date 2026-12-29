@@ -54,8 +54,8 @@ export class Pictures {
         Object.assign(handle, { image, ready: true, missing: false, width: image.naturalWidth, height: image.naturalHeight });
       },
       () => {
-        if (handle.address !== address || (handle.ready && !handle.missing)) return;
-        Object.assign(handle, { ready: true, missing: true });
+        if (handle.address !== address) return;
+        if (!handle.ready) Object.assign(handle, { ready: true, missing: true }); // or the one in the other language stays
         if (this.handles.get(handle.path) === handle) this.handles.delete(handle.path); // the next one to ask tries again
       },
     );

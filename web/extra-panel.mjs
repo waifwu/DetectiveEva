@@ -28,7 +28,10 @@ export class ExtraPanel {
     this.music = music;
     this.voice = voice;
     this.playCut = playCut;
-    this.leave = leave;
+    this.leave = () => {
+      voice(null);
+      leave();
+    };
     this.page = 0;
     this.pages = pagesOf(extras.gallery, PER_PAGE);
     /** The picture now filling the screen, an `Enlarged`, or null. */
@@ -195,7 +198,7 @@ export class ExtraPanel {
     this.viewedFrom.focus();
   }
 
-  /** Once a frame while a picture is up: its size is known only once it has loaded. */
+  /** Every step while a picture is up: its size is known only once it has loaded. */
   update() {
     const { viewing } = this;
     if (!viewing) return;

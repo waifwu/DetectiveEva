@@ -14,6 +14,8 @@ import { TITLE_MUSIC } from '../engine/title.mjs';
 
 const MENU_GUARD = 250; // ms in which a click meant for the last line can't pick from a new menu
 const GAME_OVER_GUARD = 1900; // until its lettering is half there; the original waits 6 seconds
+/** A button that can get the focus: those of the shelves of EXTRA are hidden while a picture is up. */
+const USABLE = 'button:enabled:not([hidden], [hidden] *)';
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 export class PlainMenus {
@@ -177,8 +179,9 @@ export class PlainMenus {
 
   // Input
 
-  /** Every step: the arrow keys move the point that is examined. */
+  /** Every step. The arrow keys move the point that is examined. */
   update() {
+    this.extra?.update();
     if (!this.look || !this.#held.size) return;
     const pushed = (key) => (this.#held.has(key) ? LOOK_SPEED : 0);
     this.look.move(pushed('ArrowRight') - pushed('ArrowLeft'), pushed('ArrowDown') - pushed('ArrowUp'));
@@ -212,7 +215,7 @@ export class PlainMenus {
     if (this.look) return this.#keyOnPicture(key, onButton);
     if (this.#shown === 'extra' && this.extra.key(event)) return true;
     if (key.startsWith('Arrow')) {
-      if (!this.#menu.querySelector('button:enabled')) return false;
+      if (!this.#menu.querySelector(USABLE)) return false;
       // After a panel closed, an arrow key goes back into the menu.
       if (this.#menu.contains(onButton)) this.#moveFocus(onButton, key);
       else focusFirst(this.#menu);
@@ -244,7 +247,7 @@ export class PlainMenus {
   #moveFocus(from, key) {
     const group = from.closest('.list, .row, .choices, .commands, .title, .notice, .viewer');
     if (!group) return;
-    const all = [...group.querySelectorAll('button:enabled')];
+    const all = [...group.querySelectorAll(USABLE)];
     const step = { ArrowDown: 1, ArrowUp: -1 }[key];
     if (step) all[(all.indexOf(from) + step + all.length) % all.length].focus();
     else if (group.matches('.list') && key === 'ArrowRight') this.#menu.querySelector('.row button').focus();
@@ -257,7 +260,7 @@ export class PlainMenus {
 
 /** Focuses the menu's main button. A long list scrolls to it; the page stays put. */
 function focusFirst(menu) {
-  const button = menu.querySelector('[data-first]') ?? menu.querySelector('button:enabled');
+  const button = menu.querySelector('[data-first]:not([hidden] *)') ?? menu.querySelector(USABLE);
   button?.focus({ preventScroll: true });
   const list = button?.closest('.list');
   if (!list) return;

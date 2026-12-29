@@ -114,7 +114,6 @@ let open = null; // the link of the section that is open
 let hasStarted = false; // a page that opens with a section shows it at once
 
 function show(link) {
-  open = link;
   root.classList.toggle('open', Boolean(link));
   byId('file').hidden = !link;
   for (const section of sections) section.hidden = !link || section.dataset.name !== nameOf(link);
@@ -127,6 +126,7 @@ function show(link) {
 async function change(link) {
   if (link === open) return;
   const last = open;
+  open = link; // not only once it shows: the browser tells of one step twice, as popstate and as hashchange
   if (!document.startViewTransition || calm.matches || (link && last) || !hasStarted) show(link);
   else {
     const row = link ?? last;

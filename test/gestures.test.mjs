@@ -149,3 +149,35 @@ test('on a page that lies on its side everything goes by the picture', (t) => {
   lift();
   assert.deepEqual(calls, ['pause']);
 });
+
+test('a finger that has been held makes no stroke any more', (t) => {
+  const { calls, send, wait, lift } = setUp(t);
+  send('pointerdown', [200, 100]);
+  wait(500);
+  send('pointermove', [205, 180]);
+  lift();
+  assert.deepEqual(calls, ['skip', 'read']);
+});
+
+test('the mouse clicks at once after a finger whose click never came', (t) => {
+  const { calls, send, lift } = setUp(t);
+  send('pointerdown', [200, 100]);
+  send('pointermove', [205, 180]);
+  send('pointercancel');
+  send('pointerdown', [200, 100], { pointerType: 'mouse' });
+  lift();
+  assert.deepEqual(calls, ['pause', 'pointerup', 'click']);
+});
+
+test('a finger that lifted beside the picture is not held when the next one comes', (t) => {
+  const { calls, send, wait, lift } = setUp(t);
+  send('pointerdown', [200, 100]);
+  wait(300);
+  send('pointerdown', [200, 100], { pointerId: 2 });
+  wait(300);
+  assert.deepEqual(calls, []);
+  send('pointerup', [200, 100], { pointerId: 2 });
+  send('click');
+  wait(1000);
+  assert.deepEqual(calls, ['pointerup', 'click']);
+});

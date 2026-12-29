@@ -5,7 +5,7 @@
 import { Window, WindowSet } from '../../engine/windows.mjs';
 import { CLICK_VOLUME } from './choice.mjs';
 
-const PATIENCE = 300; // pictures without the graphics card until it counts as gone for good
+const PATIENCE = 300; // steps without the graphics card until it counts as gone for good
 const SETTLING = 3; // steps in which a screen that opens at once gets its windows and what can be chosen
 
 /**
@@ -199,7 +199,9 @@ export class Desk {
   /** 60 times a second, after the story's own step, and also while that stands still. */
   update() {
     if (!this.#ready || !this.working) return;
+    this.#dark = this.#view.lost ? this.#dark + 1 : 0;
     this.#dare(() => {
+      if (this.#dark > PATIENCE) throw new Error('the graphics card is gone');
       this.#windows.update();
       for (const { n, missing } of this.#windows) if (missing) throw new Error(`files of window ${n} are missing`);
       for (const screen of [...this.#screens]) if (screen.isOpen) screen.update();
@@ -209,11 +211,7 @@ export class Desk {
   /** Once for every picture. */
   draw() {
     if (!this.working) return;
-    this.#dark = this.#view.lost ? this.#dark + 1 : 0;
-    this.#dare(() => {
-      if (this.#dark > PATIENCE) throw new Error('the graphics card is gone');
-      this.#view.draw(this.#windows, this.soft);
-    });
+    this.#dare(() => this.#view.draw(this.#windows, this.soft));
   }
 
   /**

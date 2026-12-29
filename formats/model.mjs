@@ -286,7 +286,7 @@ export function readModel(data) {
     else if (type === CHUNK.groupEnd) name = '';
     else if (type === CHUNK.clump) model.clumps.push(readClump(body, name));
     else if (type === CHUNK.world) model.worlds.push(readWorld(body, name));
-    else if (type === CHUNK.uvAnimations) model.uvAnimations = new Reader(file.view, start, end).bytes(end - start);
+    else if (type === CHUNK.uvAnimations) model.uvAnimations = new Reader(file.view, start, end).bytes(end - start).slice();
   }
   return model;
 }

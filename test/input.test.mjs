@@ -167,3 +167,18 @@ test('without a big text a key that means nothing in the fight is left to the pa
   assert.deepEqual(await pressInFight('bow', { key: 'x', code: 'KeyX' }), { heard: [], isKept: false });
   assert.deepEqual(await pressInFight('fight', SPACE, { frozen: false }), { heard: [['type', 'Space']], isKept: true });
 });
+
+test('the right button of the mouse goes back over a plain menu, too, but leaves the words of an error alone', async () => {
+  const elements = {};
+  globalThis.document = { getElementById: (id) => (elements[id] ??= new EventTarget()), querySelector: () => null };
+  const { desk } = await makeDesk();
+  const keys = [];
+  const game = { desk, problem: null, isFighting: false, menus: {}, plain: { key: ({ key }) => keys.push(key) } };
+  new Input(game);
+  const clickRight = (id) => !elements[id].dispatchEvent(Object.assign(new Event('contextmenu', { cancelable: true }), { pointerType: 'mouse' }));
+  assert.deepEqual([clickRight('screen'), clickRight('menu')], [true, true]);
+  assert.deepEqual(keys, ['Escape', 'Escape']);
+  game.problem = 'The game stopped.';
+  assert.equal(clickRight('menu'), false);
+  assert.equal(keys.length, 2);
+});

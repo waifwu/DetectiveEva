@@ -51,6 +51,18 @@ test('every model decodes', () => {
   for (const { path, model } of MODELS) assert.ok(model.clumps.length + model.worlds.length, path);
 });
 
+test('a model does not hold on to the whole file that it was read from', () => {
+  const buffersIn = (value, found = new Set()) => {
+    if (ArrayBuffer.isView(value)) found.add(value.buffer);
+    else if (value && typeof value === 'object') for (const part of Object.values(value)) buffersIn(part, found);
+    return found;
+  };
+  for (const path of FILES.filter((_, i) => MODELS[i].model.uvAnimations)) {
+    const file = read(path);
+    assert.ok(!buffersIn(readModel(file)).has(file.buffer), path);
+  }
+});
+
 test('all numbers are numbers and all lists fit together', () => {
   for (const { at, geometry } of MESHES) {
     const { positions, normals, uvs, colors, indices, groups, materials } = geometry;

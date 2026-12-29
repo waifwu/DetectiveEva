@@ -416,7 +416,10 @@ test('without the windows the page is told once, whatever is open', async (t) =>
       page.run(20);
       spoil(page);
       page.run(5);
-      for (let i = 0; i < 400; i += 1) page.desk.draw();
+      for (let i = 0; i < 400; i += 1) {
+        page.run();
+        page.desk.draw();
+      }
     });
     same(page.desk.active, null);
     assert.deepEqual([page.desk.working, page.shown(), page.takeSounds()], [false, [], ['plain']]);
@@ -438,6 +441,19 @@ test('without the windows the page is told once, whatever is open', async (t) =>
     desk.open(new Unopened());
   }), /not open/);
   assert.match(await withList({ files: new Assets(() => null) }, () => {}), /window 40/);
+});
+
+test('the graphics card has as long to come back on a screen that draws more often', async () => {
+  const page = await makeDesk();
+  page.view.lost = true;
+  for (let i = 0; i < 280; i += 1) {
+    page.run();
+    for (let k = 0; k < 4; k += 1) page.desk.draw(); // 240 times a second
+  }
+  page.view.lost = false;
+  page.run(300);
+  page.desk.draw();
+  assert.equal(page.desk.working, true);
 });
 
 test('plain from the start: asked for, not possible, or without its pictures', async (t) => {

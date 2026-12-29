@@ -85,18 +85,21 @@ export class TouchPad {
     const release = () => {
       if (code !== GRAB || this.#latch.release()) letGo();
     };
+    const press = () => {
+      if (code === GRAB) this.#latch.press();
+      button.classList.add('down');
+      this.#keys.press(code);
+    };
     if (code === GRAB) this.#grab = letGo;
     button.addEventListener('pointerdown', (event) => {
       event.preventDefault();
-      if (code === GRAB) this.#latch.press();
       button.setPointerCapture(event.pointerId); // or a finger that slides off would never let go
-      button.classList.add('down');
-      this.#keys.press(code);
+      press();
     });
     for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) button.addEventListener(type, release);
     button.addEventListener('click', ({ detail }) => { // from the keyboard or a screen reader: a short press
       if (detail) return;
-      this.#keys.press(code);
+      press();
       setTimeout(release, 100);
     });
     return button;

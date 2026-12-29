@@ -77,6 +77,8 @@ public class MainActivity extends Activity {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::back);
         }
+        String language = getPreferences(MODE_PRIVATE).getString("language", null);
+        if (language != null) words = wordsIn(language); // an update may be found before the page has said it again
         updater = new Updater(this);
         updater.look();
     }
@@ -120,9 +122,8 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void speak(String language) {
             runOnUiThread(() -> {
-                Configuration configuration = new Configuration(getResources().getConfiguration());
-                configuration.setLocale(Locale.forLanguageTag(language));
-                words = createConfigurationContext(configuration);
+                getPreferences(MODE_PRIVATE).edit().putString("language", language).apply();
+                words = wordsIn(language);
             });
         }
 
@@ -135,6 +136,12 @@ public class MainActivity extends Activity {
                 if (!start(pick, SAVE)) finishExport(R.string.not_saved);
             });
         }
+    }
+
+    private Context wordsIn(String language) {
+        Configuration configuration = new Configuration(getResources().getConfiguration());
+        configuration.setLocale(Locale.forLanguageTag(language));
+        return createConfigurationContext(configuration);
     }
 
     String say(int id, Object... values) {
