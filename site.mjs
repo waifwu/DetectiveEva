@@ -51,6 +51,9 @@ const filesIn = (folder) => readdirSync(folder, { recursive: true }).filter((nam
 /** The names of the 3D files. The program asks for some that the disc doesn't have, and the page needn't. */
 const list3D = () => KINDS_3D.flatMap((kind) => filesIn(join(FOLDERS['3d'], kind)).map((name) => `${kind}/${name}`));
 
+/** What tools/opus.mjs makes the music and the voices out of. It stays beside them, and the game doesn't play it. */
+const isSource = (address) => /^\/audio\/(music|voice)\/.*\.flac$/.test(address);
+
 const asJson = (data) => Buffer.from(JSON.stringify(data));
 
 /** What is made anew each time it is asked for, so that a change shows as soon as the page is loaded again. By address. */
@@ -79,7 +82,10 @@ export function listFiles() {
   for (const [folder, root] of Object.entries(FOLDERS)) {
     if (folder === 'test') continue;
     const names = folder === '3d' ? list3D() : filesIn(root);
-    for (const name of names) if (extname(name) !== '.html') files.set(`/${folder}/${name}`, join(root, name));
+    for (const name of names) {
+      const address = `/${folder}/${name}`;
+      if (extname(name) !== '.html' && !isSource(address)) files.set(address, join(root, name));
+    }
   }
   return files;
 }

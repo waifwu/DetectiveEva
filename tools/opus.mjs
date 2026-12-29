@@ -38,7 +38,7 @@ const convert = ({ from, to, rate, container }) => new Promise((resolve, reject)
   ], { stdio: ['ignore', 'ignore', 'inherit'] });
   ffmpeg.on('error', reject);
   ffmpeg.on('close', (code) => {
-    if (code) {
+    if (code !== 0) { // null if something has killed it
       rmSync(part, { force: true });
       reject(new Error(`ffmpeg couldn't convert ${from}`));
       return;

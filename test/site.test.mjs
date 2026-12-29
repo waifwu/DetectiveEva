@@ -1,12 +1,14 @@
 // The copy of the site for Cloudflare Pages, and how the music plays from a server that gives only whole files.
 
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import fs, { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { syncBuiltinESMExports } from 'node:module';
+import { tmpdir } from 'node:os';
+import path, { join } from 'node:path';
 import { test } from 'node:test';
 
 import { pageModules } from '../preloads.mjs';
-import { HERE, listFiles } from '../site.mjs';
+import { FOLDERS, HERE, listFiles, readData } from '../site.mjs';
 import { LIMITS, plan, problems } from '../tools/cloudflare.mjs';
 import { createAssets } from './assets.mjs';
 import { listScripts, readScript } from './files.mjs';
@@ -36,6 +38,37 @@ test('both pages, the program and the data are in it, and nothing that is only f
   for (const name of ['scripts', 'extras', '3d', 'english', 'spanish']) assert.ok(JSON.parse(textOf(`/${name}.json`)), name);
   for (const name of copy.keys()) assert.doesNotMatch(name, /^\/(test|tools|research)\/|\.DS_Store|\/(front|index)\.html$(?<!^\/index\.html)/);
   assert.doesNotMatch([...copy.values()].filter(({ data }) => data).map(({ data }) => data.toString()).join('\n'), /\/Users\//);
+});
+
+test('the FLACs that tools/opus.mjs leaves beside the music and the voices stay out of it', (t) => {
+  const audio = mkdtempSync(join(tmpdir(), 'detective-test-'));
+  const real = FOLDERS.audio;
+  t.after(() => {
+    FOLDERS.audio = real;
+    rmSync(audio, { recursive: true, force: true });
+  });
+  FOLDERS.audio = audio;
+  for (const folder of ['music', 'voice', 'sfx', 'battle_sfx']) mkdirSync(join(audio, folder));
+  for (const name of ['music/01.flac', 'music/01.webm', 'voice/a.flac', 'voice/a.opus', 'voice/b.opus.part', 'sfx/a001.flac', 'battle_sfx/b001.flac']) writeFileSync(join(audio, name), '');
+  const names = [...listFiles().keys()].filter((address) => address.startsWith('/audio/'));
+  assert.deepEqual(names.toSorted(), ['/audio/battle_sfx/b001.flac', '/audio/music/01.webm', '/audio/sfx/a001.flac', '/audio/voice/a.opus']);
+});
+
+test('the scripts have the same names if the site is made on Windows', (t) => {
+  const here = Object.keys(JSON.parse(readData()['/scripts.json']));
+  assert.ok(here.includes('adv/00/01'));
+  const { sep } = path;
+  const { readdirSync } = fs;
+  t.after(() => {
+    Object.assign(path, { sep });
+    Object.assign(fs, { readdirSync });
+    syncBuiltinESMExports();
+  });
+  path.sep = '\\';
+  fs.readdirSync = (...folder) => readdirSync(...folder).map((name) => name.replaceAll(sep, '\\'));
+  syncBuiltinESMExports(); // for those who import them by name
+  assert.deepEqual(listScripts('adv').filter((name) => name.includes('\\')), []);
+  assert.deepEqual(Object.keys(JSON.parse(readData()['/scripts.json'])), here);
 });
 
 test('the game keeps the files that never change, and asks for the others each time', () => {
