@@ -364,20 +364,53 @@ button.plate:active::before { background: var(--pewter); }
   .drawn.touching > .touch { margin-block: auto; } /* where thumbs are, on a tall phone */
 }
 
-/* The stick at the left, the buttons at the right. */
-.lying {
-  .drawn.touching {
-    --wide: min(var(--page-height) * 4 / 3, var(--page-width) - var(--stick) - 3 * var(--key) - 2.5rem);
-    width: 100%;
-    min-height: var(--page-height);
-    display: grid;
-    grid-template: 1fr auto / minmax(calc(var(--stick) + 1rem), 1fr) auto minmax(calc(3 * var(--key) + 1.5rem), 1fr);
-    justify-items: center;
+/* On a phone that lies, and in a fight for fingers, the buttons of the page stand beside the picture, never on it. If there
+   is no room beside it, as on a short phone, the picture gets a little smaller. */
+:is(.phone.lying .game, .lying .touching) {
+  width: 100%;
+  min-height: var(--page-height);
+  display: grid;
+  justify-items: center;
+
+  > * { --px: calc(var(--wide) / 640); }
+  > .screen { grid-area: 1 / 2 / 3; width: var(--wide); align-self: center; }
+  > .menu { grid-area: 1 / 2 / 3 / 3; inset-block: 0; height: calc(480 * var(--px)); margin-block: auto; }
+  > .scene-tools { display: contents; }
+  > .scene-tools button {
+    align-self: start;
+    width: min(100% - 1rem, 6.5rem);
+    min-height: 2.75rem;
+    margin-top: 0.5rem;
+    padding: 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.15;
   }
-  .drawn.touching > * { --px: calc(var(--wide) / 640); }
-  .drawn.touching > .screen { grid-area: 1 / 2 / 3; width: var(--wide); align-self: center; }
-  .drawn.touching > .menu { width: var(--wide); }
-  .drawn.touching > .touch:not([hidden]) { display: contents; }
-  .drawn.touching .stick { grid-area: 2 / 1; margin: 0.5rem; }
-  .drawn.touching .pad-buttons { grid-area: 1 / 3 / 3; align-self: end; margin: 0.5rem 0.75rem; }
+}
+
+/* The menu keeps its place, or a finger that looks for it would find the other button there. */
+.phone.lying .game {
+  --wide: min(var(--page-height) * 4 / 3, var(--page-width) - 5.5rem);
+  grid-template: 3.75rem 1fr / minmax(0, 1fr) auto minmax(5.5rem, 1fr);
+  > .scene-tools button { grid-area: 1 / 3; }
+  > .scene-tools #skip-scene { grid-area: 2 / 3; }
+}
+
+/* The stick at the left, the buttons at the right. Skip is far from what the right thumb does. */
+.lying .game.touching {
+  --wide: min(var(--page-height) * 4 / 3, var(--page-width) - var(--stick) - 3 * var(--key) - 2.5rem);
+  grid-template: 1fr auto / minmax(calc(var(--stick) + 1rem), 1fr) auto minmax(calc(3 * var(--key) + 1.5rem), 1fr);
+  > .touch:not([hidden]) { display: contents; }
+  > .scene-tools #skip-scene { grid-area: 1 / 1; }
+  > .scene-tools :is(#open-pause, #pause-fight) { grid-area: 1 / 3; }
+  .stick { grid-area: 2 / 1; margin: 0.5rem; }
+  .pad-buttons { grid-area: 1 / 3 / 3; align-self: end; margin: 0.5rem 0.75rem; }
+}
+
+/* With the plain menus a phone stays upright. There the buttons have a row of their own below the picture. */
+.phone:not(.lying) .game {
+  display: grid;
+  grid-template: auto minmax(3.75rem, auto) / 1fr auto;
+  > :is(.screen, .touch, .menu) { grid-column: 1 / -1; }
+  > .scene-tools { position: static; align-items: center; padding: 0.5rem; }
+  > .scene-tools button { min-width: 2.75rem; }
 }

@@ -101,9 +101,9 @@ test('a finger that is held skips the text until it lifts', (t) => {
   assert.deepEqual(calls.slice(2), ['pointerup', 'click']);
 });
 
-test('in a menu it leads back, but not from a slider or a button of the page', (t) => {
+test('in a menu it leads back, but not from a slider', (t) => {
   const { calls, send, wait, lift } = setUp(t, { game: { desk: { working: true, active: {}, hidden: false } } });
-  for (const [on, expected] of [[HOTSPOT, ['back']], ['input', ['pointerup', 'click']], ['.scene-tools', ['pointerup', 'click']]]) {
+  for (const [on, expected] of [[HOTSPOT, ['back']], ['input', ['pointerup', 'click']]]) {
     send('pointerdown', [200, 200], { on });
     wait(600);
     lift();

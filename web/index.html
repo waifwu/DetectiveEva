@@ -31,19 +31,21 @@
       <canvas id="windows" aria-hidden="true"></canvas>
       <div id="hotspots" tabindex="-1"></div>
       <p class="loading plate" id="loading" role="status" hidden>Loading</p>
-      <div class="scene-tools left">
-        <button type="button" class="plate" id="open-pause" hidden>Menu</button>
-      </div>
-      <div class="scene-tools">
-        <button type="button" class="plate" id="pause-fight" title="P" hidden>Pause</button>
-        <button type="button" class="plate" id="skip-scene" title="S" hidden>Skip scene</button>
-      </div>
       <p class="unseen" id="spoken" lang="ja" aria-live="polite"></p>
       <p class="unseen" id="told" role="status"></p>
       <div class="preloader" id="preloader" role="progressbar" aria-label="Loading the game" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
         <p>Now loading</p>
         <div class="track plate"></div>
       </div>
+    </div>
+
+    <!-- On the picture, but beside it on a phone. -->
+    <div class="scene-tools left">
+      <button type="button" class="plate" id="open-pause" hidden>Menu</button>
+    </div>
+    <div class="scene-tools">
+      <button type="button" class="plate" id="pause-fight" title="P" hidden>Pause</button>
+      <button type="button" class="plate" id="skip-scene" title="S" hidden>Skip scene</button>
     </div>
 
     <div class="touch" id="touch" hidden></div>

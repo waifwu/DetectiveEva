@@ -45,7 +45,7 @@ export class Gestures {
     this.#isSpent = false;
     const { desk } = this.#game;
     const { target, pointerId: id, timeStamp: at } = event;
-    if (!desk.working || target.closest?.('.scene-tools, input')) return;
+    if (!desk.working || target.closest?.('input')) return;
     this.#finger = {
       id, at, ...pointOf(event),
       isFree: !target.closest?.('.hotspots'),

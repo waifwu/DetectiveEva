@@ -16,11 +16,12 @@ export const isPhone = () => coarse.matches && Math.min(screen.width, screen.hei
 
 function turn() {
   const isTurned = lies && isPhone() && upright.matches;
+  root.classList.toggle('phone', isPhone());
   root.classList.toggle('turned', isTurned);
   root.classList.toggle('lying', isTurned || !upright.matches);
 }
 
-/** Keeps the classes `lying` and `turned` of the page in step with how the screen is held. */
+/** Keeps the classes `phone`, `lying` and `turned` of the page in step with how the screen is held. */
 export function followScreen() {
   for (const media of [coarse, upright]) media.addEventListener('change', turn);
   turn();

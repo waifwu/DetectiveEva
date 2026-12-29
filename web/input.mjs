@@ -87,7 +87,7 @@ export class Input {
   #click(event) {
     const { desk, plain, paused } = this.#game;
     // Buttons know themselves what to do. The one that was clicked may be gone by now, but it is still on the path.
-    if (paused || event.composedPath().some((node) => node.matches?.('.scene-tools, .hotspots'))) return;
+    if (paused || event.composedPath().some((node) => node.matches?.('.hotspots'))) return;
     const { x, y } = placeOf(event);
     if (!desk.click(x, y) && !plain.click(x, y)) this.#game.press();
   }
