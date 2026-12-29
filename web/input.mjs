@@ -47,6 +47,7 @@ export class Input {
     });
     byId('screen').addEventListener('click', (event) => this.#click(event));
     byId('screen').addEventListener('contextmenu', (event) => this.#clickRight(event));
+    byId('menu').addEventListener('contextmenu', (event) => { if (!game.problem) this.#clickRight(event); }); // the words of an error can be copied
     // It comes before the log's own listener, which has the wheel while the log is open.
     byId('screen').addEventListener('wheel', (event) => this.#scroll(event), { capture: true, passive: false });
     for (const type of ['click', 'keydown']) addEventListener(type, () => game.wake(), { capture: true });
