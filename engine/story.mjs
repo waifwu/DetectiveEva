@@ -101,6 +101,7 @@ export class Story {
   #skipsNew = false; // this time Skip passes over new lines, too
   #scenery; // the world of the cutscenes
   #subtitle; // the last one: `{ text, place }`, in Japanese
+  #begun = null; // the voice that began in this step
   #main; // runs the story and its cutscenes
 
   /**
@@ -329,6 +330,7 @@ export class Story {
       if (request.time <= 0) this.answer();
       return;
     }
+    this.#begun = null;
     this.runner.run(dt);
     this.pressed = false;
   }
@@ -627,9 +629,13 @@ export class Story {
     }
   }
 
+  /**
+   * The voice before it ends, but not one that begins with this line. Where the script leaves out the ：, the original cuts
+   * that off at the 「, too (0x2bc850), and nobody ever hears it, such as Toji's in 05/01/01.
+   */
   #pickSpeaker() {
     if (!this.speaker) this.markSavePoint(this.pos - 1);
-    this.audio.stopVoice();
+    if (!this.voice || this.voice !== this.#begun) this.audio.stopVoice();
     this.stage.pickSpeaker(this.speaker);
     this.speakerPicked = true;
   }
@@ -637,6 +643,7 @@ export class Story {
   /** Skip leaves a voice out, but it can still be heard in the log (0x2bda40). */
   #keepVoice(args) {
     this.voice = { name: args.nextText(), volume: (args.integer('vol') ?? 100) / 100 };
+    this.#begun = this.voice;
   }
 
   #openMessage() {
@@ -846,7 +853,9 @@ export class Story {
     return Boolean(this.request) || (this.window.open && this.window.waiting);
   }
 
+  /** Nothing in it changes when the story goes on: the flowchart keeps it as it is. */
   save() {
+    const { window } = this;
     return {
       version: 1,
       at: this.savePoint,
@@ -855,8 +864,8 @@ export class Story {
       stage: this.stage.save(),
       audio: this.audio.save(),
       notice: this.notice,
-      testimony: this.testimony.lines,
-      window: this.request && this.window.open ? this.window : null, // a line left up behind a menu
+      testimony: this.testimony.lines.map((line) => line && { ...line }),
+      window: this.request && window.open ? { ...window, lines: [...window.lines] } : null, // a line left up behind a menu
       language: language(), // of these two
     };
   }
@@ -903,7 +912,7 @@ export class Story {
 
   /** A line that the save holds, `{ text }` or `{ lines }`. The save may come from a game in the other language. */
   #inOurLanguage(line, { language: before = 'ja' }) {
-    return before === language() ? line : { ...line, ...this.#translate(line, LINES) };
+    return { ...line, ...(before === language() ? null : this.#translate(line, LINES)) };
   }
 
   // The language

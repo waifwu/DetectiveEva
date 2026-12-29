@@ -125,6 +125,10 @@ export class SequencePlayer {
     this.#file = null;
   }
 
+  /**
+   * At exactly 0 the events begin anew, as in the original (0x2a7690): once a clip is mixed in, too, and not in a round that
+   * begins later than at 0. No clip of the disc shows either.
+   */
   #moveTo(file, frame) {
     if (file !== this.#file || frame === 0) {
       this.#file = file;

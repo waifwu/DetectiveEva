@@ -185,6 +185,37 @@ test('a character that came apart stays gone after loading, until the next pose'
   assert.equal(again.sprites[0].erasing, null);
 });
 
+test('a save stays as it is when the story goes on, and so does one that was loaded', () => {
+  const script = '<testimony 1>\nレイ：「一つ」\n<sel はい いいえ>\n<testimony 1>\nレイ：「二つ」\nレイ：「三つ」\n<wait 9999>';
+  const make = () => new Story({ script: (path) => (path === 'adv/t' ? script : null), stage: new Stage(blankPicture), audio: new Silence() });
+  const until = (story, happens) => {
+    for (let i = 0; !happens(); i += 1) {
+      assert.ok(i < 2000, story.location);
+      if (story.window.waiting) story.press();
+      story.update();
+    }
+  };
+  const story = make();
+  story.start({ name: 't' });
+  until(story, () => story.request);
+  story.window.open = true; // a line left up behind the menu
+  const save = story.save();
+  const before = JSON.stringify(save);
+  assert.ok(save.window && save.testimony[0]);
+  const goOn = (one) => {
+    until(one, () => one.request);
+    one.answer(0);
+    until(one, () => one.log.at(-1)?.lines[0] === '三つ');
+    assert.equal(one.testimony.lines[0].text, '二つ');
+  };
+  goOn(story);
+  assert.equal(JSON.stringify(save), before);
+  const other = make();
+  other.load(save);
+  goOn(other);
+  assert.equal(JSON.stringify(save), before);
+});
+
 test('a save taken on a message brings that message back', () => {
   const text = 'n[4]=9\n<bg n=5>\n<chr n=1 L p=2>\nシンジ：<m 3>「こんにちは」\nn[0]=1\n「おわり」';
   const first = play(text, { frames: 600 });
@@ -419,6 +450,34 @@ test('nothing of a cutscene is left when it is over', () => {
   story.update();
   assert.equal(story.variables.number(9), 1);
   assert.equal(JSON.stringify(story.save()).includes('btl'), false);
+});
+
+test('a voice is heard also where the script leaves out the colon after the name', () => {
+  const heard = (text) => {
+    const audio = new class extends Silence {
+      on = null;
+      voice(name) { this.on = name; }
+      stopVoice() { this.on = null; }
+    }();
+    const story = new Story({ script: (path) => (path === 'adv/t' ? text : null), stage: new Stage(blankPicture), audio });
+    story.start({ name: 't' });
+    for (let i = 0; i < 900 && !story.window.waiting; i += 1) story.update();
+    assert.ok(story.window.waiting);
+    return audio.on;
+  };
+  assert.equal(heard('トウジ<m 1><v a>\n「はい」'), 'a'); // as in 05/01/01
+  assert.equal(heard('<v a>\n「はい」'), 'a');
+  assert.equal(heard('トウジ：<v a>「はい」'), 'a');
+  assert.equal(heard('<v a><wait 10>トウジ：「はい」'), null, 'one from before the line ends with it');
+  assert.equal(heard('<v a><wait 10>「はい」'), null);
+
+  // The five lines of the disc without it
+  const lines = { '05/01/01': 'tuj0050057', '05/15': 'hl019', '06/06': 'rep0060002', '17/03': 'ana0170003', '17/06': 'exs0170002' };
+  for (const [name, voice] of Object.entries(lines)) {
+    const text = readScript(`adv/${name}`);
+    const start = text.lastIndexOf('\n', text.indexOf(`<v ${voice}>`)) + 1;
+    assert.equal(heard(text.slice(start, text.indexOf('」', start) + 1)), voice);
+  }
 });
 
 test('a voice is waited for by its place', () => {
