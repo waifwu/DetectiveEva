@@ -166,26 +166,36 @@ class Batches {
 /** Collects vertices, giving the same number to equal ones. */
 class Vertices {
   #known = new Map();
+  #letters; // two bytes of a vertex in each
+  #row;
 
   constructor(slots) {
     this.slots = slots;
     this.stride = slots.reduce((sum, slot) => sum + SLOT_SIZE[slot], 0);
     this.stores = slots.map(() => []);
     this.count = 0;
+    this.#letters = new Uint16Array(Math.ceil(this.stride / 2));
+    this.#row = new Uint8Array(this.#letters.buffer);
   }
 
   add({ parts }, at) {
-    const pieces = this.slots.map((slot) => {
+    let end = 0;
+    for (const slot of this.slots) {
+      const { bytes } = parts.get(slot);
       const size = SLOT_SIZE[slot];
-      return parts.get(slot).bytes.subarray(at * size, (at + 1) * size);
-    });
-    const key = pieces.map((piece) => String.fromCharCode(...piece)).join('');
+      for (let i = 0; i < size; i += 1) this.#row[end + i] = bytes[at * size + i];
+      end += size;
+    }
+    const key = String.fromCharCode(...this.#letters);
     let number = this.#known.get(key);
     if (number === undefined) {
       number = this.count;
       this.count += 1;
       this.#known.set(key, number);
-      pieces.forEach((piece, i) => this.stores[i].push(piece));
+      this.slots.forEach((slot, i) => {
+        const size = SLOT_SIZE[slot];
+        this.stores[i].push(parts.get(slot).bytes.subarray(at * size, (at + 1) * size));
+      });
     }
     return number;
   }
