@@ -84,7 +84,9 @@ body {
 :root:lang(ja) :is(.play, .suspects a) { letter-spacing: 0.08em; }
 .play:focus, .suspects a:focus { outline: 0; }
 
+/* Play has the focus from the start. So it gives its light to what is under the mouse, until a key moves the focus */
 .play:hover,
+.by-key .play:focus-visible,
 .suspects a:is(:hover, :focus-visible),
 .front:not(:has(.suspects a:is(:hover, :focus-visible), .foot a:focus-visible)) .play {
   text-shadow: 0 0 0.12em #fff, 0 0 0.3em var(--ice), 0 0 0.55em var(--glow), 0 0 0.9em var(--glow);

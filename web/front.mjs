@@ -161,6 +161,7 @@ addEventListener('popstate', () => {
 /** As in the game, the arrows move from one to the next, and Escape goes back. */
 addEventListener('keydown', (event) => {
   if (event.altKey || event.ctrlKey || event.metaKey) return;
+  root.classList.add('by-key'); // from now on the focus has to be seen, see front.css
   if (event.key === 'Escape' && open) document.querySelector('.back').click();
   const step = STEPS[event.key];
   if (!step || open) return;
