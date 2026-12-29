@@ -53,19 +53,23 @@ export class Prefetcher {
     this.#next = place;
     if (this.#isLooking) return;
     this.#isLooking = true;
-    while (this.#next) {
-      const era = this.#era;
-      const from = this.#next;
-      this.#next = null;
-      const { needs, isWhole } = await this.#look(from);
-      if (era !== this.#era || this.#next) continue; // the game has gone on meanwhile
-      this.#needs = needs;
-      this.#places = new Map(needs.map(({ key }, i) => [key, i]));
-      this.#isWhole = isWhole;
-      this.#from = 0;
-      this.#plan();
+    try {
+      while (this.#next) await this.#lookFrom(this.#next);
+    } finally {
+      this.#isLooking = false; // also after an error, or nothing would be loaded ahead any more
     }
-    this.#isLooking = false;
+  }
+
+  async #lookFrom(place) {
+    const era = this.#era;
+    this.#next = null;
+    const { needs, isWhole } = await this.#look(place);
+    if (era !== this.#era || this.#next) return; // the game has gone on meanwhile
+    this.#needs = needs;
+    this.#places = new Map(needs.map(({ key }, i) => [key, i]));
+    this.#isWhole = isWhole;
+    this.#from = 0;
+    this.#plan();
   }
 
   /** The story has asked for this one. */

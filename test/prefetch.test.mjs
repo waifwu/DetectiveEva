@@ -93,6 +93,15 @@ test('the look ahead changes nothing in the story, and there is none where nobod
   assert.equal(JSON.stringify(story.save()), before);
 });
 
+test('a way that ends before the question that it was to answer is given up', async () => {
+  const script = (path) => (path === 'adv/t' ? '「はい」\n「おわり」' : readScript(path));
+  const story = new Story({ script, stage: new Stage(blankPicture) });
+  story.start({ name: 't' });
+  while (!story.window.waiting) story.update();
+  const { needs, isWhole } = await new LookAhead({ script }).run({ ...placeOf(story), answer: { value: 0 } });
+  assert.deepEqual([needs, isWhole], [[], true]);
+});
+
 // The window
 
 const need = (kind, name) => ({ kind, name, key: needKey(kind, name) });
@@ -175,6 +184,18 @@ test('of the places that come while it looks only the last one counts', async ()
   page.prefetcher.ahead('three');
   await first;
   assert.deepEqual(page.looks, ['one', 'three']);
+});
+
+test('a look that fails does not keep the next one from being taken', async () => {
+  const looks = [];
+  const prefetcher = new Prefetcher({ load: {}, look: async (place) => {
+    looks.push(place);
+    if (looks.length === 1) throw new Error('gone');
+    return { needs: [], isWhole: true };
+  } });
+  await assert.rejects(prefetcher.ahead('one'), /gone/);
+  await prefetcher.ahead('two');
+  assert.deepEqual(looks, ['one', 'two']);
 });
 
 // The head of the page

@@ -140,7 +140,7 @@ export class LookAhead {
       story.variables.flags.set(flags);
       Object.assign(story, { inCutscene, returnTo, alone });
       if (answer) {
-        while (!story.request) this.#step(); // the command that asks is read again
+        while (!story.request && !story.over) this.#step(); // the command that asks is read again
         story.answer(answer.value);
       }
       this.#notes = true;
