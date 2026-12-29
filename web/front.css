@@ -491,8 +491,20 @@ kbd {
 
     .play, .back, .suspects { position: relative; z-index: 1; }
     .back { align-self: start; margin-top: 0.4rem; }
-    .suspects { align-self: end; margin-top: 3.5rem; }
-    .suspects a { flex: 1 1 auto; padding: 0.55rem 0.5rem 0.5rem; font-size: clamp(0.8125rem, 3.4vw, 1.125rem); letter-spacing: 0; text-align: center; }
+    /* The four in one row, as wide as the file. `--words`: how many em they take in Noto Serif, the widest of the fonts */
+    .suspects { --words: 22.4; container-type: inline-size; align-self: end; gap: 0.1875rem; margin-top: 3.5rem; }
+    &:lang(es) .suspects { --words: 24.1; }
+    &:lang(ja) .suspects { --words: 20.7; }
+
+    .suspects a {
+      flex: 1 1 auto;
+      padding: 0.55rem 0.3rem 0.5rem;
+      font-size: min((100cqi - 3rem) / var(--words), 1.125rem); /* 3rem are the paddings and the gaps */
+      letter-spacing: 0;
+      text-align: center;
+      white-space: normal; /* two lines rather than out of the row, if a font is wider still */
+    }
+
     .file { padding: 1.5rem 1.1rem 2.25rem; }
     .scene { float: none; display: block; width: 100%; margin: 0 0 1.25rem; }
     .keys th { width: 7.5rem; }
