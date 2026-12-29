@@ -296,6 +296,20 @@ test('on the page of the fights the evidence stands beside them, and opens with 
   assert.deepEqual(page.played, ['fight 7']);
 });
 
+test('the cursor goes by where the pieces stand, though the evidence beside the fights ends before them', async () => {
+  const page = await openExtra({ cut: 'fight 7' });
+  const walk = (...keys) => keys.map((key) => {
+    page.tap(key);
+    return CUT_CONTENT.find(({ gloss }) => gloss === page.caption).id;
+  });
+  assert.deepEqual(walk('down', 'down', 'down', 'down', 'up'), ['fight 9', 'fight 17', 'fight 18', 'fight 7', 'fight 18']);
+  assert.deepEqual(walk('right', 'up', 'right'), ['fight 18', 'fight 17', 'fight 17'], 'nothing stands beside them');
+  assert.deepEqual(walk('up', 'right', 'down', 'down'), ['fight 9', 'item 151', 'fight 17', 'fight 18']);
+  const pages = CUT_PAGES.map((parts) => parts[0].entries[0].id);
+  const at = pages.indexOf('fight 7');
+  assert.deepEqual(walk('left'), [pages[at - 1]], 'off the side it turns the page');
+});
+
 test('recordings play one after the other, without the music, which comes back', async () => {
   const page = await openExtra({ cut: 'mst' });
   const names = recordingsOf(byId('mst'), page.game.extras.unheard);
