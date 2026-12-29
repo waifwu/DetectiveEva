@@ -3,9 +3,14 @@
 
 import { threeDigits, twoDigits } from '../engine/digits.mjs';
 import { hearFrom } from './hearing.mjs';
+import { Shelf } from './sound-shelf.mjs';
 import { dropPlayer, playerFor } from './tune-player.mjs';
 
-const KEEP = 120; // a fight has more sounds than anything else, and those of the lines after it come on top
+/**
+ * How many seconds of decoded sound are kept. One takes 0.2 MB. The effects have room of their own, or the voices, of which
+ * most are heard once, would push out the few sounds that menus and fights make again and again.
+ */
+const KEEP = { effects: 160, others: 120 };
 const WAKING = 1000; // ms to wait for sound to come back before going on without it
 const SAMPLE_TUNE = { volume: 0.4, frames: 30 }; // 0x2d7610
 /** Effects from 1000 up are the battle sounds, and from 2000 up the notes of the cello (0x2b2760). */
@@ -163,7 +168,7 @@ export class Sound {
       this.groups[name] = new GainNode(this.context, { gain: levels[name] });
       this.groups[name].connect(this.context.destination);
     }
-    this.buffers = new Map();
+    this.shelves = { effects: new Shelf(KEEP.effects, this.#decode), others: new Shelf(KEEP.others, this.#decode) };
     this.slots = new Map();
     this.loose = new Set(); // effects that have no slot
     this.speech = null;
@@ -252,22 +257,14 @@ export class Sound {
     tune.player.play().catch(({ name }) => { this.#refused = name === 'NotAllowedError'; });
   }
 
+  #decode = async (url) => {
+    const response = await fetch(url);
+    return response.ok ? this.context.decodeAudioData(await response.arrayBuffer()) : null;
+  };
+
   buffer(url) {
-    let loading = this.buffers.get(url);
-    if (loading) this.buffers.delete(url);
-    else {
-      loading = fetch(url)
-        .then((response) => (response.ok ? response.arrayBuffer() : null))
-        .then((data) => data && this.context.decodeAudioData(data))
-        .catch(() => null)
-        .then((buffer) => {
-          if (!buffer && this.buffers.get(url) === loading) this.buffers.delete(url); // the next one to ask tries again
-          return buffer;
-        });
-    }
-    this.buffers.set(url, loading);
-    if (this.buffers.size > KEEP) this.buffers.delete(this.buffers.keys().next().value);
-    return loading;
+    const { effects, others } = this.shelves;
+    return (url.includes('sfx/') ? effects : others).get(url);
   }
 
   /** With no working sound output nothing ever ends, so nothing counts as playing. */
