@@ -84,6 +84,9 @@ export class Updater {
   /** The version that the player was asked about, and didn't want yet. It isn't asked about again until the next start. */
   #declined = null;
 
+  /** The question for it is still open. */
+  #isAsking = false;
+
   #way;
 
   /** `releases`: their address. `window()`: that of the game, or null. `onChange()`: the menu has to be made anew. */
@@ -138,9 +141,12 @@ export class Updater {
   }
 
   async #offer() {
+    if (this.#isAsking) return; // nobody has answered since the last time
     const { say } = this.words;
     const { version, size } = this.#found;
+    this.#isAsking = true;
     const wants = await this.#tell(say('found', version), say('foundMore', app.getVersion(), Math.ceil(size / 1e6)), { yes: say('update') });
+    this.#isAsking = false;
     if (wants) this.#get();
     else this.#declined = version;
   }
