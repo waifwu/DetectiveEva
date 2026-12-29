@@ -222,3 +222,22 @@ test('under its question the chart stands still, and leaves the fingers to that'
   desk.run();
   assert.deepEqual([first(), isKept], [before, false]);
 });
+
+test('a question that opens under a finger stops it from moving the chart', async () => {
+  const desk = await openChart((chart) => {
+    chart.reach(1);
+    for (const { key } of CHART[1]) chart.come(key, look());
+  });
+  const before = desk.shown();
+  const finger = (type, y) => page.dispatchEvent(Object.assign(new Event(type), { pointerId: 1, isPrimary: true, pointerType: 'touch', clientX: 300, clientY: y }));
+  for (const y of [40, 440]) {
+    finger('pointerdown', 240);
+    desk.tap('confirm');
+    desk.run(20);
+    finger('pointermove', y);
+    finger('pointerup', y);
+    desk.tap('cancel');
+    desk.run(20);
+    assert.deepEqual(desk.shown(), before);
+  }
+});

@@ -402,6 +402,20 @@ test('under a question the log stands still', async () => {
   assert.equal(page.shown()[0][0], '4');
 });
 
+test('a question that opens while the knob is held takes it out of the hand', async () => {
+  const page = await makeGame({ story: { log: entriesOf(...Array(8).fill(2)) } });
+  page.open(LogScreen);
+  pointer('pointerdown', 590, 420);
+  page.desk.open(new Question({ text: 'クイックセーブをロードしますか？', about: 'Load?', start: 'yes', answer() {} }));
+  page.run(20);
+  pointer('pointermove', 590, 60);
+  page.tap('cancel');
+  page.run(20);
+  pointer('pointermove', 590, 60);
+  page.run(1);
+  assert.equal(page.shown()[0][0], '4');
+});
+
 test('an empty log says so', async () => {
   const page = await makeGame();
   const log = page.open(LogScreen);

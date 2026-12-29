@@ -88,3 +88,14 @@ test('a second finger beside the list changes nothing for the first', () => {
   send('pointerup', b, { pointerType: 'touch' });
   assert.deepEqual(picked, ['b']);
 });
+
+test('a second finger from beside the list picks nothing while the first holds a line, and takes nothing from it', () => {
+  const { a, b, send, picked } = makePage();
+  const second = { pointerType: 'touch', pointerId: 2, isPrimary: false };
+  send('pointerdown', a, { pointerType: 'touch' });
+  send('pointerdown', BESIDE, second);
+  send('pointerup', b, second);
+  assert.deepEqual(picked, []);
+  send('pointerup', b, { pointerType: 'touch' });
+  assert.deepEqual(picked, ['b']);
+});

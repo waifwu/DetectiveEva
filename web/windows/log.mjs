@@ -247,7 +247,8 @@ export class LogScreen extends Screen {
       const drag = this.#drag;
       if (event.pointerId !== drag?.id) return;
       event.stopPropagation();
-      if (!event.buttons) { // it came up where nobody saw it, as over another window
+      if (!event.buttons || !this.active) { // it came up where nobody saw it, as over another window, or a question has come
+        this.#wasDrag = drag.moves;
         this.#drag = null;
         return;
       }

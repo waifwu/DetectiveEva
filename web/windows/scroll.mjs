@@ -29,6 +29,11 @@ export function listenToScroll(pull, isActive) {
   });
   on('pointermove', (event) => {
     if (event.pointerId !== drag?.id) return;
+    if (!isActive()) { // a question has come over it
+      wasDrag = drag.moves;
+      drag = null;
+      return;
+    }
     const { x, y: down } = pointOf(event);
     if (!drag.moves && Math.hypot(x - drag.start.x, down - drag.start.y) > TREMBLE) {
       drag.moves = true;

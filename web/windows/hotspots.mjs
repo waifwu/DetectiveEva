@@ -16,7 +16,7 @@ const TOUCH = '(pointer: coarse)';
 const CURRENT = { tab: 'aria-selected', option: 'aria-selected', radio: 'aria-checked', menuitemradio: 'aria-checked' };
 
 const groupsIn = new WeakMap(); // by element: the groups over the same picture must not cover each other
-let touched = null; // where the finger came down: `{ group, node }`, or null beside all of them
+let touched = null; // where the finger came down: `{ group, node, finger }`, or null beside all of them
 
 const overlap = (a, b, side) => a[side] < b[side + 2] && b[side] < a[side + 2];
 
@@ -182,12 +182,13 @@ export class Hotspots {
     node.addEventListener('pointerdown', (event) => {
       if (event.pointerType === 'mouse') return;
       node.releasePointerCapture(event.pointerId); // or all that follows would come to this one
-      touched = { group: this, node };
+      touched = { group: this, node, finger: event.pointerId };
       point();
     });
     node.addEventListener('pointerup', (event) => {
       // Where it started, the browser makes a click of it.
-      const slid = event.pointerType !== 'mouse' && touched?.group === this && touched.node !== node;
+      if (event.pointerId !== touched?.finger) return; // a mouse has none, and a second finger is beside the list
+      const slid = touched.group === this && touched.node !== node;
       touched = null;
       if (slid && !spot.item.disabled) this.#on.pick(spot.item.id, spot.item);
     });
