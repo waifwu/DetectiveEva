@@ -3,6 +3,7 @@
 
 import { LATIN_FONT } from '../engine/latin.mjs';
 import { isTranslated, pictureAddress } from '../engine/translation.mjs';
+import { Sheet } from './sheet.mjs';
 
 const WIDTH = 640;
 const HEIGHT = 480;
@@ -24,17 +25,23 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 export class Painter {
   constructor(canvas) {
-    this.context = canvas.getContext('2d', { alpha: false });
-    this.context.imageSmoothingQuality = 'high';
+    const context = canvas.getContext('2d', { alpha: false });
+    context.imageSmoothingQuality = 'high';
+    this.sheet = new Sheet(context);
+    this.context = this.sheet.pen;
     this.lettering = getComputedStyle(canvas).fontFamily;
     this.zoom = canvas.width / WIDTH;
     this.icons = new Image();
     this.icons.src = pictureAddress('win/008');
     this.remains = new WeakMap(); // of sprites that are coming apart
+    this.moves = false; // one of those has lost some more
   }
 
-  /** `view` is a canvas with the 3D picture, for between the picture shown with `back` and the rest (0x2ca2d0). */
-  draw(stage, cursor = null, view = null) {
+  /**
+   * `view` is a canvas with the 3D picture, for between the picture shown with `back` and the rest (0x2ca2d0). `isNew`:
+   * it has been drawn on since the last time.
+   */
+  draw(stage, cursor = null, view = null, isNew = view !== null) {
     const { context: c } = this;
     this.#wipe();
     if (stage.pictureBack) this.#picture(c, stage);
@@ -50,6 +57,8 @@ export class Painter {
 
     this.#cover(stage.cover);
     if (cursor) this.#glass(cursor);
+    this.sheet.show({ isNew: isNew || this.moves });
+    this.moves = false;
   }
 
   /**
@@ -71,6 +80,7 @@ export class Painter {
   drawStill({ image, width, height }, down = 0) {
     this.#wipe();
     if (width) this.context.drawImage(image, 0, Math.max(0, Math.floor((HEIGHT - height) / 2)) - down);
+    this.sheet.show();
   }
 
   /** `view` as for `draw`. */
@@ -93,6 +103,7 @@ export class Painter {
       c.fillText(text, x, y);
     }
     this.#cover(cover);
+    this.sheet.show({ isNew: true }); // the font of the lines may have come
   }
 
   #wipe() {
@@ -162,6 +173,7 @@ export class Painter {
     }
     const { context, pixels, left } = state;
     for (; state.frame < sprite.erasing && left.length; state.frame += 1) {
+      this.moves = true;
       const hits = Math.round((ERASE.tries * left.length) / (width * height));
       let count = left.length < ERASE.rest ? left.length : Math.min(ERASE.most, hits);
       for (; count > 0; count -= 1) {

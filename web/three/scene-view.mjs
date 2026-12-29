@@ -40,6 +40,9 @@ export class SceneView {
   #focus = 0; // how strong the focus of a pause was in the last picture
   #waits = false; // something that belongs in it was still on its way
 
+  /** Whether the last `draw` has made another picture. */
+  isNew = false;
+
   /** Throws if there is no WebGL. */
   constructor() {
     this.canvas = document.createElement('canvas');
@@ -72,6 +75,7 @@ export class SceneView {
    * anew as it grows, and then only when something comes that was still on its way.
    */
   draw(world, { steps = 1, cover = null, behind = null, focus = null } = {}) {
+    this.isNew = false;
     if (this.lost) return null;
     if (!world.camera) {
       if (this.#drawn) this.#wipe();
@@ -92,6 +96,7 @@ export class SceneView {
     this.#filters.finish(world, { steps, cover, pause: focus });
     this.#waits ||= !this.#sprites.ready || [...this.#kits.values()].some((kit) => kit?.ready === false);
     this.#drawn = true;
+    this.isNew = true;
     return this.canvas;
   }
 
