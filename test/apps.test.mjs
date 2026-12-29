@@ -2,12 +2,14 @@
 
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { registerHooks } from 'node:module';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 
-import { SWAP, isNewer, makeStage, readRelease } from '../desktop/mac-update.mjs';
+import { MacUpdate, SWAP, isNewer, makeStage, readRelease, unpack } from '../desktop/mac-update.mjs';
 import { serve } from '../desktop/serve.mjs';
 import { TEXTS, Words, pick } from '../desktop/texts.mjs';
 import { HERE } from '../site.mjs';
@@ -123,6 +125,122 @@ test('the Mac updater uses its own directory and leaves unrelated siblings untou
   assert.deepEqual(readdirSync(folder), original);
   assert.equal(readFileSync(join(folder, '.The app.new'), 'utf8'), 'mine');
   assert.equal(readFileSync(join(folder, '.The app.old/file'), 'utf8'), 'also mine');
+});
+
+test('a new Mac app that may not take the place of the old one goes, and the old one stays', async (t) => {
+  const mv = '#!/bin/sh\nfor name in $REFUSED; do case "$1" in */"$name") exit 1;; esac; done\nexec /bin/mv "$@"\n';
+  for (const [refused, app, left] of [
+    ['game.app', 'old', []], ['new.app', 'old', []],
+    ['new.app old.app', null, ['new.app', 'old.app']], // then these are all there is of the game
+  ]) {
+    const folder = makeFolder(t, { 'game.app/which': 'old', 'bin/mv': mv });
+    chmodSync(join(folder, 'bin', 'mv'), 0o755);
+    const game = join(folder, 'game.app');
+    const stage = await makeStage(game);
+    mkdirSync(join(stage, 'new.app'));
+    const env = { ...process.env, PATH: `${join(folder, 'bin')}:${process.env.PATH}`, REFUSED: refused };
+    spawnSync('/bin/sh', ['-c', SWAP, 'swap', String(spawnSync('true').pid), game, stage, ''], { env });
+    assert.equal(existsSync(game) ? readFileSync(join(game, 'which'), 'utf8') : null, app, refused);
+    assert.deepEqual(existsSync(stage) ? readdirSync(stage) : [], left, refused);
+  }
+});
+
+// Electron isn't here. The Mac updater gets these in its place.
+globalThis.electron = {
+  app: { getPath: null, getVersion: () => '1.0.0' },
+  net: { fetch: (...asked) => globalThis.electron.answer(...asked) },
+};
+registerHooks({
+  resolve: (name, context, next) => (name === 'electron'
+    ? { url: 'data:text/javascript,export const { app, net } = globalThis.electron', shortCircuit: true } : next(name, context)),
+});
+
+/** The Mac updater of the game in `folder`, when it has found a release with the file `image`. `load()` answers who asks for that. */
+async function openMacUpdate(folder, { image = Buffer.from('image'), load = () => new Response(image) } = {}) {
+  const sha512 = createHash('sha512').update(image).digest('base64');
+  const release = `version: 1.0.1\nfiles:\n  - url: DetectiveEvangelion.dmg\n    sha512: ${sha512}\n    size: ${image.length}\n`;
+  globalThis.electron.app.getPath = () => join(folder, 'data');
+  globalThis.electron.answer = async (address, options) => (address.endsWith('/latest-mac.yml') ? new Response(release) : load(address, options));
+  const update = new MacUpdate({ releases: 'https://releases.example', log: { warn() {}, error() {} } });
+  update.app = join(folder, 'The app.app');
+  assert.equal((await update.find()).version, '1.0.1');
+  return update;
+}
+
+test('the Mac updater first removes what an earlier start has left of an update, and nothing else', async (t) => {
+  const folder = makeFolder(t, {
+    'The app.app/which': 'old', '.detective-update-aB3xY9/new.app/which': 'new', '.detective-update-000000/old.app/which': 'old',
+    '.detective-update-notes/a': 'mine', 'detective-update-aB3xY9/a': 'mine', 'data/updates/DetectiveEvangelion-1.0.1.dmg.part': 'half', 'data/saves': 'mine',
+  });
+  const update = await openMacUpdate(folder);
+  assert.deepEqual(readdirSync(folder).toSorted(), ['.detective-update-notes', 'The app.app', 'data', 'detective-update-aB3xY9']);
+  assert.deepEqual(readdirSync(join(folder, 'data')), ['saves']);
+  // Later the player may have the disk image open, to go on by hand.
+  mkdirSync(join(folder, 'data', 'updates'));
+  await update.find();
+  assert.deepEqual(readdirSync(join(folder, 'data')), ['saves', 'updates']);
+});
+
+test('a download that fails on a Mac leaves nothing behind', async (t) => {
+  const image = Buffer.from('image');
+  for (const [load, message] of [
+    [() => new Response('imagf'), /damaged/], [() => new Response('imag'), /damaged/], [() => new Response('', { status: 404 }), /404/],
+    [() => new Response(new ReadableStream({ pull(way) { way.error(new Error('no connection')); } })), /no connection/],
+  ]) {
+    const folder = makeFolder(t, { 'The app.app/which': 'old' });
+    const update = await openMacUpdate(folder, { image, load });
+    await assert.rejects(update.download(() => {}), message);
+    assert.deepEqual([readdirSync(folder), readdirSync(join(folder, 'data'))], [['The app.app', 'data'], []], String(message));
+  }
+});
+
+test('a download that gets no further on a Mac ends after a minute, so that one can try again', async (t) => {
+  const until = async (isSo) => { while (!isSo()) await new Promise((done) => { setImmediate(done); }); };
+  for (const answers of [true, false]) {
+    let signal;
+    let body;
+    const update = await openMacUpdate(makeFolder(t, { 'The app.app/which': 'old' }), {
+      load: (_, options) => {
+        ({ signal } = options);
+        if (answers) return new Response(new ReadableStream({ start(way) { body = way; } }));
+        return new Promise((_, reject) => { signal.addEventListener('abort', () => reject(signal.reason)); });
+      },
+    });
+    t.mock.timers.enable({ apis: ['setTimeout'] });
+    let have = 0;
+    const end = assert.rejects(update.download((done) => { have = done; }), { name: 'TimeoutError' });
+    await until(() => signal);
+    if (answers) {
+      t.mock.timers.tick(59000);
+      body.enqueue(Buffer.from('im'));
+      await until(() => have > 0);
+    }
+    t.mock.timers.tick(59000);
+    assert.equal(signal.aborted, false); // it goes on as long as something comes
+    t.mock.timers.tick(1000);
+    await end;
+    t.mock.timers.reset();
+  }
+});
+
+test('the app comes out of the disk image, which is not left open', { skip: process.platform !== 'darwin' }, async (t) => {
+  const about = '<plist version="1.0"><dict><key>CFBundleExecutable</key><string>game</string><key>CFBundleShortVersionString</key><string>1.0.1</string></dict></plist>';
+  const name = 'image/Detective Evangelion.app/Contents';
+  const folder = makeFolder(t, { [`${name}/Info.plist`]: about, [`${name}/MacOS/game`]: readFileSync('/usr/bin/true'), 'bad.dmg': 'no image', 'temporary/a': '' });
+  const run = (...command) => assert.equal(spawnSync(command[0], command.slice(1)).status, 0, command.join(' '));
+  run('codesign', '--force', '--sign', '-', join(folder, 'image', 'Detective Evangelion.app'));
+  run('hdiutil', 'create', '-srcfolder', join(folder, 'image'), join(folder, 'good.dmg'));
+  const { TMPDIR } = process.env;
+  t.after(() => {
+    if (TMPDIR) process.env.TMPDIR = TMPDIR;
+    else delete process.env.TMPDIR;
+  });
+  process.env.TMPDIR = join(folder, 'temporary');
+  const take = (image, to) => unpack(join(folder, image), '1.0.1', join(folder, to), { warn() {} });
+  await take('good.dmg', 'new.app');
+  assert.ok(existsSync(join(folder, 'new.app', 'Contents', 'MacOS', 'game')));
+  await assert.rejects(take('bad.dmg', 'bad.app'), /hdiutil attach/);
+  assert.deepEqual(readdirSync(join(folder, 'temporary')), ['a']);
 });
 
 test('all updaters ask the same releases for the files that the builds are called', () => {
