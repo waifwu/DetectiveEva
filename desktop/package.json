@@ -1,7 +1,7 @@
 {
   "name": "detective-evangelion",
   "productName": "Detective Evangelion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Detective Evangelion as a Mac and a Windows app",
   "author": "waifwu",
   "private": true,
