@@ -1,6 +1,7 @@
 // Screens that are ready to use: a list, a question with yes and no, and a notice. They close by themselves when
 // something is picked, and then call back, as the original does: the closing clip goes on behind what follows.
 
+import { labelsOf } from '../../engine/window-labels.mjs';
 import { Screen } from './screen.mjs';
 
 const MOVE_LIST = 39; // at the lower left, grows up and to the right. The others grow from the middle to all sides
@@ -68,10 +69,10 @@ const PLATES = {
 
 /** Opens the window of a question or a notice, `area` is 'above' or 'alone'. */
 function openPlate(screen, area, { text, title, window: n = 41, panel = 0, z }) {
-  const window = screen.openWindow(n, { z });
   const plate = PLATES[n];
+  const words = title ? labelsOf(n).map((one) => (one.node === plate.panels[panel] ? { ...one, word: title } : one)) : null;
+  const window = screen.openWindow(n, { z, words });
   plate.panels?.forEach((node, i) => i !== panel && window.hiddenNodes.add(node));
-  if (title) window.labels = window.labels.map((one) => (one.node === plate.panels[panel] ? { ...one, word: title } : one));
   if (text) window.setText(plate[area] + panel, text);
   return window;
 }
