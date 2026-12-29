@@ -58,11 +58,14 @@ final class Site {
         headers.put("Accept-Ranges", "bytes");
         headers.put("Cache-Control", "no-cache"); // an update brings new files under the same names
         try {
-            AssetFileDescriptor file = assets.openFd(name); // they are stored whole, see build.gradle
-            long size = file.getLength();
-            headers.put("X-Size", String.valueOf(size)); // for the bar of the preloader
             String wanted = rangeIn(request);
-            if (wanted == null) return new WebResourceResponse(type, charset, 200, "OK", headers, file.createInputStream());
+            if (wanted == null) {
+                InputStream file = assets.open(name, AssetManager.ACCESS_STREAMING);
+                headers.put("X-Size", String.valueOf(file.available())); // unpacked, for the bar of the preloader
+                return new WebResourceResponse(type, charset, 200, "OK", headers, file);
+            }
+            AssetFileDescriptor file = assets.openFd(name); // only of pictures and sound, which are stored whole, see build.gradle
+            long size = file.getLength();
             long[] range = rangeOf(wanted, size);
             if (range == null) {
                 file.close();

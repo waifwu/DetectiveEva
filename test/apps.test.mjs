@@ -10,7 +10,7 @@ import { test } from 'node:test';
 import { SWAP, isNewer, makeStage, readRelease } from '../desktop/mac-update.mjs';
 import { serve } from '../desktop/serve.mjs';
 import { TEXTS, Words, pick } from '../desktop/texts.mjs';
-import { HERE } from '../site.mjs';
+import { HERE, TYPES } from '../site.mjs';
 import { LANGUAGES } from '../web/language.mjs';
 
 const read = (...path) => readFileSync(join(HERE, ...path), 'utf8');
@@ -58,6 +58,12 @@ test('both apps open the game itself, and leave the front page out', () => {
     assert.match(read('desktop', 'electron-builder.yml'), new RegExp(`"!(web/)?${name}"`));
     assert.ok(read('android', 'app', 'build.gradle').includes(`:!${name}`));
   }
+});
+
+test('the Android app stores pictures and sound as they are, for it can only give out parts of such files', () => {
+  const [, stored] = /^ +noCompress (.*)$/m.exec(read('android', 'app', 'build.gradle'));
+  const media = Object.entries(TYPES).filter(([, type]) => /^(audio|image)\//.test(type)).map(([kind]) => `'${kind.slice(1)}'`);
+  assert.deepEqual(stored.split(', ').toSorted(), media.toSorted());
 });
 
 test('the package of the desktop app has all files of its program', () => {
