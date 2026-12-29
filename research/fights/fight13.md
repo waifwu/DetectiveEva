@@ -155,6 +155,7 @@ Clip 522 (slot 104): power 4, force 20, mark 432, sound 1015, its hit bits from 
 - The windows, the keys and the English lines name our keys. In the shaking the four keys of the right hand are the right stick. control.md 12 has why every press counts.
 - `Continuation` has `isComing` from the beginning of the scene until a button is shown. It is ours: the line on the page can say that a button is coming, and the touch controls already show all eight. The original shows nothing then, and a press does nothing in either.
 - The step in which 102 and 104 come back pushes her aside one step earlier than in the original, if they stood where she stands. **[I]** the original moves their shapes only at the end of that step.
+- She stamps as soon as her foot is up. The original asks for the stamp once, 78 steps after the right button, and doesn't look whether it is granted (0x33c5cc to 0x33c5ec). Below a sync rate of about 0.18 clip 102 still runs then, the stamp is refused, and both wait for ever. It takes about 40 minutes of blows and wrong buttons to get there.
 
 ## 8. Checked against the running original
 

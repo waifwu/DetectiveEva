@@ -129,7 +129,7 @@ export class StamperMind extends PlayerMind {
       case STAGE.waits:
         if (!angel.mind.isAimedAt) return;
         owner.answer = ANSWER.stamps;
-        owner.stamp();
+        if (!owner.stamp()) return; // her foot is still on its way up. The original goes on, and then waits for ever (0x33c5cc)
         this.#stage = STAGE.stamps;
         this.#show('Continuation', { button: null });
         break;

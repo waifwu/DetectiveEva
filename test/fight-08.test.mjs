@@ -293,3 +293,15 @@ test('the third blow at her in a row is one too many', () => {
   assert.deepEqual(complaints, [[303, 153], [401, 152], [513, 153], [611, 153]]);
   assert.equal(arena.find(102, -1).hp, 100);
 });
+
+test('who knocks her down sees her get up again by herself', () => {
+  const game = beginAt(8, { places: { 101: [1420, 50, 230, Math.PI] }, anew: [102] });
+  const asuka = game.arena.find(102, -1);
+  game.arena.player.setSync(1, true); // enough for a series of blows to throw her down
+  const states = changesOf(() => [asuka.state]);
+  game.run(Array.from({ length: 14 }, (_, i) => `${200 + 14 * i}-${202 + 14 * i} square`).join('\n'), 700, (t) => states.note(t));
+  const order = states.found.map(([, state]) => state);
+  const fell = order.indexOf(STATE.down);
+  assert.ok(fell > 0, 'she lies on the ground');
+  assert.deepEqual(order.slice(fell, fell + 3), [STATE.down, STATE.getUp, STATE.idle]);
+});
