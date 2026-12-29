@@ -935,6 +935,7 @@ export class Story {
     entry.lines = [''];
     if (slot) lines[slot - 1].text = '';
     this.column = 0;
+    this.rushing = false;
     this.depth = 1;
     runner.waits = runner.waits.filter(({ frames }) => frames);
     runner.translation = null;
