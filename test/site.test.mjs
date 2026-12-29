@@ -31,9 +31,9 @@ test('both pages, the program and the data are in it, and nothing that is only f
   for (const address of pageModules()) {
     assert.ok(copy.has(address), address);
     const program = readFileSync(join(HERE, address), 'utf8');
-    for (const [, one] of program.matchAll(/'(\/(?:tex|win|en|3d|audio|web)\/[^'\s]+\.\w+)'/g)) assert.ok(copy.has(one), `${one} in ${address}`);
+    for (const [, one] of program.matchAll(/'(\/(?:tex|win|en|es|3d|audio|web)\/[^'\s]+\.\w+)'/g)) assert.ok(copy.has(one), `${one} in ${address}`);
   }
-  for (const name of ['scripts', 'extras', '3d', 'english']) assert.ok(JSON.parse(textOf(`/${name}.json`)), name);
+  for (const name of ['scripts', 'extras', '3d', 'english', 'spanish']) assert.ok(JSON.parse(textOf(`/${name}.json`)), name);
   for (const name of copy.keys()) assert.doesNotMatch(name, /^\/(test|tools|research)\/|\.DS_Store|\/(front|index)\.html$(?<!^\/index\.html)/);
   assert.doesNotMatch([...copy.values()].filter(({ data }) => data).map(({ data }) => data.toString()).join('\n'), /\/Users\//);
 });
@@ -42,7 +42,7 @@ test('the game keeps the files that never change, and asks for the others each t
   const rules = textOf('/_headers').split('\n\n').slice(1).map((rule) => rule.trim().split('\n'));
   assert.ok(rules.length <= 100); // what Pages takes
   const kept = rules.filter(([, header]) => header.includes('Cache-Control')).map(([address]) => address);
-  assert.deepEqual(kept, ['/audio/*', '/tex/*', '/win/*', '/3d/*', '/en/*']);
+  assert.deepEqual(kept, ['/audio/*', '/tex/*', '/win/*', '/3d/*', '/en/*', '/es/*']);
   for (const [address, header] of rules.filter(([one]) => one.endsWith('.json'))) assert.equal(header.trim(), `X-Size: ${copy.get(address).data.length}`);
 });
 

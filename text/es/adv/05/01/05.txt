@@ -1,0 +1,707 @@
+@836 リツコ
+ja: まったく……あなたの無茶には呆れるわ！
+es: De verdad... ¡Tus locuras me dejan sin palabras!
+
+@909 ミサト
+ja: うぇ～ん、悪かったってばぁ
+es: Buaaa, ya te pedí perdón...
+
+@958 リツコ
+ja: 付き合わされるこっちの身にもなってちょうだい。あんなやり方はこれっきりよ！
+es: Ponte en el lugar de quien tiene que seguirte la corriente. ¡Es la última vez que hacemos algo así!
+
+@1031 ミサト
+ja: わかってるって！　今度、なんかオゴるから
+es: ¡Que sí, ya sé! Un día de estos te invito algo.
+
+@1087 リツコ
+ja: 結構よ。ビールとインスタント食品で生きてる人とは味覚が合わないわ
+es: No, gracias. No comparto los gustos de quien vive de cerveza y comida instantánea.
+
+@1172 ミサト
+ja: ムッ。それとこれとは別でしょ！？
+es: ¡Oye! ¡¿Qué tiene que ver una cosa con la otra?!
+
+@1224 リツコ
+ja: 同じです
+es: Todo.
+
+@1264 ミサト
+ja: 何よぉ！
+es: ¡Qué mala eres!
+
+@1381 シンジ
+ja: ……ミサトさん……
+es: ...Misato...
+
+@1511 レイ
+ja: やめておいた方がいいわ
+es: Mejor no te metas.
+
+@1562 シンジ
+ja: え……？
+es: ¿Eh...?
+
+@1605 レイ
+ja: 巻き込まれたいの？
+es: ¿Quieres quedar en medio?
+
+@1654 シンジ
+ja: ………………
+es: ...
+
+@2015
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@2126 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+es: Solo ayer murieron dos personas... Maldición, lo voy a encontrar cueste lo que cueste.
+
+@2197 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+es: Ikari, no te precipites. Está bien tener ganas, pero primero hagamos lo que nos toca.
+
+@2279 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+es: ...Tienes razón. Bien, vamos primero a las dos escenas del crimen de ayer.
+
+@2412 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@2471 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@2526 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@2600 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@2663 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@2713 シンジ
+ja: ………………
+es: ...
+
+@2803 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@2852 レイ
+ja: うん
+es: Sí.
+
+@2973 ミサト
+ja: あれ？　あなた達、現場検証にいったんじゃないの？
+es: ¿Eh? ¿No habían ido a examinar la escena?
+
+@3044 シンジ
+ja: いや……ちょっと気になることがあって……
+es: No... Es que hay algo que me preocupa...
+
+@3110 レイ
+ja: 鈴原君がこっちに来たみたいだったから？
+es: ¿Que Suzuhara parecía venir hacia acá?
+
+@3176 シンジ
+ja: う…うん
+es: S-sí.
+
+@3227 ミサト
+ja: はぁ、またあの子なわけ。でも幸いにして誰も来てないわ
+es: Ay, ¿otra vez ese chico? Pues por suerte no ha venido nadie.
+
+@3300 シンジ
+ja: ……そうですか。あ、それと委員長の様子は？
+es: ...Ya veo. Ah, ¿y cómo está la delegada?
+
+@3368 ミサト
+ja: 奥でぐっすり眠っている。薬がよく効いてるし、しばらくは目を覚まさないでしょうね
+es: Duerme profundamente ahí al fondo. El medicamento le hizo efecto; no creo que despierte en un buen rato.
+
+@3454 ミサト
+ja: こっちは私達にまかせてシンジ君たちは現場へ向かって
+es: Déjennos esto a nosotras y vayan a la escena.
+
+@3526 シンジ
+ja: わかりました。それじゃ２－Ａの教室に向かいます
+es: Entendido. Entonces vamos al aula 2-A.
+
+@3616 レイ
+ja: 私達は現場検証に行きましょう
+es: Nosotros vamos a examinar la escena.
+
+@3672 シンジ
+ja: ２－Ａの教室だったね
+es: Era el aula 2-A, ¿no?
+
+@3795 ミサト
+ja: シンジ君、分かってるわね？　１２時間よ。それまでに進展がなければもう何もできないわ
+es: Shinji, lo tienes claro, ¿verdad? 12 horas. Si para entonces no hay avances, ya no podremos hacer nada.
+
+@3878 シンジ
+ja: わかっています
+es: Lo sé.
+
+@3927 リツコ
+ja: もう１度、現場を見てみるといいわ。３件を照らし合わせることで、何かわかるかもしれない
+es: Vuelvan a ver las escenas. Si comparan los tres casos, quizás descubran algo.
+
+@4010 レイ
+ja: 行きましょう、碇君
+es: Vamos, Ikari.
+
+@4061 シンジ
+ja: うん
+es: Sí.
+
+@4147 ミサト
+ja: 調査だけに頭を傾けないでね。構内には、まだ死徒がいるかもしれないんだから
+es: No se concentren solo en la investigación. El Ángel todavía puede andar por la escuela.
+
+@4225 シンジ
+ja: 了解しました
+es: Entendido.
+
+@4272 レイ
+ja: 早く現場検証に行きましょう
+es: Vamos rápido a examinar la escena.
+
+@4327 シンジ
+ja: ああ
+es: Sí.
+
+@4377
+ja: 会話
+es: Hablar
+
+@4502
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@4618 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+es: (Esta no es una de las escenas del crimen de ayer. Lo dejaré para después.)
+
+@4739 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@4810 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@4856 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@5014 シンジ
+ja: （委員長は……奥のベッドかな。今はそっとしておくべきだよね）
+es: (La delegada estará... en la cama del fondo. Por ahora es mejor dejarla tranquila.)
+
+@5098 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+es: (Lo que debo investigar ahora es a la nueva víctima.)
+
+@5214 シンジ
+ja: （委員長は薬の効果でぐっすり眠っている）
+es: (La delegada duerme profundamente por efecto del medicamento.)
+
+@5274 ミサト
+ja: 彼女のことは私たちに任せなさい
+es: Déjennosla a nosotras.
+
+@5329 リツコ
+ja: 薬が切れたら、じきに目覚めるわ。それまでに、どうにかすることね
+es: Cuando se le pase el efecto, no tardará en despertar. Resuélvanlo antes de eso.
+
+@5400 シンジ
+ja: はい
+es: Sí.
+
+@5444
+ja: 調べる
+es: Examinar
+
+@5811 カヲル
+ja: ですから、これ以上は無駄だと言っているんです
+es: Por eso le digo que seguir con esto es inútil.
+
+@5865 ミサト
+ja: それはそっちの言い分でしょ。捜査は終わってないし、彼女にはまだ聞かなきゃならないこともあるの
+es: Eso lo dicen ustedes. La investigación no ha terminado, y todavía tengo cosas que preguntarle a ella.
+
+@5943 カヲル
+ja: そうして彼女を解き放って、第４の事件が起こったらどうするんです？　あなたに責任が取れるんですか
+es: ¿Y si la sueltan y ocurre un cuarto caso? ¿Podrá usted asumir la responsabilidad?
+
+@6139 シンジ
+ja: 待ってよカヲル君！
+es: ¡Espera, Kaworu!
+
+@6197 ミサト
+ja: シンジ君遅い！
+es: ¡Llegas tarde, Shinji!
+
+@6236 シンジ
+ja: すいません。カヲル君、どうして……？
+es: Perdón. Kaworu, ¿por qué...?
+
+@6303 カヲル
+ja: シンジ君、今はもう日常じゃない。仕事でここに来た以上、ボクはキミと対立することを恐れないよ
+es: Shinji, esto ya no es la vida diaria. Vine aquí por trabajo, así que no temo enfrentarme a ti.
+
+@6380 シンジ
+ja: わかってる。けど、まだ委員長が死徒だと決まったわけじゃない
+es: Lo sé. Pero todavía no está demostrado que la delegada sea el Ángel.
+
+@6441 カヲル
+ja: 現時点で最も可能性が高いのは事実。それはキミも承知のはずだ
+es: Es un hecho que, por ahora, es lo más probable. Tú también lo sabes.
+
+@6518 シンジ
+ja: それだけで逮捕するなんて、強引すぎるよ！
+es: ¡Arrestarla solo por eso es un abuso!
+
+@6585 カヲル
+ja: ゼーレは君たちを信頼していたよ。だからこそ、今日まで待った。その結果が……３人もの犠牲者だ
+es: SEELE confiaba en ustedes. Por eso esperó hasta hoy. Y el resultado... son tres víctimas.
+
+@6677 シンジ
+ja: それは……
+es: Eso...
+
+@6714 カヲル
+ja: キミの捜査能力を疑うわけじゃない。シンジ君、死徒はあまりに強大だ。ヒトの能力では超えられない壁がある。ボクたちゼーレはそれを知っているんだ。つまり、そういうことさ
+es: No dudo de tu capacidad como investigador. Shinji, el Ángel es demasiado poderoso. Hay un muro que las capacidades humanas no pueden superar. En SEELE lo sabemos. De eso se trata.
+
+@6844 ミサト
+ja: 聞き捨てならないわね。この前の事件では誤認逮捕で散々だったのはそっちじゃない！
+es: Eso no lo dejo pasar. ¡En el caso anterior, los que hicieron un desastre con un arresto equivocado fueron ustedes!
+
+@6915 カヲル
+ja: ごもっとも。けれど、彼女が潔白だと証明できない以上、あなたたちにもボクの行動を制限する権限はないはずだ
+es: Tiene toda la razón. Pero mientras no puedan demostrar que es inocente, ustedes tampoco tienen autoridad para limitar lo que yo haga.
+
+@7016 ミサト
+ja: シンジ君……何かないの？
+es: Shinji... ¿No tienes nada?
+
+@7095 シンジ
+ja: …………
+es: ...
+
+@7147 レイ
+ja: 碇君
+es: Ikari.
+
+@7181 シンジ
+ja: 待ってよ……そんなこと、急に言われても……
+es: Esperen... Así, tan de repente...
+
+@7251 カヲル
+ja: 簡単なことだよ、シンジ君。よく考えてみるんだ……彼女の行動を
+es: Es sencillo, Shinji. Piénsalo bien... Piensa en lo que hizo ella.
+
+@7313 シンジ
+ja: 委員長の、行動？
+es: ¿Lo que hizo... la delegada?
+
+@7353 カヲル
+ja: 第１の事件、そして第３の事件。彼女はいずれも第１発見者として事件に関わった。まして被害者と彼女は親密な関係にあり、被害者が警戒する理由はない。死体に抵抗の跡がなかったのも、犯人が親しい人物だったからだとすれば、納得がいく
+es: El primer caso y el tercero: en ambos fue la primera en hallar el cuerpo. Además, era cercana a las víctimas, que no tenían por qué desconfiar. Si el culpable era alguien de confianza, se entiende que los cuerpos no mostraran señales de resistencia.
+
+@7511 レイ
+ja: ……やはり、そこが根拠になるのね
+es: ...Así que te basas en eso.
+
+@7592 カヲル
+ja: 前回の事件のように、死徒が彼女に擬態しているのか、それとも別の方法で彼女に干渉しているのかは不明だ。けれど、どんな荒唐無稽な方法であったとしても、死徒にそれができないと言える根拠は、ヒトにはない。そうじゃないかい？
+es: No sabemos si el Ángel adoptó su forma, como en el caso anterior, o si influye en ella de otro modo. Pero, por disparatado que sea el método, los humanos no tienen base para afirmar que un Ángel no pueda hacerlo. ¿No es así?
+
+@7748 ミサト
+ja: 異議あり！　第２の事件における彼女のアリバイはどう解釈するの。無視するつもり！？
+es: ¡Protesto! ¿Y cómo explicas su coartada en el segundo caso? ¡¿Piensas ignorarla?!
+
+@7841 カヲル
+ja: ここは法廷じゃありませんよ、ミサトさん。……第２の事件については、確かにおっしゃる通りですが
+es: Esto no es un tribunal, Misato. ...Aunque, en lo del segundo caso, tiene usted razón.
+
+@7919 ミサト
+ja: だったら……
+es: Entonces...
+
+@7978 カヲル
+ja: ええ。逮捕拘留後、じっくりこちらで尋問し、真実を暴きます
+es: Sí. Después de arrestarla, la interrogaremos a fondo y sacaremos a la luz la verdad.
+
+@8059 ミサト
+ja: そんな！
+es: ¡No puede ser!
+
+@8113 シンジ
+ja: （どうすればいい……どうすれば……）
+es: (¿Qué hago...? ¿Qué debo hacer...?)
+
+@8193 ミサト
+ja: ……シンジ君。あなたはどうなの？　彼女が本当に潔白だと、信じてる？
+es: ...Shinji. ¿Y tú? ¿De verdad crees que es inocente?
+
+@8258 シンジ
+ja: …………
+es: ...
+
+@8377 ミサト
+ja: シンジ君、捜査に余計な先入観は不要よ
+es: Shinji, en una investigación sobran las ideas preconcebidas.
+
+@8445 ヒカリ
+ja: あたしに優しくしてくれたから？　あたしが悪いの？　あたしが……
+es: ¿Porque fueron buenas conmigo? ¿La culpa es mía? ¿Es por mí...?
+
+@8524 レイ
+ja: ……希望的観測ね
+es: ...Eso es hacerse ilusiones.
+
+@8581 カヲル
+ja: キミは本当に、優しいね
+es: De verdad eres bondadoso.
+
+@8642 トウジ
+ja: 頼むで、転校生
+es: Te lo encargo, nuevo.
+
+@8749 シンジ
+ja: （逃げちゃダメだ……逃げちゃダメだ、逃げちゃダメだっ！）
+es: (No debo huir... No debo huir, ¡no debo huir!)
+
+@8826 カヲル
+ja: シンジ君。キミはどう思う？　彼女を死徒だと思うかい？
+es: Shinji. ¿Tú qué opinas? ¿Crees que ella es el Ángel?
+
+@8916 シンジ
+ja: ……ボクは……
+es: ...Yo...
+
+@9153 シンジ
+ja: 彼女が……死徒かもしれない
+es: Ella... puede que sea el Ángel.
+
+@9215 ミサト
+ja: シンジ君！？
+es: ¡¿Shinji?!
+
+@9268 シンジ
+ja: だって、確かに今の時点で１番怪しいのは彼女だ！　それに、これだけ捜査しても死徒の正体はまったくわからない。現場だって何度も調べたんだ！　もう……どうしようもないじゃないか……
+es: ¡Es que ahora mismo la más sospechosa es ella! Además, por más que investigamos, no tenemos ni idea de quién es el Ángel. ¡Revisamos las escenas una y otra vez! Ya... ya no se puede hacer nada...
+
+@9403 レイ
+ja: 碇君……それでいいの？
+es: Ikari... ¿Te parece bien así?
+
+@9462 シンジ
+ja: ……委員長を信じたいとは思うよ。だけど、それでもし第４の犠牲者が出てしまったら、ボクは……
+es: ...Quiero creer en la delegada. Pero si por eso hubiera una cuarta víctima, yo...
+
+@9556 カヲル
+ja: ありがとう、シンジ君。その賢明な判断に感謝するよ
+es: Gracias, Shinji. Te agradezco una decisión tan sensata.
+
+@9629 ミサト
+ja: シンジ君！
+es: ¡Shinji!
+
+@9682 シンジ
+ja: …………
+es: ...
+
+@9751 カヲル
+ja: 洞木ヒカリを逮捕します。問題ありませんね？
+es: Voy a arrestar a Hikari Horaki. No hay inconveniente, ¿verdad?
+
+@9821 ミサト
+ja: 現場の捜査員がこう言ってる以上、あたしには何も言えないわ
+es: Si lo dice el investigador a cargo, yo no puedo objetar nada.
+
+@9881 カヲル
+ja: 結構。では、彼女の身柄を拘束します
+es: Muy bien. Entonces queda bajo nuestra custodia.
+
+@10076 カヲル
+ja: では、失礼
+es: Con permiso.
+
+@10187 トウジ
+ja: いいんちょ……！　どこ連れてく気や！？　クソッ、放せや！！　いいんちょー！！
+es: ¡Delegada...! ¡¿Adónde se la llevan?! ¡Maldición, suéltenme! ¡Delegadaaa!
+
+@10341 シンジ
+ja: 委員長はそのまま、２度と帰ってこなかった
+es: La delegada se fue y nunca más volvió.
+
+@10393 シンジ
+ja: ゼーレが彼女をどうしたのか、ボクは知らない。聞こうとも思わなかった
+es: No sé qué hizo SEELE con ella. Tampoco quise preguntarlo.
+
+@10458 シンジ
+ja: 誰とも顔を合わせたくない……合わせられない
+es: No quiero mirar a nadie a la cara... No puedo.
+
+@10511 シンジ
+ja: 最初からわかってたんだ。ボクには、エヴァに乗る資格はない。ボクは……やさしくなんかないって
+es: Lo supe desde el principio. No tengo derecho a pilotear el Eva. Y yo... no tengo nada de bondadoso.
+
+@10588 シンジ
+ja: ボクは、捜査官を辞めることにした。ミサトさんも、リツコさんも、綾波さんも、……父さんも、何も言わなかった
+es: Decidí dejar de ser investigador. Ni Misato, ni Ritsuko, ni Ayanami... ni mi padre me dijeron nada.
+
+@10672 シンジ
+ja: そこから先のことは、ボクはもう、何も知らない……
+es: De lo que pasó después, yo ya no sé nada...
+
+@10849 シンジ
+ja: ボクは、委員長を信じる！　彼女は死徒じゃない……そんなはずないんだ！
+es: ¡Yo creo en la delegada! Ella no es un Ángel... ¡No puede serlo!
+
+@10932 ミサト
+ja: よく言った、シンジ君！
+es: ¡Así se habla, Shinji!
+
+@11009 カヲル
+ja: ……困ったな。いつまでもここで堂々巡りしているわけにはいかないんだ
+es: ...Qué problema. No puedo quedarme aquí dando vueltas a lo mismo para siempre.
+
+@11092 ミサト
+ja: あ～ら、気が合うじゃない。あたしもそう思ってたとこよ
+es: Vaya, qué coincidencia. Yo estaba pensando justo lo mismo.
+
+@11188 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@11243 ミサト
+ja: 任せときなさいって！
+es: ¡Tú déjamelo a mí!
+
+@11322 カヲル
+ja: ミサトさん。こんなことは言いたくないですが、あまり強情だと、こちらも手段を選べなくなりますよ
+es: Misato. No me gusta decir esto, pero si se pone tan terca, nosotros tampoco podremos ser delicados con los medios.
+
+@11415 ミサト
+ja: 脅しのつもりかしら。結構ね。でも……たった今、重大なことを思い出したところなの
+es: ¿Es una amenaza? Adelante. Pero... acabo de acordarme de algo muy importante.
+
+@11501 カヲル
+ja: 重大なこと……？
+es: ¿Algo muy importante...?
+
+@11558 ミサト
+ja: そうよ。さあ、目ン玉ひん剥いてよく見るがいいわ！！
+es: Así es. ¡A ver, abre bien esos ojos y mira esto!
+
+@11695 シンジ
+ja: （ミ、ミサトさん……？　カヲル君の目の前に左腕なんて掲げて、一体何がしたいんだろう）
+es: (¿M-Misato...? ¿Qué pretende poniéndole el brazo izquierdo delante de los ojos a Kaworu?)
+
+@11790 カヲル
+ja: ……何の真似ですか
+es: ...¿Qué significa esto?
+
+@11852 ミサト
+ja: よく見ろって言ったでしょ。ほら、ココよ
+es: Te dije que miraras bien. Mira, aquí.
+
+@11941 シンジ
+ja: （腕に一体何があるんだろう……ん？　何か少し肌の色が違う場所が……）
+es: (¿Qué tendrá en el brazo...? ¿Eh? Hay una parte donde la piel tiene un color algo distinto...)
+
+@12025 シンジ
+ja: あ……傷だ
+es: Ah... Es una herida.
+
+@12083 ミサト
+ja: そのとーーーーーりっ！！
+es: ¡Exactameeente!
+
+@12167 カヲル
+ja: かすり傷が、何だって言うんです？
+es: ¿Y qué importa un rasguño?
+
+@12215 ミサト
+ja: ふっふっふっふ……ところがこれが大問題なのよ。実は、この傷はね……
+es: Je, je, je, je... Pues resulta que es un problema enorme. Verás, esta herida...
+
+@12301 ミサト
+ja: さっき洞木ヒカリをここに連行した際、抵抗した彼女にやられたものなのよ！！
+es: ¡Me la hizo Hikari Horaki al resistirse cuando la traje aquí hace un rato!
+
+@12434 シンジ
+ja: 抵抗……？
+es: ¿Al resistirse...?
+
+@12489 レイ
+ja: そのかすり傷が……？
+es: ¿Ese rasguño...?
+
+@12552 ミサト
+ja: そうよ！！
+es: ¡Así es!
+
+@12629 カヲル
+ja: ……ミサトさん、いいかげんにしてください。僕もそうヒマじゃないんです
+es: ...Misato, ya basta, por favor. A mí tampoco me sobra el tiempo.
+
+@12714 ミサト
+ja: ごあいさつね。だけど……この傷を受けたあたしが、公務執行妨害で彼女を現行犯逮捕していたと知っても、そんな余裕面していられるかしら
+es: Qué amable. Pero... yo, que recibí esta herida, ya la había arrestado en flagrancia por resistencia a la autoridad. ¿Sigues con esa cara tan tranquila?
+
+@12810 シンジ
+ja: 逮捕！？
+es: ¡¿Arrestado?!
+
+@12865 カヲル
+ja: おやおや。その場逃れの言い訳にしても、これは苦しすぎますね
+es: Vaya, vaya. Hasta como excusa para salir del paso es bastante pobre.
+
+@12947 ミサト
+ja: 悪かったわね……リツコ！
+es: Pues perdona... ¡Ritsuko!
+
+@13075 ミサト
+ja: 私がヒカリちゃんを逮捕した現場に、あなたもいたわよね
+es: Tú estabas conmigo cuando arresté a Hikari, ¿verdad?
+
+@13133 リツコ
+ja: ……ええ
+es: ...Sí.
+
+@13188 ミサト
+ja: ちゃんと時間も取ってもらってたわよね。ねっ、リツコ
+es: Y hasta anotaste la hora, ¿verdad? ¿Verdad, Ritsuko?
+
+@13245 リツコ
+ja: ……そう、だったわね
+es: ...Sí, es... verdad.
+
+@13306 ミサト
+ja: 何時だったかしら。ねぇ、リ・ツ・コ！
+es: ¿Qué hora era? Dime, ¡Rit-su-ko!
+
+@13401 リツコ
+ja: ……１６時４３分
+es: ...Las 16:43.
+
+@13460 ミサト
+ja: ちなみに逮捕した場合、どうなるんだったかしら、リッちゃん♪
+es: Y por cierto, ¿qué pasaba cuando se arresta a alguien, Ritsu querida?
+
+@13521 リツコ
+ja: ……起訴するまで４８時間以内は、彼女の身柄を我々ネルフが拘束できます
+es: ...Hasta que se presente la acusación, y por un máximo de 48 horas, en NERV podemos mantenerla bajo nuestra custodia.
+
+@13608 ミサト
+ja: だそうよ。お・わ・か・り？　渚カヲル査察官
+es: Ya lo oíste. ¿En-ten-di-do, inspector Kaworu Nagisa?
+
+@13661 シンジ
+ja: まさか……本当に……？
+es: No puede ser... ¿Es de verdad...?
+
+@13744 カヲル
+ja: ……そんな逮捕が、本当に認められると思いますか？
+es: ...¿De verdad cree que van a aceptar un arresto así?
+
+@13800 ミサト
+ja: 認めてもらわなきゃ困るわ。現行犯逮捕だもの
+es: Van a tener que aceptarlo. Fue un arresto en flagrancia.
+
+@13872 カヲル
+ja: …………ふむ
+es: ...Mmm.
+
+@13931 ミサト
+ja: これは法に則った正当な行為よ。よって、洞木ヒカリの身柄はネルフが拘束します。こちらの逮捕が先である以上、あなたが彼女を逮捕することは不可能です
+es: Es un acto legítimo, conforme a la ley. Por tanto, Hikari Horaki queda bajo custodia de NERV. Como nosotros la arrestamos primero, tú ya no puedes arrestarla.
+
+@14049 シンジ
+ja: ミサトさん……かっこいい
+es: Misato... Qué genial es.
+
+@14179 カヲル
+ja: ふふ……なるほど、そう来ますか。レベルは低いが、確かに合法で、この場合最も有効なやり方だ
+es: Je, je... Ya veo, así que por ahí va. Es de bajo nivel, pero sin duda es legal y, en este caso, lo más eficaz.
+
+@14276 ミサト
+ja: ひとこと余計よ
+es: Ese comentario sobraba.
+
+@14315 カヲル
+ja: わかりました。この場は退いておきましょう……ただ、さすがにこんな無茶なやり方では、上層部は納得しないでしょうね
+es: De acuerdo. Por ahora me retiro... Eso sí, con un método tan forzado, los de arriba no van a quedar conformes.
+
+@14421 ミサト
+ja: ……だから？
+es: ...¿Y entonces?
+
+@14478 カヲル
+ja: 譲歩できるのは、１２時間。それ以上は認められません。１２時間後には、ゼーレはあらゆる権限を発動し、洞木ヒカリの引渡しを要求します
+es: Puedo ceder 12 horas. Ni una más. Dentro de 12 horas, SEELE hará uso de toda su autoridad y exigirá la entrega de Hikari Horaki.
+
+@14589 シンジ
+ja: １２時間……
+es: 12 horas...
+
+@14646 カヲル
+ja: それが、ボクが退く条件です。いかがですか
+es: Esa es mi condición para retirarme. ¿Qué le parece?
+
+@14717 ミサト
+ja: 承知するしかなさそうね
+es: Parece que no queda más que aceptar.
+
+@14781 カヲル
+ja: 結構。では、１２時間後にまたお会いしましょう。……シンジ君、キミの捜査に期待するよ
+es: Muy bien. Entonces, nos vemos en 12 horas. ...Shinji, espero mucho de tu investigación.
+
+@14963 リツコ
+ja: ……葛城一尉
+es: ...Capitana Katsuragi.
+
+@15036 ミサト
+ja: 言わないで。無茶は承知の上よ
+es: No lo digas. Ya sé que fue una locura.
+
+@15100 シンジ
+ja: でも……これで委員長は、助かったんだ
+es: Pero... con esto la delegada está a salvo.
+
+@15166 レイ
+ja: 喜ぶのはまだ早いわ。私たちが１２時間以内に彼女の潔白を証明できなければ、次はない
+es: Es pronto para alegrarse. Si en 12 horas no demostramos que es inocente, no habrá otra oportunidad.
+
+@15276 ミサト
+ja: レイの言う通りよ。いくら私でも、次にアイツらが来たときは、おとなしく引き渡すしかないわ
+es: Rei tiene razón. La próxima vez que vengan esos, ni siquiera yo podré hacer más que entregarla sin protestar.
+
+@15368 シンジ
+ja: はい……
+es: Sí...
+
+@15419 ミサト
+ja: シンジ君、レイ。時間がないわ。早速捜査を開始してちょうだい。なんとしても死徒の正体を暴くのよ！
+es: Shinji, Rei. No hay tiempo. Empiecen a investigar ahora mismo. ¡Hay que descubrir quién es el Ángel como sea!
+
+@15498 シンジ
+ja: わかりました！
+es: ¡Entendido!
+
+@15553 レイ
+ja: 了解
+es: Entendido.

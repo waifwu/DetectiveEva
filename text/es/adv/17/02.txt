@@ -1,0 +1,11 @@
+@139 モノリス
+ja: 最後の死徒がセントラルドグマに侵入しました。現在降下中
+es: El último Ángel se infiltró en el Dogma Central. Está descendiendo.
+
+@201 モノリス
+ja: 予定通りだな
+es: Según lo previsto.
+
+@263 キール
+ja: 碇ゲンドウ、キミの遺志は我らが受け継ごう
+es: Gendo Ikari, nosotros seremos los herederos de su voluntad.

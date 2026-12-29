@@ -1,0 +1,119 @@
+@1098 [subtitle]
+ja: これは……
+es: Esto es...
+
+@1308 [subtitle]
+ja: 巨大ロボット……！？
+es: ¡¿Un robot gigante...?!
+
+@1672 [subtitle]
+ja: 汎用人型決戦兵器・人造人間エヴァンゲリオン
+es: Arma humanoide multipropósito definitiva: el humano artificial Evangelion.
+
+@1779 [subtitle]
+ja: その初号機よ
+es: Esta es la Unidad 01.
+
+@1817 [subtitle]
+ja: エヴァンゲリオン、初号機……
+es: Evangelion, Unidad 01...
+
+@1916 [subtitle]
+ja: 父がこれを作ったんですか？
+es: ¿Mi padre construyó esto?
+
+@2128 [subtitle]
+ja: そうよ。そして、それにあなたが乗るの
+es: Así es. Y tú vas a pilotarlo.
+
+@2446 [subtitle]
+ja: えっ、ボクが！？　そんなのムリです！
+es: ¡¿Qué?! ¡¿Yo?! ¡Es imposible!
+
+@2774 [subtitle]
+ja: あなたならできる……
+es: Tú puedes hacerlo...
+
+@2885 [subtitle]
+ja: いいえ、あなただからできるのよ、シンジ君
+es: No. Precisamente porque eres tú puedes, Shinji.
+
+@2937 [subtitle]
+ja: ボクだから、って……どういうことなんですか？
+es: ¿Porque soy yo...? ¿Qué quiere decir?
+
+@3164 [subtitle]
+ja: 話してる時間はないわ。とにかく乗りなさい
+es: No hay tiempo para charlas. Sube de una vez.
+
+@3324 [subtitle]
+ja: 今、死徒を倒せるのはこの初号機と、シンジ君……
+es: Ahora mismo, al Ángel solo pueden vencerlo la Unidad 01...
+
+@3379 [subtitle]
+ja: あなたしかいないのよ
+es: ...y tú, Shinji. No hay nadie más.
+
+@3657 [subtitle]
+ja: ボクが……あの死徒と戦う……
+es: Yo... pelear contra ese Ángel...
+
+@3812 [subtitle]
+ja: 死徒の正体を暴いたのに、ここで逃げちゃうの？
+es: Desenmascaraste al Ángel, ¿y ahora vas a huir?
+
+@4111 [subtitle]
+ja: ……いえ。乗ります
+es: ...No. Voy a subir.
+
+@4197 [subtitle]
+ja: 乗って……戦います！
+es: ¡Voy a subir... y a pelear!
+
+@4239 [subtitle]
+ja: おっけー！！
+es: ¡Okey!
+
+@4337 [subtitle]
+ja: リツコ！　シンジ君をエヴァに乗せるわ！
+es: ¡Ritsuko! ¡Shinji va a subir al Eva!
+
+@4495 [subtitle]
+ja: 起動準備よろしく！
+es: ¡Prepara la activación!
+
+@4768 [subtitle]
+ja: ……死徒を倒せば……みんなが喜んでくれる
+es: ...Si venzo al Ángel... todos se alegrarán.
+
+@4889 [subtitle]
+ja: 父さんも、きっとボクのことを……
+es: Y mi padre también, seguro que a mí...
+
+@5365 [subtitle]
+ja: 初期コンタクト、全て問題なし
+es: Contacto inicial, todo en orden.
+
+@5476 [subtitle]
+ja: 双方向回線開きます
+es: Abriendo circuito bidireccional.
+
+@5594 [subtitle]
+ja: シンクロ率、４１．３％
+es: Tasa de sincronización: 41.3 %.
+
+@5698 [subtitle]
+ja: 凄いわね
+es: Impresionante.
+
+@5761 [subtitle]
+ja: ハーモニクス、全て正常値。暴走、ありません
+es: Armónicos, todos normales. Sin descontrol.
+
+@5885 [subtitle]
+ja: いけるわ
+es: Va a funcionar.
+
+@5976 [subtitle]
+ja: 発進準備！
+es: ¡Preparen el lanzamiento!

@@ -1,0 +1,147 @@
+@610 [subtitle]
+ja: いつも現実は目の前にある
+es: La realidad siempre está frente a nosotros.
+
+@734 [subtitle]
+ja: そこに目を向けようとしないのは
+es: Si nos negamos a mirarla,
+
+@781 [subtitle]
+ja: 傷つきたくないからだ
+es: es porque no queremos salir heridos.
+
+@823 [subtitle]
+ja: ボクだけじゃない
+es: No soy solo yo.
+
+@863 [subtitle]
+ja: 誰だって……
+es: A cualquiera le pasa...
+
+@1103 [subtitle]
+ja: そう
+es: Sí.
+
+@1203 [subtitle]
+ja: 人は目を閉じ、眠り、夢を見る
+es: La gente cierra los ojos, duerme y sueña.
+
+@1249 [subtitle]
+ja: でも
+es: Pero
+
+@1282 [subtitle]
+ja: 夢がいつも気持ちの良いものだとは限らない……
+es: soñar no siempre es agradable...
+
+@1336 [subtitle]
+ja: 何も見たくない
+es: No quiero ver nada.
+
+@1441 [subtitle]
+ja: だけど、目を閉じることも許されない
+es: Pero tampoco me dejan cerrar los ojos.
+
+@1490 [subtitle]
+ja: だったら、どうしろって言うの？
+es: Entonces, ¿qué quieren que haga?
+
+@1537 [subtitle]
+ja: 逃げるなと言うつもりはない
+es: No voy a decirte que no huyas.
+
+@1635 [subtitle]
+ja: だが、いつまで逃げ続けられる？
+es: Pero ¿hasta cuándo podrás seguir huyendo?
+
+@1682 [subtitle]
+ja: この世界が終わるまでだよ
+es: Hasta que se acabe este mundo.
+
+@1763 [subtitle]
+ja: その人生に何の意味がある
+es: ¿Qué sentido tiene una vida así?
+
+@1842 [subtitle]
+ja: そんなのわからないよ
+es: Eso no lo sé.
+
+@1950 [subtitle]
+ja: でも
+es: Pero
+
+@1983 [subtitle]
+ja: 苦しんだり悲しんだりするのはイヤなんだよ！
+es: ¡No quiero sufrir! ¡No quiero estar triste!
+
+@2036 [subtitle]
+ja: 助けてよ！
+es: ¡Ayúdame!
+
+@2073 [subtitle]
+ja: あなたを助けられるのはあなたしかいないわ
+es: El único que puede ayudarte eres tú.
+
+@2170 [subtitle]
+ja: ムリだよ！　助けてよ！
+es: ¡No puedo! ¡Ayúdame!
+
+@2260 [subtitle]
+ja: ボクに優しくしてよ！
+es: ¡Sé amable conmigo!
+
+@2302 [subtitle]
+ja: 無様ね
+es: Qué patético.
+
+@2364 [subtitle]
+ja: そんな目でボクを見ないでよ
+es: No me mires con esos ojos.
+
+@2447 [subtitle]
+ja: かわいそうな子……
+es: Pobre niño...
+
+@2521 [subtitle]
+ja: それもイヤだ！
+es: ¡Eso tampoco lo quiero!
+
+@2618 [subtitle]
+ja: いつまでも、ダダこねてるんじゃないわよ！
+es: ¡¿Hasta cuándo piensas seguir con tu berrinche?!
+
+@2923 [subtitle]
+ja: さっさと出てきなさい！
+es: ¡Sal de ahí de una vez!
+
+@3047 [subtitle]
+ja: 碇君
+es: Ikari.
+
+@3237 [subtitle]
+ja: シンクロ率が上がってます！
+es: ¡La tasa de sincronización está subiendo!
+
+@3350 [subtitle]
+ja: ２５０、３００……
+es: 250... 300...
+
+@3391 [subtitle]
+ja: エントリープラグを強制排出
+es: Expulsión forzada del Entry Plug.
+
+@3710 [subtitle]
+ja: ダメです！　予備と擬似信号も拒絶されました！
+es: ¡No responde! ¡Rechazó la señal de reserva y la simulada!
+
+@3822 [subtitle]
+ja: 直轄回路もダメです。シンクロ率、更に上昇！
+es: Los circuitos directos tampoco. ¡La sincronización sigue subiendo!
+
+@3956 [subtitle]
+ja: ３５０……３８０……４００！
+es: 350... 380... ¡400!
+
+@4002 [subtitle]
+ja: プラグの映像回路、復旧しました
+es: Circuito de video del Plug restablecido.

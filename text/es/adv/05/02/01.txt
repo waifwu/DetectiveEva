@@ -1,0 +1,75 @@
+@171 レイ
+ja: 碇君……どうしたの？
+es: Ikari... ¿Qué te pasa?
+
+@928 シンジ
+ja: ……綾波さんは……どうして、死徒と戦ってるの？　どうして、エヴァに乗ってるの……
+es: ...Ayanami... ¿por qué luchas contra los Ángeles? ¿Por qué subes al Eva...?
+
+@986 レイ
+ja: …………
+es: ...
+
+@1051 レイ
+ja: 絆だから……
+es: Porque es un vínculo...
+
+@1091 シンジ
+ja: 絆？
+es: ¿Un vínculo?
+
+@1142 レイ
+ja: そう……絆
+es: Sí... Un vínculo.
+
+@1181 シンジ
+ja: 父さんとの？
+es: ¿Con mi padre?
+
+@1220 レイ
+ja: ……みんなとの
+es: ...Con todos.
+
+@1277 シンジ
+ja: 強いんだな……綾波さんは
+es: Qué fuerte eres... Ayanami.
+
+@1322 レイ
+ja: 私には他になにもないもの……
+es: Es que no tengo nada más...
+
+@1386 シンジ
+ja: 他に何もないって……
+es: ¿Cómo que nada más...?
+
+@1429 レイ
+ja: じゃあ、あなたはどうしてエヴァに乗るの？
+es: ¿Y tú? ¿Por qué subes al Eva?
+
+@1500 シンジ
+ja: それは……
+es: Yo...
+
+@1632 碇
+ja: …………
+es: ...
+
+@1747 シンジ
+ja: 父さん……
+es: Padre...
+
+@1784 碇
+ja: こんなところにいたのか。葛城一尉が呼んでいる。ケイジに行け
+es: Así que aquí estabas. La capitana Katsuragi te llama. Ve a la Jaula.
+
+@1896 シンジ
+ja: あの……父さん……ボク、勝手なことして……
+es: Eh... Padre... Yo actué por mi cuenta y...
+
+@2002 碇
+ja: 聞こえなかったのか。ケイジへ行け
+es: ¿No me oíste? Ve a la Jaula.
+
+@2115 シンジ
+ja: …………
+es: ...

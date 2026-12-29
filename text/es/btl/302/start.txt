@@ -1,0 +1,39 @@
+@2190 [subtitle]
+ja: うっそ！　マジ！？
+es: ¡No puede ser! ¡¿En serio?!
+
+@2263 [subtitle]
+ja: どうして！？　なんで増えてるんだろう？
+es: ¡¿Por qué?! ¿Por qué hay más?
+
+@2357 [subtitle]
+ja: はぁ！？　あんた、バカぁ！？
+es: ¡¿Qué?! ¡¿Eres idiota o qué?!
+
+@2461 [subtitle]
+ja: あのピンが死徒だからにきまってんじゃない！
+es: ¡Porque esos bolos son el Ángel, está clarísimo!
+
+@2513 [subtitle]
+ja: 確証はないわ
+es: No hay pruebas.
+
+@2580 [subtitle]
+ja: そうだよ
+es: Es verdad.
+
+@2659 [subtitle]
+ja: 状況は限りなく怪しいけど、でも……
+es: La situación es de lo más sospechosa, pero...
+
+@2707 [subtitle]
+ja: あー！　めんどくさい！
+es: ¡Ah! ¡Qué fastidio!
+
+@2817 [subtitle]
+ja: もういいわ！　私が本部に連絡する！
+es: ¡Ya basta! ¡Llamo yo al cuartel general!
+
+@2863 [subtitle]
+ja: あいつをぶっ壊す許可を取るわよ！
+es: ¡Voy a pedir permiso para destrozarlos!

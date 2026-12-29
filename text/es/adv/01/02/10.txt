@@ -1,0 +1,607 @@
+@358 ネルフ隊員
+ja: こちらは、現在立ち入り禁止となっています
+es: El acceso a esta zona está prohibido por el momento.
+
+@443 シンジ
+ja: ボクは捜査官です
+es: Soy investigador.
+
+@948 シンジ
+ja: 被害者は２人………
+es: Las víctimas son dos...
+
+@1053 アオイ
+ja: うう……
+es: Uuh...
+
+@1091 シンジ
+ja: ――！？
+es: ¡¿--?!
+
+@1181 シンジ
+ja: あのっ！　すいません！
+es: ¡Oiga! ¡Disculpe!
+
+@1226 アオイ
+ja: んっ……
+es: Mmm...
+
+@1271 シンジ
+ja: よかった、生きてる……ミサトさん！
+es: Qué alivio, está viva... ¡Misato!
+
+@1353 ミサト
+ja: どうしたの？
+es: ¿Qué pasa?
+
+@1455 シンジ
+ja: 美術室前は被害者１名、生存者１名です。周辺に死徒と思われる存在はありません
+es: Frente al aula de arte hay una víctima mortal y una sobreviviente. No hay nada cerca que parezca un Ángel.
+
+@1526 ミサト
+ja: 死徒は見当たらないのね？
+es: ¿No hay rastro del Ángel?
+
+@1572 シンジ
+ja: はい、生存者の女性の被害の程は不明です
+es: No. La sobreviviente es una mujer. No sé qué tan grave está.
+
+@1625 ミサト
+ja: 了解
+es: Entendido.
+
+@1820 ミサト
+ja: 被害者は１名ね
+es: Entonces, una víctima.
+
+@1908 シンジ
+ja: はい
+es: Sí.
+
+@1981 ミサト
+ja: リツコが検証に向かっています。そこは彼女に任せてシンジ君は……
+es: Ritsuko va en camino a examinar la escena. Déjaselo a ella, Shinji, y tú...
+
+@2126 リツコ
+ja: ということよ、シンジ君。すぐに現場の鑑識を始めます。ここは私に任せて、他の生徒の安全確保と死徒に関する情報収集をお願いします
+es: Ya lo oíste, Shinji. Empezaré de inmediato el peritaje de la escena. Déjame esto a mí y encárgate de poner a salvo a los demás alumnos y de reunir información sobre el Ángel.
+
+@2352 ミサト
+ja: モニターには全部で４人写っていたはずよ。どこかにあと２人いるわ。被害者の所在確認を最優先して
+es: En el monitor se veía a cuatro personas en total. Tiene que haber otras dos en alguna parte. Tu máxima prioridad es encontrarlas.
+
+@2479 シンジ
+ja: でも……
+es: Pero...
+
+@2554 ミサト
+ja: リツコが検証に向かっています。そこは彼女に任せてシンジ君は……
+es: Ritsuko va en camino a examinar la escena. Déjaselo a ella, Shinji, y tú...
+
+@2699 リツコ
+ja: ということよ、シンジ君。すぐに現場の鑑識を始めます。ここは私に任せて、モニターに映っていた被害者の捜索と死徒に関する情報収集をお願いします
+es: Ya lo oíste, Shinji. Empezaré de inmediato el peritaje de la escena. Déjame esto a mí, busca a las víctimas que se veían en el monitor y reúne información sobre el Ángel.
+
+@2891 ミサト
+ja: モニターには全部で４人写っていたはずよ。どこかにあと１人いるわ。被害者の所在確認を最優先して
+es: En el monitor se veía a cuatro personas en total. Tiene que haber otra más en alguna parte. Tu máxima prioridad es encontrarla.
+
+@3010 シンジ
+ja: でも…
+es: Pero...
+
+@3078 ミサト
+ja: リツコが検証に向かっています。そこは彼女に任せてシンジ君は……
+es: Ritsuko va en camino a examinar la escena. Déjaselo a ella, Shinji, y tú...
+
+@3213 リツコ
+ja: ということよ、シンジ君。すぐに現場の鑑識を始めます。ここは私に任せて、モニターに映っていた被害者の捜索と死徒に関する情報収集をお願いします
+es: Ya lo oíste, Shinji. Empezaré de inmediato el peritaje de la escena. Déjame esto a mí, busca a las víctimas que se veían en el monitor y reúne información sobre el Ángel.
+
+@3612 リツコ
+ja: 鑑識が作業中よ。他の場所を回ってきて
+es: Criminalística está trabajando aquí. Ve a revisar otros lugares.
+
+@3849 リツコ
+ja: シンジ君。どこへ行くつもり？
+es: Shinji, ¿adónde crees que vas?
+
+@3903 シンジ
+ja: いえ……また気分が……
+es: A ninguna parte... Es que otra vez me siento mal...
+
+@3952 リツコ
+ja: ……無様ね
+es: ...Qué patético.
+
+@4352 ミサト
+ja: シンジ君、東校舎は後回しよ。現場のリツコのところへ向かって
+es: Shinji, deja el edificio este para después. Ve a la escena, donde está Ritsuko.
+
+@4434 シンジ
+ja: わかりました
+es: Entendido.
+
+@4597 ミサト
+ja: シンジ君、死徒の反応は西校舎に移動したわ
+es: Shinji, la señal del Ángel se movió al edificio oeste.
+
+@4670 シンジ
+ja: 了解です
+es: Entendido.
+
+@4701 シンジ
+ja: （死徒は西校舎か……）
+es: (El Ángel está en el edificio oeste...)
+
+@4808 シンジ
+ja: （死徒は西校舎か……）
+es: (El Ángel está en el edificio oeste...)
+
+@5188 リツコ
+ja: 今、話している暇はないわ。シンジ君は他をあたってちょうだい
+es: Ahora no tengo tiempo para hablar. Prueba en otra parte, Shinji.
+
+@5471 リツコ
+ja: どう、シンジ君、まだ調べることはある？
+es: ¿Qué dices, Shinji? ¿Te queda algo por examinar?
+
+@5648 シンジ
+ja: はい、もう少し調べさせてください
+es: Sí, déjeme examinar un poco más.
+
+@5706 リツコ
+ja: そう。じゃあ、調べ終わったら私に声をかけて
+es: Bien. Avísame cuando termines.
+
+@5987 シンジ
+ja: あの、綾波さんは？
+es: Disculpe, ¿y Ayanami?
+
+@6036 リツコ
+ja: さあ？　たぶん病院のはずよ
+es: Quién sabe. Debería estar en el hospital.
+
+@6089 シンジ
+ja: そうなんですか……
+es: Ah, ya veo...
+
+@6138 リツコ
+ja: 死徒がレイに化けてるって話なら聞いてるわ
+es: Si es eso de que el Ángel se hace pasar por Rei, ya me lo contaron.
+
+@6198 シンジ
+ja: 信じてもらえますか？
+es: ¿Me cree?
+
+@6248 リツコ
+ja: 信じる？　手に入れた情報の信頼度を判断するのは、私の仕事じゃないわ。むしろあなたの役目じゃないの？
+es: ¿Creerte? Juzgar qué tan confiable es la información no es mi trabajo. ¿No es más bien el tuyo?
+
+@6356 シンジ
+ja: そうですね…
+es: Tiene razón...
+
+@6466 シンジ
+ja: （綾波さんのことも心配だけど、今は目の前の事件を追わなくちゃ）
+es: (También me preocupa Ayanami, pero ahora tengo que concentrarme en el caso que tengo delante.)
+
+@6598 シンジ
+ja: （とても話しかけられる雰囲気じゃない。他の場所へ行こう）
+es: (No parece buen momento para hablarle. Mejor voy a otro lugar.)
+
+@6681 ネルフ隊員
+ja: 身分を証明できるものの提示をお願いします
+es: Muéstreme alguna identificación, por favor.
+
+@6741 シンジ
+ja: えっと、たしかミサトさんからもらったはずだけど……
+es: Eh... Creo que Misato me dio algo así...
+
+@6849 シンジ
+ja: 誰かいませんか！
+es: ¡¿Hay alguien ahí?!
+
+@6895 シンジ
+ja: （……反応なしっと）
+es: (...Nadie contesta.)
+
+@7017 ケンスケ
+ja: くそおおおぉぉぉ！　まさかパットだったなんて……僕の純真な心はズタズタだ！
+es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi puro corazón quedó hecho pedazos!
+
+@7098 シンジ
+ja: 純真かな……？
+es: ¿Puro...?
+
+@7150 ケンスケ
+ja: いや、待てよ！　パットはパットで……ありか！？
+es: ¡No, espera! El relleno también... ¡¿tiene lo suyo?!
+
+@7218 ケンスケ
+ja: 胸を大きく見せたいと言うあの綾波らしくない行為がギャップとなって……
+es: Querer que el pecho se le vea más grande, algo tan impropio de Ayanami... Es justo ese contraste lo que...
+
+@7296 シンジ
+ja: （……もういいや。放っておこう）
+es: (...Ya basta. Mejor lo dejo solo.)
+
+@7404 シンジ
+ja: （……もう放っておこう）
+es: (...Mejor lo dejo solo.)
+
+@7476 シンジ
+ja: （静かだ……人の気配もない）
+es: (Qué silencio... No se siente ni un alma.)
+
+@7621 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@7726 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@7846 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+es: (Las 10... Maldición, ¿lo lograré?)
+
+@7944 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+es: (No. Nada de quejas. Está en juego la vida de Ayanami.)
+
+@8052 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+es: (Voy a conseguir una prueba, cueste lo que cueste.)
+
+@8132 シンジ
+ja: （誰かから話を聞こう。それが一番の情報になる）
+es: (Voy a hablar con alguien. Es la mejor fuente de información.)
+
+@8230 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@8331 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@8451 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@8551 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@8652 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@8739 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@8836 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@8888
+ja: 会話
+es: Hablar
+
+@9109 リツコ
+ja: 鑑識が作業中よ。他の場所を回ってきて
+es: Criminalística está trabajando aquí. Ve a revisar otros lugares.
+
+@9301 シンジ
+ja: （まだリツコさんが調べている最中だ。僕が出しゃばる場面じゃない）
+es: (Ritsuko todavía está examinando la escena. No me corresponde entrometerme.)
+
+@9428 シンジ
+ja: （ネルフの隊員らしい人が何人もいる。いつの間に集まったんだろう……）
+es: (Hay varias personas que parecen guardias de NERV. ¿En qué momento se juntaron tantos...?)
+
+@9530 シンジ
+ja: （隊員の肩越しからはリツコさんの後姿が見える……待たせちゃいけないよな）
+es: (Por encima del hombro de un guardia se ve a Ritsuko de espaldas... No debería hacerla esperar.)
+
+@9654 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
+es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más eficaz preguntarle a alguien.)
+
+@9796 シンジ
+ja: （とりあえず、廊下に異常はなさそうだ）
+es: (Por lo pronto, no parece haber nada raro en el pasillo.)
+
+@9869 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+
+@10039 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@10144 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@10268 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+es: (Si voy examinando las cosas una por una, tardaré demasiado. Mejor le pregunto a alguien por el caso.)
+
+@10371 シンジ
+ja: （今は聴取に専念した方がいいよ）
+es: (Ahora es mejor concentrarme en los interrogatorios.)
+
+@10462 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@10564 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@10636 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@10705 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@10796 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@10874 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@10985 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@11085 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@11186 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@11273 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@11370 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@11422
+ja: 調べる
+es: Examinar
+
+@11689 ネルフ隊員
+ja: ……こんなもの見せられても困るんですがね
+es: ...Que me enseñe esto no me sirve de nada, la verdad.
+
+@11781 ネルフ隊員
+ja: ……碇シンジ捜査官。失礼しました。どうぞ
+es: ...Investigador Shinji Ikari. Disculpe. Adelante.
+
+@12319 リツコ
+ja: 死徒、反応は消失したそうよ
+es: Dicen que la señal del Ángel desapareció.
+
+@12364 シンジ
+ja: はい
+es: Sí.
+
+@12398 リツコ
+ja: この件について、あなたの見解を聞かせてもらえるかしら？
+es: ¿Me darías tu opinión sobre este caso?
+
+@12457 シンジ
+ja: …………
+es: ...
+
+@12575 リツコ
+ja: どうしたの、シンジ君……？
+es: ¿Qué te pasa, Shinji...?
+
+@12620 シンジ
+ja: いえ、その……慣れないんで、こういう現場……うっ……
+es: Nada, es que... no estoy acostumbrado a... este tipo de escenas... Ugh...
+
+@12758 リツコ
+ja: …………
+es: ...
+
+@13021 リツコ
+ja: 被害者は加古ナツコ、１４歳
+es: La víctima es Natsuko Kako, de 14 años.
+
+@13087 シンジ
+ja: はい
+es: Sí.
+
+@13121 リツコ
+ja: あなたに余計な先入観を持たせないよう、事件に関する私の意見は控えるわ。ただし、質問には適宜答えるから、遠慮なく聞いてちょうだい
+es: Para no crearte prejuicios, me guardaré mi opinión sobre el caso. Pero responderé a lo que haga falta, así que pregunta con confianza.
+
+@13231 シンジ
+ja: はい
+es: Sí.
+
+@14501 シンジ
+ja: （……ん、首筋に何かある？　血でよく見えないけど……）
+es: (...¿Eh? ¿Tiene algo en el cuello? No se ve bien por la sangre...)
+
+@14564 シンジ
+ja: なんだろう、このマーク……
+es: ¿Qué será esta marca...?
+
+@14636 リツコ
+ja: 死徒の刻印よ
+es: Es la marca del Ángel.
+
+@14678 シンジ
+ja: 死徒の刻印……？
+es: ¿La marca del Ángel...?
+
+@14742 リツコ
+ja: かつてこの地上に現れた死徒も、殺人の際に、死体にこの印を残したとされるわ。何を意味するかは不明よ
+es: Se dice que el Ángel que apareció hace tiempo en la Tierra también dejaba esta marca en los cadáveres de sus víctimas. No se sabe qué significa.
+
+@14903 シンジ
+ja: （死徒の刻印……いったい、何の意味が……）
+es: (La marca del Ángel... ¿Qué significado tendrá...?)
+
+@15099 シンジ
+ja: ……この傷は……
+es: ...Esta herida...
+
+@15300 シンジ
+ja: あの触手で、心臓を突き刺したのか……
+es: Con ese tentáculo le atravesó el corazón...
+
+@15377 リツコ
+ja: 鋭利な凶器で心臓をひと突きされ即死。それが死因よ。つけくわえるなら、被害者の体内にはほとんど血液が残っていないわ
+es: Una sola estocada en el corazón con un arma afilada. Murió al instante. Esa es la causa de la muerte. Debo añadir que en su cuerpo casi no queda sangre.
+
+@15469 シンジ
+ja: 死徒は、何のために人間の血液を吸収しているんだろう？
+es: ¿Para qué absorberá el Ángel la sangre de la gente?
+
+@15531 リツコ
+ja: それはまだ何とも言えないわね……
+es: Eso todavía no se puede saber...
+
+@15743 シンジ
+ja: （死徒にとって血液を奪うことは、何のメリットがあったんだろう……食事だったのか、それとも何か別の……）
+es: (¿Qué ganaba el Ángel con quitarle la sangre...? ¿Se estaba alimentando, o era por otra cosa...?)
+
+@15895 シンジ
+ja: （死徒が血液を吸った理由……か）
+es: (La razón por la que el Ángel absorbió la sangre...)
+
+@16131 シンジ
+ja: ここ、肌の色が違う……日焼けか。腕時計の跡……
+es: Aquí la piel es de otro color... ¿Será el bronceado? Es la marca de un reloj de pulsera...
+
+@16341 シンジ
+ja: （でも、サロンに入る時に腕時計は取るよな。ってことは、何か運動をしていたんだろうか？）
+es: (Pero para entrar a un salón de bronceado uno se quita el reloj. Entonces, ¿practicaría algún deporte?)
+
+@16474 シンジ
+ja: （日焼けサロンとか行ってたのかな？）
+es: (¿Iría a un salón de bronceado o algo así?)
+
+@16684 シンジ
+ja: ……かなり日焼けしてるな
+es: ...Está muy bronceada.
+
+@16864 シンジ
+ja: （それにしても、すごい色の差だ。くっきり形がでてる）
+es: (Qué diferencia de color tan grande. La forma quedó perfectamente marcada.)
+
+@17041 シンジ
+ja: まだ温かい……
+es: Todavía está tibia...
+
+@17226 シンジ
+ja: 血の手形……これは誰の……？
+es: Una huella de mano con sangre... ¿De quién será...?
+
+@17299 リツコ
+ja: ……綾波レイの手形よ。指紋も一致したわ
+es: ...Es de la mano de Rei Ayanami. Las huellas dactilares también coinciden.
+
+@17371 シンジ
+ja: …………
+es: ...
+
+@17533 シンジ
+ja: （一致したのか……綾波さんの指紋と）
+es: (Así que coinciden... con las huellas de Ayanami.)
+
+@17743 リツコ
+ja: どう、シンジ君、まだ調べることはある？
+es: ¿Qué dices, Shinji? ¿Te queda algo por examinar?
+
+@17891 シンジ
+ja: はい、もう少し調べさせてください
+es: Sí, déjeme examinar un poco más.
+
+@17941 リツコ
+ja: そう。じゃあ、調べ終わったら私に声をかけて
+es: Bien. Avísame cuando termines.
+
+@18143 シンジ
+ja: いえ、もう十分です
+es: No, ya es suficiente.
+
+@18184 リツコ
+ja: それで、あなたの印象は？
+es: Bien, ¿cuál es tu impresión?
+
+@18228 シンジ
+ja: 同一犯だと思います。触手による傷口も、人間の血を吸い殺害する手口も、綾波さんのケースと酷似しています。ただ……
+es: Creo que es el mismo culpable. La herida del tentáculo y la forma de matar, absorbiendo la sangre, son casi idénticas al caso de Ayanami. Pero...
+
+@18334 リツコ
+ja: ただ？
+es: ¿Pero?
+
+@18369 シンジ
+ja: 綾波さんが容疑者として逮捕された場合、無実を証明することは現時点では不可能です
+es: Si arrestan a Ayanami como sospechosa, por ahora es imposible demostrar que es inocente.
+
+@18455 リツコ
+ja: そうね、監視カメラで殺害現場の映像がある。死体に付着した指紋も完全にレイのものと一致している
+es: Así es. Una cámara de seguridad grabó la escena del crimen. Y las huellas dactilares que se encontraron en el cuerpo coinciden exactamente con las de Rei.
+
+@18548 シンジ
+ja: ……指紋……でも、死徒は襲った人間をコピーできるんじゃないかと思うんです。それだったら、指紋が一致してもおかしくないですよ
+es: ...Las huellas... Pero creo que el Ángel puede copiar a las personas que ataca. En ese caso, no sería raro que las huellas coincidieran.
+
+@18641 リツコ
+ja: 今回の死徒が人間をコピーできると、決まったわけじゃないわ。それに、警官を襲った生徒の遺体が、玉川上水の下流で発見されたわ。現場に残された体液、毛髪からもレイのＤＮＡが検出されてるの。それはどう説明するつもり？
+es: No está confirmado que este Ángel pueda copiar personas. Además, el cadáver de la alumna que atacó a los policías apareció río abajo en el canal Tamagawa. Y en los fluidos y el cabello de esta escena se detectó el ADN de Rei. ¿Cómo explicas eso?
+
+@18792 シンジ
+ja: 死徒が綾波さんのＤＮＡを持っていても何もおかしく無いと思います。だって、死徒の存在自体が人知を超えてるんですから。死徒が人間をコピーする方法は、可能性だけならいくらでも考えられますが、ここまでの情報から推察すると、ＤＮＡから情報を引き出しコピーしたと考えるのが最も自然です
+es: No me parece nada raro que el Ángel tenga el ADN de Ayanami. Su sola existencia ya supera la comprensión humana. Podría copiar personas de muchas maneras, pero, por lo que sabemos, lo más natural es pensar que extrae la información del ADN y hace la copia.
+
+@18975 リツコ
+ja: クローンのように？　その場合、レイ本人と死徒との物理的な区別は不可能ね。逆にレイの無実を証明するのも難しくなるわ
+es: ¿Como un clon? En ese caso, sería imposible distinguir físicamente a Rei del Ángel. Y eso haría más difícil todavía demostrar la inocencia de Rei.
+
+@19100 シンジ
+ja: …………
+es: ...
+
+@19255 ミサト
+ja: シンジ君、レイが病院からいなくなったみたいなの！
+es: ¡Shinji, parece que Rei desapareció del hospital!
+
+@19326 シンジ
+ja: ええっ、綾波さんが！？
+es: ¡¿Qué?! ¡¿Ayanami?!
+
+@19385 ミサト
+ja: 最後に確認されたのは３０分前
+es: La última vez que la vieron fue hace 30 minutos.
+
+@19465 リツコ
+ja: 犯行時刻のアリバイはなくなったわけね……
+es: Entonces se quedó sin coartada para la hora del crimen...
+
+@19535 ミサト
+ja: レイの捜索はこっちで手配したわ。シンジ君は、校内の捜査に集中して！
+es: Ya organicé la búsqueda de Rei desde aquí. ¡Tú concéntrate en investigar la escuela, Shinji!
+
+@19600 シンジ
+ja: はい。死徒が校内に潜伏していることは十分考えられます。もう少し、校内を捜査します
+es: Sí. Es muy posible que el Ángel esté escondido en la escuela. Voy a investigar un poco más aquí dentro.

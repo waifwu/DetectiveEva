@@ -69,8 +69,8 @@ body {
   }
 }
 
-/* English lines break where they fit in Times New Roman (engine/latin.mjs). */
-.english {
+/* The lines of a translation break where they fit in Times New Roman (engine/latin.mjs). */
+.latin {
   --mincho: "Times New Roman", Times, "Liberation Serif", Tinos, serif;
   body { font-weight: 400; }
 }

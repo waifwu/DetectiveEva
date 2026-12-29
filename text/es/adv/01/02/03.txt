@@ -1,0 +1,211 @@
+@775 シンジ
+ja: （静かだ……誰もいない）
+es: (Qué silencio... No hay nadie.)
+
+@944 シンジ
+ja: ミサトさん。死徒はその後移動していますか？
+es: Misato, ¿el Ángel se ha movido desde entonces?
+
+@1013 ミサト
+ja: 反応が弱くてトレースが難しいの。だから死徒の捜索より、今は生存者を探す方を優先して
+es: La señal es débil y cuesta rastrearlo. Así que, por ahora, buscar supervivientes va antes que buscar al Ángel.
+
+@1070 シンジ
+ja: わかりました
+es: Entendido.
+
+@1146 シンジ
+ja: （今はリツコさんがいる現場に急ごう）
+es: (Ahora debo ir rápido a la escena, donde está Ritsuko.)
+
+@1234 シンジ
+ja: 誰かいませんか！
+es: ¡¿Hay alguien ahí?!
+
+@1280 シンジ
+ja: （……反応なしっと）
+es: (...Nadie contesta.)
+
+@1360 シンジ
+ja: （静かだ……人の気配もない）
+es: (Qué silencio... No se siente ni un alma.)
+
+@1500 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@1605 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@1876 シンジ
+ja: 他に何かありませんか？　気づいたこととか
+es: ¿Hay algo más? ¿Algo que le llamara la atención?
+
+@1939 サツキ
+ja: ううん、ごめんなさい。私も気が動転してて
+es: No, lo siento. Yo también estaba muy alterada.
+
+@2005 シンジ
+ja: いや、十分です。ありがとうごうざいます
+es: No, con esto basta. Muchas gracias.
+
+@2097 サツキ
+ja: 碇君、気をつけてね
+es: Ten cuidado, Ikari.
+
+@2152 シンジ
+ja: はい
+es: Sí.
+
+@2242 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@2343 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@2463 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@2563 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@2664 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@2751 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@2848 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@2900
+ja: 会話
+es: Hablar
+
+@3044 シンジ
+ja: （特に目に付くものはないなぁ）
+es: (No hay nada que llame la atención.)
+
+@3148 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+es: (...Aquí no parece haber nadie. Tengo que encontrarlos pronto, o el Ángel...)
+
+@3244 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@3346 シンジ
+ja: （特に何もない。今はリツコさんがいる現場に急ごう）
+es: (No hay nada en especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
+
+@3441 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
+es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más eficaz preguntarle a alguien.)
+
+@3563 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+
+@3728 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@3833 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@3961 シンジ
+ja: （サツキさんから話を聞いてみよう）
+es: (Voy a hablar con Satsuki.)
+
+@4048 シンジ
+ja: （早く事件の情報を集めないと）
+es: (Tengo que reunir pronto información del caso.)
+
+@4138 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@4240 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@4312 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@4381 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@4472 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@4550 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@4661 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@4761 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@4862 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@4949 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@5046 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@5098
+ja: 調べる
+es: Examinar
+
+@5335 シンジ
+ja: 昨日の事件のこと、詳しく教えてもらえませんか？
+es: ¿Podría contarme en detalle lo que pasó ayer?
+
+@5419 サツキ
+ja: 私とカエデは一緒に現場に行ったから、その話はカエデから聞いてもらうとして、アオイに聞いた話をするわね
+es: Kaede y yo fuimos juntas al lugar, así que esa parte pregúntasela a ella. Yo te cuento lo que me dijo Aoi.
+
+@5517 シンジ
+ja: アオイさんから聞いた話？
+es: ¿Lo que le dijo Aoi?
+
+@5561 サツキ
+ja: あの子、ショックで、今日もまだ話せないみたいだけど、昨日の治療中に少しだけ話を聞けたの
+es: Está en shock, y parece que hoy tampoco puede hablar todavía, pero ayer, mientras la atendían, alcanzó a contarme un poco.
+
+@5651 シンジ
+ja: そうですか。それじゃ、お願いします
+es: Ya veo. Cuénteme, por favor.
+
+@5700 サツキ
+ja: アオイが理科室で死徒の分析をしてた時、外で物音がしたんですって。慌てて行って見ると、美術室の前で綾波レイがナツコちゃんを襲ってたの。手をナツコちゃんの胸に突き刺して、そこから血を吸ってたって……そして、その後、死徒に襲われてるところへ私たちが駆けつけたってわけ
+es: Aoi analizaba al Ángel en el laboratorio de ciencias cuando oyó un ruido afuera. Salió corriendo a ver, y frente al aula de arte Rei Ayanami atacaba a Natsuko: le había clavado la mano en el pecho y le chupaba la sangre... Después el Ángel la atacó a ella, y ahí llegamos nosotras.
+
+@5862 シンジ
+ja: ……犯人は、たぶん綾波さんのクローンとなった死徒なんです。何か本物との違いみたいなものはありませんでしたか？
+es: ...Creo que el culpable es el Ángel, convertido en un clon de Ayanami. ¿No notó nada que fuera distinto de la verdadera?
+
+@5964 サツキ
+ja: さあ……あれが２人、目の前に並んでも区別は無理だと思うわ
+es: Pues... Aunque me las pusieran a las dos delante, una al lado de la otra, no creo que pudiera distinguirlas.

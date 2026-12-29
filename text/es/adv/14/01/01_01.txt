@@ -1,0 +1,703 @@
+@394 キール
+ja: それでは、これより『碇ゲンドウ死徒審判』を始める
+es: Bien, da comienzo el "Juicio de Ángel de Gendo Ikari".
+
+@490 カヲル
+ja: その前に、本日の裁判に、サポート役をつけることをお許しいただきたい。本件に関して、重要な人物です
+es: Antes, solicito permiso para contar hoy con una asistente. Es una persona de importancia para este caso.
+
+@588 キール
+ja: よかろう、入廷したまえ
+es: Concedido. Que entre en la sala.
+
+@735 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@814 ミサト
+ja: …………
+es: ...
+
+@868 キール
+ja: 碇ゲンドウ、彼女の立会いを認めるか？
+es: Gendo Ikari, ¿acepta usted su presencia?
+
+@964 碇
+ja: 拒否できるのか？
+es: ¿Puedo negarme?
+
+@1022 キール
+ja: ……ゼーレ査察官・渚カヲル、準備は？
+es: ...Inspector de SEELE Kaworu Nagisa, ¿estás preparado?
+
+@1112 カヲル
+ja: 滞りなく
+es: Todo en orden.
+
+@1166 キール
+ja: ネルフ捜査官・碇シンジ
+es: Investigador de NERV Shinji Ikari.
+
+@1227 シンジ
+ja: いつでもどうぞ
+es: Cuando guste.
+
+@1284 キール
+ja: うむ。では……開廷だ。被告人、証言台へ
+es: Muy bien. Entonces... se abre la sesión. El acusado, al estrado.
+
+@1363 キール
+ja: 被告人、碇ゲンドウ。汝には黙秘権が認められている。話したくないこと、答えたくない質問に対しては沈黙をもって答えとすることも認められる。また、汝が当法廷において発言したことは、有利不利を問わず証拠となる。ただし、虚偽の発言を行った場合、偽証罪に問われることがある
+es: Acusado Gendo Ikari: tiene derecho a guardar silencio. Podrá callar ante aquello de lo que no desee hablar o a lo que no desee responder. Todo cuanto diga en esta sala constituirá prueba, le favorezca o no. Si declara en falso, podrá ser acusado de perjurio.
+
+@1541 碇
+ja: 問題ない
+es: No hay problema.
+
+@1765 カヲル
+ja: 被告人、碇ゲンドウ。あなたは、おととい１０月２０日、深夜０時頃、エヴァンゲリオン初号機を使って加持リョウジを殺害した。間違いありませんか？
+es: Acusado Gendo Ikari: anteayer, 20 de octubre, alrededor de las 0:00, usted asesinó a Ryoji Kaji con la Unidad 01. ¿Es correcto?
+
+@1906 碇
+ja: 完璧だな
+es: Es perfecto.
+
+@1960 カヲル
+ja: えっ！？
+es: ¡¿Cómo?!
+
+@2012 碇
+ja: ゼーレの求めるシナリオとしては、１００点満点だ。しかし、残念だが、私は無実だ
+es: Como guion a la medida de SEELE, se merece 100 puntos sobre 100. Pero, por desgracia, soy inocente.
+
+@2100 カヲル
+ja: あなたは加持リョウジを殺害していないと言うのですね？
+es: ¿Afirma entonces que usted no asesinó a Ryoji Kaji?
+
+@2174 碇
+ja: そうだ
+es: Así es.
+
+@2227 カヲル
+ja: シンジ君、被告の主張に間違いはありませんか？
+es: Shinji, ¿es correcto lo que alega el acusado?
+
+@2323 シンジ
+ja: ……ありません！　ネルフは、被告人・碇ゲンドウの無実を主張します！
+es: ...¡Lo es! ¡NERV sostiene que el acusado, Gendo Ikari, es inocente!
+
+@2428 カヲル
+ja: フッ……それでは、尋問を始めましょう
+es: Je... Entonces, comencemos el interrogatorio.
+
+@2645 カヲル
+ja: 被害者の加持リョウジとあなたはどんな関係ですか？　また、加持リョウジを殺したいと思ったことはありますか？
+es: ¿Qué relación tenía usted con la víctima, Ryoji Kaji? ¿Y alguna vez quiso matarlo?
+
+@2748 碇証言１
+ja: 加持は私の部下だ。有能な男を殺す理由はない
+es: Kaji es mi subordinado. No tengo motivos para matar a un hombre competente.
+
+@2818 カヲル
+ja: 被告人、１０月２０日の０時前後、あなたはどこで何をしていましたか？
+es: Acusado, ¿dónde estaba y qué hacía el 20 de octubre alrededor de las 0:00?
+
+@2902 碇証言２
+ja: 事件発生時刻の前後は仕事中だった……場所は職務上の秘密だ
+es: A la hora de los hechos estaba trabajando... El lugar es secreto profesional.
+
+@2979 カヲル
+ja: 殺害現場にあった巨大な手形は誰のものだと思いますか？
+es: ¿De quién cree que es la gigantesca huella de mano que había en la escena del crimen?
+
+@3056 碇証言３
+ja: 今回の事件に使われた凶器は、おそらくエヴァだ
+es: El arma usada en este caso fue probablemente un Eva.
+
+@3127 カヲル
+ja: あなたは、そのエヴァを使って被害者を殺しましたか？
+es: ¿Usó usted ese Eva para matar a la víctima?
+
+@3203 碇証言４
+ja: 私にエヴァは動かせんよ
+es: Yo no puedo mover un Eva.
+
+@3263 カヲル
+ja: あなたが死徒ならば、エヴァを操れるのではありませんか？
+es: Si usted fuera un Ángel, ¿no podría controlar un Eva?
+
+@3341 碇証言５
+ja: 私はヒトだ。死徒ではない。故に私は加持を殺してはいない
+es: Soy humano. No soy un Ángel. Por lo tanto, no maté a Kaji.
+
+@3417 カヲル
+ja: ……以上です
+es: ...Eso es todo.
+
+@3471 碇
+ja: 待て。ひとつ聞かせて欲しい
+es: Un momento. Quiero preguntar una cosa.
+
+@3533 カヲル
+ja: どうぞ？
+es: Adelante.
+
+@3585 碇
+ja: なぜ私はここにいるのだ？
+es: ¿Por qué estoy aquí?
+
+@3646 カヲル
+ja: ……そう来ますか。では、証拠として、被害者が残した留守電メッセージを提出します
+es: ...Conque por ahí va. En ese caso, presento como prueba el mensaje que la víctima dejó en el buzón de voz.
+
+@3738 カヲル
+ja: 再生します
+es: Lo reproduzco.
+
+@3793 加持の声
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+es: Katsuragi, soy yo. Supongo que, cuando oigas esto, ya te habré causado un montón de problemas. Perdóname. Y además...
+
+@3879 加持の声
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+es: Me llevó muchos años, pero por fin lo entendí. Ya sé quién fue el que te hirió.
+
+@3943 加持の声
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@4001 加持の声
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@4058 加持の声
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@4137 碇
+ja: これがどうした？
+es: ¿Y esto qué?
+
+@4194 カヲル
+ja: ……途中は省きますが、あなたの息子さんは、このメッセージをもって、あなたを重要参考人と考えたのです
+es: ...Me salto los detalles, pero fue a partir de este mensaje como su propio hijo llegó a considerarlo a usted persona de interés.
+
+@4291 碇
+ja: 子供の探偵ごっこでもあるまいし、私を訴えるにはあまりにもお粗末だな
+es: Esto no es un juego de detectives para niños. Como base para acusarme, es demasiado burdo.
+
+@4373 カヲル
+ja: そのお粗末な探偵ごっこのおかげで、死徒が見つかり、人類が救われて来たという事実をお忘れですか？
+es: ¿Olvida usted que gracias a ese burdo juego de detectives se ha descubierto a los Ángeles y se ha salvado la humanidad?
+
+@4450 碇
+ja: そうか……ならば、今回もおまえたちの負けだな
+es: Ya veo... Entonces, esta vez también pierden ustedes.
+
+@4521 カヲル
+ja: なぜです？
+es: ¿Por qué?
+
+@4574 碇
+ja: あいつらは、私が無実だと言っているのだからな……以上だ
+es: Porque ellos dicen que soy inocente... Eso es todo.
+
+@4701 アスカ
+ja: ……司令が全否定してるのに、なんの追求も無しにあっさり終わるなんて、不気味ね
+es: ...El comandante lo niega todo y terminan así sin más, sin insistir en nada. Da mala espina.
+
+@4794 レイ
+ja: こちらの出方を伺っているのかも。碇君、気をつけて
+es: Quizá esté esperando a ver qué hacemos. Ten cuidado, Ikari.
+
+@4874 シンジ
+ja: うん、わかってる
+es: Sí, ya lo sé.
+
+@4955 キール
+ja: では、ネルフの捜査官、反対尋問を
+es: Bien, que el investigador de NERV proceda al contrainterrogatorio.
+
+@5044 シンジ
+ja: はい……
+es: Sí...
+
+@5350 碇証言１
+ja: 加持は私の部下だ。有能な男を殺す理由はない
+es: Kaji es mi subordinado. No tengo motivos para matar a un hombre competente.
+
+@5419 碇証言２
+ja: 事件発生時刻の前後は仕事中だった……場所は職務上の秘密だ
+es: A la hora de los hechos estaba trabajando... El lugar es secreto profesional.
+
+@5495 碇証言３
+ja: 今回の事件に使われた凶器は、おそらくエヴァだ
+es: El arma usada en este caso fue probablemente un Eva.
+
+@5565 碇証言４
+ja: 私にエヴァは動かせんよ
+es: Yo no puedo mover un Eva.
+
+@5624 碇証言５
+ja: 私はヒトだ。死徒ではない。故に私は加持を殺してはいない
+es: Soy humano. No soy un Ángel. Por lo tanto, no maté a Kaji.
+
+@5836 碇証言１
+ja: 加持は私の部下だ。有能な男を殺す理由はない
+es: Kaji es mi subordinado. No tengo motivos para matar a un hombre competente.
+
+@5909 シンジ
+ja: 加持さんは有能な部下だったんですね？　加持さんの任務とは、具体的に何だったんですか？
+es: Kaji era un subordinado competente, ¿verdad? ¿En qué consistía exactamente su trabajo?
+
+@6002 碇
+ja: 機密事項だ。だが、有能だったことは間違いない
+es: Es confidencial. Pero no hay duda de que era competente.
+
+@6076 シンジ
+ja: つまり、あなたにとって必要な人間だった。殺す理由などなかった。そういうことですね？
+es: O sea que era una persona necesaria para ti. No tenías ningún motivo para matarlo. ¿Es así?
+
+@6168 碇
+ja: 問題ない
+es: No hay problema.
+
+@6249 カヲル
+ja: 問題アリ！
+es: ¡Hay un problema!
+
+@6306 カヲル
+ja: たしかに、加持リョウジはあなたにとって必要な存在だった。しかし、そう思っていたのはあなただけじゃない
+es: Es cierto que Ryoji Kaji era una persona necesaria para usted. Pero no era usted el único que lo consideraba así.
+
+@6408 シンジ
+ja: どういうこと？
+es: ¿Qué quieres decir?
+
+@6493 ミサト
+ja: 加持リョウジは、特務機関ネルフの特殊監査部に所属すると同時に、日本政府の内務省調査部に所属していた。つまり……二重スパイだったってことよ
+es: Ryoji Kaji pertenecía al Departamento Especial de Inspección de la agencia especial NERV y, al mismo tiempo, al Departamento de Investigación del Ministerio del Interior de Japón. Es decir... era un agente doble.
+
+@6655 アスカ
+ja: 加持さんが……ダブルスパイ？
+es: ¿Kaji... un agente doble?
+
+@6745 カヲル
+ja: そうさ。加持リョウジは被告にとって都合の悪い情報を掴み、内閣に流そうとした……それを止めるために被告は被害者を殺害した
+es: Así es. Ryoji Kaji consiguió información que perjudicaba al acusado e intentó filtrarla al gobierno... Para impedirlo, el acusado asesinó a la víctima.
+
+@6857 ミサト
+ja: それが、碇司令にとっての『殺す理由』よ
+es: Ese es el "motivo para matarlo" del comandante Ikari.
+
+@6928 シンジ
+ja: 父さん……？
+es: ¿Padre...?
+
+@6985 碇
+ja: 問題ない
+es: No hay problema.
+
+@7042 ミサト
+ja: （なに、この余裕……）
+es: (¿De dónde saca esa calma...?)
+
+@7104 碇
+ja: 加持が内閣のスパイであることは、ヤツが日本に来る前から知っていた。いや、それだけではない。ヤツがトリプルスパイであることもわかっていた
+es: Que Kaji era espía del gobierno ya lo sabía desde antes de que viniera a Japón. Y no solo eso. También sabía que era un agente triple.
+
+@7246 シンジ
+ja: トリプルスパイ……？　ネルフと内閣、もうひとつは？
+es: ¿Un agente triple...? NERV, el gobierno... ¿y el otro?
+
+@7322 碇
+ja: ゼーレだ
+es: SEELE.
+
+@7449 ミサト
+ja: 加持君が、ゼーレのスパイ……聞いてないわよ、そんなこと！
+es: ¡¿Kaji, espía de SEELE...?! ¡Nadie me había dicho nada de eso!
+
+@7528 碇
+ja: ヤツが外部組織のスパイだというのが殺害の理由であるのなら、内閣にも、あんたたちゼーレにも殺す理由はあるわけだ
+es: Si el motivo del asesinato es que era espía de una organización externa, entonces el gobierno y ustedes, SEELE, también tenían motivos para matarlo.
+
+@7635 ミサト
+ja: ……そんな……
+es: ...No puede ser...
+
+@7694 シンジ
+ja: お聞きの通り、加持さんを殺す動機を持っていると考えられるのは、被告人だけとは限りません！
+es: ¡Como acaban de oír, el acusado no es el único que podía tener un móvil para matar a Kaji!
+
+@7815 カヲル
+ja: 異議アリ！
+es: ¡Protesto!
+
+@7872 カヲル
+ja: 確かに、加持リョウジ殺害の動機を持つ者は、被告人だけではありません。しかし、殺害当日、被害者は何を調べていたのか？　被告人、ご存知ですか？
+es: Es cierto que el acusado no es el único con un móvil para asesinar a Ryoji Kaji. Pero ¿qué investigaba la víctima el día en que la mataron? Acusado, ¿lo sabe usted?
+
+@7992 碇
+ja: セカンドインパクトと私についてだ
+es: El Segundo Impacto y a mí.
+
+@8060 カヲル
+ja: 正確には『セカンドインパクトの真相』と……『葛城博士を殺した犯人』についてですよ
+es: Para ser exactos, "la verdad del Segundo Impacto" y... "quién asesinó al doctor Katsuragi".
+
+@8152 キール
+ja: 葛城博士を殺害した犯人……？
+es: ¿Quién asesinó al doctor Katsuragi...?
+
+@8218 カヲル
+ja: そうです。セカンドインパクトを防ごうとした葛城博士を殺した、最初の死徒について……そして、その最重要容疑者は……被告人・碇ゲンドウだったんです！
+es: Así es. Investigaba al primer Ángel, el que mató al doctor Katsuragi cuando este intentaba evitar el Segundo Impacto... ¡Y el principal sospechoso era... el acusado, Gendo Ikari!
+
+@8364 ミサト
+ja: 加持君だけじゃなくて、お父さんまで……
+es: No solo a Kaji, también a mi padre...
+
+@8442 カヲル
+ja: そうです。あなたは愛する人間を２人も奪われた。同じ犯人によって……
+es: Así es. A usted le arrebataron a dos seres queridos. Y fue el mismo culpable...
+
+@8526 碇
+ja: 憶測の領域を出ていない
+es: No pasa de ser una conjetura.
+
+@8571 カヲル
+ja: しかし、これが事実だと仮定した場合、ネルフと内閣とゼーレ。もっとも都合が悪いのは？
+es: Pero suponiendo que fuera un hecho, entre NERV, el gobierno y SEELE, ¿a quién perjudicaría más?
+
+@8663 碇
+ja: ネルフ……すなわち私だ
+es: A NERV... Es decir, a mí.
+
+@8726 シンジ
+ja: ！！！
+es: ¡¡¡!!!
+
+@8782 カヲル
+ja: お答えありがとうございます。以上です
+es: Gracias por su respuesta. Eso es todo.
+
+@8852 シンジ
+ja: 父さん、どうしてあんな答えを……
+es: Padre, ¿por qué contestaste eso...?
+
+@9035 碇証言２
+ja: 事件発生時刻の前後は仕事中だった。場所は職務上の秘密だ
+es: A la hora de los hechos estaba trabajando. El lugar es secreto profesional.
+
+@9114 シンジ
+ja: 具体的に仕事は何をしていたんですか？
+es: ¿En qué trabajabas exactamente?
+
+@9183 碇
+ja: 司令としての重要な仕事だ
+es: En una tarea importante, propia de un comandante.
+
+@9247 シンジ
+ja: 具体的な場所は言えないということでしたが、屋内の仕事か、屋外の仕事か、お答えいただけませんか？
+es: Dijiste que no puedes revelar el lugar exacto, pero ¿puedes decirnos si era un trabajo bajo techo o al aire libre?
+
+@9345 碇
+ja: 屋内だ
+es: Bajo techo.
+
+@9400 シンジ
+ja: つまり、加持さんの殺害現場であるスイカ畑に行く事は不可能だったということですね？
+es: Es decir, que era imposible que fueras al huerto de sandías donde asesinaron a Kaji, ¿verdad?
+
+@9491 碇
+ja: その通りだ
+es: Exacto.
+
+@9573 カヲル
+ja: 我に異議アリ！
+es: ¡Yo protesto!
+
+@9632 カヲル
+ja: 現場に行かなくても、殺害する方法はあります！
+es: ¡Hay formas de matar sin ir a la escena del crimen!
+
+@9706 シンジ
+ja: 具体的にはどんな方法ですか？
+es: ¿Qué formas, en concreto?
+
+@9772 カヲル
+ja: 可能性はいくらでもある。むしろ、キミたちネルフが『屋内にいると殺害できない』と証明しなくてはならないはずだ。教えてくれないか、シンジ君。屋内にいたら殺害できない理由を
+es: Posibilidades hay de sobra. Más bien son ustedes, NERV, quienes deberían demostrar que "bajo techo no se puede matar". Dime, Shinji: ¿por qué no podría haberlo matado estando bajo techo?
+
+@9906 碇
+ja: そんな証明は不可能で不毛だ
+es: Demostrar eso es imposible e inútil.
+
+@9971 シンジ
+ja: ちょっと、父さん……
+es: Oye, padre...
+
+@10058 キール
+ja: ゼーレの異議を認める。室内の仕事というだけで、屋外の被害者を殺せなかったとは断言できない
+es: Se admite la protesta de SEELE. El mero hecho de trabajar bajo techo no permite afirmar que no pudiera matar a una víctima que estaba al aire libre.
+
+@10287 碇証言３
+ja: 今回の事件に使われた凶器は、おそらくエヴァだ
+es: El arma usada en este caso fue probablemente un Eva.
+
+@10361 シンジ
+ja: 確かに、現場に残された手形はエヴァのものですが、あの手形だけでどのエヴァのものか特定できますか？
+es: Es cierto que la huella de la escena es de la mano de un Eva, pero ¿basta esa huella para determinar de qué Eva es?
+
+@10460 碇
+ja: エヴァシリーズの手形はすべて同じだ。特定は難しい
+es: Las huellas de las manos de todos los Evas son iguales. Es difícil determinarlo.
+
+@10536 シンジ
+ja: それは、ネルフのエヴァに限定されたことですか？
+es: ¿Eso se limita a los Evas de NERV?
+
+@10610 碇
+ja: ゼーレの乙型も同じ規格だ
+es: El Tipo B de SEELE sigue las mismas especificaciones.
+
+@10674 シンジ
+ja: つまり、あなたとは関係ないところでエヴァが加持さんを殺害する可能性があると？
+es: Es decir, ¿es posible que un Eva que no tiene nada que ver contigo haya matado a Kaji?
+
+@10789 カヲル
+ja: 異議アリ！
+es: ¡Protesto!
+
+@10846 カヲル
+ja: エヴァ初号機の右手には、被害者の殺害現場にあったスイカの種が握られていました！　その件をどう説明するつもりですか？
+es: ¡La mano derecha de la Unidad 01 tenía una semilla de sandía de la escena del crimen! ¿Cómo piensas explicar eso?
+
+@10955 シンジ
+ja: た、確かに、タネは持ってたけど……誰かが、タネを持って来てエヴァに握らせることだって考えられるよ！
+es: E-es verdad que tenía la semilla... ¡Pero alguien pudo haberla llevado hasta allí y habérsela puesto en la mano al Eva!
+
+@11056 カヲル
+ja: 仮にそうだとして、外部の人間がエヴァのケイジに入れるほど、ネルフの警備は甘いのかい？
+es: Aun suponiendo que fuera así, ¿tan débil es la seguridad de NERV como para que alguien de fuera entre en la Jaula de los Evas?
+
+@11149 碇
+ja: アリ１匹通しはしない
+es: No dejamos pasar ni a una hormiga.
+
+@11211 シンジ
+ja: えっ！
+es: ¡¿Eh?!
+
+@11266 カヲル
+ja: つまり、内部の人間がやったことになる。あなたである可能性は非常に高い
+es: O sea que lo hizo alguien de dentro. Y es muy probable que fuera usted.
+
+@11377 キール
+ja: ゼーレの異議を認める。スイカの種は、エヴァ初号機が凶器であることを示す、もっとも有力な手がかりだとする
+es: Se admite la protesta de SEELE. La semilla de sandía se considerará el indicio más sólido de que la Unidad 01 fue el arma del crimen.
+
+@11480 シンジ
+ja: 父さん……どうして余計なことを……
+es: Padre... ¿Por qué tenías que decir eso...?
+
+@11548 碇
+ja: 問題ない
+es: No hay problema.
+
+@11719 碇証言４
+ja: 私にエヴァは動かせんよ
+es: Yo no puedo mover un Eva.
+
+@11782 シンジ
+ja: あなたは、本件の凶器であるエヴァは動かせない。それはなぜですか？
+es: Tú no puedes mover un Eva, el arma de este crimen. ¿Por qué?
+
+@11865 碇
+ja: エヴァとシンクロできないからだ。操縦はおろか、指一本動かすことはできん
+es: Porque no puedo sincronizarme con él. No solo no puedo pilotarlo: no puedo mover ni uno de sus dedos.
+
+@11978 ミサト
+ja: 異議アリ！
+es: ¡Protesto!
+
+@12036 ミサト
+ja: 適格者以外にも、エヴァを動かすことは可能です！　ダミーシステムを使えば！
+es: ¡No solo los Elegidos pueden mover un Eva! ¡Se puede con el Sistema Dummy!
+
+@12124 シンジ
+ja: ダミーシステム……何ですか、それは！？
+es: ¡¿El Sistema Dummy...?! ¿Qué es eso?
+
+@12196 ミサト
+ja: 適格者が存在しなくてもエヴァを操作することができるシステム。あなたも知ってるはずよ。ちなみに適格者のパーソナルを移植したダミープラグには、クローンが……
+es: Un sistema que permite manejar un Eva sin que haya un Elegido. Tú también deberías conocerlo. Por cierto, en el Dummy Plug, al que se le trasplanta la personalidad de un Elegido, hay un clon de...
+
+@12362 ミサト
+ja: えっ……？
+es: ¿Eh...?
+
+@12444 キール
+ja: それ以上の説明は不要だ。パイロットなしで操縦可能だというゼーレの主張を認める
+es: No hacen falta más explicaciones. Se admite el argumento de SEELE de que se puede manejar sin piloto.
+
+@12534 シンジ
+ja: …………
+es: ...
+
+@12589 碇
+ja: 先日の参号機暴走事件の直後から、ダミーシステムは封印されている
+es: El Sistema Dummy está sellado desde el incidente en que la Unidad 03 perdió el control, hace unos días.
+
+@12697 カヲル
+ja: あなたが密かに封印を解くことは不可能ですか？
+es: ¿Le sería imposible a usted romper el sello en secreto?
+
+@12770 碇
+ja: 可能だ。理論上は
+es: Es posible. En teoría.
+
+@12830 シンジ
+ja: ……でも、エヴァが起動したという記録はＭＡＧＩには残っていませんでした。これは何を意味しているのですか？
+es: ...Pero en los MAGI no quedó ningún registro de que se activara un Eva. ¿Qué significa eso?
+
+@12933 碇
+ja: 昨晩、エヴァは動いていないと言うことだ
+es: Que anoche los Evas no se movieron.
+
+@13004 カヲル
+ja: 待った！
+es: ¡Un momento!
+
+@13042 カヲル
+ja: ＭＡＧＩはコンピューターです。その記録を改ざんすることもできるのではありませんか？
+es: Los MAGI son computadoras. ¿No es posible también alterar su registro?
+
+@13134 碇
+ja: ……可能だ。だが、私にはできん
+es: ...Es posible. Pero yo no puedo hacerlo.
+
+@13201 カヲル
+ja: 誰ならできますか？
+es: ¿Quién podría?
+
+@13261 碇
+ja: ネルフ本部技術開発部技術局１課の赤木リツコ博士、ただ１人だ。だが、仮に私が犯人だとして、殺人の手助けをするほど彼女は愚かではない
+es: La doctora Ritsuko Akagi, de la Sección 1 de la Oficina Técnica, Departamento de Desarrollo Tecnológico del cuartel general de NERV. Solo ella. Pero aunque yo fuera el culpable, no es tan tonta como para ayudar en un asesinato.
+
+@13378 ミサト
+ja: 異議アリ！
+es: ¡Protesto!
+
+@13436 ミサト
+ja: 司令のためなら、殺人の手助けぐらいするんじゃありませんか？
+es: ¿Y no cree que por usted, comandante, sería capaz hasta de ayudar en un asesinato?
+
+@13516 碇
+ja: なぜだ？
+es: ¿Por qué?
+
+@13573 ミサト
+ja: ご自分の胸に聞いてみたらいかがですか？　それとも、リツコに直接尋ねたほうがいいかしら？　ご子息の面前で、問題ないとおっしゃるなら、ですけど
+es: ¿Por qué no se lo pregunta a su propia conciencia? ¿O prefiere que se lo pregunte directamente a Ritsuko? Eso, si no le molesta que sea delante de su hijo.
+
+@13693 碇
+ja: 赤木君が改ざんしたとして、彼女がその痕跡を残すと思うか？
+es: Suponiendo que Akagi lo hubiera alterado, ¿cree usted que dejaría rastro?
+
+@13774 ミサト
+ja: ふっ……つまり、痕跡を残さずに消したということ。語るに落ちたわね、司令
+es: Ja... O sea que lo borró sin dejar rastro. Se delató solo, comandante.
+
+@13860 碇
+ja: 痕跡を残さずにＭＡＧＩの記録を改ざんすることも理論上は可能だ、と言っているにすぎない
+es: Solo digo que, en teoría, también es posible alterar el registro de los MAGI sin dejar rastro.
+
+@13980 カヲル
+ja: それで十分ですよ。ＭＡＧＩの記録を改ざんした可能性がある。すなわち、エヴァ初号機が起動した可能性がある。そうなりますよ
+es: Con eso basta. Es posible que se haya alterado el registro de los MAGI. Por lo tanto, es posible que la Unidad 01 se haya activado. Esa es la conclusión.
+
+@14090 碇
+ja: すべては可能性の話だ
+es: Todo eso no son más que posibilidades.
+
+@14152 シンジ
+ja: 父さん、ボクの前で出来ない話って何なの？
+es: Padre, ¿qué es eso que no se puede decir delante de mí?
+
+@14223 碇
+ja: ……問題ない。審判を続けろ
+es: ...No hay problema. Continúa con el juicio.
+
+@14288 シンジ
+ja: は、はい……
+es: S-sí...
+
+@14479 碇証言５
+ja: 私はヒトだ。死徒ではない。故に私は加持を殺してはいない
+es: Soy humano. No soy un Ángel. Por lo tanto, no maté a Kaji.
+
+@14558 シンジ
+ja: あなたは人間ですか
+es: ¿Eres un ser humano?
+
+@14618 碇
+ja: 間違いなく人間だ
+es: Soy humano, sin ninguna duda.
+
+@14704 ミサト
+ja: 異議アリ！
+es: ¡Protesto!
+
+@14762 ミサト
+ja: 被告人は純粋な人間ではありません！
+es: ¡El acusado no es puramente humano!
+
+@14856 キール
+ja: どういうことかね？
+es: ¿Qué quiere decir?
+
+@14918 ミサト
+ja: 被害者の加持リョウジがドイツから日本に来た際、彼はある物も運んできました。それは、再生された『最初の人間・アダム』……そのアダムは今どこにあるのか？　確かな情報筋によれば、碇司令の手の中にあるはずです！
+es: Cuando la víctima, Ryoji Kaji, vino de Alemania a Japón, trajo consigo cierta cosa: "Adán, el primer ser humano", regenerado... ¿Y dónde está ahora ese Adán? ¡Según una fuente fiable, está en manos del comandante Ikari!
+
+@15071 シンジ
+ja: 被告人はネルフの司令官です。部下であった被害者が運んできた重要資料を所持していてもおかしくありません！
+es: El acusado es el comandante de NERV. ¡No tiene nada de raro que esté en posesión de un material importante que trajo la víctima, su subordinado!
+
+@15175 ミサト
+ja: その手の中じゃないわ！　文字通り、碇司令の手の中に融合して、新たな生物……死徒として変異しつつある、そう言ってるのよ！
+es: ¡No en ese sentido! ¡Está literalmente en la mano del comandante Ikari, fusionado con ella, y se está transformando en una nueva criatura... en un Ángel! ¡Eso es lo que digo!
+
+@15285 碇
+ja: 拒否する
+es: Me niego.
+
+@15342 ミサト
+ja: あなたが死徒でないのなら、手袋を外せるはずよ！
+es: ¡Si usted no es un Ángel, no tendrá problema en quitarse el guante!
+
+@15416 碇
+ja: やけどの跡がかなりひどい。あまり見せたくない
+es: Tengo cicatrices de quemaduras bastante graves. Prefiero no mostrarlas.
+
+@15491 ミサト
+ja: 見せなさいよ！
+es: ¡Muéstrelas!
+
+@15549 碇
+ja: 私はヒトだ。それ以上でもそれ以下でもない
+es: Soy humano. Ni más ni menos.
+
+@15622 ミサト
+ja: 碇司令！
+es: ¡Comandante Ikari!
+
+@15714 キール
+ja: そこまでだ
+es: Basta.
+
+@15770 碇
+ja: …………
+es: ...

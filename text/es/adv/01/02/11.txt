@@ -1,0 +1,227 @@
+@508 シンジ
+ja: （あそこのカゲに誰かいる……のかな？　調べてみよう）
+es: (¿Hay alguien en esas sombras...? Voy a ver.)
+
+@590 シンジ
+ja: サツキさん。救助が来るまで、ここにいてください
+es: Satsuki, quédese aquí hasta que llegue la ayuda.
+
+@655 サツキ
+ja: はい。ありがとう
+es: Sí. Gracias.
+
+@736 シンジ
+ja: （今はリツコさんがいる現場に急ごう）
+es: (Ahora debo ir rápido a la escena, donde está Ritsuko.)
+
+@824 シンジ
+ja: 誰かいませんか！
+es: ¡¿Hay alguien ahí?!
+
+@870 シンジ
+ja: （……反応なしっと）
+es: (...Nadie contesta.)
+
+@950 シンジ
+ja: （静かだ……人の気配もない）
+es: (Qué silencio... No se siente ni un alma.)
+
+@1090 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@1195 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@1315 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+es: (Las 10... Maldición, ¿lo lograré?)
+
+@1413 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+es: (No. Nada de quejas. Está en juego la vida de Ayanami.)
+
+@1521 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+es: (Voy a conseguir una prueba, cueste lo que cueste.)
+
+@1601 シンジ
+ja: （誰かから話を聞こう。それ１番の情報になる）
+es: (Voy a hablar con alguien. Es la mejor fuente de información.)
+
+@1698 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@1799 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@1919 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@2019 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@2120 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@2207 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@2304 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@2356
+ja: 会話
+es: Hablar
+
+@2559 シンジ
+ja: （他には……特に異常はないみたいだ）
+es: (Por lo demás... no parece haber nada fuera de lo normal.)
+
+@2643 シンジ
+ja: （特に異常はないよ）
+es: (No hay nada fuera de lo normal.)
+
+@2728 シンジ
+ja: （特に何もない。今はリツコさんがいる現場に急ごう）
+es: (No hay nada en especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
+
+@2823 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
+es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más eficaz preguntarle a alguien.)
+
+@2944 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+
+@3109 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@3214 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@3338 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+es: (Si voy examinando las cosas una por una, tardaré demasiado. Mejor le pregunto a alguien por el caso.)
+
+@3441 シンジ
+ja: （今は聴取に専念した方がいいよ）
+es: (Ahora es mejor concentrarme en los interrogatorios.)
+
+@3532 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@3634 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@3706 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@3775 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@3866 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@3944 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@4055 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@4155 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@4256 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@4343 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@4440 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@4492
+ja: 調べる
+es: Examinar
+
+@4769 サツキ
+ja: いやっ！　来ないで！
+es: ¡No! ¡No te acerques!
+
+@4848 シンジ
+ja: しっかりしてください！
+es: ¡Tranquilícese, por favor!
+
+@4926 サツキ
+ja: え？　……あなたは？
+es: ¿Eh? ...¿Quién eres?
+
+@4989 シンジ
+ja: 対死徒捜査官、碇シンジといいます
+es: Soy Shinji Ikari, Investigador Anti-Ángel.
+
+@5064 シンジ
+ja: 対死徒捜査官……だったかな……とにかく、ボクは碇シンジといいます
+es: Investigador Anti-Ángel... creo que se decía... En fin, me llamo Shinji Ikari.
+
+@5153 サツキ
+ja: あなたが……よかった、来てくれて……
+es: Así que eres tú... Qué bueno que viniste...
+
+@5222 シンジ
+ja: ケガはありませんか？
+es: ¿Está herida?
+
+@5266 サツキ
+ja: 大丈夫……あいつは？
+es: Estoy bien... ¿Y esa cosa?
+
+@5326 シンジ
+ja: 安心してください。現在この近くにはいません
+es: Tranquila. Ahora mismo no está cerca de aquí.
+
+@5381 サツキ
+ja: そう、よかった……私は大井サツキ
+es: Ah, qué alivio... Soy Satsuki Ooi.
+
+@5687 シンジ
+ja: ミサトさん！
+es: ¡Misato!
+
+@5729 ミサト
+ja: どうしたの？
+es: ¿Qué pasa?
+
+@5769 シンジ
+ja: サツキさんという女性を無事保護しました。２階の廊下です
+es: Encontré a una mujer llamada Satsuki. Está a salvo. Estamos en el pasillo del segundo piso.
+
+@5830 ミサト
+ja: 了解すぐに救護班を回すわ
+es: Entendido. Mando al equipo médico enseguida.
+
+@5876 シンジ
+ja: 了解。サツキさん、すぐに救護の方がきますので、隠れていてください
+es: Entendido. Satsuki, el equipo médico viene en camino. Quédese escondida, por favor.

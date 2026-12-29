@@ -5,7 +5,7 @@
 // picture the text begins, in pixels.
 
 import { textWidth } from '../../../engine/letters.mjs';
-import { isEnglish } from '../../../engine/translation.mjs';
+import { isTranslated } from '../../../engine/translation.mjs';
 import { Radio } from '../radio.mjs';
 import { glossOf, hintOf } from './glosses.mjs';
 import { HudScreen } from './hud-screen.mjs';
@@ -33,7 +33,7 @@ export class TalkScreen extends HudScreen {
 
   open() {
     this.#layer = this.openWindow(null);
-    const line = isEnglish() ? LATIN_LINE : LETTER;
+    const line = isTranslated() ? LATIN_LINE : LETTER;
     this.#layer.addArea(SHADOW, { size: LETTER, line, color: BLACK, z: Z.shadow });
     this.#layer.addArea(WORDS, { size: LETTER, line, z: Z.words });
     this.#radio = new Radio(this);

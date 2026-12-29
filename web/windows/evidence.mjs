@@ -3,7 +3,7 @@
 
 import { threeDigits } from '../../engine/digits.mjs';
 import { wrap } from '../../engine/letters.mjs';
-import { isEnglish } from '../../engine/translation.mjs';
+import { isTranslated } from '../../engine/translation.mjs';
 import { goRound } from '../pages.mjs';
 import { SOUNDS } from './choice.mjs';
 import { Question } from './prompts.mjs';
@@ -14,7 +14,7 @@ const NOTHING = new Set();
 const LIST = { window: 16, z: 600, bars: 100, names: 300, rows: 6, margin: 22 };
 const DETAIL = { window: 18, z: 590, panel: 101, picture: 102, name: 301, text: 300 };
 const PICTURE = { width: 128, height: 96 };
-/** The English text in detail. Its place in the file is `top`. A long one begins higher, to end at `bottom`, inside of the frame. */
+/** A translated text in detail. Its place in the file is `top`. A long one begins higher, to end at `bottom`, inside of the frame. */
 const WORDS = { room: 420, size: 20, line: 23, top: 274, bottom: 424 };
 const PANEL_BOTTOM = 446; // without the tongue below its frame, which the plate for the way back covers
 const ARROWS = { window: 17, z: 580 };
@@ -26,7 +26,7 @@ function barBox(window, i) {
   return [left + LIST.margin, top, right - LIST.margin, bottom];
 }
 
-function writeEnglish(window, lines) {
+function writeTranslated(window, lines) {
   const { room, size, line, top, bottom } = WORDS;
   const rows = lines.flatMap((one) => wrap(one, room, size));
   const end = top + (rows.length - 1) * line + size;
@@ -38,7 +38,7 @@ function writeEnglish(window, lines) {
 function fillDetail(window, game, item) {
   const { name, lines, picture } = game.describe(item);
   window.setText(DETAIL.name, name);
-  if (isEnglish()) writeEnglish(window, lines);
+  if (isTranslated()) writeTranslated(window, lines);
   else window.setText(DETAIL.text, lines);
   window.pictures = [{
     image: game.pictures.get(`itm/${threeDigits(picture)}`),

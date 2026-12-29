@@ -1,0 +1,79 @@
+@137 レイ
+ja: 今のところ、死徒についてわかっていることは……出現時のターゲットが絞り込めないこと、犯行の後は反応そのものが消失してしまうことね
+es: Por ahora sabemos esto del Ángel: cuando aparece, no se puede precisar el objetivo, y después del crimen la señal misma desaparece.
+
+@254 シンジ
+ja: …………
+es: ...
+
+@307 レイ
+ja: 碇君？
+es: ¿Ikari?
+
+@344 シンジ
+ja: 昨日、カヲル君に言われたんだ。委員長を解放するべきじゃなかった、って
+es: Ayer me lo dijo Kaworu. Que no debimos soltar a la delegada.
+
+@396 レイ
+ja: …………
+es: ...
+
+@434 シンジ
+ja: 第２の殺人のときには、委員長にはアリバイがあった。だけど、最初の殺人についてのアリバイは、まだ立証されていないはずだからって
+es: Que en el segundo asesinato tenía coartada, pero que su coartada para el primero todavía no está probada.
+
+@529 レイ
+ja: そうね
+es: Es cierto.
+
+@584 シンジ
+ja: だけど……ボクは、この事件は同一犯だと思ってる。前の事件のように、死徒がいろんな人間に擬態してる可能性もなくはないけど、でも、彼女は違うと思うんだ
+es: Pero... yo creo que el culpable de estos casos es uno solo. No es imposible que el Ángel adopte la forma de varias personas, como en el caso anterior, pero no creo que sea ella.
+
+@690 レイ
+ja: ……希望的観測ね
+es: ...Eso es hacerse ilusiones.
+
+@769 シンジ
+ja: カヲル君にも、そう言われたよ。でも……
+es: Kaworu también me dijo eso. Pero...
+
+@837 レイ
+ja: 私たちの仕事は犯人を捕まえること。委員長が死徒じゃないと言うのなら、その根拠を示せばいい
+es: Nuestro trabajo es atrapar al culpable. Si dices que la delegada no es el Ángel, demuestra en qué te basas.
+
+@931 シンジ
+ja: ……うん。そうだね
+es: ...Sí. Tienes razón.
+
+@989 レイ
+ja: あなたはどう思ってるの？　死徒の正体は？
+es: ¿Y tú qué piensas? ¿Quién es el Ángel?
+
+@1043 シンジ
+ja: まだ手探りだけど……たぶん、死徒が現れるには、何か必要条件があるんじゃないかと思う
+es: Todavía voy a tientas, pero... creo que tiene que haber alguna condición necesaria para que el Ángel aparezca.
+
+@1117 レイ
+ja: 必要条件……
+es: Una condición necesaria...
+
+@1157 シンジ
+ja: ２つの事件には、いくつかの共通点がある。そこを徹底的に洗い直すんだ。そうすれば、きっと……！
+es: Los dos casos tienen varios puntos en común. Vamos a revisarlos a fondo. Si lo hacemos, ¡seguro que...!
+
+@1376 ミサト
+ja: シンジ君、レイ！　また出たわ、死徒よ。状況は前回・前々回と同様、学校全体に反応が出てる。すぐに捜索して！
+es: ¡Shinji, Rei! Apareció otra vez, el Ángel. Igual que las dos veces anteriores, hay señal en toda la escuela. ¡Búsquenlo de inmediato!
+
+@1502 シンジ
+ja: クッ……！
+es: ¡Agh...!
+
+@1558 レイ
+ja: 了解。捜索開始します
+es: Entendido. Comenzamos la búsqueda.
+
+@1619 シンジ
+ja: 今度こそ、逃がさない！
+es: ¡Esta vez no se me escapa!

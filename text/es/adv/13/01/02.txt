@@ -1,0 +1,283 @@
+@446 レイ
+ja: 碇君、まだ答えが出ていないわ
+es: Ikari, todavía no tienes la respuesta.
+
+@479 アスカ
+ja: そうそう、ファーストの言うとおりよ
+es: Eso, eso. Primera tiene razón.
+
+@702 アスカ
+ja: エヴァの何がおかしいのか、説明してもらおうじゃない
+es: A ver, explícanos qué tienen de raro los Evas.
+
+@768 シンジ
+ja: そうせかさないでよ
+es: No me apuren tanto...
+
+@819
+ja: 会話
+es: Hablar
+
+@1148 シンジ
+ja: あれ、リツコさんは？
+es: ¿Eh? ¿Y Ritsuko?
+
+@1189 マヤ
+ja: 今、ちょっと席を外してるけど、何か用？
+es: Salió un momento. ¿Necesitas algo?
+
+@1255 シンジ
+ja: ええ。その……昨日の夜から今朝にかけて、エヴァが起動したかどうか、分かりますか？
+es: Sí. Este... ¿Se puede saber si algún Eva se activó entre anoche y esta mañana?
+
+@1342 マヤ
+ja: それなら、ＭＡＧＩのログを調べれば、すぐに分かるわ。ちょっと待ってて……
+es: Si es eso, con revisar el registro de los MAGI se sabe enseguida. Espera un momento...
+
+@1471 マヤ
+ja: 出たわ。えっと……零号機、初号機、弐号機のどれも、１度も起動したという記録は見当たらないわ
+es: Aquí está. A ver... Ni la Unidad 00, ni la Unidad 01, ni la Unidad 02. No hay ningún registro de que se hayan activado ni una sola vez.
+
+@1564 シンジ
+ja: そうか……よかった
+es: Ya veo... Qué alivio.
+
+@1622 アスカ
+ja: 心配する必要なんてなかったのよ。大体、私たちが動かした覚えがないのに、誰がエヴァを動かせるっていうのよ？
+es: No había de qué preocuparse. Además, si nosotros no los movimos, ¿quién va a poder mover un Eva?
+
+@1721 シンジ
+ja: それはそうだけど……
+es: Sí, eso es verdad, pero...
+
+@1762 マヤ
+ja: 加持さんの事件の……捜査なのね？
+es: Es por la investigación... del caso de Kaji, ¿verdad?
+
+@1825 シンジ
+ja: はい……念のために聞きますけど、ボクたちが乗らずにエヴァを動かすことって、できるんですか？
+es: Sí... Solo por si acaso: ¿es posible mover un Eva sin que lo pilotemos nosotros?
+
+@1901 マヤ
+ja: ……ないわけじゃ……ないけど、ＭＡＧＩに記録が残ってない以上、エヴァが起動したとは考えられないわね
+es: ...No es que sea... imposible, pero si no quedó registro en los MAGI, no cabe pensar que un Eva se haya activado.
+
+@1997 シンジ
+ja: そうですか……
+es: Ya veo...
+
+@2207 アスカ
+ja: とにかく、エヴァの無実は証明されたわけよね。となると、怪しいのは……あいつね。話を聞きに行きましょう
+es: En fin, los Evas quedan libres de sospecha. Entonces, el sospechoso es... él. Vamos a hacerle unas preguntas.
+
+@2319 シンジ
+ja: …………
+es: ...
+
+@2372 アスカ
+ja: どうしたの、シンジ？
+es: ¿Qué pasa, Shinji?
+
+@2431 シンジ
+ja: うん、よくわからないけど……何か今、気になったんだ
+es: No sé bien qué es, pero... hay algo que me llamó la atención.
+
+@2517 レイ
+ja: 私も
+es: A mí también.
+
+@2568 アスカ
+ja: なによそれ。２人で感じ合っちゃって！　やらしいわね！
+es: ¿Y eso? ¡Sintiendo cosas los dos juntitos! ¡Qué indecentes!
+
+@2643 シンジ
+ja: アスカ、待って！　そういうんじゃないんだ。何か、気になったんだよ……
+es: ¡Asuka, espera! No es eso. Es que hay algo que no me cuadra...
+
+@2726 アスカ
+ja: じゃあ、何が気になったのか、教えなさいよ！
+es: ¡Entonces dime qué es lo que no te cuadra!
+
+@2779 シンジ
+ja: うん。それはね……
+es: Sí. Es...
+
+@3151 シンジ
+ja: ……何もないな
+es: ...No, no es nada.
+
+@3218 レイ
+ja: 私も違うと思う
+es: Yo también creo que no es eso.
+
+@3342 レイ
+ja: 零号機に問題はないわ
+es: La Unidad 00 no tiene ningún problema.
+
+@3529 シンジ
+ja: ……何もないな
+es: ...No, no es nada.
+
+@3597 アスカ
+ja: 私の弐号機におかしなところなんか無いわよ。とーぜんでしょ！
+es: Mi Unidad 02 no tiene nada de raro. ¡Faltaba más!
+
+@3744 アスカ
+ja: 弐号機に問題なんてないわよ
+es: La Unidad 02 no tiene ningún problema.
+
+@4000 シンジ
+ja: ……ううん、なんとなく気になるな
+es: ...Mmm, no sé por qué, pero me llama la atención.
+
+@4077 アスカ
+ja: だから、具体的に教えてって言ってるでしょ？　初号機の何がヘンなのよ？
+es: Te estoy pidiendo que seas concreto. ¿Qué tiene de raro la Unidad 01?
+
+@4234 シンジ
+ja: ……ううん……特に変わった様子はないけど……あっ！　わかった！
+es: ...Mmm... No le veo nada especial... ¡Ah! ¡Ya sé!
+
+@4326 アスカ
+ja: ホント？
+es: ¿En serio?
+
+@4386 シンジ
+ja: 綾波さん、コレだよね？
+es: Ayanami, es esto, ¿verdad?
+
+@4457 レイ
+ja: そうね
+es: Sí.
+
+@4517 アスカ
+ja: イラつく会話ね！　さっさと言いなさいよ！
+es: ¡Me sacan de quicio ustedes dos! ¡Díganlo de una vez!
+
+@4592 シンジ
+ja: 何か変な感じがしたのは、エヴァの『手』だったんだ
+es: Lo que me parecía raro era la "mano" del Eva.
+
+@4691 アスカ
+ja: 普通の手にしか見えないけど？
+es: Yo la veo como una mano normal.
+
+@4741 シンジ
+ja: 『手』そのものじゃないんだ。両手を比べて見てよ。左手は開いてるのに、右手は握ってる……エヴァの使用後は、いつも開いてるはずなのに……
+es: No es la mano en sí. Compara las dos. La izquierda está abierta, pero la derecha está cerrada... Después de usar un Eva siempre quedan abiertas...
+
+@4863 アスカ
+ja: ああっ……！
+es: ¡Aaah...!
+
+@4923 レイ
+ja: 初号機の右手を調べましょう
+es: Revisemos la mano derecha de la Unidad 01.
+
+@4991 アスカ
+ja: そうね。マヤ、初号機の右手、開いてみて！
+es: Sí. ¡Maya, abre la mano derecha de la Unidad 01!
+
+@5071 マヤ
+ja: 了解
+es: Entendido.
+
+@5282 シンジ
+ja: …………
+es: ...
+
+@5374 アスカ
+ja: ……何も、ない
+es: ...No hay nada.
+
+@5437 シンジ
+ja: ふう……よかった……
+es: Uf... Menos mal...
+
+@5571 カヲル
+ja: 喜ぶのは早いんじゃないかな？
+es: ¿No es un poco pronto para alegrarse?
+
+@5620 一同
+ja: えっ……？
+es: ¡¿Qué...?!
+
+@5686 カヲル
+ja: 初号機の手のひら、真中あたり……！
+es: La palma de la Unidad 01, más o menos en el centro...
+
+@5781 シンジ
+ja: 手のひらの真中？
+es: ¿El centro de la palma?
+
+@5957 シンジ
+ja: こ、これは……スイカの種！？
+es: E-esto es... ¡¿una semilla de sandía?!
+
+@6074 アスカ
+ja: スイカの種って……！　じゃあ、やっぱり初号機が……！
+es: ¡Una semilla de sandía...! ¡Entonces sí que fue la Unidad 01...!
+
+@6188 カヲル
+ja: シンジ君、とても残念だけど、重要参考人としてキミを拘束する
+es: Shinji, lo lamento mucho, pero quedas detenido como persona de interés.
+
+@6253 シンジ
+ja: 違う！　ボクはエヴァを動かしてなんかないよ！
+es: ¡No! ¡Yo no moví el Eva!
+
+@6311 カヲル
+ja: 話は、ゼーレ本部でゆっくりしようじゃないか
+es: Ya hablaremos con calma en la sede de SEELE.
+
+@6368 アスカ
+ja: ま、待ってよ！　まだ調べなきゃならないことが……
+es: ¡E-espera! ¡Todavía tenemos cosas que investigar...!
+
+@6428 カヲル
+ja: それは、キミが犯人でない場合だ
+es: Eso, en caso de que tú no seas el culpable.
+
+@6479 シンジ
+ja: だから、ボクは犯人じゃないんだってば！
+es: ¡Pero si te digo que yo no fui!
+
+@6565 マヤ
+ja: カヲル君。ＭＡＧＩには初号機の起動ログは残ってないのよ？　シンジ君にＭＡＧＩのログを書き換えることは不可能だわ
+es: Kaworu, en los MAGI no hay ningún registro de activación de la Unidad 01. Y es imposible que Shinji haya alterado el registro de los MAGI.
+
+@6687 レイ
+ja: いくらゼーレの査察官でも、証拠なしに碇君を拘束する権利はないはずよ
+es: Ni siquiera un inspector de SEELE tiene derecho a detener a Ikari sin pruebas.
+
+@6756 カヲル
+ja: ……しかし、シンジ君が犯人でないという証明もできない以上、このままというわけには行かない。査察官権限で、シンジ君には、謹慎を命じるよ
+es: ...Pero como tampoco se puede probar que Shinji no sea el culpable, esto no puede quedar así. Con mi autoridad de inspector, le ordeno a Shinji que quede confinado en su casa.
+
+@6858 アスカ
+ja: そんな……！　シンジは大事な捜査官なのよ！
+es: ¡No puede ser...! ¡Shinji es un investigador clave!
+
+@6914 マヤ
+ja: アスカ、気持ちはわかるけど、謹慎は妥当な判断よ
+es: Asuka, entiendo cómo te sientes, pero el confinamiento es una decisión razonable.
+
+@6973 シンジ
+ja: ……わかった。あとは頼んだよ、アスカ、綾波さん……
+es: ...Está bien. Lo demás queda en sus manos, Asuka, Ayanami...
+
+@7034 アスカ
+ja: シンジ……
+es: Shinji...
+
+@7075 シンジ
+ja: ボクはウチにいるから……
+es: Yo voy a estar en casa...
+
+@7122 レイ
+ja: 碇君……
+es: Ikari...
+
+@7162 シンジ
+ja: ボクは部屋にいるからね。ずっと
+es: Voy a estar en mi habitación. Todo el tiempo.

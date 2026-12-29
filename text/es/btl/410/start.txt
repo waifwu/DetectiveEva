@@ -1,0 +1,79 @@
+@1023 [subtitle]
+ja: あれが、九号機と十号機ね
+es: Así que esas son las Unidades 09 y 10.
+
+@1128 [subtitle]
+ja: そうよ。整備チームのチェックを受けて
+es: Sí. Las revisará el equipo de mantenimiento
+
+@1241 [subtitle]
+ja: 異常なければ参号機と一緒にケイジに格納するわ
+es: y, si no hay problemas, irán a la Jaula con la Unidad 03.
+
+@1343 [subtitle]
+ja: 何事も、なければいいんだけど……
+es: Ojalá no pase nada...
+
+@2996 [subtitle]
+ja: それじゃ、悪いけど
+es: Bueno, me da pena pedírselo,
+
+@3109 [subtitle]
+ja: 今夜いっぱい例の死徒を見張っててね
+es: pero vigilen toda la noche a ese Ángel, ¿sí?
+
+@3155 [subtitle]
+ja: 明日の朝には、研究所が引き取りに来るはずだから
+es: Mañana temprano vendrá a buscarlo el laboratorio.
+
+@3336 [subtitle]
+ja: ええ～！？　それじゃ寝ずの番！？
+es: ¡¿Quééé?! ¡¿Toda la noche en vela?!
+
+@3483 [subtitle]
+ja: やだ～、もう～！寝不足はお肌の大敵なのにぃ！
+es: ¡Ay, nooo! ¡Dormir poco es fatal para la piel!
+
+@3709 [subtitle]
+ja: 仕方ないわ
+es: No hay remedio.
+
+@3793 [subtitle]
+ja: 基地の復旧作業で、警備の手が足りないもの
+es: Con las reparaciones de la base, faltan guardias.
+
+@4036 [subtitle]
+ja: あんたって、ホント優等生ね！
+es: ¡Tú sí que eres una alumna modelo!
+
+@4218 [subtitle]
+ja: まあまあ、いいじゃない。林間学校だと思って！
+es: ¡Vamos, vamos! ¡Piensen que es un campamento escolar!
+
+@4338 [subtitle]
+ja: キャンプファイヤーでもして楽しみなさいって
+es: Hagan una fogata y diviértanse.
+
+@4516 [subtitle]
+ja: そうだね。日ごろの過酷な任務を離れ
+es: Es verdad. Lejos de nuestras duras tareas diarias,
+
+@4664 [subtitle]
+ja: 静かな山の中で過ごせるなんて、滅多にない機会だ
+es: una noche en la calma del monte es algo excepcional.
+
+@4769 [subtitle]
+ja: しかも、そばにシンジくんがいてくれるなんて……
+es: Y encima, con Shinji a mi lado...
+
+@4821 [subtitle]
+ja: 最高の休日かも知れないな
+es: Quizá sea el mejor de los descansos.
+
+@5493 [subtitle]
+ja: カ、カヲル君……
+es: K-Kaworu...
+
+@5707 [subtitle]
+ja: あんたたち……何やってんのよ
+es: Oigan... ¿Qué están haciendo?

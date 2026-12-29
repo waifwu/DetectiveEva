@@ -2,7 +2,7 @@
 // picked last is green, what was tried before is white, and the rest is grey. A step that is picked leads back to it. The
 // original has nothing like it, so it is made of plain lines and of the arrows of the evidence (017).
 
-import { isEnglish, t } from '../../engine/translation.mjs';
+import { isTranslated, t } from '../../engine/translation.mjs';
 import { CHOSEN } from '../../engine/windows.mjs';
 import { Arrows } from './arrows.mjs';
 import { SOUNDS } from './choice.mjs';
@@ -34,7 +34,7 @@ const BACK = { x: 572, y: 459 };
 function titleOf({ step, visit }) {
   if (!visit) return UNKNOWN;
   if (!visit.name) return t(step.title);
-  return `${t(step.title)}${isEnglish() ? ': ' : '　'}${t(visit.name)}`;
+  return `${t(step.title)}${isTranslated() ? ': ' : '　'}${t(visit.name)}`;
 }
 
 /** The lines for the options of a step: `{ text, color }`. */

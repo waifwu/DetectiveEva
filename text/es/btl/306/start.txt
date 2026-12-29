@@ -1,0 +1,83 @@
+@3760 [subtitle]
+ja: どきなさい、バカシンジ！
+es: ¡Quítate, Shinji idiota!
+
+@4412 [subtitle]
+ja: うおおおおおおおおおッ！！
+es: ¡Uoooooh!
+
+@5823 [subtitle]
+ja: 食らえ、エヴァ・ストラーイク！！
+es: ¡Toma! ¡Eva Striiike!
+
+@7432 [subtitle]
+ja: どう、これがセカンドチルドレンの私と
+es: ¿Qué tal? De esto somos capaces yo, la Segunda Elegida,
+
+@7533 [subtitle]
+ja: エヴァ弐号機の実力よ！
+es: ¡y la Unidad 02!
+
+@7574 [subtitle]
+ja: す、すごい……
+es: I-increíble...
+
+@7750 [subtitle]
+ja: ふふ～ん
+es: Je, je, je.
+
+@7940 [subtitle]
+ja: あんたとはひと味もフタ味も違うのよ
+es: Yo estoy muy por encima de ti.
+
+@7989 [subtitle]
+ja: わかった？
+es: ¿Entendiste?
+
+@8761 [subtitle]
+ja: アスカ！　危ないっ！
+es: ¡Asuka! ¡Cuidado!
+
+@9256 [subtitle]
+ja: えっ！？
+es: ¡¿Eh?!
+
+@9400 [subtitle]
+ja: うわぁぁぁぁぁぁぁぁ！！
+es: ¡Uaaaaaah!
+
+@10557 [subtitle]
+ja: 本日、午後５時５８分
+es: Hoy, a las 17:58,
+
+@10704 [subtitle]
+ja: 新吉祥寺区市街地に出現した死徒を排除するため
+es: para eliminar al Ángel surgido en Nuevo Kichijoji,
+
+@10754 [subtitle]
+ja: 緊急出動したエヴァンゲリオン初号機、弐号機ですが
+es: salieron de urgencia las Unidades Evangelion 01 y 02,
+
+@11054 [subtitle]
+ja: 死徒の攻撃により２機とも行動不能状態に陥りました
+es: pero el Ángel las atacó y dejó a ambas inmovilizadas.
+
+@11737 [subtitle]
+ja: この３０分後
+es: 30 minutos después,
+
+@11879 [subtitle]
+ja: 初号機はネルフ応急班の手により回収され
+es: un equipo de emergencia de NERV recuperó la Unidad 01,
+
+@11926 [subtitle]
+ja: 現在は可動状態にあるとのことですが
+es: que al parecer ya está operativa.
+
+@12077 [subtitle]
+ja: 期待の新型機である弐号機は依然として現場に残され
+es: Pero la Unidad 02, el esperado nuevo modelo, sigue allí,
+
+@12129 [subtitle]
+ja: 無残な姿をさらしています
+es: en un estado lamentable y a la vista de todos.

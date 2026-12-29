@@ -1,0 +1,175 @@
+@278 シンジ
+ja: 待ってたよ、アスカ、綾波さん
+es: Las estaba esperando, Asuka, Ayanami.
+
+@366 アスカ
+ja: 渚カヲルは、部屋にいろとは言ったけど、捜査するなとは言ってないもんね？
+es: Kaworu Nagisa te dijo que te quedaras en tu habitación, pero no que dejaras de investigar, ¿verdad?
+
+@453 レイ
+ja: 始めましょう
+es: Empecemos.
+
+@598 アスカ
+ja: ……というワケで、私もファーストも、それぞれ情報を集めて来たわ。あんたが気になること、聞いてちょうだい
+es: ...Así que Primera y yo reunimos información, cada una por su lado. Pregúntanos lo que te interese.
+
+@715 シンジ
+ja: うん、ありがとう
+es: Sí, gracias.
+
+@1032 シンジ
+ja: （せっかく２人が調査してきてくれたんだ。話を聞かなくちゃ）
+es: (Se tomaron la molestia de investigar por mí. Tengo que escucharlas.)
+
+@1292 アスカ
+ja: ちょっとちょっと、せっかく情報持ってきてあげたんだから、私たちの話を聞いてよ
+es: Oye, oye, que te trajimos información. Escucha lo que tenemos que decirte.
+
+@1390 シンジ
+ja: あ、ごめん。ちゃんと聞くよ
+es: Ah, perdón. Las escucho.
+
+@1482 レイ
+ja: 碇君、何をしているの？
+es: Ikari, ¿qué haces?
+
+@1552 シンジ
+ja: う、うん……ちょっと緊張しちゃって。話はちゃんと聞くよ
+es: S-sí... Es que me puse un poco nervioso. Ahora sí las escucho.
+
+@2068 アスカ
+ja: 私は、どうして加持さんが殺されなきゃならなかったのか、それを調べてみたわ。すると……妙な話が出てきたの
+es: Yo investigué por qué tenían que matar a Kaji. Y entonces... me topé con una historia extraña.
+
+@2193 シンジ
+ja: 妙な話？
+es: ¿Una historia extraña?
+
+@2251 アスカ
+ja: ……加持さんがスパイだった、って噂があるのよ
+es: ...Corre el rumor de que Kaji era un espía.
+
+@2328 シンジ
+ja: スパイ？　スパイって……どこの？
+es: ¿Un espía? ¿Un espía... de quién?
+
+@2398 アスカ
+ja: それはわからない。でも、ネルフの調査部が、内偵していたのは確かよ
+es: Eso no lo sé. Pero es un hecho que el Departamento de Investigación de NERV lo estaba vigilando en secreto.
+
+@2480 シンジ
+ja: 加持さんが、スパイ……何を調べてたんだろ……？
+es: Kaji, un espía... ¿Qué estaría investigando...?
+
+@2557 アスカ
+ja: さあ……でも、きっとそこにカギがあると思うわ
+es: Ni idea... Pero seguro que ahí está la clave.
+
+@2752 レイ
+ja: 私は、加持さんのことだから、みすみす殺されるようなコトはしなかったと思ったの。何か手がかりを残したんじゃないかって。となれば、その手がかりは……
+es: Yo pensé que Kaji no era alguien que se dejara matar así como así. Que habría dejado alguna pista. Y si es así, esa pista...
+
+@2902 シンジ
+ja: ミサトさん……
+es: La tendría Misato...
+
+@2942 レイ
+ja: そう。そして、ミサトの部屋でコレを見つけた
+es: Sí. Y en la habitación de Misato encontré esto.
+
+@3075 ミサトの声
+ja: はい、葛城です。ただいま留守にしています。発信音の後に、メッセージをどうぞ
+es: Hola, habla Katsuragi. En este momento no estoy en casa. Deje su mensaje después de la señal.
+
+@3181 加持
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+es: Katsuragi, soy yo. Supongo que, cuando oigas esto, ya te habré causado un montón de problemas. Perdóname. Y además...
+
+@3267 加持
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+es: Me llevó muchos años, pero por fin lo entendí. Ya sé quién fue el que te hirió.
+
+@3331 加持
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@3389 加持
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@3446 加持
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@3513 電話の声
+ja: ……０時２分です
+es: ...a las 0:02 de la madrugada.
+
+@3612 シンジ
+ja: ……これが……何？
+es: ...¿Y esto... qué es?
+
+@3654 レイ
+ja: 加持さんの最後の電話よ
+es: La última llamada de Kaji.
+
+@3699 シンジ
+ja: ……それは分かったけど……それで？
+es: ...Eso ya lo entendí... ¿Y entonces?
+
+@3765 レイ
+ja: 私にも意味がわからなかったから、拘置所へ行ったわ。ミサトなら何か知っているかと思って
+es: Yo tampoco entendí qué significaba, así que fui al centro de detención. Pensé que Misato sabría algo.
+
+@3965 レイ
+ja: ……という状況よ
+es: ...Esa es la situación.
+
+@4023 ミサト
+ja: ……そう……状況はわかったわ。でも、あたしはこれ以上、あなたたちに協力することはできそうもないわね
+es: ...Ya veo... Entiendo la situación. Pero me temo que no voy a poder seguir ayudándolos.
+
+@4121 レイ
+ja: どういうこと？
+es: ¿Qué quiere decir?
+
+@4178 ミサト
+ja: あたしには、この事件の犯人がわかったのよ
+es: Que ya sé quién es el culpable de este caso.
+
+@4231 レイ
+ja: それは誰？
+es: ¿Quién es?
+
+@4270 ミサト
+ja: 悪いけど、あなたたちには教えられない
+es: Lo siento, pero a ustedes no se lo puedo decir.
+
+@4337 レイ
+ja: どうして？
+es: ¿Por qué?
+
+@4376 ミサト
+ja: ……今から、あたしはあなたたちの敵になる。話は終わりよ
+es: ...A partir de este momento, soy su enemiga. Se acabó la conversación.
+
+@4510 レイ
+ja: …………
+es: ...
+
+@4647 シンジ
+ja: ミサトさんが、ボクたちの敵に……？
+es: ¿Misato, nuestra enemiga...?
+
+@4720 アスカ
+ja: 何それ！？　どういうこと？　この留守電に何があるって言うワケ？
+es: ¿Qué es eso? ¡¿Qué quiere decir?! ¿Qué tiene de especial ese mensaje?
+
+@4784 レイ
+ja: それは私にもわからない
+es: Eso yo tampoco lo sé.
+
+@4845 シンジ
+ja: ただのメッセージにしか聞こえないけど……ううん……
+es: A mí me suena a un simple mensaje... Mmm...

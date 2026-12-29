@@ -1,0 +1,111 @@
+@220 シンジ
+ja: ミサトさん、ボクに話って……
+es: Misato, ¿qué quería decirme...?
+
+@268 ミサト
+ja: 言わなくてもわかるでしょう？　どうして命令を無視して、あんな無茶なことしたの！？
+es: ¿Hace falta que te lo diga? ¡¿Por qué ignoraste mis órdenes y cometiste semejante locura?!
+
+@359 シンジ
+ja: ……勝ったんだから、いいじゃないですか
+es: ...Ganamos, así que ¿qué más da?
+
+@412 ミサト
+ja: いいわけないでしょう！　あなたは、エヴァは人類を守るために戦ってるのよ。勝手なことして、死なれたら困るのよ！
+es: ¡Claro que no da igual! ¡Tú y el Eva luchan para proteger a la humanidad! ¡No puedo permitir que actúes por tu cuenta y te mueras!
+
+@516 シンジ
+ja: 代わりはいるんでしょう？
+es: Hay quien me reemplace, ¿no?
+
+@610 ミサト
+ja: ちょっと、もういっぺん言ってみなさいよ！
+es: ¡Oye, a ver si te atreves a repetir eso!
+
+@664 シンジ
+ja: ミサトさんは殺せるんですね……
+es: Usted es capaz de matar, Misato...
+
+@729 ミサト
+ja: えっ？
+es: ¿Eh?
+
+@766 シンジ
+ja: 死徒を倒すためなら、人を見殺しにできるんですね……
+es: Con tal de derrotar a los Ángeles, es capaz de dejar morir a la gente...
+
+@841 ミサト
+ja: …………
+es: ...
+
+@895 シンジ
+ja: 教えてください。ミサトさんはどうして死徒と戦ってるんですか？　それはすごく大事なことなんでしょう？　誰かを犠牲にできるほど。そのために、ボクも必要なんでしょう？
+es: Dígamelo, por favor. ¿Por qué lucha usted contra los Ángeles? Es algo muy importante, ¿no? Tanto como para sacrificar a alguien. Y para eso me necesita a mí también, ¿no?
+
+@1025 ミサト
+ja: あんた、いい加減にしなさいよ！
+es: ¡Ya basta! ¡¿Qué te has creído?!
+
+@1090 シンジ
+ja: ……ボクにはわからないよ……人を見殺しにしてまで、エヴァに乗らなきゃいけない理由が……
+es: ...No lo entiendo... No entiendo por qué tengo que subir al Eva, si para eso hay que dejar morir a la gente...
+
+@1185 ミサト
+ja: シンジ君……ごめん
+es: Shinji... Perdóname.
+
+@1274 ミサト
+ja: 私の父は……セカンドインパクトで亡くなった……いいえ、セカンドインパクトの直前、死徒に殺されたのよ
+es: Mi padre... murió en el Segundo Impacto... No. Lo mató un Ángel, justo antes del Segundo Impacto.
+
+@1374 シンジ
+ja: …………
+es: ...
+
+@1430 ミサト
+ja: 私が死徒と戦う理由は……復讐よ……
+es: Yo lucho contra los Ángeles... por venganza...
+
+@1481 シンジ
+ja: …………
+es: ...
+
+@1537 ミサト
+ja: だから、さっきシンジ君が言った通り、私にはあなたが必要なの……でも、ダメね。作戦行動中に、私情が先に出ちゃうなんて、作戦責任者、失格だわ……
+es: Por eso, como dijiste hace un momento, te necesito... Pero esto está mal. Dejar que mis sentimientos se impongan en plena operación... No merezco ser la responsable de operaciones...
+
+@1660 シンジ
+ja: …………
+es: ...
+
+@1736 ミサト
+ja: 葛城ミサト、反省します！　だから、こんなダメ指揮官だけど、許してちょうだい。次からは、シンジ君の気持ちもちゃんと考えるから、ネ！
+es: ¡Misato Katsuragi promete enmendarse! Soy un desastre de jefa, pero perdóname. De ahora en adelante pensaré también en lo que sientes, ¿sí?
+
+@1850 シンジ
+ja: ……ミサトさん……
+es: ...Misato...
+
+@1911 ミサト
+ja: そろそろ行かなくちゃ。始末書の山が待ってるわん！
+es: Ya me tengo que ir. ¡Una montaña de informes de disculpa me espera con los brazos abiertos!
+
+@1986 シンジ
+ja: 始末書……？
+es: ¿Informes de disculpa...?
+
+@2061 ミサト
+ja: ここだけの話、今日の戦いで傷ついたエヴァ２台分の修理代だけで、戦闘機が７１機買えちゃうの……
+es: Que quede entre nosotros: solo con lo que cuesta reparar los dos Evas dañados hoy se podrían comprar 71 aviones de combate...
+
+@2157 シンジ
+ja: えっ……！？
+es: ¡¿Eh...?!
+
+@2215 ミサト
+ja: じゃあ、また明日ね。私は今日は泊まりだから
+es: Bueno, hasta mañana. Yo hoy me quedo a dormir aquí.
+
+@2319 シンジ
+ja: （僕のせいで、ミサトさんは始末書なんか書かなくちゃいけないんだな……）
+es: (Por mi culpa, Misato tiene que escribir informes de disculpa...)

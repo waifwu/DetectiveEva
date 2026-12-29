@@ -1,8 +1,8 @@
 // How wide the letters of the game's texts are. Japanese ones stand on a grid: some take half the room of the others.
-// In English mode Latin letters are as wide as their font has them, and lines break between words.
+// In a translation Latin letters are as wide as their font has them, and lines break between words.
 
 import { ADVANCES } from './latin.mjs';
-import { isEnglish } from './translation.mjs';
+import { isTranslated } from './translation.mjs';
 
 /** The Latin letters are this much bigger than the size of the text says, or they would look small beside the windows. */
 export const LATIN_SIZE = 1.06;
@@ -11,7 +11,7 @@ export const LATIN_SIZE = 1.06;
 export const isHalfWidth = (char) => /[\u0020-\u007e\uff61-\uff9f]/.test(char);
 
 /** True for the letters that the Latin font draws. */
-export const isLatin = (char) => isEnglish() && ADVANCES.has(char);
+export const isLatin = (char) => isTranslated() && ADVANCES.has(char);
 
 /** The room that a letter takes. */
 export function letterWidth(char, size) {
@@ -30,7 +30,7 @@ export function textWidth(text, size) {
 const GAPS = /(?<=\s)(?=\S)|(?<=\p{L}\p{P}?—)(?=\p{L})|(?<=\p{L}…)(?=\p{L})|(?<=\p{L}{2}-)(?=\p{L}{2})/u;
 
 /**
- * Breaks English text into lines no wider than `room`, and where there is a \n. Blanks stay at the end of their line, so
+ * Breaks a translated text into lines no wider than `room`, and where there is a \n. Blanks stay at the end of their line, so
  * that `join('')` gives the text again.
  */
 export function wrap(text, room, size) {

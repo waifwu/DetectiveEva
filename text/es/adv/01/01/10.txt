@@ -1,0 +1,39 @@
+@800 シンジ
+ja: （話しかけられそうな人は……いないな）
+es: (Alguien con quien hablar... No, no hay nadie.)
+
+@909 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+es: (No hay nadie con quien hablar... El chico de hace un rato debe de ir a la misma escuela que yo.)
+
+@1013 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+es: (Le mostraré la foto a la gente que pase.)
+
+@1108 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+es: (Ayanami... ¿Será que...? No, antes de pensar tengo que seguirla. Creo que se fue más allá del SAYYOU.)
+
+@1185
+ja: 会話
+es: Hablar
+
+@1330 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+es: (No puede haber ido muy lejos... Qué raro.)
+
+@1446 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+es: (Si pregunto por ahí con la foto que me dieron, quizá consiga alguna pista.)
+
+@1551 シンジ
+ja: （今は聞き込みの方が優先だ）
+es: (Ahora lo primero es preguntarle a la gente.)
+
+@1641 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+es: (Ya no hace falta examinar esta zona. Ahora debo seguir a esa chica, Ayanami.)
+
+@1701
+ja: 調べる
+es: Examinar

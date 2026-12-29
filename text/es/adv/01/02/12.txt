@@ -1,0 +1,239 @@
+@145 シンジ
+ja: あれ？　アオイさんいないけど…
+es: ¿Eh? Aoi no está...
+
+@329 シンジ
+ja: ミサトさん
+es: ¿Misato?
+
+@398 ミサト
+ja: どうしたのシンジくん
+es: ¿Qué pasa, Shinji?
+
+@461 シンジ
+ja: 今保健室にきたんですけど、アオイさんがいません。しりませんか？
+es: Acabo de llegar a la enfermería, pero Aoi no está. ¿Sabe dónde está?
+
+@528 ミサト
+ja: あー、アオイは理科室にいるわ
+es: Ah, Aoi está en el laboratorio de ciencias.
+
+@596 シンジ
+ja: 理科室？　どうしたんですか？
+es: ¿En el laboratorio de ciencias? ¿Qué fue a hacer?
+
+@646 ミサト
+ja: 詳しくは聞いてないけど……警備同伴だから大丈夫と思って
+es: No me dieron detalles... pero va con escolta, así que supuse que no habría problema.
+
+@709 シンジ
+ja: そうですか？
+es: ¿Usted cree?
+
+@808 日向
+ja: パターン青！　第壱中学校内です！
+es: ¡Patrón azul! ¡Dentro de la Primera Escuela Secundaria!
+
+@873 ミサト
+ja: なんですって！？
+es: ¡¿Qué?!
+
+@934 シンジ
+ja: 出現地点の特定は？
+es: ¿Se sabe el lugar exacto?
+
+@1003 マヤ
+ja: まだ特定できません！
+es: ¡Todavía no podemos localizarlo!
+
+@1048 日向
+ja: 待ってください……解析結果出ました！　家庭科室付近です！
+es: Un momento... ¡Ya está el análisis! ¡Está cerca del aula de economía doméstica!
+
+@1112 ミサト
+ja: 理科室の隣！？　アオイが危ない！
+es: ¡¿Al lado del laboratorio de ciencias?! ¡Aoi está en peligro!
+
+@1164 シンジ
+ja: すぐ近くですね！　急行します！
+es: ¡Está muy cerca! ¡Voy corriendo!
+
+@1215 ミサト
+ja: お願い！　日向君、死徒はどうしてる？
+es: ¡Por favor! Hyuga, ¿qué hace el Ángel?
+
+@1268 日向
+ja: はい、死徒は……現在……ええっ！？
+es: Sí, el Ángel... en este momento... ¡¿Cómo?!
+
+@1321 ミサト
+ja: どうしたの？
+es: ¿Qué pasa?
+
+@1362 日向
+ja: し、死徒の反応消失しました！
+es: ¡L-la señal del Ángel desapareció!
+
+@1412 ミサト
+ja: どういうこと？　どんどん発生時間が短くなっていく？
+es: ¿Qué significa esto? ¿Cada vez aparece durante menos tiempo?
+
+@1786 シンジ
+ja: （静かだ……誰もいない）
+es: (Qué silencio... No hay nadie.)
+
+@1868 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+
+@1911 シンジ
+ja: わかりました
+es: Entendido.
+
+@1987 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+es: (¿Y si voy al lugar donde encontré a Aoi?)
+
+@2076 シンジ
+ja: （誰もいない……）
+es: (No hay nadie...)
+
+@2211 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@2316 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@2436 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+es: (Las 10... Maldición, ¿lo lograré?)
+
+@2534 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+es: (No. Nada de quejas. Está en juego la vida de Ayanami.)
+
+@2642 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+es: (Voy a conseguir una prueba, cueste lo que cueste.)
+
+@2722 シンジ
+ja: （誰かから話を聞こう。それが１番の情報になる）
+es: (Voy a hablar con alguien. Es la mejor fuente de información.)
+
+@2820 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@2921 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@3041 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@3141 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@3242 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@3329 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@3426 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@3478
+ja: 会話
+es: Hablar
+
+@3622 シンジ
+ja: （特に目に付くものはないなぁ）
+es: (No hay nada que llame la atención.)
+
+@3726 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+es: (...Aquí no parece haber nadie. Tengo que encontrarlos pronto, o el Ángel...)
+
+@3822 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@3924 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+
+@4021 シンジ
+ja: （ベッドは……まだ温かい。さっきまで寝ていたんだ、アオイさん）
+es: (La cama... todavía está tibia. Aoi estuvo acostada aquí hasta hace un momento.)
+
+@4178 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@4283 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@4407 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+es: (Si voy examinando las cosas una por una, tardaré demasiado. Mejor le pregunto a alguien por el caso.)
+
+@4510 シンジ
+ja: （今は聴取に専念した方がいいよ）
+es: (Ahora es mejor concentrarme en los interrogatorios.)
+
+@4601 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@4703 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@4775 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@4844 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@4935 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@5013 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@5124 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@5224 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@5325 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@5412 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@5509 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@5561
+ja: 調べる
+es: Examinar

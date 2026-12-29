@@ -1,0 +1,31 @@
+@93 青葉
+ja: 装甲隔壁は２体のエヴァにより、突破されています
+es: Los dos Evas rompieron las compuertas blindadas.
+
+@171 日向
+ja: 目標、第２コキュートスを通過
+es: El objetivo pasó el Segundo Cocito.
+
+@219 アナウンス
+ja: エヴァ初号機、ルート２を降下、目標追撃中
+es: La Unidad 01 desciende por la ruta 2. Persigue al objetivo.
+
+@320 シンジ
+ja: 裏切ったな！　ボクの気持ちを裏切ったな！
+es: ¡Me traicionaste! ¡Traicionaste mis sentimientos!
+
+@384 青葉
+ja: 初号機、第４層に到達。目標と接触します
+es: La Unidad 01 llegó al nivel 4. Contacto con el objetivo.
+
+@550 シンジ
+ja: ……いた！
+es: ...¡Ahí está!
+
+@611 カヲル
+ja: 待っていたよ、シンジ君
+es: Te estaba esperando, Shinji.
+
+@654 シンジ
+ja: カヲル君！
+es: ¡Kaworu!

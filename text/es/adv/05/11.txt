@@ -1,0 +1,451 @@
+@229 レイ
+ja: 私たちが見つけ出さなければならないのは、死徒の正体。そして、死徒が姿を現す条件ね
+es: Lo que debemos descubrir es la verdadera identidad del Ángel. Y la condición que lo hace aparecer.
+
+@301 シンジ
+ja: うん。これまでの死徒の反応は、常に学校全体に出ていた。ターゲットは絞れず、犯行が起こった後はすぐに消え去っている……
+es: Sí. Hasta ahora, la señal del Ángel siempre abarcó toda la escuela. No podíamos precisar dónde estaba, y desaparecía apenas se cometía el crimen...
+
+@390 レイ
+ja: ３つの事件が同一犯であるなら、すべての事件に死徒が出現するための必要条件が揃っていたことになる
+es: Si el culpable de los tres casos es el mismo, en todos se dio la condición necesaria para que apareciera el Ángel.
+
+@484 シンジ
+ja: それが何か、なんだよな……
+es: La cuestión es cuál es...
+
+@543 レイ
+ja: 消去法でいきましょう。ピアノは？
+es: Vamos por eliminación. ¿El piano?
+
+@606 シンジ
+ja: 違うよね。これは、第１の事件にしか該当しない。第２の事件にはピアノそのものが存在しないし、第３の事件ではキーボードしかなかった
+es: No. Solo encaja en el primer caso. En el segundo no había ningún piano, y en el tercero solo había un teclado.
+
+@716 シンジ
+ja: 楽譜もそうだね。第１の事件には該当するけど、第２の事件には存在しないし、第３の事件に関わったのはコピーだけだ
+es: La partitura, igual. Encaja en el primer caso, pero en el segundo no estaba, y en el tercero solo intervino una copia.
+
+@816 レイ
+ja: ゼーレが言うように、委員長を犯人としても……第２の事件にアリバイがある
+es: Aunque la culpable fuera la delegada, como dice SEELE... tiene coartada para el segundo caso.
+
+@899 シンジ
+ja: 他は……他には何がある？
+es: Qué más... ¿Qué más hay?
+
+@942 レイ
+ja: ありがちなのは時間や場所……でも、この場合どちらも違うわ。場所はすべて異なる……
+es: Lo habitual sería la hora o el lugar... Pero aquí no es ninguno de los dos. Los lugares son todos distintos...
+
+@1029 シンジ
+ja: うん……第１の事件が起こったのは１７時００分～１７時３０分ごろ。第２の事件は１９時３０分から２０時５０分ごろ。第３の事件は１６時１０分から１６時３０分ごろ。見事にバラバラだ
+es: Sí... El primer caso ocurrió más o menos entre las 17:00 y las 17:30. El segundo, entre las 19:30 y las 20:50. El tercero, entre las 16:10 y las 16:30. No coinciden en nada.
+
+@1176 レイ
+ja: ……そうね
+es: ...Así es.
+
+@1213 シンジ
+ja: 厄介なのは、第２の事件なんだ。第１の事件と第３の事件については、まだ共通したものがある。けど、その条件じゃ第２の事件には当てはまらない
+es: El problema es el segundo caso. El primero y el tercero sí tienen cosas en común. Pero esas condiciones no valen para el segundo.
+
+@1326 レイ
+ja: 逆に考えてみたらどうかしら
+es: ¿Y si lo pensamos al revés?
+
+@1395 シンジ
+ja: ？
+es: ¿?
+
+@1427 レイ
+ja: まず、第１、第３の事件に共通するものを挙げて、それが本当に第２の事件に当てはまらないか、考えてみるの
+es: Primero, enumeramos lo que el primer y el tercer caso tienen en común. Luego vemos si de verdad no se aplica al segundo.
+
+@1524 シンジ
+ja: そうか……じゃ、まずは……
+es: Claro... Entonces, lo primero...
+
+@1568 レイ
+ja: 被害者が第壱中学の教員であること
+es: Que la víctima sea profesora de la Primera Escuela Secundaria.
+
+@1631 シンジ
+ja: ちがうよ。第２の被害者・香椎エリカはネルフの鑑識職員だ
+es: No. La segunda víctima, Erika Kashii, trabajaba en Criminalística de NERV.
+
+@1689 レイ
+ja: 洞木ヒカリが第１発見者であること
+es: Que Hikari Horaki descubriera el cuerpo.
+
+@1737 シンジ
+ja: それも違う。第２の事件の第１発見者はミサトさんとリツコさんだ
+es: Tampoco. En el segundo caso, el cuerpo lo descubrieron Misato y Ritsuko.
+
+@1798 レイ
+ja: 被害者が、委員長の楽譜の曲を弾いていたこと
+es: Que la víctima tocara la pieza de la partitura de la delegada.
+
+@1851 シンジ
+ja: それもちがうなぁ。第２の被害者・香椎エリカは何の曲も弾いていないよ
+es: Eso tampoco. La segunda víctima, Erika Kashii, no tocó ninguna pieza.
+
+@1930 レイ
+ja: ……ダメね
+es: ...No sirve.
+
+@1983 シンジ
+ja: いや……待って
+es: No... Espera.
+
+@2036 レイ
+ja: どうかした？
+es: ¿Qué pasa?
+
+@2089 シンジ
+ja: 綾波さん。香椎さんが調べていたのは、音楽室の監視カメラの映像だ。しかも、那智先生が殺されたときの
+es: Ayanami. Lo que Kashii examinaba eran las imágenes de la cámara de seguridad del aula de música. Y justo las de cuando mataron a la profesora Nachi.
+
+@2168 レイ
+ja: それが？
+es: ¿Y eso?
+
+@2204 シンジ
+ja: 彼女がどこまで解析作業を進めていたかはわからない。だけど……もし、殺される直前の、那智先生の演奏シーンがそこにあったとしたら？
+es: No sabemos hasta dónde había llegado con el análisis. Pero... ¿y si ahí se veía a la profesora Nachi tocando, justo antes de que la mataran?
+
+@2313 レイ
+ja: 少なくとも、第２の事件でも、あの楽譜の曲が流れていたことになる
+es: Entonces, al menos, en el segundo caso también sonó la pieza de esa partitura.
+
+@2376 シンジ
+ja: そうだ……もし、あの曲……楽譜やピアノじゃない、あの曲のメロディこそが死徒の出現条件だったとしたら、すべての事件に共通点が生まれる！
+es: Eso es... Si lo que hace aparecer al Ángel no es la partitura ni el piano, sino la melodía de esa pieza... ¡todos los casos tienen algo en común!
+
+@2473 レイ
+ja: ……いえ、ダメよ
+es: ...No, no puede ser.
+
+@2528 シンジ
+ja: どうして？
+es: ¿Por qué?
+
+@2564 レイ
+ja: 委員長はいつもあの曲を練習していたのよ。メロディが必要条件なら、何故彼女は生きているの？
+es: La delegada practicaba siempre esa pieza. Si la melodía es la condición necesaria, ¿por qué sigue viva?
+
+@2655 シンジ
+ja: …………
+es: ...
+
+@2705 レイ
+ja: ……これも、ダメね
+es: ...Esto tampoco sirve.
+
+@2761 シンジ
+ja: いや、待って！　綾波さん、これを見て
+es: ¡No, espera! Ayanami, mira esto.
+
+@3109 レイ
+ja: ……だから？
+es: ...¿Y?
+
+@3154 シンジ
+ja: ごめん、これじゃないや……
+es: Perdón, no es esto...
+
+@3205 シンジ
+ja: ……もう１度、気を取り直して
+es: ...Bien, lo intento de nuevo.
+
+@3330 レイ
+ja: …………
+es: ...
+
+@3372 シンジ
+ja: ……あ、綾波さん？
+es: ...¿A-Ayanami?
+
+@3418 レイ
+ja: 碇君、疲れているのよ。本部に戻って休んだ方がいいわ
+es: Ikari, estás cansado. Será mejor que vuelvas al cuartel general a descansar.
+
+@3482 シンジ
+ja: きゅ、急に何を……僕は疲れてなんていないよ
+es: ¿A-A qué viene eso...? Yo no estoy cansado.
+
+@3540 レイ
+ja: 後は、私に任せて
+es: Del resto me encargo yo.
+
+@3652 ミサト
+ja: シンジ君？
+es: ¿Shinji?
+
+@3678 シンジ
+ja: あ、ミサトさん
+es: Ah, Misato.
+
+@3706 ミサト
+ja: シンジ君、もういいわ。あなたは帰ってきて
+es: Shinji, ya es suficiente. Vuelve.
+
+@3747 シンジ
+ja: え？
+es: ¿Eh?
+
+@3808 シンジ
+ja: （その後、僕はすぐにネルフの一員ではなくなった。解任させられたんだ）
+es: (Poco después dejé de ser miembro de NERV. Me destituyeron.)
+
+@3863 シンジ
+ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
+es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene que ver conmigo.)
+
+@4014 シンジ
+ja: 問題は、委員長の書き込みだ。そして、トウジが言ってたこと……
+es: La clave es la anotación de la delegada. Y lo que dijo Toji...
+
+@4090 レイ
+ja: 彼が言っていたのは、委員長のピアノが下手だってことくらいだったと思うけど
+es: Lo único que dijo, creo, es que la delegada toca mal el piano.
+
+@4158 シンジ
+ja: もうひとつ言ってたよ。『いつも同じところで間違える』って
+es: Dijo otra cosa: "Siempre se equivoca en el mismo lugar".
+
+@4232 レイ
+ja: どういうこと？
+es: ¿Qué quieres decir?
+
+@4271 シンジ
+ja: この書き込みは、ちょうど曲が転調する直前のところ。委員長がいつも間違えるところにあるんだ
+es: Esta anotación está justo antes de que la pieza cambie de tonalidad. En el lugar donde la delegada siempre se equivoca.
+
+@4346 レイ
+ja: そうね
+es: Así es.
+
+@4381 シンジ
+ja: つまり、委員長が現時点で弾けるのはここまでってことなんだ
+es: O sea que, por ahora, la delegada solo puede tocar hasta aquí.
+
+@4441 レイ
+ja: …………
+es: ...
+
+@4477 シンジ
+ja: でも、那智先生や薩摩先生は、委員長よりピアノが上手かった。全曲通して弾くことも容易かっただろう
+es: Pero la profesora Nachi y la profesora Satsuma tocaban mejor que ella. Seguro que podían tocar la pieza entera sin problemas.
+
+@4570 レイ
+ja: その演奏を映像で観た香椎エリカも、当然全曲を耳にできたはず……
+es: Y Erika Kashii, que vio esa interpretación en las imágenes, también debió de oír la pieza completa...
+
+@4633 シンジ
+ja: 委員長が弾けなかった、つまり彼女が聞けなかった部分のメロディ……これが死徒の出現条件だったんだ！！
+es: La melodía de la parte que la delegada no podía tocar, es decir, la que nunca llegó a oír... ¡Esa era la condición para que apareciera el Ángel!
+
+@4939 ミサト
+ja: なるほどね……ちょっと信じ難いオチではあるけど……
+es: Ya veo... Es un desenlace un poco difícil de creer, pero...
+
+@4996 リツコ
+ja: それでも、今のところそれ以外に、すべての事件に共通する条件は見当たらないわ
+es: Aun así, por ahora no se ve ninguna otra condición común a todos los casos.
+
+@5065 ミサト
+ja: とにかく、その曲を弾けば死徒を炙り出せるってわけね。すぐにでもエヴァを出撃させましょう
+es: En resumen, si tocamos esa pieza, haremos salir al Ángel. Que salgan los Evas de inmediato.
+
+@5155 リツコ
+ja: 気が早すぎるわ
+es: Vas demasiado rápido.
+
+@5209 ミサト
+ja: なんでよ。早いとこブッ倒してケリつけましょ
+es: ¿Por qué? Lo aplastamos cuanto antes y asunto terminado.
+
+@5277 リツコ
+ja: なら聞くけど、その曲を弾いた場合、死徒はどのタイミングで、どんな形状で出現するの。攻撃特性は。行動パターンは
+es: Entonces dime: si tocamos la pieza, ¿en qué momento y con qué forma aparecerá el Ángel? ¿Qué características de ataque tiene? ¿Qué patrón de conducta?
+
+@5378 ミサト
+ja: そんなの、臨機応変に対処すればいいじゃない。いつものことよ
+es: Eso lo resolvemos sobre la marcha. Como siempre.
+
+@5439 リツコ
+ja: 馬鹿言わないでちょうだい。確かにシンジ君たちが考えたように、その曲が死徒の出現条件かもしれない。だけど、別の可能性だって考えられるわ
+es: No digas tonterías. Es cierto que esa pieza puede ser lo que hace aparecer al Ángel, como pensaron los chicos. Pero también caben otras posibilidades.
+
+@5572 シンジ
+ja: 別の、可能性……？
+es: ¿Otras... posibilidades?
+
+@5613 リツコ
+ja: 例えば、『音』そのものが死徒だった場合
+es: Por ejemplo, que el Ángel sea el "sonido" mismo.
+
+@5698 ミサト
+ja: 音……？
+es: ¿El sonido...?
+
+@5734 リツコ
+ja: あの曲が死徒を呼び出す呪文のような役割を果たすのなら、現れた死徒を叩けばいいわ。だけど、メロディそのものが死徒だとしたら？　エヴァはどうやって対抗するの。今の仕様だと、そんな戦いは想定外よ
+es: Si esa pieza funciona como un conjuro que llama al Ángel, basta con atacarlo cuando aparezca. Pero ¿y si el Ángel es la melodía misma? ¿Cómo le hará frente el Eva? Con sus especificaciones actuales, un combate así no está previsto.
+
+@5875 ミサト
+ja: …………
+es: ...
+
+@5927 レイ
+ja: それなら、どうするの
+es: Entonces, ¿qué hacemos?
+
+@5986 ミサト
+ja: 赤木博士。現時点で考えられる可能性をすべて想定し、エヴァにその仕様を組み込むのにどれくらいかかる？
+es: Doctora Akagi. ¿Cuánto llevaría preparar el Eva para todas las posibilidades que se nos ocurran ahora?
+
+@6101 リツコ
+ja: フル稼働で進めても、最低８時間は欲しいわ
+es: Incluso a toda máquina, necesito 8 horas como mínimo.
+
+@6153 ミサト
+ja: それじゃダメ。ヒカリちゃんの拘留期限に間に合わない。彼女がゼーレに連行されてから死徒の正体を暴いたんじゃ遅いのよ。その間に何されるかわかったもんじゃないわ
+es: No sirve. No llegaríamos antes de que venza la detención de Hikari. Si descubrimos al Ángel después de que SEELE se la lleve, será tarde. Quién sabe qué le harán mientras tanto.
+
+@6279 リツコ
+ja: なら、先に死徒が洞木ヒカリさんではないことを見せつけてしまえばいい
+es: Entonces basta con demostrarles antes que el Ángel no es Hikari Horaki.
+
+@6359 ミサト
+ja: ……言うと思った
+es: ...Sabía que dirías eso.
+
+@6417 シンジ
+ja: どういうことですか？
+es: ¿Qué quieren decir?
+
+@6494 ミサト
+ja: いい、シンジ君。あなたの推理をそのまま伝えたところで、ゼーレは信用しないわ。彼らを納得させるには、何としても拘留期限までに死徒を出現させ、それがヒカリちゃんじゃないことを示さなければならない
+es: Escucha, Shinji. Si les contamos tu deducción tal cual, SEELE no la creerá. Para convencerlos, hay que hacer aparecer al Ángel como sea antes de que venza la detención y demostrar que no es Hikari.
+
+@6638 リツコ
+ja: 正体がどうであれ、あの曲を奏でることで、何らかの死徒の痕跡を見つけ出すことはできるわ。条件さえわかっていれば、ＭＡＧＩも対応できる
+es: Sea cual sea su identidad, si tocamos esa pieza podremos hallar algún rastro del Ángel. Conociendo la condición, los MAGI también podrán responder.
+
+@6751 レイ
+ja: ……つまり、実験するのね。私たちが
+es: ...O sea, un experimento. Con nosotros.
+
+@6834 シンジ
+ja: ！
+es: ¡!
+
+@6884 ミサト
+ja: あなたたちのどちらかが、問題の曲を奏でる。そして、もう片方はエヴァで待機し、現れた死徒から演奏者を守る……
+es: Uno de ustedes toca la pieza en cuestión. El otro espera en el Eva y protege al intérprete del Ángel que aparezca...
+
+@6986 リツコ
+ja: 拘留時間が切れる前に、必要最低限の装備はしておくわ。ただ、相手がどう来るかわからない以上、かなり危険であることは否めない。下手をすれば、演奏した瞬間に息絶えているかもしれないわね
+es: Antes de que venza la detención tendré listo el equipo mínimo necesario. Pero como no sabemos cómo atacará, el peligro es considerable. En el peor de los casos, el intérprete podría morir en cuanto empiece a tocar.
+
+@7124 シンジ
+ja: …………
+es: ...
+
+@7194 ミサト
+ja: あなたたちの委員長を助けるには、それしかない。この方法が嫌なら、私たちは彼女を犠牲にするしかなくなるわ
+es: Es la única forma de salvar a su delegada. Si no quieren hacerlo así, no nos quedará más remedio que sacrificarla.
+
+@7293 レイ
+ja: 碇君。私にはあの曲は弾けない。やるとしたら、あなたが弾くしかない
+es: Ikari. Yo no puedo tocar esa pieza. Si lo hacemos, tienes que tocarla tú.
+
+@7374 シンジ
+ja: ボクが……
+es: Yo...
+
+@7587 シンジ
+ja: （こうしてる間にも、どんどん時間は過ぎていく……迷ってるヒマはないんだ。ボクがやらなきゃ、委員長が……）
+es: (Mientras lo pienso, el tiempo sigue corriendo... No hay tiempo para dudar. Si no lo hago yo, la delegada...)
+
+@7715 ミサト
+ja: シンジ君
+es: Shinji.
+
+@7772 シンジ
+ja: やります。ボクが、あの曲を弾きます！
+es: Lo haré. ¡Yo tocaré esa pieza!
+
+@7889 ミサト
+ja: 実験のための装備を整えるのには？
+es: ¿Cuánto para preparar el equipo del experimento?
+
+@7954 リツコ
+ja: ６時間もらうわ。それでなんとかしてみせる
+es: Dame 6 horas. Con eso me las arreglaré.
+
+@8006 ミサト
+ja: 了解。では、本日０６００時に死徒具現化実験を開始します。場所は第壱中学校音楽室。全生徒には休校の連絡を出し、音楽室を封鎖して作戦を実行。総員第二種警戒態勢を維持。整備班は赤木博士の指示に従い、作戦実行時間までにエヴァの調整を終えること
+es: Entendido. Hoy a las 06:00 iniciaremos el experimento de materialización del Ángel, en el aula de música de la Primera Escuela Secundaria. Avisen a los alumnos que no hay clases y sellen el aula. Todos en alerta de nivel 2. Mantenimiento: ajusten el Eva a tiempo, como indique la doctora Akagi.
+
+@8155 リツコ
+ja: 了解しました
+es: Entendido.
+
+@8249 ミサト
+ja: シンジ君とレイは、時間まで休んでて。寝不足の身体で死徒の相手はヘビーすぎるでしょ
+es: Shinji, Rei, descansen hasta entonces. Enfrentarse a un Ángel sin haber dormido es demasiado, ¿no?
+
+@8337 レイ
+ja: 了解
+es: Entendido.
+
+@8405 シンジ
+ja: ……わかりました
+es: ...De acuerdo.
+
+@8478 ミサト
+ja: しっかり寝とくのよ
+es: Duerman bien, ¿eh?
+
+@8675 レイ
+ja: じゃ、私は部屋に戻るわ。碇君も早く休んだ方がいい
+es: Bueno, me voy a mi habitación. Tú también deberías descansar pronto, Ikari.
+
+@8747 シンジ
+ja: あ……、うん
+es: Ah... Sí.
+
+@8816 レイ
+ja: 怖いの？
+es: ¿Tienes miedo?
+
+@8868 シンジ
+ja: ……綾波さんは、怖くないの
+es: ...¿Tú no tienes miedo, Ayanami?
+
+@8927 レイ
+ja: 何故？
+es: ¿Por qué?
+
+@8977 シンジ
+ja: 何故って……死ぬかもしれないのに
+es: ¿Cómo que por qué...? Podríamos morir.
+
+@9039 レイ
+ja: あなたは死なないわ。私が守るもの
+es: Tú no morirás. Yo te protegeré.
+
+@9102 シンジ
+ja: …………
+es: ...
+
+@9137 レイ
+ja: 演奏はあなたに任せる。私は私の役目を果たすだけ
+es: La música te la dejo a ti. Yo solo cumpliré con mi papel.
+
+@9251 シンジ
+ja: ……やるしか、ないんだ
+es: ...No queda más que hacerlo.

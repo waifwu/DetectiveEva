@@ -1,0 +1,55 @@
+@1650 [subtitle]
+ja: カヲル君……泣いてるの……
+es: Kaworu... ¿Estás llorando...?
+
+@1883 [subtitle]
+ja: 涙、そうかボクは泣いていたんだね……
+es: Lágrimas... Así que estaba llorando...
+
+@2079 [subtitle]
+ja: カヲル君、ありがとう……
+es: Gracias, Kaworu...
+
+@2232 [subtitle]
+ja: ボク、誰かからそんな風に思ってもらったこと
+es: Que alguien sintiera algo así por mí...
+
+@2286 [subtitle]
+ja: なかった……
+es: nunca me había pasado...
+
+@2523 [subtitle]
+ja: でも、もう戻れないよ……
+es: Pero ya no puedo volver...
+
+@2580 [subtitle]
+ja: 戻る方法なんてわからないし……
+es: Ni siquiera sé cómo volver...
+
+@2762 [subtitle]
+ja: 戻れるさ
+es: Sí puedes.
+
+@2868 [subtitle]
+ja: もう一度、心の壁を作ればいい
+es: Basta con levantar otra vez el muro de tu corazón.
+
+@3027 [subtitle]
+ja: エヴァとのシンクロ率を下げればいいんだよ
+es: Solo hay que bajar tu tasa de sincronización con el Eva.
+
+@3209 [subtitle]
+ja: そんなこと……できないよ……
+es: Pero eso... no puedo hacerlo...
+
+@3442 [subtitle]
+ja: 大丈夫。ボクが手伝う
+es: Tranquilo. Yo te ayudaré.
+
+@3536 [subtitle]
+ja: さあ、帰ろう……夏への扉は、そこにある
+es: Vamos, regresemos... La puerta al verano está ahí.
+
+@3923 [subtitle]
+ja: うん……
+es: Sí...

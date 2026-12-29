@@ -1,0 +1,91 @@
+@257 アスカ
+ja: ……以上、空振りの調査報告でした……ってゆうか、疑わしきは罰するで、壊したほうがいいと思うんですけど？
+es: ...Y ese fue el informe: búsqueda sin resultados. Aunque, digo yo, ante la duda, culpable. ¿No sería mejor destruir esas cosas?
+
+@366 冬月
+ja: ふふっ……セカンドチルドレンは、ずいぶんと頼もしいな
+es: Je, je... La Segunda Elegida inspira mucha confianza.
+
+@474 リツコ
+ja: でも、アスカの言うことにも一理あると思います。あの『塔』の破壊許可を、委員会に申請してみたらいかがでしょうか？
+es: Pero creo que Asuka tiene algo de razón. ¿Y si solicitamos al Comité el permiso para destruir esas "torres"?
+
+@581 冬月
+ja: しかし、あの『塔』が、葛城君が用意した新兵器だという可能性もある。秘密計画ゆえに、葛城君以外は、誰もその実態を知らないんだ
+es: Sin embargo, también cabe la posibilidad de que las "torres" sean el arma nueva que preparó Katsuragi. Es un plan secreto: aparte de ella, nadie sabe en qué consiste.
+
+@678 リツコ
+ja: エヴァ専用円環加速式陽電子アタッチメント試作２０型……通称ポジトロンハンマーよ
+es: El Accesorio de Positrones de Aceleración Circular para uso exclusivo del Eva, modelo experimental 20... Más conocido como Martillo de Positrones.
+
+@776 アスカ
+ja: ポジトロンハンマー！？　なんか、カッコイイ～！　ねえねえ、それってどんな武器なの？
+es: ¡¿Martillo de Positrones?! ¡Suena genial! Dime, dime, ¿qué clase de arma es?
+
+@870 リツコ
+ja: だから、ミサトしか知らないのよ。どこに隠してあるのかもね。ただ、あの塔がポジトロンハンマーだという可能性は低いわね
+es: Ya te digo que solo Misato lo sabe. También dónde está escondido. Eso sí, es poco probable que esas torres sean el Martillo de Positrones.
+
+@985 冬月
+ja: なぜかね？
+es: ¿Y eso por qué?
+
+@1043 リツコ
+ja: あれがポジトロンハンマーならば、葛城一尉が現場にいるはずですから
+es: Porque, si lo fueran, la capitana Katsuragi estaría en el lugar.
+
+@1127 冬月
+ja: ううむ……
+es: Mmm...
+
+@1315 碇
+ja: ……はい……わかりました。すぐに捜査官を派遣します
+es: ...Sí... Entendido. Enviaré investigadores de inmediato.
+
+@1391 碇
+ja: 第壱中学の生徒が行方不明になったとの通報だ。行方不明の生徒は、鈴原トウジ、相田ケンスケ、洞木ヒカリの３名。新吉祥寺ボウルの中から、突然姿を消した
+es: Informan que unos alumnos de la Primera Escuela Secundaria están desaparecidos. Son tres: Toji Suzuhara, Kensuke Aida y Hikari Horaki. Se esfumaron de repente dentro de la Bolera Nuevo Kichijoji.
+
+@1567 シンジ
+ja: トウジたちが！？
+es: ¡¿Toji y los otros?!
+
+@1609 碇
+ja: 失踪直前、鈴原トウジからネルフ本部の碇シンジあてに電話がかかっている
+es: Justo antes de desaparecer, Toji Suzuhara llamó al cuartel general de NERV y preguntó por Shinji Ikari.
+
+@1700 シンジ
+ja: ボクに？
+es: ¿Por mí?
+
+@1755 碇
+ja: ああ。私が代わりに出た
+es: Sí. Atendí yo en tu lugar.
+
+@1823 シンジ
+ja: 父さんが！？
+es: ¡¿Tú, padre?!
+
+@1880 碇
+ja: お前に伝言がある。『ワシら、先に会場に行きます。後から新人を連れてくるように、碇くんに伝えてもらえまへんか？』とのことだ
+es: Hay un mensaje para ti: "Nosotros nos vamos adelantando. ¿Me haría el favor de decirle a Ikari que luego traiga a la nueva?" Eso es todo.
+
+@1995 シンジ
+ja: そうか……アスカの歓迎ボウリング大会、やるつもりだったんだ……
+es: Ah, claro... Pensaban hacer el torneo de bolos para darle la bienvenida a Asuka...
+
+@2085 アスカ
+ja: ……やっぱり、あのボウリング場、怪しいわね！
+es: ...¡Lo sabía! ¡Esa bolera es sospechosa!
+
+@2165 レイ
+ja: とは限らないわ。ただの失踪事件かも
+es: No necesariamente. Puede ser una simple desaparición.
+
+@2241 リツコ
+ja: そうね。まずは現場を調べてみないと
+es: Cierto. Primero hay que examinar el lugar.
+
+@2315 碇
+ja: では出動だ。現時点では通常の家出事件、または料金踏み倒し事件として扱い、とくに現場の封鎖などの措置は取らない
+es: Entonces, en marcha. Por ahora se tratará como un caso común de fuga de casa o de clientes que se van sin pagar. No se tomarán medidas especiales, como cerrar el lugar.

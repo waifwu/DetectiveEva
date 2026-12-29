@@ -1,0 +1,59 @@
+@3342 [subtitle]
+ja: トウジ……
+es: Toji...
+
+@3409 [subtitle]
+ja: ボクは、ゼーレに囚われたトウジを
+es: No pude salvar a Toji,
+
+@3618 [subtitle]
+ja: 助け出すことができなかった
+es: que cayó prisionero de SEELE.
+
+@3661 [subtitle]
+ja: その後、トウジの姿を見たものは誰もいない
+es: Desde entonces nadie ha vuelto a verlo.
+
+@3711 [subtitle]
+ja: 本当に、トウジは死徒だったのだろうか？
+es: ¿De verdad era Toji un Ángel?
+
+@3760 [subtitle]
+ja: いや、そんなはずはない
+es: No, no puede ser.
+
+@3801 [subtitle]
+ja: きっと、あの死徒はまだどこかにいる
+es: Seguro que aquel Ángel sigue en alguna parte.
+
+@3848 [subtitle]
+ja: どこかにいて……ボクらを狙っているに違いないんだ
+es: Está en algún lugar... acechándonos.
+
+@3902 [subtitle]
+ja: 今、この瞬間にも……
+es: Ahora, en este mismo instante...
+
+@4330 [subtitle]
+ja: カヲル君は、参号機とトウジを連れて行った
+es: Kaworu se llevó a la Unidad 03 y a Toji.
+
+@4461 [subtitle]
+ja: あれ以来、トウジは帰ってこない
+es: Desde entonces, Toji no ha vuelto.
+
+@4506 [subtitle]
+ja: ボクは、友達を見殺しにしたんだ……
+es: Dejé morir a mi amigo...
+
+@4553 [subtitle]
+ja: そんなボクに、捜査官を続ける資格はない
+es: No merezco seguir siendo investigador.
+
+@4683 [subtitle]
+ja: ボクは、ネルフを辞めようと思う
+es: Creo que voy a dejar NERV.
+
+@4728 [subtitle]
+ja: その後のことは、まだ考えていない……
+es: Después, todavía no sé qué haré...

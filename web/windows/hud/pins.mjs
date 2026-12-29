@@ -4,7 +4,7 @@
 // Reads of `fight.bowling`, the manager of the bowling: `way` of `limit`, and `isAiming`, true from the start of the
 // throwing stance (0x3101b0) to its end. And of `fight.arena.player`: `held`.
 
-import { isEnglish } from '../../../engine/translation.mjs';
+import { language } from '../../../engine/translation.mjs';
 import { PLATE } from '../plate.mjs';
 import { smallGloss } from './glosses.mjs';
 import { HudScreen } from './hud-screen.mjs';
@@ -27,7 +27,7 @@ const FIRST_TEXT = 300;
 const BUTTON = 100;
 const KEY = { y: 28, height: 26, size: 16, z: 490 };
 /** The original's "with left and right", where left and right are keys. */
-const AIM = { keys: ['A / D to aim', 'Ａ／Ｄで方向調整'] };
+const AIM = { keys: { en: 'A / D to aim', es: 'A / D para apuntar', ja: 'Ａ／Ｄで方向調整' } };
 
 export class PinsScreen extends HudScreen {
   static windows = [6, 53, PLATE];
@@ -77,7 +77,7 @@ export class PinsScreen extends HudScreen {
     const window = this.openWindow(53, { ...HELP_PLACE, ...clips });
     texts.forEach((text, i) => window.setText(FIRST_TEXT + i, text));
     const aim = kind === 'bowl' && AIM[device];
-    if (aim) window.setText(FIRST_TEXT + 1, aim[isEnglish() ? 0 : 1]);
+    if (aim) window.setText(FIRST_TEXT + 1, aim[language()]);
     if (hasOriginalButtons(device)) return { kind, window };
     window.blankNodes.add(BUTTON); // the texts hang on it
     const look = { ...KEY, text: nameOf('punch', device) };

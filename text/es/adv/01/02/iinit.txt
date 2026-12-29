@@ -1,0 +1,135 @@
+@217 シンジ
+ja: 死徒が１度接触したことのある人間に擬態することができる生物と仮定すると、今はあの被害者の女の子に擬態している可能性もあるってことか…何時でも外見を変えられるとなると厄介だな……
+es: Si suponemos que el Ángel puede adoptar la forma de cualquier persona con la que haya tenido contacto una vez, ahora también podría estar haciéndose pasar por la chica asesinada... Si puede cambiar de aspecto cuando quiera, es un gran problema...
+
+@530 ケンスケ
+ja: おっす！
+es: ¡Hola!
+
+@570 シンジ
+ja: え？！
+es: ¡¿Eh?!
+
+@610 ケンスケ
+ja: よう、また会ったな
+es: Vaya, nos volvemos a ver.
+
+@673 シンジ
+ja: ……どうして……ここに？
+es: ...¿Qué haces... tú aquí?
+
+@722 ケンスケ
+ja: どうしてって……ここ俺の学校だから
+es: ¿Cómo que qué hago...? Esta es mi escuela.
+
+@792 シンジ
+ja: あ、そっか。あの……今……
+es: Ah, claro. Oye... ahora mismo...
+
+@860 ケンスケ
+ja: わかってるって。あれが学校にいるんだろう？　だってどう考えてもおかしいもんな。防護扉が全部閉まっちゃうし
+es: Ya sé, ya sé. Esa cosa está en la escuela, ¿no? Se mire como se mire, esto es muy raro. Hasta se cerraron todas las compuertas de protección.
+
+@965 シンジ
+ja: わかってるなら早く逃げたほうが良いと思うよ
+es: Si lo sabes, creo que deberías ponerte a salvo cuanto antes.
+
+@1023 ケンスケ
+ja: どうして君は逃げないの？
+es: ¿Y tú por qué no huyes?
+
+@1088 シンジ
+ja: それは……
+es: Bueno, yo...
+
+@1130 ケンスケ
+ja: はじめっから只者じゃないとは思ってたけど……わけありなんだな？
+es: Desde el principio supe que no eras un tipo cualquiera... Tienes tus motivos, ¿eh?
+
+@1197 シンジ
+ja: えーと……そんなワケでも……とにかく、話を聞かせてくれるかな？
+es: Eh... No es para tanto... En fin, ¿podrías contarme lo que sabes?
+
+@1283 ケンスケ
+ja: え？　ああ、いいよ？　何について？
+es: ¿Eh? Ah, claro. ¿Sobre qué?
+
+@1353 シンジ
+ja: そうだな、たとえば……あ、そうだ！　昨日の綾波さんのこととか……
+es: A ver, por ejemplo... ¡Ah, ya sé! Sobre Ayanami, ayer...
+
+@1487 ケンスケ
+ja: 綾波？　ああ、さっき見たよ。綾波は対死徒捜査官なんだろ？　だから、話を聞こうとしたら、無視されたんだよ……
+es: ¿Ayanami? Ah, sí, la vi hace un rato. Ella es Investigadora Anti-Ángel, ¿no? Quise que me contara algo, pero me ignoró...
+
+@1594 シンジ
+ja: 本当に綾波さんだったの？
+es: ¿Seguro que era Ayanami?
+
+@1661 ケンスケ
+ja: クラスメイトなんだぜ。見間違うわけないだろう？
+es: Es mi compañera de clase. ¿Cómo la voy a confundir?
+
+@1720 シンジ
+ja: どこかいつもと違ってるところはなかったかな？
+es: ¿No había en ella algo distinto de lo habitual?
+
+@1797 ケンスケ
+ja: さあ？　そういえば、何か変な気もしたなぁ……画像あるけど、見てみる？
+es: Pues... Ahora que lo dices, sí me pareció que había algo raro... Tengo una imagen, ¿quieres verla?
+
+@1884 シンジ
+ja: ホント？　見る見る！
+es: ¿De verdad? ¡Sí, sí!
+
+@2063 ケンスケ
+ja: うう～ん……何が違ったのかなぁ……
+es: Mmm... ¿Qué sería lo distinto...?
+
+@2239 シンジ
+ja: ……ううん……
+es: ...Mmm...
+
+@2301 ケンスケ
+ja: 綾波の胸を見て、何を想像してるんだ？
+es: ¿Qué te estás imaginando con el pecho de Ayanami?
+
+@2373 シンジ
+ja: ボ、ボクは何も！
+es: ¡Y-yo nada!
+
+@2436 ケンスケ
+ja: 胸……！？　おお、そうかこれだ！　綾波の胸が小さすぎるんだ！
+es: ¿El pecho...? ¡Oh, claro, eso es! ¡Ayanami tiene el pecho demasiado pequeño!
+
+@2520 シンジ
+ja: 小さすぎる？
+es: ¿Demasiado pequeño?
+
+@2581 ケンスケ
+ja: ああ見えて、綾波は着やせするタイプなんだぜ。制服を横から見れば、そのふくらみは確認できる！
+es: Aunque no lo parezca, Ayanami es de las que se ven más delgadas con ropa. ¡Si miras el uniforme de perfil, se le nota el volumen!
+
+@2662 シンジ
+ja: そ、そうなの……？
+es: ¿A-ah, sí...?
+
+@2724 シンジ
+ja: と、とにかく、この画像、転送させてもらうよ
+es: E-en todo caso, voy a transferir esta imagen a mi equipo.
+
+@3388 シンジ
+ja: ……ううん、やっぱり、本物の死徒を見つけない限り、綾波さんの無実を証明するのは厳しそうだな。それに、殺された子にそっくりな子をみたけど、色が白かった……ん、待てよ……？
+es: ...Mmm... Mientras no encuentre al verdadero Ángel, será difícil demostrar la inocencia de Ayanami. Y además vi a una chica idéntica a la que mataron, pero de piel blanca... Un momento...
+
+@3564 シンジ
+ja: 加古さんにそっくりで、色の白い子……そうだ！　事件のあと東校舎の２階！
+es: Una chica idéntica a Kako, pero de piel blanca... ¡Claro! ¡Después del crimen, en el segundo piso del edificio este!
+
+@3679 シンジ
+ja: 確かめなきゃ……本人なのかどうか
+es: Tengo que comprobar... si era ella o no.
+
+@3718 シンジ
+ja: 加古ナツコのクラスは、たしか２－Ｂだ。先生かクラスメイトに話を聞いてみよう
+es: Natsuko Kako era de la clase 2-B, creo. Voy a hablar con su profesor o con sus compañeros.

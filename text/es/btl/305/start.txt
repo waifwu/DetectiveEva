@@ -1,0 +1,39 @@
+@1419 [subtitle]
+ja: こ、この並びは……これって……！？
+es: E-esa disposición... ¡¿No será...?!
+
+@1508 [subtitle]
+ja: 巨大ボウリング！！！
+es: ¡Unos bolos gigantes!
+
+@2533 [subtitle]
+ja: あの顔……綾波さん！？
+es: ¡¿Esa cara... es Ayanami?!
+
+@2732 [subtitle]
+ja: それに、トウジやミサトさんも！
+es: ¡Y también están Toji y Misato!
+
+@2895 [subtitle]
+ja: 死徒に取り込まれちゃったってわけ！？
+es: ¡¿O sea que el Ángel los absorbió?!
+
+@3211 [subtitle]
+ja: なるほど。これで全てがつながったようだね
+es: Ya veo. Parece que ahora todo encaja.
+
+@3425 [subtitle]
+ja: は、はい！
+es: ¿S-sí?
+
+@3489 [subtitle]
+ja: シンジ、すぐに本部へもどれ
+es: Shinji, vuelve de inmediato al cuartel general.
+
+@3616 [subtitle]
+ja: 父さんからだ。本部に戻れって
+es: Es mi padre. Dice que volvamos al cuartel general.
+
+@3699 [subtitle]
+ja: 了解！　行くわよ！
+es: ¡Entendido! ¡Vamos!

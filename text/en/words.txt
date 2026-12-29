@@ -1211,7 +1211,7 @@ ja: レーンの内側を調べる
 en: Look behind the lane
 
 ja: 事件発生時の状況が知りたい
-en: I want to know what happened last night
+en: What happened at the time of the crime?
 
 ja: アドベンチャー（第壱章序盤）
 en: Adventure (Start of Chapter 1)
@@ -1674,13 +1674,13 @@ ja: 書き出すデータがありません。
 en: There is nothing to export yet.
 
 ja: データをファイルに\n書き出しました。
-en: The saves are in a file now.
+en: Your saves have been exported.
 
 ja: このファイルは読み込めません。\nデータが壊れている可能性があります。
 en: This file can't be imported.\nIt may be damaged.
 
 ja: ファイルのデータを読み込みます。\n今のデータに上書きしてもよろしいですか？
-en: Import the saves in this file?\nSome of yours will be replaced.
+en: Import saves from this file?\nThis will overwrite some of your saves.
 
 ja: データの読み込みが\n完了しました。
 en: The import is complete.
@@ -1734,7 +1734,10 @@ ja: 言語
 en: Language
 
 ja: 英語のテキストを読み込めませんでした。\nサーバーを確認してください。
-en: The English texts can't be loaded.\nCheck that the server is running.
+en: Could not load the English text.\nCheck that the server is running.
+
+ja: スペイン語のテキストを読み込めませんでした。\nサーバーを確認してください。
+en: Could not load the Spanish text.\nCheck that the server is running.
 
 ja: 文字表示速度
 en: Text Speed
@@ -1746,7 +1749,7 @@ ja: 振動/表示
 en: Display
 
 ja: 初めて見る波形です……\n分析パターン青！！
-en: I've never seen a waveform like it...\nAnalysis says... Pattern Blue!!
+en: I've never seen a waveform like this...\nThe analysis shows... Pattern Blue!!
 
 ja: で投球フォーム
 en: Take your stance
@@ -1772,7 +1775,7 @@ ja: クイックロード
 en: Quick Load
 
 ja: クイックセーブしました
-en: Quick save made
+en: Quick save complete
 
 ja: クイックセーブがありません
 en: There is no quick save yet
@@ -1787,7 +1790,7 @@ ja: ここではセーブできません
 en: You can't save here
 
 ja: セーブできませんでした
-en: The save couldn't be made
+en: Could not save the game
 
 ja: ヒント
 en: Hint
@@ -1802,7 +1805,7 @@ ja: このまま読み進めてください
 en: Just read on
 
 ja: この先はゲームオーバーです
-en: This way ends in a GAME OVER
+en: This path leads to GAME OVER
 
 ja: 前の場面に戻ってください
 en: Go back to an earlier point
@@ -1858,6 +1861,9 @@ en: More
 ja: 証言
 en: Testimony
 
+ja: Space
+en: Space
+
 ja: 右クリック
 en: Right click
 
@@ -1877,7 +1883,7 @@ ja: 早送り／戻る
 en: Skip / go back
 
 ja: 章のはじめ
-en: The beginning
+en: Start of chapter
 
 ja: 捜査
 en: Investigation
@@ -1901,7 +1907,7 @@ ja: 市街地のボウリング
 en: Bowling in the City
 
 ja: 弐号機のもとへ
-en: Run to Unit-02
+en: Reach Unit-02
 
 ja: 最後の投球
 en: The Last Throw
@@ -1919,7 +1925,7 @@ ja: ＬＣＬの中のカヲル
 en: Kaworu in the LCL
 
 ja: 葛城博士との戦い
-en: Dr. Katsuragi
+en: Fight Dr. Katsuragi
 
 ja: 乙号機　１
 en: The Type-B 1
@@ -1985,10 +1991,10 @@ ja: 死徒はどこに
 en: Where is the Angel?
 
 ja: ボールではない証拠１
-en: Not the balls: Evidence 1
+en: Ruling out the balls (1)
 
 ja: ボールではない証拠２
-en: Not the balls: Evidence 2
+en: Ruling out the balls (2)
 
 ja: スコアラーの証拠
 en: Why the scoring machine?
@@ -1997,7 +2003,7 @@ ja: 証明する方法
 en: How to prove it
 
 ja: 真犯人の手がかり
-en: The real culprit
+en: A clue to the real culprit
 
 ja: もう一つの手がかり
 en: One more clue
@@ -2006,7 +2012,7 @@ ja: 残る疑問
 en: What doesn't fit
 
 ja: 事件のあと
-en: What now?
+en: After the case
 
 ja: 参号機は死徒か
 en: Is Unit-03 the Angel?
@@ -2015,7 +2021,7 @@ ja: 決定的な証拠
 en: The decisive proof
 
 ja: 無実の根拠
-en: Any further grounds?
+en: Evidence of innocence
 
 ja: 証人は誰か
 en: Who is the witness?
@@ -2024,7 +2030,7 @@ ja: 死徒は誰か
 en: Who is the Angel?
 
 ja: 真犯人は誰か
-en: Who is the culprit?
+en: Who is the real culprit?
 
 ja: コントローラー
 en: Controller
@@ -2042,13 +2048,13 @@ ja: 初期設定
 en: Defaults
 
 ja: 行を選んでから、新しいボタンを押してください
-en: Pick a line, then press its new button
+en: Select an action, then press its new button
 
 ja: コントローラーのボタンを押してください
 en: Press a button on the controller
 
 ja: そのボタンは必要です。他のボタンを押してください
-en: That button is needed. Press another one
+en: That button is required. Choose another
 
 # What was cut, in EXTRA
 
@@ -2107,7 +2113,7 @@ ja: ＥＸＴＲＡに戻りますか？
 en: Return to EXTRA?
 
 ja: 参号機の抜歯
-en: Pulling the Bad Tooth
+en: Pulling Unit-03's Tooth
 
 ja: 削除された会話
 en: Deleted Dialogue
@@ -2143,7 +2149,7 @@ ja: ケンスケにすすめられて、シンジは地図を買いに行きま�
 en: Kensuke tells Shinji to buy a map, but the bookstore\nhas none left. Fully voiced.
 
 ja: 本編の３Ｄイベントの初期版です。歯を抜くくだりの\n音声つきの会話６つは、本編にありません。\nディスクにないＣＧがあり、その間は画面が黒くなります。
-en: An early version of one of the 3D scenes. Six voiced\nlines about pulling the tooth are only here. Some of its\npictures aren't on the disc: then the screen is black.
+en: An early 3D scene with six recorded lines about pulling\nthe tooth that were cut from the game. The screen goes\nblack wherever an image is missing from the disc.
 
 ja: エヴァの中の二人
 en: Two in the Cockpit
@@ -2155,7 +2161,7 @@ ja: 削除されたセリフ集
 en: Deleted Single Lines
 
 ja: 収録後に削除されたセリフ１２個を、章の順に流します。\nもとの場面の絵がないものは、黒い画面で流れます。
-en: Twelve lines that were recorded and then deleted,\none after another. Most have no picture, so the screen\nstays black.
+en: Twelve lines recorded and later cut, in chapter order.\nThe screen stays black during lines with no image.
 
 ja: 副司令と話す
 en: A Word with Fuyutsuki
@@ -2185,31 +2191,31 @@ ja: 屋上（第１話）
 en: School Roof (Ch. 1)
 
 ja: 第１話の校舎の屋上。背景の絵はディスクにありません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で１２段階。音声は収録されていません。
-en: Its background isn't on the disc. Each time you leave\nwith "Move", it starts again at the next step of the\nstory, of 12 in all. It was never voiced.
+en: The background is missing from the disc. Select "Move"\nto advance to the next of 12 stages in the story.\nNo voice acting was recorded.
 
 ja: 第２話の職員室。背景の絵は指定されていません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
-en: Chapter 2. It has no background. Each time you leave with\n"Move", it starts again at the next step of the story,\nof 6 in all. It was never voiced.
+en: Chapter 2. This location has no background. Select "Move"\nto advance to the next of 6 stages in the story.\nNo voice acting was recorded.
 
 ja: 屋上（第２話）
 en: School Roof (Ch. 2)
 
 ja: 第２話の校舎の屋上。背景の絵はディスクにありません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
-en: Its background isn't on the disc. Each time you leave\nwith "Move", it starts again at the next step of the\nstory, of 6 in all. It was never voiced.
+en: The background is missing from the disc. Select "Move"\nto advance to the next of 6 stages in the story.\nNo voice acting was recorded.
 
 ja: 第２話の美術室。この場所には背景の絵があります。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
-en: Chapter 2. This one has its background. Each time you\nleave with "Move", it starts again at the next step of\nthe story, of 6 in all. It was never voiced.
+en: Chapter 2. This location has a background. Select "Move"\nto advance to the next of 6 stages in the story.\nNo voice acting was recorded.
 
 ja: 街の通り
 en: City Street
 
 ja: 第３話の通り。「セリフ追加待ち」のままの所があり、\n背景の絵もありません。「移動」で次の段階に進みます。\n全部で５段階。音声は収録されていません。
-en: Chapter 3. Parts of it still say that lines are missing,\nand it has no background. "Move" leads to the next step\nof the story, of 5 in all. It was never voiced.
+en: Chapter 3. Some lines are marked as missing. There is\nno background. Select "Move" to advance to the next of\n5 stages in the story. No voice acting was recorded.
 
 ja: 駅の南口
 en: Station, South Exit
 
 ja: 第３話の駅の南口。「セリフ追加待ち」のままの所があり、\n背景の絵もありません。「移動」で次の段階に進みます。\n全部で５段階。音声は収録されていません。
-en: Chapter 3. Parts of it still say that lines are missing,\nand it has no background. "Move" leads to the next step\nof the story, of 5 in all. It was never voiced.
+en: Chapter 3. Some lines are marked as missing. There is\nno background. Select "Move" to advance to the next of\n5 stages in the story. No voice acting was recorded.
 
 ja: 背景
 en: Backgrounds
@@ -2245,7 +2251,7 @@ ja: 証拠の絵
 en: Evidence Pictures
 
 ja: どの証拠にも使われない絵が２枚。\n「ＤＡＴＡ」と書かれた端末と、血の中の白い体です。
-en: Two pictures that belong to no evidence: a handheld that\nsays "DATA", and a white body lying in blood.
+en: No evidence uses these two images. One shows a handheld\ndevice marked "DATA" and the other shows a white body\nlying in a pool of blood.
 
 ja: 証拠：キール
 en: Evidence: Keel
@@ -2257,10 +2263,10 @@ ja: 名前も説明も絵も完成していますが、\n本編では手に入�
 en: Its name, text and picture are finished,\nbut in the game you never get it.
 
 ja: どこからも呼ばれない音声です。\n選ぶたびに、次の一つが流れます。
-en: Recordings that nothing in the game plays.\nEach time you choose this, you hear the next one.
+en: Unused voice recordings. Select this option again\nto play the next recording.
 
 ja: どこからも呼ばれない音声です。誰の声かは、\nディスクのどこにも書かれていません。
-en: Recordings that nothing in the game plays. Nothing on the\ndisc says whose voice this is.
+en: Unused voice recordings. The disc does not identify\nthe speaker.
 
 ja: ？？？（onb）
 en: ??? (onb)
@@ -2275,7 +2281,7 @@ ja: ？？？（tei）
 en: ??? (tei)
 
 ja: どこからも呼ばれない、ほかの音声です。\nガヤ、ネルフの職員、ナレーションなど。
-en: All other recordings that nothing in the game plays:\ncrowds, NERV staff, narration and more.
+en: Other unused recordings include crowd noise,\nNERV personnel and narration.
 
 ja: ほかの声
 en: Everyone Else

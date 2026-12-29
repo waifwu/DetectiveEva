@@ -1,0 +1,23 @@
+@1000 [subtitle]
+ja: うわぁぁぁぁぁぁッ！！
+es: ¡¡Uaaaaaaah!!
+
+@1224 [subtitle]
+ja: シンジ君！！
+es: ¡¡Shinji!!
+
+@1358 [subtitle]
+ja: エントリープラグ射出！！
+es: ¡Eyecten el Entry Plug!
+
+@1430 [subtitle]
+ja: 初号機、応答ありません！
+es: ¡La Unidad 01 no responde!
+
+@1837 [subtitle]
+ja: あれは……！？
+es: ¡¿Qué es eso...?!
+
+@2330 [subtitle]
+ja: 死の遣いよ、汝には冥府が相応しい
+es: Mensajero de la muerte, tu lugar está en el inframundo.

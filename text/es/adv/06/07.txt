@@ -1,0 +1,79 @@
+@241 シンジ
+ja: やったぁぁぁぁぁ！！
+es: ¡Lo logramos!
+
+@346 アスカ
+ja: 何よ～！　何なのよぉ～っ！　どうして私、こんな目にばっかりぃ～っ！
+es: ¡Ay! ¡¿Pero qué es esto?! ¡¿Por qué siempre me toca a mí pasar por estas cosas?!
+
+@437 加持
+ja: いいじゃないか、アスカよくがんばった。今の君は、輝いてるよ
+es: Vamos, Asuka, lo hiciste muy bien. Ahora mismo estás radiante.
+
+@500 アスカ
+ja: ああ～ん！　この体勢で言われても、嬉しくない～っ！！
+es: ¡Aaay! ¡Que me lo digas en esta postura no me alegra nada!
+
+@651 シンジ
+ja: しまった……！！
+es: ¡Maldición!
+
+@754 アスカ
+ja: 何やってんのよ、バカシンジ！！　もう１回よ！
+es: ¡¿Qué haces, Shinji idiota?! ¡Otra vez!
+
+@834 加持
+ja: ダメだ、アスカ！　それ以上投げれば、君も弐号機もバラバラになるぞ！
+es: ¡No, Asuka! ¡Si te lanza una vez más, tú y la Unidad 02 acabarán hechas pedazos!
+
+@901 アスカ
+ja: じゃあ、どうすればいいの！？
+es: ¡¿Entonces qué hago?!
+
+@974 カヲル
+ja: シンジ君、どいて！
+es: ¡Shinji, apártate!
+
+@1016 シンジ・アスカ
+ja: えっ？
+es: ¿Eh?
+
+@1253 シンジ
+ja: ……あれは？
+es: ...¿Y eso?
+
+@1355 シンジ
+ja: みんなだ！　みんながいるよ！　加持さん！みんな無事です！
+es: ¡Son ellos! ¡Están todos! ¡Kaji! ¡Están todos a salvo!
+
+@1438 加持
+ja: なんとか、間に合ったみたいだな……
+es: Parece que llegamos a tiempo...
+
+@1523 トウジ
+ja: ……何しとったんや、ワシら……あっ、死徒に食われて……ん？
+es: ...¿Qué hacíamos aquí? Ah, nos comió el Ángel y... ¿eh?
+
+@1604 レイ
+ja: 私……元に戻った？
+es: ¿Volví... a ser la de antes?
+
+@1738 ミサト
+ja: あらら？　なんて格好してるの、アスカ？
+es: ¿Eh? ¿Qué haces en esa pose, Asuka?
+
+@1814 ケンスケ
+ja: おおっ、エヴァが戦闘したんだ！！　ビデオに録らなきゃ！
+es: ¡Oh! ¡Hubo un combate de Evas! ¡Tengo que grabarlo!
+
+@1918 アスカ
+ja: ちょっと、やめてったら！　イヤだったら。もう、見ちゃいや～～～ん！！
+es: ¡Oye, ya basta! ¡Dije que no! ¡Ay, no me miren!
+
+@2008 リツコ
+ja: なんだか知らないけど……無様ね
+es: No sé qué pasó aquí, pero... patético.
+
+@2078 アスカ
+ja: もう、ボウリングはイヤ～～～！！
+es: ¡No quiero saber nada más de los bolos!

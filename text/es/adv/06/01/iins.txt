@@ -1,0 +1,11 @@
+@113 シンジ
+ja: ……いないよ。どこにいったんだろう？
+es: ...No está. ¿Adónde se habrá ido?
+
+@192 シンジ
+ja: まったく……アスカは後先考えずに飛び出すんだから
+es: Caray... Asuka sale corriendo sin pensar en lo que viene después.
+
+@277 シンジ
+ja: 誰もいないや……
+es: No hay nadie...

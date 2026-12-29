@@ -1,0 +1,59 @@
+@229 シンジ
+ja: あっ！　キミ、ちょっと待って！
+es: ¡Ah! ¡Oye, espera un momento!
+
+@353 店員
+ja: 待つのはキミだ！
+es: ¡El que va a esperar eres tú!
+
+@410 シンジ
+ja: えっ？
+es: ¿Eh?
+
+@475 店員
+ja: キミ、あの子と知り合いなんだね？
+es: Tú conoces a esa chica, ¿verdad?
+
+@540 シンジ
+ja: あ、えっと……知り合いって言うか……
+es: Ah, bueno... Conocerla, lo que se dice conocerla...
+
+@620 店員
+ja: だったら、代金を払ってもらうよ！　あの子、学校の制服を万引きして行ったんだ！　この血まみれの制服を置いて！
+es: ¡Entonces vas a pagar tú! ¡Esa chica se robó un uniforme escolar! ¡Y dejó aquí este, todo ensangrentado!
+
+@799 シンジ
+ja: これは……！
+es: ¡Esto es...!
+
+@1186 シンジ
+ja: まさか、犯人があの子のフリをして……
+es: Entonces el criminal se hizo pasar por ella...
+
+@1266 店員
+ja: だから、犯人はあの子なんだって！
+es: ¡Te digo que la criminal es ella!
+
+@1331 シンジ
+ja: はい、きっとそうです！　ありがとうございました！
+es: ¡Sí, seguro que es eso! ¡Muchas gracias!
+
+@1507 店員
+ja: ちょ、ちょっと！　代金は！
+es: ¡O-oye! ¡¿Y mi dinero?!
+
+@1750 店員
+ja: あっ、キミ！　制服の代金払ってよ！
+es: ¡Ah, tú! ¡Págame el uniforme!
+
+@1822 シンジ
+ja: ご、ごめんなさい！
+es: ¡P-perdón!
+
+@2142
+ja: 会話
+es: Hablar
+
+@2215
+ja: 調べる
+es: Examinar

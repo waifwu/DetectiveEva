@@ -1,0 +1,143 @@
+@1425 [subtitle]
+ja: むっきぃ～っ！！　アンタってマジムカツクっ！
+es: ¡Grrrr! ¡De verdad que me sacas de quicio!
+
+@1610 [subtitle]
+ja: 証拠ならあるじゃない！
+es: ¡Si pruebas sí que hay!
+
+@1991 [subtitle]
+ja: この五号機の剣が……
+es: Esta espada de la Unidad 05...
+
+@2472 [subtitle]
+ja: アスカ！　危ないっ！
+es: ¡Asuka! ¡Cuidado!
+
+@2609 [subtitle]
+ja: えっ！？
+es: ¡¿Eh?!
+
+@3325 [subtitle]
+ja: う、うああああああっ！！
+es: ¡U-uaaaaah!
+
+@4972 [subtitle]
+ja: な、何だこれっ！
+es: ¡¿Q-qué es esto?!
+
+@5419 [subtitle]
+ja: け、剣からパターン青を検出！
+es: ¡P-patrón azul detectado en la espada!
+
+@5517 [subtitle]
+ja: それに、強力な電磁波も出ています！
+es: ¡Y también emite fuertes ondas electromagnéticas!
+
+@5596 [subtitle]
+ja: 昨日の夜と同じ……
+es: Igual que anoche...
+
+@5687 [subtitle]
+ja: リツコさん！　リツコさんっ！
+es: ¡Ritsuko! ¡Ritsuko!
+
+@5985 [subtitle]
+ja: 殺してやる……殺してやる……殺してやる……
+es: Te mataré... Te mataré... Te mataré...
+
+@6615 [subtitle]
+ja: アスカ？　何をしてるの？
+es: ¿Asuka? ¿Qué haces?
+
+@6952 [subtitle]
+ja: 殺してやる……殺してやる……殺してやる
+es: Te mataré... Te mataré... Te mataré,
+
+@7084 [subtitle]
+ja: 殺してやる、殺してやる、殺してやる
+es: te mataré, te mataré, te mataré,
+
+@7129 [subtitle]
+ja: 殺してやる殺してやる殺してやるっ！！！
+es: ¡te mataré, te mataré, te mataré!
+
+@7491 [subtitle]
+ja: アスカっ！？
+es: ¡¿Asuka?!
+
+@7557 [subtitle]
+ja: 何をするんだアスカ！　やめてよ！
+es: ¡¿Qué haces, Asuka?! ¡Detente!
+
+@7776 [subtitle]
+ja: 剣に化けた死徒に、操られている？
+es: ¿La controla el Ángel que se hace pasar por la espada?
+
+@8227 [subtitle]
+ja: 殺してやる殺してやる殺してやる
+es: Te mataré, te mataré, te mataré,
+
+@8317 [subtitle]
+ja: 殺してやる！！
+es: ¡te mataré!
+
+@8781 [subtitle]
+ja: 殺させない
+es: No dejaré que lo mates.
+
+@8860 [subtitle]
+ja: あんた、ウザイのよっ！！
+es: ¡Me tienes harta!
+
+@9525 [subtitle]
+ja: うっ！
+es: ¡Ugh!
+
+@9924 [subtitle]
+ja: あー、あー、テス、テス！
+es: ¡Hola, hola! ¡Probando, probando!
+
+@10014 [subtitle]
+ja: シンジ君！　聞こえる！？
+es: ¡Shinji! ¡¿Me oyes?!
+
+@10056 [subtitle]
+ja: ミサトさん！
+es: ¡Misato!
+
+@10151 [subtitle]
+ja: シンジ君！　死徒の本体は、五号機の剣よ！
+es: ¡Shinji! ¡El Ángel es la espada de la Unidad 05!
+
+@10255 [subtitle]
+ja: そいつを倒しなさい！
+es: ¡Derrótalo!
+
+@10364 [subtitle]
+ja: で、でも、アスカがっ！
+es: ¡P-pero Asuka...!
+
+@10445 [subtitle]
+ja: 　弐号機を多少傷つけても、かまわないわ！
+es: ¡No importa si dañas un poco la Unidad 02!
+
+@10571 [subtitle]
+ja: その剣を攻撃して、破壊するの！
+es: ¡Ataca la espada y destrúyela!
+
+@10614 [subtitle]
+ja: そうしないと、アスカが危険なのよ！
+es: ¡Si no, Asuka corre peligro!
+
+@10862 [subtitle]
+ja: わ、わかりました！
+es: ¡E-entendido!
+
+@11145 [subtitle]
+ja: このぉ～～～ッ！
+es: ¡Toma estooo!
+
+@11218 [subtitle]
+ja: アスカ！　正気に戻ってよ！
+es: ¡Asuka! ¡Reacciona!

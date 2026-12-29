@@ -1,0 +1,203 @@
+@230 碇
+ja: そうだ。その問題に関しては、すでに委員会と政府に話はつけてある……ああ。そうだ。彼は今ごろ、太平洋上空だ
+es: Sí. En cuanto a ese asunto, ya lo tengo arreglado con el Comité y el gobierno... Sí. Así es. Ahora mismo él debe de estar volando sobre el Pacífico.
+
+@646 トウジ
+ja: いやあ、どんなベッピンさんが来るんか、楽しみやなぁ
+es: ¡Uf, qué ganas de ver a la preciosura que nos mandan!
+
+@728 ケンスケ
+ja: パイロットより、弐号機だよ弐号機。プロトタイプの零号機や初号機とは違って、正式番号の付いた初めてのエヴァ……ああ、早く見たい！
+es: ¡Más que la piloto, importa la Unidad 02! No es un prototipo como la Unidad 00 y la Unidad 01: es el primer Eva con número de serie oficial... ¡Ay, ya quiero verla!
+
+@871 シンジ
+ja: どんな子なんだろ。なんだか、緊張するね、綾波さん
+es: ¿Cómo será ella? Da un poco de nervios, ¿no, Ayanami?
+
+@926 レイ
+ja: 別に
+es: No mucho.
+
+@960 シンジ
+ja: ……ミサトさんは、パイロットも弐号機も知ってるんですよね？　どんな感じなんですか？
+es: ...Misato, usted ya conoce a la piloto y a la Unidad 02, ¿verdad? ¿Cómo son?
+
+@1057 ミサト
+ja: ふふ～ん、それは見てのお楽しみよ！　そろそろ時間ね
+es: Je, je... ¡Eso es una sorpresa! Ya casi es la hora.
+
+@1228 シンジ
+ja: どうなってるんですか、ミサトさん？　到着予定時間を、もう２時間も過ぎてますよ？
+es: ¿Qué está pasando, Misato? ¡Ya van 2 horas de retraso!
+
+@1323 ミサト
+ja: おかしいわね。何かあれば、本部から連絡があるはずだし、スケジュールでは、今日の１２時に到着予定なんだけど……
+es: Qué raro. Si pasara algo, nos avisarían del cuartel general. Según el itinerario, llega hoy a las 12...
+
+@1432 レイ
+ja: そのスケジュール表、見せて
+es: Muéstreme ese itinerario.
+
+@1502 レイ
+ja: このスケジュール、ドイツで作成したもの？
+es: ¿Este itinerario lo hicieron en Alemania?
+
+@1554 ミサト
+ja: ええ、向こうから電送されてきたものよ
+es: Sí, nos lo enviaron desde allá.
+
+@1603 レイ
+ja: もしかしたら、この１２時……深夜のことかも
+es: Quizás estas 12... sean las de la medianoche.
+
+@1656 ミサト
+ja: え！？　ま、まさかぁ！　いくらなんでも、あたしがそんなマヌケなミスを……
+es: ¡¿Eh?! ¡N-no puede ser! Ni siquiera yo cometería un error tan tonto...
+
+@1748 シンジ
+ja: ……よく見ると、手紙の『１２時』の隣、文字がにじんでる……コーヒーこぼした跡だ。もしかして、ここに『深夜』とか書いてあったんじゃ？？
+es: ...Mirándolo bien, al lado de donde dice "12" hay letras corridas... Es una mancha de café. ¿No diría aquí "medianoche" o algo así?
+
+@1870 ミサト
+ja: ゲッ……！
+es: ¡Ugh...!
+
+@1907 シンジ
+ja: っていうか、ミサトさん！　しかもこれ、出発時間じゃないですか！
+es: ¡Un momento, Misato! ¡Si además esta es la hora de salida!
+
+@1970 ミサト
+ja: げげげげ～っ！？　まじ！？
+es: ¡¿Queeeé?! ¡¿En serio?!
+
+@2039 トウジ
+ja: じゃあ、一体、いつ到着するんや？
+es: Entonces, ¿a qué hora diablos llega?
+
+@2087 シンジ
+ja: えーと……ドイツを出るのが今夜の０時ってことは、つまり、日本に来るのは……
+es: A ver... Si sale de Alemania esta noche a las 0:00, entonces llega a Japón...
+
+@2400 トウジ
+ja: 困るで、センセ。昨日はせっかく新人歓迎のボウリング大会を準備しとったのに、無駄になってしもうたやないか
+es: Así no se puede, maestro. Ayer teníamos listo el torneo de bolos para darle la bienvenida a la nueva, y todo fue para nada.
+
+@2498 シンジ
+ja: ボ、ボクのせいじゃないんだけど……
+es: P-pero si no es culpa mía...
+
+@2569 ケンスケ
+ja: まあまあ。明日、仕切り直しってことでいいじゃない。新吉祥寺のボウリング場なら、いつもそんなに混まないし
+es: Ya, ya. Lo hacemos mañana y listo. La bolera de Nuevo Kichijoji nunca está muy llena.
+
+@2673 ヒカリ
+ja: どんな子がくるのかな？　碇くん、聞いてる？
+es: ¿Cómo será la chica? Ikari, ¿a ti te contaron algo?
+
+@2769 シンジ
+ja: さあ？　ドイツから来る女の子だってことしか……
+es: No sé. Solo que es una chica que viene de Alemania...
+
+@2899 レイ
+ja: ……あれは
+es: ...¿Qué es eso?
+
+@2955 シンジ
+ja: 綾波さん？　どうしたの？
+es: ¿Ayanami? ¿Qué pasa?
+
+@3013 レイ
+ja: 空から、何か近づいてくる
+es: Algo se acerca desde el cielo.
+
+@3057 シンジ
+ja: 空？
+es: ¿Desde el cielo?
+
+@6666 加持
+ja: 遅れて申し訳ありません。出掛けに、死徒と一戦交えたもので。やはり、コレのせいですか？
+es: Lamento el retraso. Al salir tuvimos un encuentro con un Ángel. ¿Será por culpa de esto?
+
+@6787 加持
+ja: すでにここまで復元されています、硬化ベークライトで固めてありますが、生きてます。間違いなく
+es: Ya está restaurado hasta este punto. Está sellado en baquelita endurecida, pero vive. Sin duda alguna.
+
+@6969 加持
+ja: 人類補完計画の要ですね
+es: La clave del Proyecto de Complementación Humana, ¿verdad?
+
+@7010 碇
+ja: そうだ。最初の人間、アダムだよ
+es: Así es. El primer ser humano: Adán.
+
+@7602 サツキ
+ja: 新吉祥寺区に、謎の巨大建造物出現！
+es: ¡Aparecieron unas estructuras gigantes y misteriosas en el distrito Nuevo Kichijoji!
+
+@7710 アスカ
+ja: 死徒のお出ましね！
+es: ¡El Ángel hace su entrada!
+
+@7772 カエデ
+ja: パターンオレンジ。死徒の反応はありません！
+es: Patrón naranja. ¡No hay señal de Ángel!
+
+@7934 アスカ
+ja: ええっ、違うの？　こんなものが突然、街なかに現れるなんて死徒以外、考えられないじゃない
+es: ¿Qué? ¿No es un Ángel? Pero si algo así aparece de golpe en plena ciudad, ¿qué otra cosa puede ser?
+
+@8029 冬月
+ja: ……葛城君はどうした？
+es: ...¿Dónde está Katsuragi?
+
+@8093 リツコ
+ja: 新兵器のセッティングに立ち会うため、外出中です
+es: Salió a supervisar la instalación de un arma nueva.
+
+@8147 冬月
+ja: どうする？
+es: ¿Qué hacemos?
+
+@8203 碇
+ja: 問題ない。私が指揮を執る。捜査官は全員、調査に向かえ
+es: No hay problema. Yo tomaré el mando. Que todos los investigadores vayan a examinar el lugar.
+
+@8348 一同
+ja: 了解！
+es: ¡Entendido!
+
+@8445 アスカ
+ja: ２人とも、私の足、引っ張らないでよね！
+es: ¡Ustedes dos, ni se les ocurra estorbarme!
+
+@8537 加持
+ja: おいおい、そんなに張り切りすぎると、後が大変だよ
+es: Eh, eh. Si arrancas con tanto ímpetu, luego lo vas a pagar.
+
+@8609 アスカ
+ja: ナニ言ってんのよ、加持さん！　記念すべき、私の日本初出動じゃない。見事死徒を倒して、勝利を加持さんに捧げるわ！
+es: ¡Qué dices, Kaji! Es mi primera misión en Japón, ¡una fecha para recordar! ¡Voy a derrotar al Ángel como se debe y te dedicaré la victoria!
+
+@8695 加持
+ja: ……ただの調査だろう？　落ち着いてやるんだ
+es: ...Es solo una investigación, ¿no? Tómatelo con calma.
+
+@8763 アスカ
+ja: でもぉ～！
+es: ¡Pero, Kaji...!
+
+@8820 レイ
+ja: 先に行くわ
+es: Me adelanto.
+
+@8879 アスカ
+ja: ちょ、ちょっと待ちなさいよ！　私が最初に行くんだから！
+es: ¡O-oye, espera! ¡La primera en ir soy yo!
+
+@8999 加持
+ja: 君も大変だな、シンジ君
+es: Tú también la tienes difícil, Shinji.
+
+@9084 シンジ
+ja: ……みたいですね。行って来ます
+es: ...Eso parece. Bueno, nos vamos.

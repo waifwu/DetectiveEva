@@ -1,0 +1,47 @@
+@704 シンジ
+ja: （……って言っても、どう説明すればいいんだろう。学生なんてたくさんいるだろうし）
+es: (...Pero ¿cómo la describo? Estudiantes hay muchísimos.)
+
+@811 シンジ
+ja: （似顔絵とか写真があれば効率的なんだけど……そう上手くは行かないよなぁ）
+es: (Con un retrato o una foto sería más fácil... pero no voy a tener tanta suerte.)
+
+@942 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+es: (No hay nadie con quien hablar... El chico de hace un rato debe de ir a la misma escuela que yo.)
+
+@1046 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+es: (Le mostraré la foto a la gente que pase.)
+
+@1141 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+es: (Ayanami... ¿Será que...? No, antes de pensar tengo que seguirla. Creo que se fue más allá del SAYYOU.)
+
+@1218
+ja: 会話
+es: Hablar
+
+@1382 シンジ
+ja: （犯人の血の跡もない。……どうしようか）
+es: (Tampoco hay rastros de sangre del criminal... ¿Qué hago?)
+
+@1469 シンジ
+ja: （地道に歩いてみるしかないか……）
+es: (No queda más que recorrer la zona con paciencia...)
+
+@1581 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+es: (Si pregunto por ahí con la foto que me dieron, quizá consiga alguna pista.)
+
+@1686 シンジ
+ja: （今は聞き込みの方が優先だ）
+es: (Ahora lo primero es preguntarle a la gente.)
+
+@1776 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+es: (Ya no hace falta examinar esta zona. Ahora debo seguir a esa chica, Ayanami.)
+
+@1836
+ja: 調べる
+es: Examinar

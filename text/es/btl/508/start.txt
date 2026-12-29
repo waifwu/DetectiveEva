@@ -1,0 +1,95 @@
+@604 [subtitle]
+ja: 発進！
+es: ¡Lanzamiento!
+
+@2887 [subtitle]
+ja: 装甲隔壁は２体のエヴァにより、突破されています
+es: Los dos Evas rompieron las compuertas blindadas.
+
+@3025 [subtitle]
+ja: 目標、第２コキュートスを通過
+es: El objetivo pasó el Segundo Cocito.
+
+@3145 [subtitle]
+ja: エヴァ初号機、ルート２を降下、目標追撃中
+es: La Unidad 01 desciende por la ruta 2. Persigue al objetivo.
+
+@3556 [subtitle]
+ja: 裏切ったな！
+es: ¡Me traicionaste!
+
+@3694 [subtitle]
+ja: ボクの気持ちを裏切ったな！
+es: ¡Traicionaste mis sentimientos!
+
+@3972 [subtitle]
+ja: 初号機、第４層に到達。目標と接触します
+es: La Unidad 01 llegó al nivel 4. Contacto con el objetivo.
+
+@4466 [subtitle]
+ja: いた！
+es: ¡Ahí está!
+
+@4992 [subtitle]
+ja: 待っていたよ、シンジ君
+es: Te estaba esperando, Shinji.
+
+@5213 [subtitle]
+ja: カヲル君！
+es: ¡Kaworu!
+
+@8101 [subtitle]
+ja: エヴァシリーズ
+es: La serie Eva.
+
+@8241 [subtitle]
+ja: アダムより生まれし、人間にとって、忌むべき存在
+es: Nacida de Adán, una abominación para el ser humano.
+
+@8502 [subtitle]
+ja: それを利用してまで生きようとするリリン
+es: Y los lilim se valen hasta de ella con tal de vivir.
+
+@8655 [subtitle]
+ja: ボクにはわからないよ
+es: No logro entenderlo.
+
+@9031 [subtitle]
+ja: カヲル君！　やめてよ！　どうしてだよ！
+es: ¡Kaworu! ¡Basta! ¡¿Por qué haces esto?!
+
+@9403 [subtitle]
+ja: 運命か
+es: El destino...
+
+@9490 [subtitle]
+ja: 人の希望は、悲しみで綴られているね
+es: La esperanza humana está escrita con tristeza.
+
+@9981 [subtitle]
+ja: エヴァ両機、最下層に到達
+es: Ambos Evas llegaron al nivel más bajo.
+
+@10268 [subtitle]
+ja: 目標、ターミナルドグマまで、あと２０
+es: Objetivo a 20 del Dogma Terminal.
+
+@12201 [subtitle]
+ja: 目標ロスト！
+es: ¡Objetivo perdido!
+
+@12587 [subtitle]
+ja: そんなバカな……この至近距離ではありえないぞ！
+es: No puede ser... ¡A tan corta distancia es imposible!
+
+@12725 [subtitle]
+ja: いえ、初号機、弐号機共に反応が消えてます
+es: No es solo él: se perdió la señal de la Unidad 01 y la Unidad 02.
+
+@12857 [subtitle]
+ja: まずい！　最後の結界を張ったんだわ！
+es: ¡Maldición! ¡Levantó la última barrera!
+
+@12986 [subtitle]
+ja: ダメです！　パイロットとの連絡も取れません！
+es: ¡Es inútil! ¡Tampoco hay contacto con el piloto!

@@ -1,0 +1,183 @@
+@566 カヲル
+ja: やれやれ……僕としたことが、ずいぶん回り道をしてしまったな。参号機が死徒であることは、最初からわかっていたはずなのに
+es: Vaya, vaya... Qué rodeo tan grande di, impropio de mí. Y eso que desde el principio sabía que la Unidad 03 era el Ángel.
+
+@671 カヲル
+ja: でも、これで決定だ。参号機は死徒だよ。伍号機の死徒が参号機を殺さず、死んだフリを決め込んでいたのも、それで説明がつく
+es: Pero ya está decidido. La Unidad 03 es el Ángel. Eso también explica por qué el Ángel de la Unidad 05 no la mató y se hizo el muerto.
+
+@797 シンジ
+ja: ちょ、ちょっと待ってよ！　まだ、参号機自体が死徒だと決まったわけでは……
+es: ¡E-espera un poco! Todavía no es seguro que la Unidad 03 en sí sea el Ángel...
+
+@880 カヲル
+ja: それじゃあ、死徒は鈴原トウジかい？
+es: Entonces, ¿el Ángel es Toji Suzuhara?
+
+@960 シンジ
+ja: そんなはずないだろう！
+es: ¡Claro que no!
+
+@1018 カヲル
+ja: シンジ君。真実というのは、常に残酷なものだ。でも、僕らはそれから目をそむけず、白日の下に暴き出していかなければならない。なぜならば、それが僕らの仕事だからね
+es: Shinji, la verdad siempre es cruel. Pero nosotros no podemos apartar la mirada: tenemos que sacarla a la luz del día. Porque ese es nuestro trabajo.
+
+@1143 シンジ
+ja: …………
+es: ...
+
+@1373 シンジ
+ja: 違うよ。死徒は、参号機じゃない
+es: No. El Ángel no es la Unidad 03.
+
+@1441 カヲル
+ja: シンジ君。この状況を見ても、まだそんなことを……
+es: Shinji. Con lo que estás viendo, ¿todavía dices eso...?
+
+@1534 リツコ
+ja: おふたりさん。報告を続けていいかしら？
+es: Oigan, ustedes dos. ¿Puedo seguir con mi informe?
+
+@1600 カヲル
+ja: 失礼しました。続きをお願いします
+es: Disculpe. Continúe, por favor.
+
+@1663 シンジ
+ja: すみません……
+es: Perdón...
+
+@1702 リツコ
+ja: 歯型そのものは参号機のものに間違いはないわ。ただ問題は、その歯形に、ちょっとした変化が見られるところよ
+es: La mordida en sí es de la Unidad 03, de eso no hay duda. El problema es que en ella se aprecia un pequeño cambio.
+
+@1811 リツコ
+ja: これが、以前フルメンテナンス時に撮影された参号機の右大臼歯
+es: Este es el molar derecho de la Unidad 03, fotografiado durante una revisión completa anterior.
+
+@1903 リツコ
+ja: そしてこれが、九号機についていた歯形から再現した参号機の右大臼歯よ。ごらんのとおり、歯が削れて、大穴が開いているわ
+es: Y este es el mismo molar, reconstruido a partir de la mordida que tenía la Unidad 09. Como ven, el diente está desgastado y tiene un agujero enorme.
+
+@2007 シンジ
+ja: ！！！
+es: ¡¡¡!!!
+
+@2074 シンジ
+ja: そうだ！　これだ！
+es: ¡Claro! ¡Es esto!
+
+@2136 アスカ
+ja: な、何よ！　バカシンジ！　いきなり大声だしたりして！
+es: ¡¿Q-qué te pasa, Shinji idiota?! ¡No grites así de repente!
+
+@2194 シンジ
+ja: ちょっと、これを見て欲しいんだ
+es: Quiero que vean esto un momento.
+
+@2570 カヲル
+ja: それが何を意味しているというんだい、シンジ君？
+es: ¿Y qué quieres decir con eso, Shinji?
+
+@2625 リツコ
+ja: 適当なことをいってはぐらかせる場面ではないわ。慎重に証拠を選びなさい
+es: No es momento de salir del paso con cualquier cosa. Elige la prueba con cuidado.
+
+@2690 レイ
+ja: 今まで触れてこなかった謎があるはずよ……
+es: Tiene que haber un misterio del que no hemos hablado hasta ahora...
+
+@2870 カヲル
+ja: それがなぜ死徒なんだい……？
+es: ¿Y por qué sería eso el Ángel...?
+
+@2943 シンジ
+ja: え、えーと……その、それはボクのカンというか……
+es: E-eh... Bueno, es una intuición mía, o algo así...
+
+@3026 ミサト
+ja: シンジ君。もういいわ
+es: Shinji. Ya basta.
+
+@3089 ミサト
+ja: あなたは、できるだけのことはやったわ。でもね、真実は、曲げることができないのよ。少なくとも、死徒捜査の世界ではね
+es: Hiciste todo lo que pudiste. Pero la verdad no se puede torcer. Al menos, no cuando se investiga a los Ángeles.
+
+@3199 シンジ
+ja: ……
+es: ...
+
+@3331 シンジ
+ja: 最初に参号機を見たときから気になってたんだ。でも、これでようやく全てがつながった気がするよ
+es: Me intrigaba desde la primera vez que vi la Unidad 03. Pero siento que ahora, por fin, todo encaja.
+
+@3543 シンジ
+ja: カヲル君、この画像を見て、どう思う？
+es: Kaworu, ¿qué te parece esta imagen?
+
+@3632 カヲル
+ja: ふむ……まるで、虫歯を痛がっている子供のようなポーズだね
+es: Mmm... Esa pose parece la de un niño al que le duele una muela picada.
+
+@3707 シンジ
+ja: そう！　その通りなんだよ！　虫歯を痛がってるみたいなんだよ！　リツコさん！　エヴァも虫歯になることがあるんですか？
+es: ¡Sí! ¡Justamente! ¡Parece que le doliera una muela picada! ¡Ritsuko! ¿Los Evas también pueden tener caries?
+
+@3817 リツコ
+ja: 理論上はありうるけど……エヴァの健康管理は完璧なはずよ。口腔内に虫歯菌１匹入れる隙はないわ。それを潜り抜けて入り込むことができるのは……
+es: En teoría es posible... pero el control de salud de los Evas es perfecto. En su boca no puede entrar ni una sola bacteria de la caries. Lo único capaz de burlar ese control y colarse sería...
+
+@3953 リツコ
+ja: 死徒……ぐらい……！
+es: ...¡un Ángel!
+
+@4016 ミサト
+ja: 死徒！？
+es: ¡¿Un Ángel?!
+
+@4090 レイ
+ja: 虫歯が死徒、ということ？
+es: ¿La caries es el Ángel?
+
+@4155 アスカ
+ja: うっそぉ！？
+es: ¡¿En serio?!
+
+@4193 シンジ
+ja: ありえない話じゃないよ。相手は死徒だからね
+es: No es imposible. Se trata de un Ángel.
+
+@4261 カヲル
+ja: なんでもあり……ということか
+es: Con ellos todo es posible... ¿Es eso?
+
+@4307 シンジ
+ja: そう。虫歯菌型の死徒が何らかのきっかけで参号機の奥歯に住み着き、そこから参号機をコントロールしていたとしたら……
+es: Sí. Si un Ángel con forma de bacteria de la caries se instaló por algún motivo en una muela de la Unidad 03 y desde allí la controlaba...
+
+@4410 ミサト
+ja: 全てのつじつまが合うわ。赤木博士！　ただちに参号機の歯科検診を行います！　準備を！
+es: Todo encaja. ¡Doctora Akagi! ¡Haremos de inmediato una revisión dental a la Unidad 03! ¡Que preparen todo!
+
+@4498 リツコ
+ja: 了解！
+es: ¡Entendido!
+
+@4570 ミサト
+ja: 今日がわたしたちの、虫歯予防デーよ！
+es: ¡Hoy es nuestro Día de la Prevención de las Caries!
+
+@4699 カヲル
+ja: 結論は出たようですね。参号機はまちがいなく死徒です。これによって、参号機とその操縦者の身柄は、ゼーレに移管されることになります
+es: Parece que ya hay una conclusión. No hay duda de que la Unidad 03 es el Ángel. Por lo tanto, la Unidad 03 y su piloto quedan bajo la custodia de SEELE.
+
+@4815 ミサト
+ja: ……仕方ないわね
+es: ...No hay más remedio.
+
+@4876 アスカ
+ja: バカシンジ！　あんた、それでいいの？
+es: ¡Shinji idiota! ¿Y tú te conformas con eso?
+
+@4947 シンジ
+ja: ボクに……これ以上何ができるっていうんだよ
+es: ¿Y qué más... puedo hacer yo?

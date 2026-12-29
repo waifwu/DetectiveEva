@@ -1,0 +1,107 @@
+@570 ケンスケ
+ja: 取引の件、忘れないでくれよな！
+es: ¡No te olvides de nuestro trato!
+
+@702 シンジ
+ja: （話せる人なんて……）
+es: (Alguien con quien hablar... no hay.)
+
+@782 シンジ
+ja: （…………）
+es: (...)
+
+@868 シンジ
+ja: （話しかけられそうな人は……いないな）
+es: (Alguien con quien hablar... No, no hay nadie.)
+
+@975 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+es: (No hay nadie con quien hablar... El chico de hace un rato debe de ir a la misma escuela que yo.)
+
+@1077 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+es: (Le mostraré la foto a la gente que pase.)
+
+@1172 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+es: (Ayanami... ¿Será que...? No, antes de pensar tengo que seguirla. Creo que se fue más allá del SAYYOU.)
+
+@1249
+ja: 会話
+es: Hablar
+
+@1435 シンジ
+ja: ……これ、あいつの血かな？
+es: ...¿Será sangre de esa cosa?
+
+@1514 ケンスケ
+ja: そう。あいつのさ
+es: Sí. Es suya.
+
+@1663 シンジ
+ja: 誰？
+es: ¿Quién eres?
+
+@1747 ケンスケ
+ja: オレは相田ケンスケ。ただの中学生。それよりキミ、あのバケモノを探してんだろ？
+es: Soy Kensuke Aida, un simple estudiante de secundaria. Pero dime, tú estás buscando a ese monstruo, ¿no?
+
+@1840 シンジ
+ja: 知ってるの？
+es: ¿Sabes algo?
+
+@1884 ケンスケ
+ja: まあね
+es: Algo así.
+
+@1926 シンジ
+ja: ホント？
+es: ¿De verdad?
+
+@1989 ケンスケ
+ja: オレ、見てたんだよ、キミの戦いっぷり！　いやぁ、すごかったなあ！　カッコよかったぜ！　な、どっちに行ったか教える代わりに、後で事件の話、聞かせてくれないか？
+es: ¡Es que vi cómo peleaste! ¡Uf, estuviste increíble! ¡Qué estilo! Oye, si te digo por dónde se fue, ¿me cuentas después todo lo del caso?
+
+@2122 シンジ
+ja: あ、えっと……うん……
+es: Ah, eh... Está bien...
+
+@2190 ケンスケ
+ja: おっし！　取引成立だな。犯人は藤急の方へ行ったぜ
+es: ¡Eso! Trato hecho. El criminal se fue hacia el Tohkyu.
+
+@2269 シンジ
+ja: ありがとう。じゃあ……
+es: Gracias. Bueno, entonces...
+
+@2318 ケンスケ
+ja: 取引の件、忘れないでくれよな！
+es: ¡No te olvides de nuestro trato!
+
+@2535 シンジ
+ja: （血を追っていけば……たしか、藤急の方って言ったっけ）
+es: (Si sigo la sangre... Dijo que hacia el Tohkyu, ¿no?)
+
+@2636 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+es: (No puede haber ido muy lejos... Qué raro.)
+
+@2750 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+es: (Si pregunto por ahí con la foto que me dieron, quizá consiga alguna pista.)
+
+@2853 シンジ
+ja: （今は聞き込みの方が優先だ）
+es: (Ahora lo primero es preguntarle a la gente.)
+
+@2943 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+es: (Ya no hace falta examinar esta zona. Ahora debo seguir a esa chica, Ayanami.)
+
+@3003
+ja: 調べる
+es: Examinar
+
+@3146 シンジ
+ja: （使えるものなんて持ってないよ）
+es: (No tengo nada que sirva.)

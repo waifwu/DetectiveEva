@@ -1,0 +1,179 @@
+@1500 シンジ
+ja: アスカ、よくこの状態から脱出できたね……
+es: Asuka, no sé cómo pudiste salir de esa situación...
+
+@1552 アスカ
+ja: ヒドい目にあったわ……
+es: Fue horrible...
+
+@1648 カエデ
+ja: あ～あ……これ、赤木博士が見たらなんて言うかな？
+es: Ay, ay, ay... ¿Qué dirá la doctora Akagi cuando vea esto?
+
+@1728 サツキ
+ja: なんか、すごく冷たい声で……『ぶざまね』とか言いそうよね
+es: Seguro que algo como "patético"... con esa voz tan fría.
+
+@1788 カエデ
+ja: うううう、そんな感じかも～！
+es: ¡Ay, sí, sería tal cual!
+
+@1884 冬月
+ja: うぉっほん！　そこ！　何を話しているのかね？
+es: ¡Ejem! ¡Ustedes dos! ¿De qué están hablando?
+
+@1985 サツキ・カエデ
+ja: ご、ごめんなさいっ！
+es: ¡P-perdón!
+
+@2077 レポーター
+ja: この件に対する、ネルフ副司令のコメントです
+es: Este es el comentario del subcomandante de NERV sobre lo ocurrido.
+
+@2193 冬月の声
+ja: ……恥をかかせおって
+es: ...Nos dejan en ridículo.
+
+@2285 アスカ
+ja: もう、あんたのせいで、せっかくのデビュー戦がめちゃめちゃになっちゃったじゃない！
+es: ¡Por tu culpa se arruinó mi gran debut!
+
+@2381 シンジ
+ja: ナニ言ってんだよ。アスカがマヌケなことしただけじゃないか！
+es: ¿Qué dices? ¡Si la que hizo una tontería fuiste tú!
+
+@2442 アスカ
+ja: マヌケ？　どうしてグズのあんたがそんなこと言えるのよ。ずうずうしいわね！
+es: ¿Una tontería? ¿Y me lo dice un torpe como tú? ¡Qué descaro!
+
+@2510 シンジ
+ja: なんだよ！　焦って倒そうとするから、大変なことになるんだろ？
+es: ¡Oye! ¡Todo esto pasa por querer derrotarlo a toda prisa!
+
+@2632 レポーター
+ja: 午後７時３分をもって、ネルフは作戦遂行を一時中断。現在は第２次作戦の準備を行っているとの情報が入っています。この件に関する、副司令のコメントです
+es: A las 19:03, NERV suspendió temporalmente la operación. Según nuestras informaciones, ahora prepara una segunda. Este es el comentario del subcomandante al respecto.
+
+@2773 冬月の声
+ja: 重ね重ね恥をかかせおって
+es: Nos dejan en ridículo una y otra vez.
+
+@2831 レポーター
+ja: 死徒は、現在、沈黙を守っていますが、予断を許さない状況が続いています。以上、現場からお伝えしました
+es: El Ángel guarda silencio por ahora, pero la situación sigue siendo crítica. Informamos desde el lugar de los hechos.
+
+@2990 アスカ
+ja: 何だかんだ言って、死徒にもダメージがあったってこと？
+es: O sea que, al final, ¿el Ángel también recibió daño?
+
+@3070 サツキ
+ja: 多少はね
+es: Un poco, sí.
+
+@3126 加持
+ja: ま、立て直しの時間が得られただけでも、もうけもんじゃないか
+es: Bueno, ya es ganancia tener tiempo para reorganizarnos.
+
+@3207 冬月
+ja: そうも言ってはおれん。囚われた人たちの生命反応が、時間を追うごとに弱まっているとのことだ
+es: No podemos confiarnos. Al parecer, las señales de vida de los atrapados se debilitan a medida que pasa el tiempo.
+
+@3297 加持
+ja: ……命を食われてるってことですか？
+es: ...¿Quiere decir que el Ángel les está devorando la vida?
+
+@3345 冬月
+ja: 一刻も早く、救出しなければ
+es: Hay que rescatarlos cuanto antes.
+
+@3411 シンジ
+ja: そんなぁ……！　助ける方法はないんですか？
+es: ¡No puede ser! ¿No hay ninguna forma de salvarlos?
+
+@3463 加持
+ja: なくもないな。これはさっき、俺とサツキちゃん、カエデちゃんが立てた作戦なんだが……名付けて、ナカヤマ作戦
+es: Alguna hay. Es una operación que acabamos de idear Satsuki, Kaede y yo... La llamamos Operación Nakayama.
+
+@3592 シンジ・アスカ
+ja: ナカヤマ作戦？
+es: ¿Operación Nakayama?
+
+@3672 加持
+ja: 今から説明するよ。モニターを見てくれ
+es: Se la explico ahora mismo. Miren el monitor.
+
+@3740 加持
+ja: 死徒を打ち破り、体内に取り込まれた１０人を救うには、１０本の塔への同時荷重攻撃が有効だと考えられる
+es: Para vencer al Ángel y salvar a las 10 personas que tiene dentro, creemos que lo más eficaz es un ataque de carga simultáneo contra las 10 torres.
+
+@3842 アスカ
+ja: 具体的には、どうするの？　加持さん！
+es: ¿Y qué hay que hacer en concreto, Kaji?
+
+@3906 加持
+ja: サツキちゃん。説明を頼むよ
+es: Satsuki, explícalo tú, por favor.
+
+@3966 アスカ
+ja: ……何よ！　加持さんたら
+es: ...¡Hum! ¡Este Kaji...!
+
+@4059 サツキ
+ja: は、はい！　死徒の周囲にＡＴフィールドを展開し、死徒の発するアンチＡＴフィールドを中和。むき出しとなった死徒の体表に、陽電子の塊をぶつけます
+es: ¡S-sí! Desplegaremos un Campo AT alrededor del Ángel para neutralizar el Anti-Campo AT que emite. Luego, contra su superficie al descubierto, lanzaremos una masa de positrones.
+
+@4237 シンジ
+ja: 陽電子？
+es: ¿Positrones?
+
+@4287 加持
+ja: 死徒の体内は、負のエネルギーを持つ電子で満たされているそうだ。そうだろ？　カエデちゃん？
+es: Por lo visto, el interior del Ángel está lleno de electrones de energía negativa. ¿Verdad, Kaede?
+
+@4400 カエデ
+ja: は、はい……
+es: S-sí...
+
+@4453 アスカ
+ja: むむむむむむむむ……
+es: Grrrrrrr...
+
+@4515 冬月
+ja: ＜ディラックの海＞か……作戦はわかった。だが、死徒を破壊するための陽電子を、どうやって塊にするつもりかね
+es: El "mar de Dirac", ¿eh? Entiendo la operación. Pero ¿cómo piensa formar una masa con los positrones que destruirán al Ángel?
+
+@4598 加持
+ja: そこで、葛城のオモチャを使います。例のポジトロンハンマーですよ
+es: Para eso usaremos el juguete de Katsuragi. El famoso Martillo de Positrones.
+
+@4660 冬月
+ja: しかし、市内のどこかに偽装配備された新兵器のありかを知る唯一の人間は……
+es: Pero la única persona que sabe en qué lugar de la ciudad está camuflada esa nueva arma...
+
+@4727 加持
+ja: ええ……死徒の中です
+es: Sí... está dentro del Ángel.
+
+@4790 シンジ
+ja: そ、それじゃ、どうしたら……
+es: E-entonces, ¿qué hacemos?
+
+@4855 碇
+ja: シンジ
+es: Shinji.
+
+@4906 シンジ
+ja: な、なに？
+es: ¿Q-qué?
+
+@4941 碇
+ja: ハンマーを探せ
+es: Busca el martillo.
+
+@4995 シンジ
+ja: さ、探せって……言われても
+es: ¿Q-que lo busque? Pero...
+
+@5180 カヲル
+ja: シンジ君。今回もキミの力を見せて欲しいな。僕のためにも……
+es: Shinji, muéstranos tu talento también esta vez. Hazlo por mí...

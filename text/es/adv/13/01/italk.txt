@@ -1,0 +1,95 @@
+@116 アスカ
+ja: 私は、昨日の加持さんの足取りを掴んだわ。昨日、加持さんは少なくとも４人の人物に会ってる
+es: Averigüé los pasos de Kaji. Ayer se vio al menos con 4 personas.
+
+@237 シンジ
+ja: ４人……
+es: 4 personas...
+
+@275 アスカ
+ja: １人目は、徳さん。２人目は白瀬市長……３人目はウチの担任の先生……そして、最後は……
+es: La primera, Toku. La segunda, el alcalde Shirase... La tercera, el profesor de nuestra clase... Y la última...
+
+@440 シンジ
+ja: 犯人……
+es: El culpable...
+
+@494 アスカ
+ja: その通りよ
+es: Exacto.
+
+@550 シンジ
+ja: 犯人は別として、他の３人に、加持さんは何を聞こうとしたんだろ？
+es: Dejando de lado al culpable, ¿qué habrá querido preguntarles Kaji a los otros 3?
+
+@635 アスカ
+ja: それが……３人とも話があいまいで……要領を得ないのよね
+es: Es que... los 3 contestan con vaguedades... No hay forma de sacarles nada en claro.
+
+@712 シンジ
+ja: 昨日会って話したことを、覚えてないとは考えられないな……となると、考えられるのは……
+es: No puede ser que no recuerden de qué hablaron ayer... Entonces, la única explicación es...
+
+@804 アスカ
+ja: 口止めされた……
+es: Que les pidieron que se callaran...
+
+@866 シンジ
+ja: 同感だな。きっと、３人との会話には大きな意味があるはずなんだ。それが一体何なのか……
+es: Opino lo mismo. Seguro que esas 3 conversaciones significan mucho. La cuestión es qué...
+
+@942 アスカ
+ja: ううん……
+es: Mmm...
+
+@1069 レイ
+ja: 私は、ミサトの『身近な人』のアリバイを調べてみたわ。身近な人として挙げられるのは……
+es: Yo comprobé las coartadas de las personas cercanas a Misato. Esas personas son...
+
+@1169 レイ
+ja: 碇司令、冬月副司令、赤木博士、日向さん、青葉さん、マヤさん、私たち３人……そして、ゼーレのキール委員長と渚カヲル……
+es: El comandante Ikari, el subcomandante Fuyutsuki, la doctora Akagi, Hyuga, Aoba, Maya, nosotros 3... Y, de SEELE, el presidente Keel y Kaworu Nagisa...
+
+@1305 シンジ
+ja: それで、アリバイは？
+es: ¿Y las coartadas?
+
+@1364 レイ
+ja: 全員にアリバイがあったわ
+es: Todos tienen coartada.
+
+@1432 シンジ
+ja: 全員に？
+es: ¿Todos?
+
+@1485 レイ
+ja: まとめてみたの。これを見て
+es: Hice un resumen. Mira esto.
+
+@1533
+ja: ゲンドウ：執務室で仕事。外出の記録ナシ
+es: Gendo: trabajando en su despacho. Sin registro de salidas.
+
+@1565
+ja: 冬月：ゼーレにてキール、渚カヲルの事情聴取を受けていた
+es: Fuyutsuki: en SEELE, interrogado por Keel y Kaworu Nagisa.
+
+@1605
+ja: リツコ：ラボにてダミーシステムの検証。監視映像あり
+es: Ritsuko: en el laboratorio, verificando el Sistema Dummy. Hay video de seguridad.
+
+@1643
+ja: 日向：青葉、マヤらと発令所にて待機
+es: Hyuga: de guardia en el centro de mando con Aoba y Maya.
+
+@1710 シンジ
+ja: ……アリバイがないのは、ボクたち３人
+es: ...Los que no tenemos coartada somos nosotros 3.
+
+@1777 レイ
+ja: もう１人いるとすれば……ミサト
+es: Si hay alguien más, sería... Misato.
+
+@1811 シンジ
+ja: …………
+es: ...

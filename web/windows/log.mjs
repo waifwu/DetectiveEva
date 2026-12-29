@@ -1,12 +1,12 @@
 // The log 013: what was said so far, each line under its speaker's name. A line that is picked is said again.
 
-import { isEnglish, quoteOf } from '../../engine/translation.mjs';
+import { isTranslated, quoteOf } from '../../engine/translation.mjs';
 import { CHOSEN } from '../../engine/windows.mjs';
 import { byId, placeOf, pointOf } from '../dom.mjs';
 import { Screen } from './screen.mjs';
 
 /** Rows that the panel has room for (0x2d02e0). In English they are further apart. */
-const roomOf = () => (isEnglish() ? 14 : 17);
+const roomOf = () => (isTranslated() ? 14 : 17);
 const TEXT = 300;
 const EDGES = { left: 46, right: 566 }; // of the lines
 /** `top` is its middle at the oldest line, `way` how far it goes down (0x2cfb90), `left` where its groove begins. */

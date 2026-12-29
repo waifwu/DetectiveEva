@@ -1,0 +1,83 @@
+@1740 [subtitle]
+ja: ちょっとシンジ！　もうやめなさいよ！
+es: ¡Oye, Shinji! ¡Ya basta!
+
+@1939 [subtitle]
+ja: エントリープラグが！
+es: ¡El Entry Plug!
+
+@2986 [subtitle]
+ja: シンジ君がいない……！？
+es: ¡¿Shinji no está...?!
+
+@3094 [subtitle]
+ja: リツコ、シンジは……シンジはどうなったの？
+es: Ritsuko, ¿y Shinji...? ¿Qué pasó con Shinji?
+
+@3221 [subtitle]
+ja: …………
+es: ...
+
+@3965 [subtitle]
+ja: シンジ君……
+es: Shinji...
+
+@4207 [subtitle]
+ja: シンジ……！
+es: ¡Shinji...!
+
+@4741 [subtitle]
+ja: 信じられない……あんたが帰って来るなんて！
+es: No puedo creerlo... ¡De verdad volviste!
+
+@4909 [subtitle]
+ja: カヲル君は？
+es: ¿Y Kaworu?
+
+@4978 [subtitle]
+ja: カヲル？　あいつがここにいるわけないでしょ？
+es: ¿Kaworu? ¿Por qué iba a estar él aquí?
+
+@5107 [subtitle]
+ja: カヲル君がボクを迎えに来てくれたんだよ……
+es: Kaworu vino a buscarme...
+
+@5259 [subtitle]
+ja: 彼はここには来てないわ
+es: Él no ha venido aquí.
+
+@5365 [subtitle]
+ja: ハァ……まったく、どんな夢見てたのかしら？
+es: Ay... En serio, ¿qué clase de sueño estabas teniendo?
+
+@5506 [subtitle]
+ja: こっちの気も知らないで……
+es: Y ni idea de lo que nos hiciste pasar...
+
+@5551 [subtitle]
+ja: そうか、あれはボクの願望だったのか……
+es: Ya veo... Solo era un deseo mío...
+
+@5701 [subtitle]
+ja: 碇君……おかえりなさい
+es: Ikari... Bienvenido de vuelta.
+
+@5807 [subtitle]
+ja: ……ただいま
+es: ...Ya volví.
+
+@5930 [subtitle]
+ja: シンジ……勝手に盛り上がるのはいいけど
+es: Shinji... Emociónate todo lo que quieras, pero
+
+@6074 [subtitle]
+ja: わかってる？　あんた……素っ裸だってコト
+es: ¿te das cuenta de que estás... totalmente desnudo?
+
+@6414 [subtitle]
+ja: えっ！？
+es: ¡¿Eh?!
+
+@6484 [subtitle]
+ja: うわわっ……うあああ～～～！
+es: ¡Uaah...! ¡Aaaaaaah!

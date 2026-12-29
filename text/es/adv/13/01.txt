@@ -1,0 +1,119 @@
+@604
+ja: はい、葛城です。ただいま留守にしています。発信音の後に、メッセージをどうぞ
+es: Hola, habla Katsuragi. En este momento no estoy en casa. Deje su mensaje después de la señal.
+
+@729 加持
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+es: Katsuragi, soy yo. Supongo que, cuando oigas esto, ya te habré causado un montón de problemas. Perdóname. Y además...
+
+@813 加持
+ja: 長年かかって、ようやくわかったよ。君を傷つけたのが、誰なのか
+es: Me llevó muchos años, pero por fin lo entendí. Ya sé quién fue el que te hirió.
+
+@874 加持
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@930 加持
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@985 加持
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@1116 留守電の音声
+ja: 午前０時２分です
+es: Recibido a las 0:02 de la madrugada.
+
+@1567 カヲル
+ja: 葛城ミサトさん、加持リョウジ殺害事件の重要参考人としてゼーレ本部まで、ご同行願います
+es: Misato Katsuragi, debo pedirle que me acompañe a la sede de SEELE como persona de interés en el asesinato de Ryoji Kaji.
+
+@1669 一同
+ja: えっ……！？
+es: ¡¿Qué...?!
+
+@1767 シンジ
+ja: どういうこと？
+es: ¿Qué quieres decir?
+
+@1827 カヲル
+ja: 誤解されるような難解なことを言ったつもりはないけど
+es: No creo haber dicho nada tan complicado que se preste a malentendidos.
+
+@1905 アスカ
+ja: ゴカイもロッカイもないわ！　加持さんが殺されただなんて、冗談は顔だけにしなさいよ！
+es: ¡Ni malentendidos ni bienentendidos! ¿Que asesinaron a Kaji? ¡Para chiste ya basta con tu cara!
+
+@1978 カヲル
+ja: ミサトさんの顔を見ても、そういえるかい？
+es: ¿Dirías lo mismo viendo la cara de Misato?
+
+@2051 ミサト
+ja: え…………
+es: ¿Eh...?
+
+@2103 アスカ
+ja: なに、マジな顔してんのよ……
+es: ¿Por qué pones esa cara tan seria...?
+
+@2165 ミサト
+ja: ここで笑えるほど、オトナじゃないのよね……
+es: No soy tan adulta como para reírme en un momento así...
+
+@2260 リツコ
+ja: じゃあ、加持君は……
+es: Entonces, Kaji...
+
+@2317 ミサト
+ja: ……おそらく
+es: ...Me temo que sí.
+
+@2373 アスカ
+ja: ウソ、ウソよ！　加持さんが死んだなんて、信じないわよ！
+es: ¡Mentira, es mentira! ¡Me niego a creer que Kaji esté muerto!
+
+@2452 レイ
+ja: 現場はどこ？
+es: ¿Dónde fue?
+
+@2524 カヲル
+ja: 被害者の思い出の場所、といえばわかるかな
+es: Un lugar lleno de recuerdos para la víctima. ¿Con eso les basta?
+
+@2593 アスカ
+ja: 被害者なんて言い方しないでよ！　私、確かめてくる！
+es: ¡No lo llames "la víctima"! ¡Voy a comprobarlo yo misma!
+
+@2695 シンジ
+ja: アスカ！
+es: ¡Asuka!
+
+@2765 ミサト
+ja: シンジ君、追って！
+es: ¡Shinji, ve tras ella!
+
+@2822 シンジ
+ja: でも、ミサトさんは？
+es: Pero ¿y usted, Misato?
+
+@2880 ミサト
+ja: あたしなら心配いらないわ。何かあったら、ゼーレの拘置所まで来て
+es: Por mí no te preocupes. Si pasa algo, ven al centro de detención de SEELE.
+
+@2977 カヲル
+ja: 同行していただけますね
+es: Vendrá conmigo, ¿verdad?
+
+@3063 ミサト
+ja: ええ……レイ、シンジ君。アスカのこと、頼んだわよ
+es: Sí... Rei, Shinji. Les encargo a Asuka.
+
+@3258 レイ
+ja: 碇君、私たちも行きましょう
+es: Ikari, vamos nosotros también.
+
+@3338 シンジ
+ja: うん……
+es: Sí...

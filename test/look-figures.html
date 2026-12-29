@@ -23,7 +23,7 @@
 <script type="module">
   import { Box3, PerspectiveCamera, Quaternion, Scene, Sphere, Vector3, WebGLRenderer } from '/web/vendor/three/three.module.js';
   import { ModelKit } from '/web/three/model-kit.mjs';
-  import { useEnglish } from '/engine/translation.mjs';
+  import { useTexts } from '/engine/translation.mjs';
   import { prepareRenderer } from '/web/three/materials.mjs';
   import { createPose, readAnimations, samplePose } from '/formats/animation.mjs';
   import { readCurves, sampleCurve } from '/formats/curves.mjs';
@@ -31,7 +31,7 @@
   import { readInks, readPaints } from '/formats/toon.mjs';
 
   const query = new URLSearchParams(location.search);
-  if (query.has('en')) useEnglish(await (await fetch('/english.json')).json());
+  if (query.has('en')) useTexts(await (await fetch('/english.json')).json());
   const listOf = (text) => text?.split(',').map(Number);
   const pad = (n, size = 3) => String(n).padStart(size, '0');
 

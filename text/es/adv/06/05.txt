@@ -1,0 +1,31 @@
+@153 アスカ
+ja: 出動前に、言っておくことがあるわ
+es: Antes de salir, tengo que decirte una cosa.
+
+@243 シンジ
+ja: なに？
+es: ¿Qué?
+
+@314 アスカ
+ja: このヤマは私のヤマよ。したがって、あの死徒は私の獲物ってことね。あんたは手を出すんじゃないわよ？
+es: Este caso es mío. Por lo tanto, ese Ángel es mi presa. Así que tú no metas las manos, ¿entendido?
+
+@410 シンジ
+ja: アスカ、そんなこと言ってる場合じゃないだろ？　綾波さんやみんなを助けないと
+es: Asuka, no es momento para eso. Tenemos que salvar a Ayanami y a todos los demás.
+
+@495 アスカ
+ja: ふん、何よ！　そんなにファーストが気になる！？　あんたたち、できてるんじゃないの？
+es: ¡Bah! ¡¿Tanto te preocupa la Primera?! ¿No será que hay algo entre ustedes?
+
+@584 シンジ
+ja: そんなんじゃないよ！
+es: ¡No es eso!
+
+@642 アスカ
+ja: ムキになっちゃって、バカじゃないの！　とにかく、あのボウリング死徒は、私が倒すわ！　あんたは、サポートよ！
+es: ¡Mira cómo te pones, idiota! ¡En fin, a ese Ángel de los bolos lo derroto yo! ¡Tú me apoyas y ya!
+
+@799 ゲンドウ
+ja: エヴァンゲリオン、発進
+es: Evangelion, lanzamiento.

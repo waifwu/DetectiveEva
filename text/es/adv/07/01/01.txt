@@ -1,0 +1,675 @@
+@621 アスカ
+ja: すごい惨状ね……何も言う気になれないわ
+es: Qué desastre... No me sale ni una palabra.
+
+@749 レイ
+ja: ダメ……分からないことが多すぎる
+es: Nada... Hay demasiadas cosas que no sabemos.
+
+@890 シンジ
+ja: ２度の事件の中で、唯一生き残っているのは参号機だけ、ってことですよね？
+es: La única que sobrevivió a los dos incidentes es la Unidad 03, ¿verdad?
+
+@943 リツコ
+ja: そうよ。他のエヴァは、みな殺害されているわ。修復不可能なものが大半よ
+es: Sí. A los demás Evas los asesinaron. La mayoría no tiene reparación posible.
+
+@995 シンジ
+ja: 参号機は怪しまれて当然の状況か……
+es: Es normal que sospechen de la Unidad 03...
+
+@1155 アスカ
+ja: どうなってるわけ？　死徒は倒したはずじゃないの？
+es: ¿Qué está pasando? ¿No habíamos derrotado al Ángel?
+
+@1224 シンジ
+ja: 最初から２匹いたんだ……そう考えれば、筋が通るよ
+es: Eran dos desde el principio... Si lo pensamos así, todo encaja.
+
+@1293 アスカ
+ja: ２匹……ああ、もう！！　シンジ、どうやっても見つけるわよ！
+es: Dos... ¡Ah, qué rabia! ¡Shinji, hay que encontrarlo como sea!
+
+@1367 シンジ
+ja: うん
+es: Sí.
+
+@1459 アスカ
+ja: あんた、なあに油売ってんのよ！　さっさと死徒の手がかり探しなさいよ！
+es: ¡Oye! ¡¿Qué haces ahí perdiendo el tiempo?! ¡Busca de una vez las pistas del Ángel!
+
+@1605 レイ
+ja: 碇君、何か見つかった？
+es: Ikari, ¿encontraste algo?
+
+@1661 シンジ
+ja: いや、まだ全部は見てないよ
+es: No, todavía no lo he visto todo.
+
+@1718 レイ
+ja: 何か見つかればいいけど……
+es: Ojalá encontremos algo...
+
+@1776 シンジ
+ja: 見つけるさ、絶対に
+es: Lo encontraremos, seguro.
+
+@1876 レイ
+ja: ここは私に任せて
+es: Déjame esto a mí.
+
+@1929 シンジ
+ja: うん
+es: Sí.
+
+@1986
+ja: 会話
+es: Hablar
+
+@2436 シンジ
+ja: ミサトさん、だいたい調べ終わりました
+es: Misato, ya examiné casi todo.
+
+@2475 ミサト
+ja: そう……何かわかった？
+es: Bien... ¿Averiguaste algo?
+
+@2507 シンジ
+ja: いえ、まだ何ともいえません……
+es: No, todavía no puedo decir nada...
+
+@2543 ミサト
+ja: そうね……ひとまず会議室に集まって
+es: Ya veo... Por ahora, vengan todos a la sala de reuniones.
+
+@2581 シンジ
+ja: はい、わかりました
+es: Sí, entendido.
+
+@3737 シンジ
+ja: これが、エヴァ、参号機……
+es: Así que este es el Eva, la Unidad 03...
+
+@3812 リツコ
+ja: 今回、ケイジにいた中で唯一生き残ったエヴァよ。と言っても、ご覧の通り傷だらけだけど
+es: De los Evas que estaban en la Jaula, es la única que sobrevivió. Aunque, como ves, está llena de heridas.
+
+@3889 シンジ
+ja: 他のエヴァと争ったんでしょうか？
+es: ¿Habrá peleado con los otros Evas?
+
+@3941 リツコ
+ja: あるいは、犯人とね
+es: O con el culpable.
+
+@3986 シンジ
+ja: 全身血まみれだ……これは、返り血なのかな、それとも自分の血なのかな……
+es: Tiene todo el cuerpo ensangrentado... ¿Será sangre ajena, o la suya?
+
+@4057 リツコ
+ja: こうなってしまっては、区別がつかないわ
+es: En ese estado no hay forma de distinguirla.
+
+@4112 シンジ
+ja: そうだ。このエヴァには、操縦者がいたんですよね？
+es: Cierto. Este Eva tenía un piloto, ¿verdad?
+
+@4172 リツコ
+ja: そうよ。後で話を聞けるはずよ
+es: Sí. Después podrás hablar con él.
+
+@5273 シンジ
+ja: エヴァの歯が、むき出しになってる……
+es: El Eva tiene los dientes al descubierto...
+
+@5356 リツコ
+ja: 口周りの拘束具を破壊するほどの痛みがあったということね
+es: Quiere decir que el dolor fue tan fuerte que destrozó las placas de contención de la boca.
+
+@5421 シンジ
+ja: じゃあ、口元の血も……
+es: Entonces, la sangre de la boca también...
+
+@5470 リツコ
+ja: 食いしばったせいで、出血したと思われるわ
+es: Supongo que sangró de tanto apretar los dientes.
+
+@5528 シンジ
+ja: 右手で、顔を押さえるような体勢になってますけど、そのあたりにケガがあるんでしょうか？
+es: Está como si se sujetara la cara con la mano derecha. ¿Tendrá una herida por ahí?
+
+@5608 リツコ
+ja: 外傷は見られないけど……
+es: No se ve ninguna lesión externa...
+
+@5856 シンジ
+ja: （口周りの拘束具は壊れて、歯がむき出し……それほどの痛みの原因は、戦いで受けた傷なんだろうか……？）
+es: (Las placas de contención de la boca están rotas y tiene los dientes al descubierto... ¿La causa de un dolor así serán las heridas del combate...?)
+
+@6064 シンジ
+ja: この開いているカバーは？
+es: ¿Y esta cubierta abierta?
+
+@6141 リツコ
+ja: プログレッシブナイフを収納する部分ね
+es: Es el compartimento del cuchillo progresivo.
+
+@6197 シンジ
+ja: ナイフは……入ってないですね
+es: El cuchillo... no está adentro.
+
+@6249 リツコ
+ja: ナイフは、参号機の足元に落ちてるわ
+es: El cuchillo está en el suelo, a los pies de la Unidad 03.
+
+@6304 シンジ
+ja: って言うことは、使ったのか……
+es: O sea que lo usó...
+
+@6414 シンジ
+ja: （参号機のプログレッシブナイフは床に落ちている。普通に考えれば、参号機が四号機を殺害したことになるけど、犯人がナイフを奪い、それで四号機を殺害した可能性もある。決定的な証拠とはいえないな）
+es: (El cuchillo progresivo de la Unidad 03 está en el suelo. Lo normal sería pensar que ella mató a la Unidad 04, pero también es posible que el culpable le quitara el cuchillo y la matara con él. No es una prueba decisiva.)
+
+@6636 シンジ
+ja: 傷だらけですね。これは……ほとんどが切り傷なのかな？　だいぶ大きな刃物を使ったみたいだ
+es: Está llena de heridas. Son... ¿casi todas cortes? Parece que usaron un arma blanca bastante grande.
+
+@6744 リツコ
+ja: たぶん、四号機や伍号機が使っている両刃の剣ね
+es: Probablemente la espada de doble filo que usan las Unidades 04 y 05.
+
+@6979 シンジ
+ja: （参号機の傷が、四号機、伍号機の剣から受けたものであることは間違いないみたいだ）
+es: (No hay duda de que las heridas de la Unidad 03 se las hicieron las espadas de las Unidades 04 y 05.)
+
+@7149 シンジ
+ja: このナイフは参号機のものですか？
+es: ¿Este cuchillo es de la Unidad 03?
+
+@7233 リツコ
+ja: そうよ
+es: Sí.
+
+@7440 シンジ
+ja: （ナイフには血が大量に付着している。使用されたと見て間違いないだろう）
+es: (El cuchillo tiene mucha sangre. Seguro que lo usaron.)
+
+@7628 シンジ
+ja: エヴァ、四号機か……
+es: El Eva, la Unidad 04...
+
+@8066 シンジ
+ja: プログレッシブナイフで、胸をひと突きか……ねぇ、エヴァに心臓ってあるのかな……
+es: Una sola puñalada en el pecho con el cuchillo progresivo... Oiga, ¿los Evas tienen corazón?
+
+@8170 リツコ
+ja: 四号機の胸には、Ｓ２機関が埋め込まれてるの。おそらく、犯人はＳ２機関の破壊を狙ったんでしょう。それに加えて、胸からの大量出血で絶命したのね。他に外傷がないところをみると、起動前に不意打ちされたみたい
+es: La Unidad 04 lleva un Motor S2 en el pecho. El culpable querría destruirlo. Además, la enorme hemorragia del pecho acabó con su vida. Como no tiene otras lesiones, parece que la atacaron por sorpresa antes de que se activara.
+
+@8501 シンジ
+ja: （死因は出血多量……）
+es: (La causa de la muerte fue la pérdida de sangre...)
+
+@8531 シンジ
+ja: （起動前に殺されたみたいだ）
+es: (Parece que la mataron antes de que se activara.)
+
+@8694 シンジ
+ja: これは……四号機の武器ですか？
+es: ¿Esta es... el arma de la Unidad 04?
+
+@8774 リツコ
+ja: そうよ。これと同じものを量産機も持っているわ
+es: Sí. Las unidades de producción en serie tienen una igual.
+
+@8834 シンジ
+ja: 血がついてない……ということは、これは使われていないのかな
+es: No tiene sangre... Entonces, ¿no la usaron?
+
+@8901 リツコ
+ja: 四号機が抵抗する間もなく殺されたとしたら、そういうことになるわね
+es: Si mataron a la Unidad 04 sin darle tiempo a resistirse, así debe ser.
+
+@9041 シンジ
+ja: エヴァが起動していない間、剣は床に突き立てて置くんですか？
+es: Mientras el Eva no está activado, ¿la espada se deja clavada en el suelo?
+
+@9116 リツコ
+ja: まさか。しっかりコンテナに保管しているはずよ
+es: Claro que no. Tendría que estar bien guardada en su contenedor.
+
+@9157 シンジ
+ja: でも、使われた形跡のない剣がコンテナの外に出ています
+es: Pero hay una espada fuera del contenedor sin señales de uso.
+
+@9202 シンジ
+ja: どういうことでしょう？
+es: ¿Qué significará?
+
+@9232 リツコ
+ja: 憶測だけれど、参号機が取り出して、使おうとしたんじゃないかしら？
+es: Es solo una conjetura, pero ¿no será que la Unidad 03 la sacó para usarla?
+
+@9283 リツコ
+ja: でも、扱えずにその場に置いた
+es: Pero no pudo manejarla y la dejó allí.
+
+@9316 シンジ
+ja: この剣の扱いって、そんなに難しいんですか？
+es: ¿Tan difícil es manejar esta espada?
+
+@9356 リツコ
+ja: そうね。少なくともパイロットなり立てには、難しいでしょうね
+es: Sí. Al menos para alguien que acaba de hacerse piloto.
+
+@9404 リツコ
+ja: 歩くのもままならないんですから
+es: A esas alturas ni siquiera caminar es fácil.
+
+@9489 シンジ
+ja: （血が付いていない剣。おそらく、使われていないんだろう）
+es: (La espada no tiene sangre. Lo más probable es que no la usaran.)
+
+@9673 シンジ
+ja: エヴァ、伍号機……
+es: El Eva, la Unidad 05...
+
+@10108 シンジ
+ja: 首が切られてる……切断面はぐちゃぐちゃだ。それに、大量の血か……
+es: Le cortaron el cuello... El corte está destrozado. Y cuánta sangre...
+
+@10205 リツコ
+ja: 刃物で切ったのではなく、引きちぎった……という感じね
+es: Más que cortárselo con un arma blanca, parece que se lo arrancaron.
+
+@10269 シンジ
+ja: …………
+es: ...
+
+@10311 リツコ
+ja: どうしたの？
+es: ¿Qué te pasa?
+
+@10355 シンジ
+ja: い、いえ……殺し方が、なんていうか、その……あまりにすさまじいので
+es: N-nada... Es que esta forma de matar es, cómo decirlo... demasiado brutal.
+
+@10426 リツコ
+ja: これがエヴァの本性なのよ。シンジ君、よく見ておきなさい
+es: Esta es la verdadera naturaleza de los Evas. Míralo bien, Shinji.
+
+@10491 シンジ
+ja: ……は、はい
+es: ...S-sí.
+
+@10704 シンジ
+ja: （首の切断による出血でショック死。首の断面は刃物などで切断されたものではなく、引きちぎられたという感じだ）
+es: (Murió por el shock de la hemorragia al perder la cabeza. El cuello no fue cortado con un arma blanca: más bien parece arrancado.)
+
+@10909 シンジ
+ja: この剣、だいぶ血がついてますね。これでかなり激しく争ったんでしょうね
+es: Esta espada tiene mucha sangre. Debieron de pelear con ella con bastante violencia.
+
+@11014 リツコ
+ja: そうね。おそらく、ついている血の大半は参号機のものだと思うわ
+es: Sí. Creo que la mayor parte de la sangre es de la Unidad 03.
+
+@11082 シンジ
+ja: そのようですね……
+es: Eso parece...
+
+@11187 シンジ
+ja: （握られた剣には血液が付着している。大半は参号機のもののようだ）
+es: (La espada que empuña tiene sangre. La mayor parte parece de la Unidad 03.)
+
+@11920 シンジ
+ja: 相変わらず歯が、むき出しになってますね。歯を食いしばりすぎて、口周りの拘束具を破壊するほどの痛みって、何があったんでしょうね？
+es: Sigue con los dientes al descubierto. Los apretó hasta romper las placas de contención de la boca... ¿Qué le habrá causado tanto dolor?
+
+@12045 リツコ
+ja: 死徒に襲われた傷の痛みかと思ったんだけど……様子が違うわね
+es: Creía que era el dolor de las heridas que le hizo el Ángel, pero... no parece eso.
+
+@12110 シンジ
+ja: うーん……
+es: Mmm...
+
+@12337 シンジ
+ja: 拘束具が取れてしまった原因は何なんでしょう？
+es: ¿Por qué se le habrán soltado las placas de contención?
+
+@12403 リツコ
+ja: はっきりとはわからないわ。あの時はパイロットも乗っていたわけだし
+es: No lo sé con certeza. En ese momento también estaba el piloto a bordo.
+
+@12479 シンジ
+ja: トウジ……たしか、夢を見たっていってたな
+es: Toji... Dijo que tuvo un sueño, si mal no recuerdo.
+
+@12577 シンジ
+ja: 歯を食いしばるって、どんな時にするものですか？
+es: ¿En qué momentos se aprietan los dientes?
+
+@12644 リツコ
+ja: それは人間が、という意味？
+es: ¿Te refieres a los humanos?
+
+@12701 シンジ
+ja: はい
+es: Sí.
+
+@12747 リツコ
+ja: そうね……痛みに耐える時や何かを我慢する時ね
+es: A ver... Cuando se soporta un dolor o cuando uno se aguanta algo.
+
+@12813 シンジ
+ja: 耐える、我慢……ですか。似通った動作ですよね？
+es: Soportar y aguantarse... Son cosas parecidas, ¿verdad?
+
+@12854 シンジ
+ja: この状況からすれば、やっぱり痛みに耐えていた、が１番妥当な線に思えるな……
+es: En esta situación, lo más razonable sigue siendo que estaba soportando un dolor...
+
+@12957 シンジ
+ja: 他の場所も見てみよう。何か発見があるかもしれない
+es: Voy a mirar también en otras partes. Quizá descubra algo.
+
+@13104 シンジ
+ja: あいかわらず傷だらけですが……
+es: Sigue llena de heridas, pero...
+
+@13181 リツコ
+ja: 特に傷が増えているとか、容態が悪化しているとかいうことはなさそうね
+es: No parece tener más heridas ni haber empeorado.
+
+@13250 シンジ
+ja: 不幸中の幸いですね
+es: Es un consuelo dentro de todo.
+
+@13457 シンジ
+ja: 参号機の修理はまだ行われないんですか？
+es: ¿Todavía no van a reparar la Unidad 03?
+
+@13520 リツコ
+ja: まだ容疑者扱いされているからダメね。その間、修理や補給はできないわ
+es: No se puede mientras la consideren sospechosa. Hasta entonces no hay reparaciones ni suministros.
+
+@13571 シンジ
+ja: 少し可愛そうですね……
+es: Me da un poco de pena...
+
+@13726 シンジ
+ja: あれ？　ナイフは？
+es: ¿Eh? ¿Y el cuchillo?
+
+@13797 リツコ
+ja: 参号機のナイフはいちおう証拠品ですからね。しばらく鑑識に保管するわ
+es: El cuchillo de la Unidad 03 es una prueba, al fin y al cabo. Lo guardará Criminalística por un tiempo.
+
+@13920 シンジ
+ja: 鑑識に回されたってことは、検査もしたんですね？
+es: Si está en Criminalística, es que lo analizaron, ¿no?
+
+@13987 リツコ
+ja: ええ、もちろんよ
+es: Sí, por supuesto.
+
+@14013 シンジ
+ja: 何か出ましたか？
+es: ¿Encontraron algo?
+
+@14039 リツコ
+ja: いいえ、特に気になることはなかったわ
+es: No, nada que llamara la atención.
+
+@14173 シンジ
+ja: うーん……
+es: Mmm...
+
+@14234 リツコ
+ja: どう？　何か気になることがあった？
+es: ¿Qué tal? ¿Viste algo que te llamara la atención?
+
+@14269 シンジ
+ja: ……見てみて、何かに引っかかったんですけど、それが何だか……
+es: ...Al mirarla, algo no me cuadró, pero no sé qué es...
+
+@14316 リツコ
+ja: 何かに気がついたら、連絡をちょうだい
+es: Si te das cuenta de algo, avísame.
+
+@14351 シンジ
+ja: はい、わかりました
+es: Sí, entendido.
+
+@14377 シンジ
+ja: （とりあえず、捜査は終わりにしよう。みんながしてくれてる仕事を手伝おう）
+es: (Por ahora, terminemos la investigación. Voy a ayudar a los demás con su trabajo.)
+
+@15050 シンジ
+ja: 死体の損傷が激しいな……それに、あたりは血まみれだ
+es: El cadáver está muy destrozado... Y hay sangre por todas partes.
+
+@15137 リツコ
+ja: 死因は出血多量ね
+es: La causa de la muerte fue la pérdida de sangre.
+
+@15841 シンジ
+ja: これは、刃物で切ったものじゃないですね
+es: Esto no lo cortaron con un arma blanca, ¿verdad?
+
+@15922 リツコ
+ja: そうね。すごい力で引きちぎられたようね
+es: No. Parece que se lo arrancaron con una fuerza tremenda.
+
+@15977 シンジ
+ja: それって確か、伍号機の首も……
+es: Pero el cuello de la Unidad 05 también...
+
+@16028 リツコ
+ja: そういえばそうね……
+es: Ahora que lo dices, sí...
+
+@16154 シンジ
+ja: これは、犯人に食いちぎられたというか、噛みつかれたんですね。歯形は取れますか？
+es: Parece que el culpable se lo arrancó a mordiscos, o que la mordió. ¿Se puede sacar un molde de la mordida?
+
+@16229 リツコ
+ja: できるわよ。鑑識にまわしておくわ
+es: Sí. Se lo pasaré a Criminalística.
+
+@16483 シンジ
+ja: 首も腕と同じように、引きちぎられたみたいだ
+es: Parece que el cuello se lo arrancaron igual que el brazo.
+
+@16696 シンジ
+ja: こっちが十号機か
+es: Así que esta es la Unidad 10.
+
+@17247 シンジ
+ja: きれいに真っ二つに切られてますね。大きな刃物で一気に切断したんでしょう
+es: La partieron limpiamente en dos. Seguro que la cortaron de un solo golpe con un arma blanca grande.
+
+@17347 リツコ
+ja: 凶器はそこに落ちている、両刃剣ね
+es: El arma es la espada de doble filo que está tirada ahí.
+
+@17560 シンジ
+ja: ずっと思っていたんですけど、両刃剣ってそんなに切れ味が良さそうには見えないんですけど……
+es: Hace tiempo que lo pienso, pero esas espadas de doble filo no parecen muy afiladas...
+
+@17650 リツコ
+ja: その剣は、重さを利用して相手を叩き斬るようにできているわ
+es: Están hechas para golpear al adversario aprovechando su peso.
+
+@17697 リツコ
+ja: 斬るというよりは、断つの方が表現としてあっているわね
+es: Más que cortar, sería más exacto decir que parten.
+
+@17895 シンジ
+ja: 剣についてる血は、犯人のものと見てよさそうですね
+es: La sangre de la espada debe de ser del culpable, ¿no?
+
+@17984 リツコ
+ja: そうね。抵抗して、争った際に相手に手傷を負わせているんでしょうね
+es: Sí. Seguramente se resistió y lo hirió durante la pelea.
+
+@18238 シンジ
+ja: 犯人の血か……これはすぐに検査に回されるんですか？
+es: La sangre del culpable... ¿Van a analizarla enseguida?
+
+@18309 リツコ
+ja: そうしたいけれど、鑑識は前の事件の仕事で手一杯になっているのよ
+es: Me gustaría, pero Criminalística no da abasto con el trabajo del caso anterior.
+
+@18359 リツコ
+ja: その剣の検査は、かなり後になりそうね
+es: El análisis de esa espada va a tardar bastante.
+
+@18396 シンジ
+ja: そうですか
+es: Ya veo.
+
+@18561 シンジ
+ja: これが、十号機を殺した凶器ですね
+es: Esta es el arma que mató a la Unidad 10, ¿verdad?
+
+@18642 リツコ
+ja: 死体に残された傷からして、ほぼ間違いなさそうね
+es: A juzgar por las heridas del cadáver, casi seguro que sí.
+
+@18703 シンジ
+ja: これは……九号機が持っていたものでしょうか？
+es: ¿Esta... la tenía la Unidad 09?
+
+@18763 リツコ
+ja: たぶんそうね
+es: Probablemente.
+
+@18992 シンジ
+ja: 犯人は九号機が起動する前に行動を開始し、その不意を付き、武器を奪い、犯行に及んだ
+es: El culpable empezó a actuar antes de que se activara la Unidad 09, la tomó desprevenida, le quitó el arma y la mató...
+
+@19051 シンジ
+ja: そして、それに気づき起動した十号機と争い、十号機をも殺害……
+es: Entonces la Unidad 10 se dio cuenta y se activó. Pelearon, y también la mató a ella...
+
+@19100 シンジ
+ja: 流れとしてはそんな感じになるか……
+es: Más o menos habrá sido así...
+
+@19366 シンジ
+ja: 参号機は……殺されてない
+es: A la Unidad 03... no la mataron.
+
+@19440 リツコ
+ja: そうね。最初の事件と同じね
+es: Así es. Igual que en el primer incidente.
+
+@19489 シンジ
+ja: …………
+es: ...
+
+@20217 シンジ
+ja: 血が出ているのは、新しい傷ですね。これは……刃物の傷ですか
+es: Lo que sangra son heridas nuevas. ¿Son... de un arma blanca?
+
+@20311 リツコ
+ja: 傷のサイズから判断して、両刃剣によるものよ
+es: Por el tamaño, se las hizo una espada de doble filo.
+
+@20370 シンジ
+ja: 両刃剣……十号機の……ですよね、きっと
+es: Una espada de doble filo... La de la Unidad 10... seguramente.
+
+@20427 リツコ
+ja: そうね。参号機にとっては、不利な状況証拠だわ
+es: Sí. Es una prueba circunstancial en contra de la Unidad 03.
+
+@20669 シンジ
+ja: 考えたくないけど、最初と今回には参号機が犯人である可能性が少なくともあるんだ……
+es: No quiero ni pensarlo, pero en el primer incidente y en este existe al menos la posibilidad de que la culpable sea la Unidad 03...
+
+@20755 リツコ
+ja: あせってはダメよ、シンジ君
+es: No te precipites, Shinji.
+
+@20787 リツコ
+ja: じっくり調査して、自分の納得のいく答えを探しなさい
+es: Investiga con calma y busca una respuesta que te convenza.
+
+@20831 シンジ
+ja: ……はい
+es: ...Sí.
+
+@21044 シンジ
+ja: 歯のあたりに、ずいぶん大量の血がついてますね。まるで……
+es: Tiene muchísima sangre alrededor de los dientes. Como si...
+
+@21137 リツコ
+ja: 九号機を食いちぎったみたいに？
+es: ¿Como si hubiera arrancado a mordiscos partes de la Unidad 09?
+
+@21190 シンジ
+ja: ええ……それに、なんで、ほっぺたを押さえてるんですかね？
+es: Sí... Además, ¿por qué se sujeta la mejilla?
+
+@21256 リツコ
+ja: ケガでもしてるのかしら？
+es: ¿Tendrá alguna herida?
+
+@21306 シンジ
+ja: う～ん……ん？
+es: Mmm... ¿Eh?
+
+@21351 リツコ
+ja: どうしたの？
+es: ¿Qué te pasa?
+
+@21395 シンジ
+ja: よく見ると、右頬が腫れてるような気がするんですが
+es: Fijándose bien, creo que tiene hinchada la mejilla derecha.
+
+@21457 リツコ
+ja: 言われてみれば、そんな風にも見えるわね
+es: Ahora que lo dices, eso parece.
+
+@21514 シンジ
+ja: 何があったんだろう？
+es: ¿Qué le habrá pasado?
+
+@21711 シンジ
+ja: 右頬を殴られた……とかですかね？
+es: ¿Le habrán dado un golpe en la mejilla derecha... o algo así?
+
+@21773 リツコ
+ja: まさか。エヴァの特殊装甲をなめないでくれる？
+es: Imposible. ¿Podrías no subestimar el blindaje especial de los Evas?
+
+@21814 シンジ
+ja: す、すみません……でも、そうなると一体何が理由で？
+es: P-perdón... Pero, entonces, ¿a qué se deberá?
+
+@21994 シンジ
+ja: あれ？　ナイフは？
+es: ¿Eh? ¿Y el cuchillo?
+
+@22065 リツコ
+ja: 参号機のナイフはいちおう証拠品ですからね。しばらく鑑識に保管するわ
+es: El cuchillo de la Unidad 03 es una prueba, al fin y al cabo. Lo guardará Criminalística por un tiempo.
+
+@22267 ミサト
+ja: 現場検証は終わった？
+es: ¿Terminaron de examinar la escena?
+
+@22333 シンジ
+ja: ええ、ひと通りは
+es: Sí, más o menos todo.
+
+@22396 レイ
+ja: こちらも
+es: Aquí también.
+
+@22432 ミサト
+ja: わかったわ。それじゃ、調査結果を鑑識に回すから、結果が出るまでしばらく眠っておきなさい。お疲れ様
+es: Entendido. Mandaré los resultados a Criminalística. Hasta que haya respuesta, duerman un rato. Buen trabajo.

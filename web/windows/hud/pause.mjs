@@ -8,7 +8,7 @@ import { CHOSEN } from '../../../engine/windows.mjs';
 import { PLATE, colorPlate, shapePlate } from '../plate.mjs';
 import { Question } from '../prompts.mjs';
 import { Screen } from '../screen.mjs';
-import { aimOf, controlsOf } from './glosses.mjs';
+import { aimOf, controlsOf, controlsShown } from './glosses.mjs';
 import { nameOf } from './names.mjs';
 import { wordingOf } from './wordings.mjs';
 
@@ -80,11 +80,11 @@ export class FightPause extends Screen {
       this.openWindow(59, { z: Z.help }).setList((wordingOf(text, this.device()) ?? t(text)).split('/'));
     }
     this.#layer = this.openWindow(null, { z: Z.list });
-    const controls = controlsOf(id, this.device());
+    const controls = controlsShown(id, this.device());
     this.#controls = JSON.stringify(controls);
     this.#openList(controls);
     this.#openWays();
-    desk.tell(['Paused.', aimOf(id, this.device()), ...controls.map(({ control, does }) => `${control}: ${does}.`)]
+    desk.tell(['Paused.', aimOf(id, this.device()), ...controlsOf(id, this.device()).map(({ control, does }) => `${control}: ${does}.`)]
       .filter(Boolean).join(' '));
   }
 
@@ -142,7 +142,7 @@ export class FightPause extends Screen {
     super.update();
     for (const window of this.windows) window.hidden = !this.active;
     if (!this.active) return;
-    const controls = controlsOf(this.fight.id, this.device()); // the player may take up a gamepad here, or change its buttons
+    const controls = controlsShown(this.fight.id, this.device()); // the player may take up a gamepad here, or change its buttons
     if (JSON.stringify(controls) === this.#controls) return;
     this.#controls = JSON.stringify(controls);
     this.#openList(controls);

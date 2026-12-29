@@ -1,0 +1,35 @@
+@223 アスカ
+ja: ……これが、死徒の存在を匂わす加持さんのダイイングメッセージだとして、一体、誰が死徒なのかしら？
+es: ...Si este es el mensaje que Kaji dejó al morir para insinuar que hay un Ángel, ¿quién será ese Ángel?
+
+@324 シンジ
+ja: ……それを突き止めるには、情報が足りないよ……
+es: ...Para averiguarlo, nos falta información...
+
+@398 アスカ
+ja: どんな情報が必要か言って？　調べてくるから
+es: Dime qué información necesitas. Yo la consigo.
+
+@466 シンジ
+ja: ポイントはひとつ。加持さんの足取り、これしかない
+es: La clave es una sola: seguir los pasos de Kaji.
+
+@537 アスカ
+ja: 加持さんの足取り調査……
+es: Seguir los pasos de Kaji...
+
+@581 シンジ
+ja: 加持さんが何を調べて、どう行動していたのか、どんな小さなことでもいいから、片っ端から情報を集めて欲しい
+es: Qué investigaba Kaji, adónde fue, qué hizo... Quiero que reúnan todo lo que encuentren, por insignificante que parezca.
+
+@664 アスカ
+ja: わかったわ……やってみる
+es: Está bien... Lo intentaré.
+
+@724 レイ
+ja: 行きましょう
+es: Vamos.
+
+@813 シンジ
+ja: …………
+es: ...

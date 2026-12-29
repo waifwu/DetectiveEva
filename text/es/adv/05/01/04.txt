@@ -1,0 +1,351 @@
+@416 レイ
+ja: 第２の事件、香椎エリカ殺害現場よ
+es: El segundo caso: la escena del asesinato de Erika Kashii.
+
+@485 シンジ
+ja: 昨日は調べられなかったから、じっくり見てみよう
+es: Ayer no pudimos examinarla, así que mirémosla con calma.
+
+@543 レイ
+ja: どこを見るの？
+es: ¿Qué quieres ver?
+
+@1073 シンジ
+ja: 香椎さんは、那智先生と同じく首の骨を折られていた……
+es: A Kashii le rompieron el cuello, igual que a la profesora Nachi...
+
+@1157 レイ
+ja: 死因は同じ。もしかしたら、殺された状況も同じだったかも
+es: La causa de la muerte es la misma. Tal vez las circunstancias también lo fueron.
+
+@1244 シンジ
+ja: どういうこと？
+es: ¿Qué quieres decir?
+
+@1290 レイ
+ja: 那智先生は、ピアノを弾いていた。香椎さんは、映像を解析していた……
+es: La profesora Nachi tocaba el piano. Kashii analizaba el video...
+
+@1382 シンジ
+ja: ２人とも何かに集中していたってこと？　犯人はその隙に彼女たちの首の骨を……
+es: ¿O sea que las dos estaban concentradas en algo? Y el culpable aprovechó ese descuido para romperles el cuello...
+
+@1477 レイ
+ja: そうね
+es: Eso es.
+
+@1648 シンジ
+ja: 気配を消して、背後から……か
+es: Ocultó su presencia y, por la espalda...
+
+@1700 レイ
+ja: 姿を消すことが出来る死徒かもしれない
+es: Podría ser un Ángel capaz de volverse invisible.
+
+@1757 シンジ
+ja: ……厄介だな
+es: ...Qué complicado.
+
+@1802 シンジ
+ja: でも、それなら集中していて周りに目がいかない人を狙う必要はないと思う
+es: Pero, si fuera así, no creo que necesitara elegir a gente concentrada que no se fija en lo que tiene alrededor.
+
+@1856 シンジ
+ja: 今、こうしている僕らも簡単に殺すことが出来るんだから
+es: Ahora mismo, a nosotros también podría matarnos sin ninguna dificultad.
+
+@1920 レイ
+ja: 被害者２人の共通点を見つけることが重要そうね
+es: Parece que lo importante es encontrar qué tienen en común las dos víctimas.
+
+@2099 シンジ
+ja: ２人の共通点……
+es: Qué tienen en común...
+
+@2145 レイ
+ja: まだ情報が少ないわ。考えるのは捜査の後でも遅くない
+es: Todavía hay poca información. Podemos pensarlo después de investigar.
+
+@2209 シンジ
+ja: ……そうだね
+es: ...Es verdad.
+
+@2425 シンジ
+ja: 壊されたものが散らばって、グチャグチャだ……
+es: Hay cosas rotas por todas partes, qué desastre...
+
+@2505 レイ
+ja: そうでもないわ
+es: No tanto.
+
+@2572 シンジ
+ja: え？
+es: ¿Eh?
+
+@2613 レイ
+ja: 壊れているのは香椎さんが使用していた映像装置とデータレコーダー、そして、この部屋の監視カメラだけよ
+es: Lo único roto es el equipo de video y la grabadora de datos que usaba Kashii, y la cámara de seguridad de esta sala.
+
+@2721 シンジ
+ja: 確かに、他のものは何も壊されてない……
+es: Es cierto, lo demás está intacto...
+
+@2779 レイ
+ja: つまり、目的は証拠隠滅
+es: Es decir, el objetivo era destruir pruebas.
+
+@2849 シンジ
+ja: 映像装置の一部は遺体の上に覆い被さってる。犯人は香椎さんを殺した後で、それらを壊したのかな
+es: Parte del equipo de video está encima del cuerpo. ¿El culpable lo habrá roto después de matar a Kashii?
+
+@2933 レイ
+ja: そう考えるのが妥当ね。彼女が抵抗したにしては、破損範囲が小さすぎるもの
+es: Es lo más lógico. Si fuera porque ella se resistió, los daños abarcarían más.
+
+@3027 シンジ
+ja: そういえば、教室のカギは開いてたって言ってたね
+es: Por cierto, dijeron que la sala estaba sin llave, ¿no?
+
+@3108 レイ
+ja: そうよ
+es: Así es.
+
+@3170 シンジ
+ja: それも那智先生のときと同じだね。もっとも、教室にカギをかけるのは未使用のときだけだから、誰かが使っているときにカギを閉めてある方が不自然か
+es: Igual que con la profesora Nachi. Claro que solo se cierra con llave cuando no se usa. Lo raro sería que estuviera cerrada con alguien adentro.
+
+@3422 シンジ
+ja: 殺人を行った後に証拠隠滅。冷静だね
+es: Matar y después destruir las pruebas. Qué sangre fría.
+
+@3477 レイ
+ja: 死徒は殺人に長けた生物。人間以上の能力は持っているけど不死身ではないわ
+es: Los Ángeles son seres expertos en matar. Tienen capacidades superiores a las humanas, pero no son inmortales.
+
+@3550 レイ
+ja: それを、自分たちでも理解している。だから、自信の身を守るために知恵を絞る
+es: Y ellos mismos lo saben. Por eso usan el ingenio para protegerse.
+
+@3625 シンジ
+ja: ……まるで人間だ
+es: ...Como si fueran humanos.
+
+@3671 レイ
+ja: 人間よ。ほとんど、だけど……
+es: Son humanos. Casi del todo...
+
+@3842 シンジ
+ja: 凶器は……素手かな？
+es: ¿El arma... fueron las manos?
+
+@3890 レイ
+ja: たぶん……でも、死徒の形状がわからないから一概にそうとは言えないと思う
+es: Tal vez... Pero no sabemos qué forma tiene el Ángel, así que no se puede asegurar.
+
+@3964 シンジ
+ja: それもそうか
+es: También es cierto.
+
+@4188 シンジ
+ja: 音楽室の映像データが壊されただけじゃなく、この教室の監視カメラもか……
+es: No solo destruyó el video del aula de música, sino también la cámara de seguridad de esta sala...
+
+@4281 レイ
+ja: 映像データは残ってないみたい。カメラは先に壊されたのね
+es: Parece que no quedó nada grabado. Primero rompió la cámara.
+
+@4367 シンジ
+ja: 死角からカメラを先に狙ったってことか。映像が見られれば、死徒の正体も判ったはずなのに……
+es: O sea que atacó primero la cámara, desde un punto ciego. Si pudiéramos ver las imágenes, sabríamos quién es el Ángel...
+
+@4469 レイ
+ja: ないものは仕方がないわ
+es: Lo que no hay, no hay.
+
+@4539 シンジ
+ja: わかってるさ
+es: Ya lo sé.
+
+@4713 シンジ
+ja: 校舎の構造とカメラの位置を知らないと出来ない犯行……普通では考えるんだろうけど
+es: Es un crimen que no se puede cometer sin conocer el edificio y la posición de las cámaras... O eso es lo que uno pensaría normalmente.
+
+@4790 レイ
+ja: そう、相手は死徒。人の法則は通用しない
+es: Exacto, se trata de un Ángel. Las leyes humanas no le sirven.
+
+@4848 シンジ
+ja: 死徒の法則を見つけないといけないのか
+es: Entonces hay que encontrar las leyes de los Ángeles...
+
+@5001 シンジ
+ja: （なにかルールがあるはずだ。死徒のルールが……）
+es: (Tiene que haber alguna regla. Una regla del Ángel...)
+
+@5243 シンジ
+ja: ……粉々だね……
+es: ...Está hecho pedazos.
+
+@5309 レイ
+ja: モニター、プレイヤー、レコーダー、ディスク……すべてが徹底的に砕かれているわ。これじゃ復元も不可能ね
+es: Monitor, reproductor, grabadora, discos... Lo destrozó todo a conciencia. Así es imposible recuperar nada.
+
+@5418 シンジ
+ja: どうやって壊したんだろう。犯行に使った凶器も不明だけど、これだけの機械を砕くのに、まさか素手じゃムリだろ？
+es: ¿Cómo lo habrá roto? Tampoco sabemos qué arma usó, pero no pudo destrozar tantos aparatos con las manos, ¿verdad?
+
+@5510 レイ
+ja: 碇君。相手は死徒よ
+es: Ikari. Se trata de un Ángel.
+
+@5579 シンジ
+ja: なんでもアリってことか……くそっ……
+es: O sea que todo es posible... Maldición...
+
+@6235 レイ
+ja: 碇君。まずは教室の現場検証が必要だわ
+es: Ikari. Primero hay que examinar la escena del aula.
+
+@6289 シンジ
+ja: ……そうだね、ごめん
+es: ...Es verdad, perdón.
+
+@6555 レイ
+ja: 第２の事件、香椎エリカ殺害現場よ
+es: El segundo caso: la escena del asesinato de Erika Kashii.
+
+@6624 シンジ
+ja: もう１度、じっくり見てみよう
+es: Mirémosla otra vez con calma.
+
+@6673 レイ
+ja: そうね。どこを見るの？
+es: Sí. ¿Qué quieres ver?
+
+@6986 シンジ
+ja: 破壊されたデータディスクには、第１の事件が起こった音楽室の監視カメラのデータが入っていた……
+es: En el disco destruido estaban los datos de la cámara de seguridad del aula de música, donde ocurrió el primer caso...
+
+@7067 レイ
+ja: これが見られれば、死徒の正体もわかったんでしょうけど
+es: Si pudiéramos verlos, también sabríamos quién es el Ángel.
+
+@7146 シンジ
+ja: 被害者の香椎さんは、１人で解析作業をしていたんだよね。死ぬ前に、その瞬間を見たのかな？
+es: La víctima, Kashii, estaba sola haciendo el análisis, ¿verdad? ¿Habrá visto ese momento antes de morir?
+
+@7224 レイ
+ja: わからないわ
+es: No lo sé.
+
+@7266 シンジ
+ja: 解析作業はどこまで進んでたんだろう……
+es: ¿Hasta dónde habrá llegado con el análisis...?
+
+@7320 レイ
+ja: 真相は闇の中ね
+es: La verdad quedó en la oscuridad.
+
+@7989
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@8131 シンジ
+ja: くそっ……絶対に見つけてやる
+es: Maldición... Lo voy a encontrar cueste lo que cueste.
+
+@8161 レイ
+ja: 意気込むのはいいけれど、冷静さを失ってはダメよ
+es: Está bien tener ganas, pero no pierdas la calma.
+
+@8224 シンジ
+ja: ……わかってる
+es: ...Ya lo sé.
+
+@8362 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@8421 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@8476 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@8550 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@8613 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@8663 シンジ
+ja: ………………
+es: ...
+
+@8753 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@8802 レイ
+ja: うん
+es: Sí.
+
+@8916 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+es: Ayanami, perdona, pero ¿puedo ir a ver cómo está la delegada?
+
+@8984 レイ
+ja: 構わないわ
+es: Está bien.
+
+@9029 シンジ
+ja: ありがとう
+es: Gracias.
+
+@9122 レイ
+ja: 時間がないわ。早く他の現場も見て回りましょう
+es: No hay tiempo. Vamos rápido a recorrer las otras escenas.
+
+@9184 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@9235
+ja: 会話
+es: Hablar
+
+@9360
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@9510 シンジ
+ja: （ここはもう調べたよ。もう１つの殺害現場、音楽室に向かおう）
+es: (Aquí ya revisé. Vamos a la otra escena del crimen, el aula de música.)
+
+@9663 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@9734 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@9780 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@9927 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+es: (Aquí ya no queda nada que revisar. Ya examinamos la escena...)
+
+@10046 シンジ
+ja: （ここはもう調べ尽くしたかな。残りの殺害現場をもう１度調べてみよう）
+es: (Creo que aquí ya lo revisé todo. Volveré a ver las otras escenas del crimen.)
+
+@10122
+ja: 調べる
+es: Examinar

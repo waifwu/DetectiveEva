@@ -5,7 +5,7 @@ import { countFrames, createPose, samplePose, sampleUv } from '../formats/animat
 import { sampleCurve } from '../formats/curves.mjs';
 import { ClipPlayer } from '../formats/sequence.mjs';
 import { textWidth } from './letters.mjs';
-import { isEnglish, t } from './translation.mjs';
+import { isTranslated, t } from './translation.mjs';
 import { labelWidth, labelsOf } from './window-labels.mjs';
 import {
   CLOSING, EMPTY, FIRST_TEXT, IDLE, MATRIX, NOWHERE, OPENING, TEXT_SIZE, WHITE, boxOf, layoutOf, placeInside, placeNodes, plainArea,
@@ -37,10 +37,10 @@ const PORTRAIT = { face: 100, frame: 101, step: 10 };
 
 const limit = (n) => Math.min(Math.max(n, 0), 1);
 
-/** How long the original takes a line of a list to be, in whole letters of full width. English ones need all their room. */
+/** How long the original takes a line of a list to be, in whole letters of full width. Latin ones need all their room. */
 function countColumns(text) {
   const columns = textWidth(t(text), 2) / 2;
-  return isEnglish() ? Math.ceil(columns) : Math.floor(columns);
+  return isTranslated() ? Math.ceil(columns) : Math.floor(columns);
 }
 
 const sameLine = (a, b) => a.text === b.text && a.color === b.color;

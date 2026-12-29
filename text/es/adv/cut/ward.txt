@@ -1,0 +1,31 @@
+@90 シンジ
+ja: …………
+es: ...
+
+@135 アスカ
+ja: な、何よ……何か言いなさいよ
+es: ¿Q-qué...? Di algo, ¿quieres?
+
+@190 シンジ
+ja: 父さんを殺したのは、僕かもしれない
+es: Quizá fui yo quien mató a mi padre.
+
+@247 レイ
+ja: えっ？
+es: ¿Qué?
+
+@315 アスカ
+ja: あっ、ちょっ、待ちなさいよ！
+es: ¡Ah! ¡O-oye, espera!
+
+@399 シンジ
+ja: 答えてよ……父さん。僕が父さんを殺したの……？
+es: Respóndeme... padre. ¿Yo te maté...?
+
+@459 シンジ
+ja: （室内はひんやりとしている）
+es: (La sala está helada.)
+
+@490 シンジ
+ja: （狭く、寒く、苦しい）
+es: (Es estrecha, fría y asfixiante.)

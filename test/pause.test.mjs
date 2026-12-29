@@ -285,10 +285,10 @@ test('the help has ten lines, and nothing in it can be picked', async () => {
   const page = await makeGame();
   const help = page.open(HelpScreen);
   assert.equal(page.shown().length, 12); // with the way back, and the one to the keys of the fights
-  assert.equal(page.caption, 'Enter or Space: confirm, or go on to the next line');
+  assert.equal(page.caption, 'Enter or Space: confirm or advance to the next line');
   page.tap('down');
   page.tap('down');
-  assert.equal(page.caption, 'L: log, to read and hear past lines again');
+  assert.equal(page.caption, 'L: open the log to reread or replay earlier lines');
   page.tap('confirm');
   assert.equal(help.isOpen, true);
   page.tap('cancel');
@@ -301,16 +301,16 @@ test('the help has a second page with the keys of the fights, a third with what 
   const help = page.open(HelpScreen);
   page.tap('down');
   page.tap('right');
-  assert.equal(page.caption, 'WASD: run, and walk with Shift');
+  assert.equal(page.caption, 'WASD: run or hold Shift to walk');
   assert.deepEqual([page.shown().length, page.shown().includes('ほか')], [12, true]);
   page.click('ほか');
-  assert.equal(page.caption, 'Q: quick save, without a question');
+  assert.equal(page.caption, 'Q: quick save without confirmation');
   page.point('早送り／戻る');
-  assert.equal(page.caption, 'Hold a finger: skip while you hold it, or go back in a menu');
+  assert.equal(page.caption, 'Touch and hold: fast-forward until you lift your finger or go back in a menu');
   page.tap('right');
-  assert.equal(page.caption, 'B: confirm, or go on to the next line');
+  assert.equal(page.caption, 'B: confirm or advance to the next line');
   for (let i = 0; i < 3; i += 1) page.tap('right');
-  assert.equal(page.caption, 'Enter or Space: confirm, or go on to the next line');
+  assert.equal(page.caption, 'Enter or Space: confirm or advance to the next line');
   page.click('戦闘');
   assert.match(page.shown()[1], /^パンチ/);
   page.tap('cancel');

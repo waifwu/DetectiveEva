@@ -1,0 +1,19 @@
+@1015 [subtitle]
+ja: よいしょっ！
+es: ¡Ahí va!
+
+@1441 [subtitle]
+ja: う、うわ、わわわわわっ！
+es: ¡U-uaaah!
+
+@1691 [subtitle]
+ja: あ～あ！　何やってんのよ！　ヘボシンジ！
+es: ¡Ay! ¡¿Qué haces?! ¡Qué torpe eres, Shinji!
+
+@2414 [subtitle]
+ja: てやっ！
+es: ¡Ahí va!
+
+@2798 [subtitle]
+ja: へえ、シンジのくせになかなかやるじゃない
+es: Vaya, para ser Shinji no lo haces nada mal.

@@ -1,0 +1,11 @@
+@595 [subtitle]
+ja: 鑑識の結果が出たわ
+es: Ya están los resultados de Criminalística.
+
+@742 [subtitle]
+ja: 九号機の噛み傷についてだけど……
+es: En cuanto a la mordida de la Unidad 09...
+
+@788 [subtitle]
+ja: 歯形は参号機のものと一致したわよ
+es: coincide con los dientes de la Unidad 03.

@@ -1,0 +1,131 @@
+@150 シンジ
+ja: ああっ！！
+es: ¡¡Ah!!
+
+@231 ミサト
+ja: どうして、この２人がこんなところにいるのよ！
+es: ¡¿Qué hacen esos dos en un lugar como este?!
+
+@304 シンジ
+ja: ミサトさん、このまま戦ったら巻き込んじゃいます！
+es: ¡Misato, si sigo luchando así, ellos van a quedar en medio!
+
+@399 碇
+ja: かまわん。戦闘を続けろ
+es: No importa. Continúa el combate.
+
+@432 シンジ
+ja: でも死んじゃうよ！
+es: ¡Pero van a morir!
+
+@461 碇
+ja: 避難勧告は出ている。我々に責任はない
+es: Ya se dio el aviso de evacuación. No es responsabilidad nuestra.
+
+@501 シンジ
+ja: ボクたちは何のために戦ってるんだよ？　ヒトを守るためじゃないの！？
+es: ¿Para qué estamos luchando, entonces? ¡¿No es para proteger a la gente?!
+
+@554 碇
+ja: そうだ。２人の命を救うためにエヴァを失うわけにはいかん
+es: Así es. Y no podemos perder un Eva para salvar dos vidas.
+
+@603 シンジ
+ja: できないよ！　何か手はないの、ミサトさん！？
+es: ¡No puedo! ¡¿No hay otra forma, Misato?!
+
+@647 ミサト
+ja: ……戦いなさい、シンジ君！
+es: ...¡Lucha, Shinji!
+
+@682 シンジ
+ja: ミサトさんまでそんなこと！
+es: ¡¿Usted también, Misato?!
+
+@717 ミサト
+ja: 甘えないで！　あなたはそういう仕事をしてるのよ！
+es: ¡No seas niño! ¡Ese es tu trabajo!
+
+@763 シンジ
+ja: ……うわぁぁぁぁぁ……！
+es: ...¡Aaaaaaah...!
+
+@1009 レイ
+ja: 危ない！
+es: ¡Cuidado!
+
+@1056 レイ
+ja: くっ！！　ＡＴフィールド、全開！
+es: ¡Ugh! ¡Campo AT al máximo!
+
+@1156 シンジ
+ja: 綾波さん！！
+es: ¡¡Ayanami!!
+
+@1183 レイ
+ja: 早く２人を！
+es: ¡Rápido, sube a esos dos!
+
+@1251 シンジ
+ja: ２人とも、早く乗って！
+es: ¡Los dos, suban, rápido!
+
+@1310 トウジ
+ja: て、転校生！
+es: ¡E-el nuevo!
+
+@1338 シンジ
+ja: 早く！！
+es: ¡¡Rápido!!
+
+@1471 マヤ
+ja: エヴァ初号機、神経系統に異常発生！
+es: ¡Anomalía en el sistema nervioso de la Unidad 01!
+
+@1526 リツコ
+ja: 異物を２つも挿入したからよ。神経パルスにノイズが混じってるんだわ
+es: Es por haber metido materia extraña por partida doble. Hay ruido en los pulsos nerviosos.
+
+@1596 青葉
+ja: シンクロ率低下！
+es: ¡La tasa de sincronización está bajando!
+
+@1642 日向
+ja: 零号機のＡＴフィールド、これ以上はもちません！
+es: ¡El Campo AT de la Unidad 00 no aguanta más!
+
+@1703 ミサト
+ja: 何を考えてるの！？
+es: ¡¿En qué está pensando?!
+
+@1820 ケンスケ
+ja: これが……これがエヴァの中！
+es: Esto... ¡Esto es el interior de un Eva!
+
+@1882 トウジ
+ja: すまん、転校生……！
+es: ¡Perdona, nuevo...!
+
+@1939 シンジ
+ja: 黙ってて！！
+es: ¡¡Cállense!!
+
+@2016 ミサト
+ja: シンジ君、これ以上は戦えないわ！　撤退しなさい！
+es: ¡Shinji, ya no puedes seguir luchando! ¡Retírate!
+
+@2062 シンジ
+ja: …………
+es: ...
+
+@2111 シンジ
+ja: うぅ……うわぁぁぁぁぁぁぁ！！
+es: Ugh... ¡¡Aaaaaaaaah!!
+
+@2260 シンジ
+ja: 綾波さん、今だ！
+es: ¡Ayanami, ahora!
+
+@2314 レイ
+ja: 了解
+es: Entendido.

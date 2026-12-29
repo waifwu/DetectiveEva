@@ -9,7 +9,7 @@ import { CUT_SCRIPTS } from './cut-scripts.mjs';
 import { readExtras } from './extras.mjs';
 import { withPreloads } from './preloads.mjs';
 import { GAME, listScripts, readScript } from './test/files.mjs';
-import { PICTURES, readEnglish } from './text/english.mjs';
+import { LANGUAGES, picturesOf, readTexts } from './text/texts.mjs';
 
 export const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -24,8 +24,8 @@ export const FOLDERS = {
   win: join(GAME, 'data', 'DATA01', 'd', 'win', 'tex'),
   // The 3D files: characters, places, windows and particles.
   '3d': join(GAME, 'data', 'DATA01', 'd'),
-  // Pictures with English words, by the same names: /en/tex/cg/804.png for /tex/cg/804.png.
-  en: PICTURES,
+  // Pictures with translated words, by the same names: /en/tex/cg/804.png for /tex/cg/804.png.
+  ...Object.fromEntries(LANGUAGES.map((language) => [language, picturesOf(language)])),
 };
 
 export const TYPES = {
@@ -57,7 +57,8 @@ const asJson = (data) => Buffer.from(JSON.stringify(data));
 export const FRESH = {
   '/': () => readFileSync(join(FOLDERS.web, 'front.html')),
   '/play': () => Buffer.from(withPreloads(readFileSync(join(FOLDERS.web, 'index.html'), 'utf8'))),
-  '/english.json': () => asJson(readEnglish()),
+  '/english.json': () => asJson(readTexts('en')),
+  '/spanish.json': () => asJson(readTexts('es')),
 };
 
 /** Every story and cutscene script in one file, the tables behind EXTRA and the list of 3D files, by address. */

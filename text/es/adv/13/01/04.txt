@@ -1,0 +1,103 @@
+@279 レイ
+ja: 加持さんのスイカ畑へ行きましょう
+es: Vamos al huerto de sandías de Kaji.
+
+@520 レイ
+ja: 早く追いましょう
+es: Vamos rápido tras ella.
+
+@547 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@599 リツコ
+ja: おそらく、加持君のスイカ畑ね
+es: Probablemente sea el huerto de sandías de Kaji.
+
+@632 シンジ
+ja: わかりました
+es: Entendido.
+
+@749 シンジ
+ja: 加持さんが……どうして
+es: Kaji... ¿Por qué...?
+
+@778 レイ
+ja: 現場に行けば、何かわかるはずよ
+es: Si vamos a la escena, seguro que averiguamos algo.
+
+@812 シンジ
+ja: ……そうだね。アスカも現場にいるはずだし
+es: ...Tienes razón. Asuka también debe de estar allí.
+
+@927 シンジ
+ja: あの～リツコさんとマヤさんは？
+es: Disculpe, ¿y Ritsuko y Maya?
+
+@983 青葉
+ja: ああ、マヤちゃんと博士ならケイジにいってると思うよ
+es: Ah, creo que Maya y la doctora fueron a la Jaula.
+
+@1050 シンジ
+ja: ありがとうございます
+es: Muchas gracias.
+
+@1101 青葉
+ja: ははは、礼なんていらないっての
+es: Jajaja, no hay nada que agradecer.
+
+@1214 アスカ
+ja: リツコとマヤに用でもあるの？
+es: ¿Necesitas algo de Ritsuko y Maya?
+
+@1270 シンジ
+ja: うん、エヴァが出撃してないか聞いておこうと思って
+es: Sí, quería preguntarles si salió algún Eva.
+
+@1335 レイ
+ja: エヴァ犯人説
+es: La teoría del Eva culpable.
+
+@1383 アスカ
+ja: そんなことあるわけないってのに
+es: Pero si eso es imposible.
+
+@1440 シンジ
+ja: 念のためだよ
+es: Es solo por si acaso.
+
+@1532 シンジ
+ja: ケイジに行ってみよう
+es: Vamos a la Jaula.
+
+@1590
+ja: 会話
+es: Hablar
+
+@1746 レイ
+ja: 何を調べるの？
+es: ¿Qué vas a investigar?
+
+@1796 シンジ
+ja: えっ？　いや、特には……
+es: ¿Eh? No, nada en especial...
+
+@1916 シンジ
+ja: リツコさんとマヤさんの姿が見えないけど……
+es: No veo a Ritsuko ni a Maya...
+
+@1979 アスカ
+ja: 誰かに聞いてみたらいいんじゃない？
+es: ¿Por qué no le preguntas a alguien?
+
+@2038 シンジ
+ja: うん、そうだね
+es: Sí, tienes razón.
+
+@2143 シンジ
+ja: もう発令所には用はないな。ケイジにいこう
+es: Ya no hay nada que hacer en el centro de mando. Vamos a la Jaula.
+
+@2211
+ja: 調べる
+es: Examinar

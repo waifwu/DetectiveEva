@@ -24,7 +24,7 @@
   line-height: 1;
   text-shadow: 0 0 calc(4 * var(--px)) black;
 
-  .english & { padding-inline: calc(20 * var(--px)); white-space: normal; text-wrap: balance; }
+  .latin & { padding-inline: calc(20 * var(--px)); white-space: normal; text-wrap: balance; }
 }
 
 .message {

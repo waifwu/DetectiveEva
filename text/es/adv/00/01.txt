@@ -1,0 +1,27 @@
+@111
+ja: ゲームショウバージョンとして、バトルパートでは最初の死徒戦を、アドベンチャーパートは第壱章の序盤をお楽しみいただけます
+es: Esta versión para la feria incluye la primera batalla contra un Ángel en la parte de combate y el comienzo del capítulo 1 en la parte de aventura.
+
+@430 [subtitle]
+ja: 父さん……父さん……父さん……
+es: Padre... Padre... Padre...
+
+@583 [subtitle]
+ja: シンジ……
+es: Shinji...
+
+@665 [subtitle]
+ja: ……父さん……
+es: ...Padre...
+
+@901 [subtitle]
+ja: 父さん、父さん……父さん！？
+es: Padre, padre... ¡¿Padre?!
+
+@1569 シンジ
+ja: ……ッ！！
+es: ¡...!
+
+@1637 シンジ
+ja: 父さん……ボクに何をさせるつもりなんだよ……こんな夢にまで出てきて……
+es: Padre... ¿Qué pretendes que haga...? Ahora hasta en un sueño como este te me apareces...

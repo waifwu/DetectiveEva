@@ -1,0 +1,39 @@
+@1346 [subtitle]
+ja: ……調べなきゃ
+es: ...Tengo que investigar.
+
+@1744 シンジ
+ja: （……話すって、エヴァと？何やってんだろ、僕は……）
+es: (...¿Hablar? ¿Con el Eva? ¿Qué estoy haciendo...?)
+
+@1873 シンジ
+ja: ……調べなきゃ
+es: ...Tengo que investigar.
+
+@1960 リツコ
+ja: エヴァの検査はしておきます。シンジ君は病院へいきなさい
+es: Nosotros nos encargaremos de examinar el Eva. Tú ve al hospital, Shinji.
+
+@2026
+ja: 会話
+es: Hablar
+
+@2147 シンジ
+ja: （現場……司令執務室に向かわないと）
+es: (La escena del crimen... Tengo que ir al despacho del comandante.)
+
+@2317 シンジ
+ja: （初号機の臀部に付着したコンクリの粉は、間違いなく執務室に散らばったその破片と材質が一致するだろう）
+es: (El polvo de concreto pegado a los glúteos de la Unidad 01 tiene que ser del mismo material que los fragmentos esparcidos por el despacho.)
+
+@2401
+ja: 調べる
+es: Examinar
+
+@2624 シンジ
+ja: ……これじゃない…………
+es: ...No es esto...
+
+@3138 [subtitle]
+ja: コンクリートのカケラだ……やっぱり……
+es: Trozos de concreto... Lo sabía...

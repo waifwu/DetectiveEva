@@ -1,0 +1,47 @@
+@81 [radio]
+ja: 次は攻撃、パンチ系の攻撃は□ボタン
+es: Ahora, los ataques. Los puñetazos van con □.
+
+@194 [radio]
+ja: キック系は×ボタン
+es: Las patadas, con ×.
+
+@223 [radio]
+ja: シンクロ率で攻撃をつなげられるようになるから
+es: La tasa de sincronización te permite encadenar golpes,
+
+@298 [radio]
+ja: シンクロ率が上昇したときは試してみなさい
+es: así que, cuando suba, haz la prueba.
+
+@352 [radio]
+ja: ミサトさん、シンクロ率ってなんですか？
+es: Misato, ¿qué es la tasa de sincronización?
+
+@420 [radio]
+ja: えーとね、エヴァとシンジくんの
+es: A ver... es el grado en que el Eva y tú
+
+@488 [radio]
+ja: 同期率のことなんだけど
+es: están sincronizados, pero...
+
+@538 [radio]
+ja: 一言で言うと数字が高いと強くなるってこと
+es: en pocas palabras: número más alto, más fuerza.
+
+@578 [radio]
+ja: わかった？
+es: ¿Entendido?
+
+@617 [radio]
+ja: ○ボタンで防御することもできるから
+es: También puedes defenderte con ○,
+
+@687 [radio]
+ja: 危なくなったら必ず防御するのよ！
+es: ¡así que, si hay peligro, defiéndete sin falta!
+
+@749 [radio]
+ja: □ボタンでパンチ　×ボタンでキック　○ボタンで防御/防御中に左スティックで入力方向に回避を行います
+es: □: puño, ×: patada, ○: defensa/Defensa + stick izquierdo para esquivar

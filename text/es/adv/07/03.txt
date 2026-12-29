@@ -1,0 +1,627 @@
+@186 シンジ
+ja: 見たところ、傷やなんかはなさそうですね
+es: A simple vista no parece tener daños.
+
+@237 リツコ
+ja: 少なくとも外見上は、ここに運び込まれたときと変わりはないわね
+es: Al menos por fuera, está igual que cuando lo trajeron.
+
+@352 シンジ
+ja: ……『ＫＡＷＯＲＵ』……カヲル？　何だろう？　これ
+es: ..."KAWORU"... ¿Kaworu? ¿Y esto qué es?
+
+@433 アスカ
+ja: カヲルって言えば、あのゼーレの査察官よね
+es: Kaworu es el inspector ese de SEELE, ¿no?
+
+@485 シンジ
+ja: なんでカヲル君の名前が？
+es: ¿Qué hace aquí el nombre de Kaworu?
+
+@529 リツコ
+ja: ただの分類記号よ。気にすることはないわ
+es: Es un simple código de clasificación. No le des importancia.
+
+@580 シンジ
+ja: そうですか……
+es: Entiendo...
+
+@619 リツコ
+ja: シンジ君、もういいかしら？　これ以上見ていても、手がかりは得られないと思うけど
+es: Shinji, ¿ya terminaste? No creo que consigas más pistas por mucho que lo mires.
+
+@690 シンジ
+ja: そうですね。他の線を当たってみましょう。事件当時の様子を聞いてみたいんですが
+es: Tiene razón. Probemos por otro lado. Quisiera preguntar qué pasó en el momento del incidente.
+
+@760 リツコ
+ja: わかったわ。ミサトのところに戻りましょう
+es: De acuerdo. Volvamos con Misato.
+
+@921 ミサト
+ja: シンジ君、どこから調べてみる？
+es: Shinji, ¿por dónde quieres empezar?
+
+@1146 ミサト
+ja: それなら、冬月副司令に聞いてみましょう
+es: En ese caso, preguntémosle al subcomandante Fuyutsuki.
+
+@1221 シンジ
+ja: はい。お願いします
+es: Sí, por favor.
+
+@1385 ミサト
+ja: ！！
+es: ¡¡!!
+
+@1465 シンジ
+ja: どうかしたんですか？　ミサトさん
+es: ¿Le pasa algo, Misato?
+
+@1531 ミサト
+ja: し、シンジ君……それは、もう少し待ってくれる？
+es: S-Shinji... ¿Puedes esperar un poco más para eso?
+
+@1588 シンジ
+ja: それは……かまいませんけど、なぜですか？
+es: No me importa... pero ¿por qué?
+
+@1687 ミサト
+ja: ……それは……ほら、彼の体調のこともあるし
+es: ...Es que... ya sabes, también hay que pensar en su estado de salud.
+
+@1758 シンジ
+ja: わかりました。それじゃ、先に事件発生当時の状況を聞いてみたいんですが
+es: Entiendo. Entonces quisiera preguntar primero cómo estaba todo cuando ocurrió el incidente.
+
+@1859 ミサト
+ja: それなら、冬月副司令がいいわね
+es: Para eso, lo mejor es el subcomandante Fuyutsuki.
+
+@1908 シンジ
+ja: わかりました。お願いします
+es: Entendido. Hablemos con él, por favor.
+
+@2109 冬月
+ja: 昨夜のこと？　私が知っていることを話せばいいのかね？
+es: ¿Lo de anoche? ¿Quieres que te cuente lo que sé?
+
+@2188 シンジ
+ja: ええ。事件が起きた時間帯のことをお願いします
+es: Sí. Cuénteme lo que pasó a la hora del incidente, por favor.
+
+@2405 冬月証言１
+ja: 事件が起きたのは、基地が停電している間だったと思う
+es: Creo que el incidente ocurrió mientras la base estaba sin electricidad.
+
+@2479 冬月証言２
+ja: 停電が起きたのは、２３時５０分ごろだな。私は発令所に向かうエレベーターに乗っていた
+es: El apagón fue hacia las 23:50. Yo estaba en el ascensor, camino del centro de mando.
+
+@2568 シンジ
+ja: 誰か一緒でしたか？
+es: ¿Había alguien con usted?
+
+@2626 冬月証言３
+ja: 碇と一緒だったよ
+es: Estaba con Ikari.
+
+@2666 シンジ
+ja: 父さんと？
+es: ¿Con mi padre?
+
+@2720 冬月証言４
+ja: ああ。おかげで碇とエレベーターに何時間も閉じ込められてね……キミには悪いが、辛い数時間だったよ
+es: Sí. Por eso me quedé encerrado horas y horas con Ikari en el ascensor... Perdona que te lo diga, pero fueron unas horas muy duras.
+
+@2814 シンジ
+ja: いえ……気持ちはわかります。大変でしたね
+es: No... Lo entiendo muy bien. Debió de ser terrible.
+
+@2883 冬月証言５
+ja: だから、私も事件そのものは見ておらんのだよ……
+es: Así que yo tampoco vi el incidente en sí...
+
+@3003 冬月証言１
+ja: 事件が起きたのは、基地が停電している間だったと思う
+es: Creo que el incidente ocurrió mientras la base estaba sin electricidad.
+
+@3079 シンジ
+ja: 基地全体が停電するなんてこと、ありえるんですか？　バックアップシステムなんかも、用意されてるんですよね
+es: ¿Es posible que toda la base se quede sin electricidad? Habrá también un sistema de respaldo, ¿no?
+
+@3163 冬月
+ja: もちろんだよ。通常の状況では、今回のように完全に基地機能が停止することは考えられないな。あるとすれば……
+es: Por supuesto. En una situación normal, es impensable que la base deje de funcionar por completo, como esta vez. Si algo pudo causarlo...
+
+@3265 シンジ
+ja: 死徒の能力……ということですか
+es: ¿Fue el poder de un Ángel?
+
+@3313 冬月
+ja: おそらくね
+es: Probablemente.
+
+@3390 冬月証言２
+ja: 停電が起きたのは、２３時５０分ごろだな。私は発令所に向かうエレベーターに乗っていた
+es: El apagón fue hacia las 23:50. Yo estaba en el ascensor, camino del centro de mando.
+
+@3482 シンジ
+ja: その時に時計を見たんですか？
+es: ¿Miró el reloj en ese momento?
+
+@3529 冬月
+ja: ０時からシンクロテストの予定だったのでね。それまでに発令所に入らなければならなかった。時間に間に合うかどうか、腕時計を確かめたんだ。停電が起きたのは、その少し後だった
+es: La prueba de sincronización estaba prevista para las 0:00, y yo tenía que estar antes en el centro de mando. Miré mi reloj de pulsera para ver si llegaba a tiempo. El apagón fue poco después.
+
+@3700 冬月証言３
+ja: 碇と一緒だったよ
+es: Estaba con Ikari.
+
+@3742 シンジ
+ja: 副司令は、いつも父さんと一緒ですね
+es: Usted siempre está con mi padre, subcomandante.
+
+@3792 冬月
+ja: 碇のサポートをするのが私の仕事だからね。何か不思議かな？
+es: Mi trabajo es ayudar a Ikari. ¿Te extraña?
+
+@3854 シンジ
+ja: いえ、特にそういう事はないです
+es: No, no es que me extrañe.
+
+@3941 冬月証言４
+ja: ああ。おかげで碇とエレベーターに何時間も閉じ込められてね……君には悪いが、辛い数時間だったよ
+es: Sí. Por eso me quedé encerrado horas y horas con Ikari en el ascensor... Perdona que te lo diga, pero fueron unas horas muy duras.
+
+@4038 シンジ
+ja: エレベーターの中で、何をしてたんですか？
+es: ¿Qué hicieron dentro del ascensor?
+
+@4091 冬月
+ja: 特にこれといって何もしていないな。時々、ポツリポツリと話をする程度だ
+es: Nada en particular. De vez en cuando cruzábamos un par de palabras.
+
+@4175 シンジ
+ja: そうですか
+es: Entiendo.
+
+@4252 冬月証言５
+ja: だから、私も事件そのものは見ておらんのだよ……
+es: Así que yo tampoco vi el incidente en sí...
+
+@4326 シンジ
+ja: 監視カメラの記録は残っていないんですか？
+es: ¿No quedó nada grabado en las cámaras de seguridad?
+
+@4379 冬月
+ja: 停電の原因は、強烈な電磁波だったらしく、基地内のカメラシステムも死んでしまった。そのため、残念ながら記録も残っておらん
+es: Por lo visto, el apagón lo causó una onda electromagnética muy intensa, y también dejó sin funcionar las cámaras de la base. Por desgracia, no quedó ninguna grabación.
+
+@4472 シンジ
+ja: ＭＡＧＩシステムとは接続されていなかったんですか？
+es: ¿No estaban conectadas a los MAGI?
+
+@4530 冬月
+ja: 通信回路も焼ききられてしまったんだ。ギガトン級の核爆発に等しい電磁波だったようだからね
+es: También se quemaron los circuitos de comunicación. Parece que la onda electromagnética equivalía a una explosión nuclear de gigatones.
+
+@4623 シンジ
+ja: そうですか……
+es: Entiendo...
+
+@4765 冬月
+ja: これでいいかね？　まだ何か聞きたいことはあるかね？
+es: ¿Con eso basta? ¿Quieres preguntarme algo más?
+
+@4890 シンジ
+ja: すみません、もう少しだけ
+es: Perdone, solo un poco más.
+
+@4935 冬月
+ja: そうかね。しかし、手短に頼むよ
+es: Muy bien. Pero sé breve, por favor.
+
+@5034 シンジ
+ja: いえ。だいたいわかりました。ありがとうございます
+es: No, ya tengo una idea general. Muchas gracias.
+
+@5104 冬月
+ja: うむ。がんばってくれたまえ
+es: Bien. Mucho ánimo.
+
+@5249 シンジ
+ja: あの……ミサトさん？
+es: Este... ¿Misato?
+
+@5336 ミサト
+ja: え？　何？
+es: ¿Eh? ¿Qué?
+
+@5388 シンジ
+ja: あの……そろそろ、参号機のパイロットに話を聞きたいんですが
+es: Verá... Ya quisiera hablar con el piloto de la Unidad 03.
+
+@5464 ミサト
+ja: …………
+es: ...
+
+@5521 アスカ
+ja: ミサト、さっきからどうしたのよ？　参号機のパイロットの話になると、急に黙り込んで？
+es: Misato, ¿qué te pasa desde hace rato? Cada vez que se habla del piloto de la Unidad 03 te quedas callada.
+
+@5615 リツコ
+ja: ミサト……いつまでも隠しておくわけにもいかないわよ
+es: Misato... No puedes ocultarlo para siempre.
+
+@5687 ミサト
+ja: ……そうね
+es: ...Es verdad.
+
+@5768 ミサト
+ja: シンジ君、アスカ、驚かないで聞いてね。参号機のパイロットは……
+es: Shinji, Asuka, no se asusten. El piloto de la Unidad 03 es...
+
+@5847 シンジ
+ja: 誰なんですか？
+es: ¿Quién es?
+
+@5886 ミサト
+ja: 鈴原……トウジよ
+es: Toji... Suzuhara.
+
+@5941 アスカ
+ja: 鈴原トウジって……あの鈴原！？
+es: Toji Suzuhara... ¡¿Ese Suzuhara?!
+
+@6003 シンジ
+ja: まさか！　嘘でしょ！？　ミサトさん、同姓同名とか、別の鈴原トウジですよね！？
+es: ¡No puede ser! ¡Dígame que es mentira! Misato, ¡¿verdad que es otro Toji Suzuhara, alguien que se llama igual?!
+
+@6112 リツコ
+ja: いいえ。あなたたちの友達の、鈴原君よ。彼も、適格者の１人なの
+es: No. Es su amigo Suzuhara. Él también es uno de los Elegidos.
+
+@6194 レイ
+ja: ……フォース・チルドレン
+es: ...El Cuarto Elegido.
+
+@6254 シンジ
+ja: トウジは、トウジは無事なんですか！？　大丈夫なんですか！？
+es: ¡¿Y Toji?! ¡¿Está vivo?! ¡¿Está bien?!
+
+@6315 リツコ
+ja: ……ええ、ただ……彼は、死徒である可能性が極めて高いわ。最悪の場合……
+es: ...Sí, solo que... es muy, muy probable que sea un Ángel. En el peor de los casos...
+
+@6398 シンジ
+ja: そんっ…………できません……
+es: ¡Eso--! ...No puedo hacerlo...
+
+@6477 アスカ
+ja: バカシンジ！　ナニ落ち込んでんのよ！　まだ鈴原が死徒だって決まったわけじゃないでしょ！
+es: ¡Shinji idiota! ¡¿Por qué te deprimes?! ¡Todavía no es seguro que Suzuhara sea un Ángel!
+
+@6552 ミサト
+ja: それを確かめるのがあなたたちの仕事よ。トウジ君は医務室にいるわ。会いに行きましょう
+es: Averiguarlo es el trabajo de ustedes. Toji está en la enfermería. Vamos a verlo.
+
+@6641 シンジ
+ja: ……はい
+es: ...Sí.
+
+@6677 ミサト
+ja: シンジ君。わかってると思うけど、相手が親友だからと言って、先入観は禁物よ
+es: Shinji, seguro que ya lo sabes, pero no te dejes llevar por prejuicios, aunque se trate de tu mejor amigo.
+
+@6760 シンジ
+ja: ……はい
+es: ...Sí.
+
+@6910 トウジ
+ja: どうぞ？　開いてるで？
+es: ¿Sí? ¡Pasen, está abierto!
+
+@7045 トウジ
+ja: あれ？　なんやみんな、見舞いに来てくれたんか？　悪いな、わざわざ
+es: ¿Eh? ¿Qué es esto, vinieron todos a visitarme? No tenían que molestarse, gente.
+
+@7156 シンジ
+ja: トウジ……よかった……
+es: Toji... Menos mal...
+
+@7200 アスカ
+ja: まったく、一瞬でも心配した私がバカだったわ！　いったいぜんたい、あの事件の時、ナニがあったっていうわけ？　教えなさいよね？
+es: ¡Qué tonta fui por preocuparme, aunque fuera un segundo! A ver, ¿se puede saber qué pasó durante el incidente? Cuéntanos, ¿sí?
+
+@7293 トウジ
+ja: 事件？　事件いうてもなぁ……
+es: ¿El incidente? Pues la verdad...
+
+@7498 トウジ証言１
+ja: 大したことは覚えとらん。シンクロテストとかで、エヴァに乗せられたのはいいけど……
+es: No me acuerdo de gran cosa. Me subieron al Eva para no sé qué prueba de sincronización, y hasta ahí todo bien...
+
+@7588 トウジ証言２
+ja: 周りが急に騒がしくなって、照明も落ちてな。何が起こったのかと思って、通信で聞いてみても答えが返って来いへん
+es: De repente se armó un alboroto y se fue la luz. Quise saber qué pasaba y pregunté por el comunicador, pero nadie me contestó.
+
+@7691 トウジ証言３
+ja: それで、しばらく待っとったけど、辺りが真っ暗だったせいかなあ。急に気が遠くなって、エヴァの中で寝てしもうた
+es: Así que me quedé esperando un rato. Será porque todo estaba oscurísimo, pero de pronto se me fue la cabeza y me quedé dormido ahí, dentro del Eva.
+
+@7840 トウジ証言１
+ja: 大したことは覚えとらん。シンクロテストとかで、エヴァに乗せられたのはいいけど……
+es: No me acuerdo de gran cosa. Me subieron al Eva para no sé qué prueba de sincronización, y hasta ahí todo bien...
+
+@7914 シンジ
+ja: 乗せられたのは何時ごろ？
+es: ¿A qué hora te subieron?
+
+@7960 トウジ
+ja: たしか、夜の８時３０分ごろやな
+es: Creo que a eso de las 20:30.
+
+@8051 トウジ証言２
+ja: 周りが急に騒がしくなって、照明も落ちてな。何が起こったのかと思って、通信で聞いてみても答えが返って来いへん
+es: De repente se armó un alboroto y se fue la luz. Quise saber qué pasaba y pregunté por el comunicador, pero nadie me contestó.
+
+@8138 シンジ
+ja: 誰か、状況の説明とかしてくれなかったの？
+es: ¿Nadie te explicó lo que estaba pasando?
+
+@8192 トウジ
+ja: ぜんぜん。回線が死んどったみたいなんや
+es: Para nada. Parece que la línea estaba muerta.
+
+@8287 トウジ証言３
+ja: それで、しばらく待っとったけど、辺りが真っ暗だったせいかなあ。急に気が遠くなって、エヴァの中で寝てしもうた
+es: Así que me quedé esperando un rato. Será porque todo estaba oscurísimo, pero de pronto se me fue la cabeza y me quedé dormido ahí, dentro del Eva.
+
+@8397 アスカ
+ja: 寝てしまったって……あんた、何考えてんのよ
+es: ¿Que te quedaste dormido...? ¿En qué estabas pensando?
+
+@8452 シンジ
+ja: 寝てる間に、何かおかしなことはなかった？
+es: ¿No pasó nada raro mientras dormías?
+
+@8506 トウジ
+ja: そういえば、なんか妙な夢をみたなあ……ものごっつイヤな感じの夢やった
+es: Ahora que lo dices, tuve un sueño bastante raro... Un sueño feo, pero feo de verdad.
+
+@8574 シンジ
+ja: どんな感じ？
+es: ¿Cómo era?
+
+@8614 トウジ
+ja: なんちゅーか、痛くて痛くて……そやけど、痛いところがどこだかわからなくて……大声でわめいてるような夢やった
+es: Pues me dolía, me dolía muchísimo... pero no sabía dónde me dolía... y yo gritaba a todo pulmón. Un sueño así.
+
+@8701 シンジ
+ja: 痛い夢……
+es: Un sueño que duele...
+
+@8740 アスカ
+ja: 痛いのは夢じゃなく、あんたの存在そのものだわ
+es: Lo que duele no es el sueño, es que tú existas.
+
+@8796 トウジ
+ja: ほっとけ！
+es: ¡Déjame en paz!
+
+@9054 トウジ
+ja: どや？　役に立ったか？
+es: ¿Y? ¿Les sirvió de algo?
+
+@9096 レイ
+ja: もう聞くことはない？
+es: ¿No hay nada más que preguntar?
+
+@9206 シンジ
+ja: もう少しだけいいかな？
+es: ¿Puedo preguntarte un poco más?
+
+@9251 トウジ
+ja: ええで。なんでも聞いたってや
+es: Claro. Pregunta lo que quieras.
+
+@9346 シンジ
+ja: もういいよ。トウジ、ありがとう
+es: Con eso basta. Gracias, Toji.
+
+@9393 トウジ
+ja: ええんや。ところでな、センセ
+es: No es nada. Por cierto, maestro...
+
+@9439 シンジ
+ja: ……何？
+es: ...¿Qué?
+
+@9488 トウジ
+ja: ワシが死徒やないかって……参号機を使って、他のエヴァを殺したのはワシやないかって、そう思ってるんやろ？
+es: Estás pensando que a lo mejor soy un Ángel... Que fui yo el que mató a los otros Evas con la Unidad 03. ¿Verdad que sí?
+
+@9597 シンジ
+ja: ！？　ま、まさか！　そんな……
+es: ¡¿Eh?! ¡N-no! ¡Cómo voy a...!
+
+@9644 トウジ
+ja: 隠さんでもええ。おまえはウソつくの下手やからな。すぐに顔に出る
+es: No hace falta que lo escondas. No sabes mentir. Enseguida se te nota en la cara.
+
+@9707 シンジ
+ja: …………
+es: ...
+
+@9743 トウジ
+ja: でもな、碇。信じてくれ。ワシは死徒やない。絶対に違う
+es: Pero créeme, Ikari. Yo no soy un Ángel. Te juro que no.
+
+@9831 アスカ
+ja: …………
+es: ...
+
+@9867 シンジ
+ja: …………
+es: ...
+
+@9903 トウジ
+ja: それは、きっとおまえが証明してくれる。ワシはそれを信じとる
+es: Y seguro que tú lo vas a demostrar. Yo confío en eso.
+
+@9964 シンジ
+ja: うん……とにかく、捜査を進めてみる
+es: Sí... De momento, voy a seguir investigando.
+
+@10013 トウジ
+ja: 頼むで
+es: Cuento contigo.
+
+@10217 アスカ
+ja: 台風、近づいてきてるみたいね
+es: Parece que se acerca el tifón.
+
+@10284 シンジ
+ja: そうだね
+es: Sí.
+
+@10335 アスカ
+ja: ねえ、シンジ。鈴原のこと、どう考えてるの？
+es: Oye, Shinji. ¿Qué piensas de Suzuhara?
+
+@10404 シンジ
+ja: 死徒かどうかってこと？
+es: ¿De si es un Ángel o no?
+
+@10462 アスカ
+ja: そうよ。今の時点では、死徒ではないと言い切れないわよ？　ハッキリ言って、参号機は限りなく怪しいし
+es: Sí. A estas alturas no se puede asegurar que no lo sea. Hablando claro, la Unidad 03 es de lo más sospechosa.
+
+@10562 レイ
+ja: でもまだ、死徒だとも言い切れないわ
+es: Pero tampoco se puede asegurar que lo sea.
+
+@10611 シンジ
+ja: うん……でも、さっきのトウジは、間違いなくいつものトウジだった。なんとかして、トウジは死徒じゃないってことが証明できれば……いいと……思うんだけど
+es: Sí... Pero el Toji de hace un rato era el Toji de siempre, sin ninguna duda. Si de alguna manera pudiera demostrar que no es un Ángel... sería... lo ideal.
+
+@10731 アスカ
+ja: 難しいわね。ゼーレの連中が、そんな悠長なことを許してくれるか……って、何！　あれ！
+es: Lo veo difícil. No creo que los de SEELE nos dejen tomarnos las cosas con tanta calma... ¡Oye! ¡¿Qué es eso?!
+
+@10853 シンジ
+ja: え？
+es: ¿Eh?
+
+@12544 カヲル
+ja: フォース・チルドレンは地下の営倉に監禁しました。明日、輸送機が飛べるようになったらゼーレ本部に移送します
+es: Encerré al Cuarto Elegido en el calabozo del sótano. Mañana, en cuanto pueda despegar el avión de transporte, lo trasladaré a la sede de SEELE.
+
+@12628 ミサト
+ja: ……書類がそろってる以上、認めるしかないわね
+es: ...Si los papeles están en regla, no tengo más remedio que aceptarlo.
+
+@12703 シンジ
+ja: 待ってよ、カヲル君！
+es: ¡Espera, Kaworu!
+
+@12745 カヲル
+ja: そうは行かないよ。死徒相手に悠長なことはしていられない
+es: No puedo. Con un Ángel no hay tiempo que perder.
+
+@12824 レイ
+ja: まだ、参号機が死徒だと決まったわけじゃない
+es: Todavía no es seguro que la Unidad 03 sea el Ángel.
+
+@12877 カヲル
+ja: キミはあの状況を見て、まだ参号機が死徒じゃないと思うのかい？
+es: ¿Viste aquella escena y todavía crees que la Unidad 03 no es el Ángel?
+
+@12954 シンジ
+ja: 正直、確信はないよ。でも……捜査には慎重を期すべきだと思う
+es: La verdad, no estoy seguro. Pero... creo que hay que investigar con prudencia.
+
+@13015 カヲル
+ja: 気持ちはわかるよ。誰でも友達が死徒だなどと認めたくないものだ。でもね、真実というのは残酷なものだよ
+es: Te entiendo. Nadie quiere aceptar que un amigo sea un Ángel. Pero la verdad es cruel, ¿sabes?
+
+@13111 シンジ
+ja: たとえ参号機が死徒だとしても、トウジまで死徒だとは限らないじゃないか！
+es: ¡Aunque la Unidad 03 fuera el Ángel, eso no quiere decir que Toji también lo sea!
+
+@13178 カヲル
+ja: だったら、それを証明してごらん。真犯人を挙げるんだよ。名探偵、碇シンジくん
+es: Entonces demuéstralo. Encuentra al verdadero culpable, gran detective Shinji Ikari.
+
+@13350 カヲル
+ja: もっとも、今回ばかりは……キミでも無理じゃないかな
+es: Aunque me temo que esta vez... ni siquiera tú podrás.
+
+@13511 アスカ
+ja: なに、アイツ！　むかつく！
+es: ¡¿Y ese qué se cree?! ¡Qué rabia me da!
+
+@13576 レイ
+ja: でも、彼の言うとおりだわ
+es: Pero tiene razón.
+
+@13635 アスカ
+ja: 何よ！　ファースト！　アイツの味方すんの！？
+es: ¡¿Qué?! ¡Primera! ¡¿Te pones de su parte?!
+
+@13688 レイ
+ja: しないわ。でも、今回はどうやっても参号機が犯人にしか見えない
+es: No. Pero esta vez, se mire como se mire, la culpable parece la Unidad 03.
+
+@13766 アスカ
+ja: う……
+es: Ugh...
+
+@13818 シンジ
+ja: ……とにかく、なんとか解決の糸口を見つけなきゃ
+es: ...En fin, tenemos que encontrar algún hilo del que tirar.
+
+@14189 シンジ
+ja: ダメだ……どう考えても、参号機以外に犯人が思いつかないよ
+es: Es inútil... Por más que lo pienso, no se me ocurre otro culpable que la Unidad 03.
+
+@14270 シンジ
+ja: やっぱり、死徒審判に持ち込んで、そこで逆転を狙うしかないか……
+es: ¿No quedará más que llevarlo a un Juicio de Ángel y tratar de darle la vuelta allí...?
+
+@14387 シンジ
+ja: …………
+es: ...
+
+@14457 シンジ
+ja: まずい……眠ってる場合じゃないのに……眠っちゃだめだ
+es: Ay, no... No es momento de dormir... No debo dormirme.
+
+@14549 シンジ
+ja: 眠っちゃだめだ、眠っちゃだめだ、眠っちゃ……だめ……だ
+es: No debo dormirme, no debo dormirme, no debo... dor... mir...
+
+@15107 シンジ
+ja: 夜の間に、こんなことが……
+es: Que haya pasado esto durante la noche...
+
+@15173 アスカ
+ja: どうなってんのよ、一体……
+es: ¿Pero qué está pasando...?
+
+@15239 ミサト
+ja: 犯行推定時刻は、深夜３時４５分以降。この時刻に、また強力な電磁波が検出され、監視システムも含めた基地の機能が一切停止しているわ
+es: El crimen se cometió, según las estimaciones, después de las 3:45 de la madrugada. A esa hora se detectó otra vez una onda electromagnética intensa, y se detuvieron todas las funciones de la base, incluido el sistema de vigilancia.
+
+@15355 シンジ
+ja: 最初の事件と同じ手口ですね
+es: El mismo método que en el primer incidente.
+
+@15415 アスカ
+ja: という事は、同一犯の仕業？
+es: O sea, ¿que es obra del mismo culpable?
+
+@15460 ミサト
+ja: それは、なんとも言えないわね。調べてみないと。さっそく現場検証を始めてちょうだい
+es: Eso no se puede decir sin investigar. Empiecen ya a examinar la escena.

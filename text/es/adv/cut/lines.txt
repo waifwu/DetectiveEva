@@ -1,0 +1,47 @@
+@34 シンジ
+ja: まあ、いいか。先にアオイさんに話を聞かないと
+es: Bueno, no importa. Primero tengo que hablar con Aoi.
+
+@104 青葉
+ja: 家庭科室前の廊下です！
+es: ¡En el pasillo frente al aula de economía doméstica!
+
+@166 レイ
+ja: ええ、確認はしてないけど、被害者は１年Ａ組の香椎ユキさんだと思う
+es: Sí. No lo he confirmado, pero creo que la víctima es Yuki Kashii, de la clase 1-A.
+
+@253 ヒカリ
+ja: また、ここで間違えちゃった……どうして、いつも間違えちゃうのかしら。もう一度最初からやってみようかな……
+es: Otra vez me equivoqué aquí... ¿Por qué me equivoco siempre? Quizá deba intentarlo otra vez desde el principio...
+
+@373 青葉
+ja: パターン青！　学校全域に死徒の反応出てます
+es: ¡Patrón azul! ¡Hay reacciones de Ángel en toda la escuela!
+
+@432 日向
+ja: 大気中におびただしい粒子状エネルギー反応を感知。渦を巻くようにして校庭に集結を始めてます！
+es: Detecto una enorme cantidad de partículas de energía en el aire. ¡Se arremolinan y empiezan a concentrarse en el patio!
+
+@498 レイ
+ja: まずいわ、街の方へ逃げるつもりよ
+es: Esto es malo. Piensa huir hacia la ciudad.
+
+@536 ミサト
+ja: よりによって街へ逃げるなんて……
+es: De todos los lugares, tenía que huir justo a la ciudad...
+
+@596 レイ
+ja: きゃああああああっ！！
+es: ¡¡Aaaaaaaaah!!
+
+@638 トウジの声
+ja: うわぁぁぁぁぁぁぁぁぁぁ！
+es: ¡Uaaaaaaaaah!
+
+@675 トウジの声
+ja: ぎゃぁぁぁぁぁぁぁぁぁ！
+es: ¡Aaaaaaaaargh!
+
+@716 リツコ
+ja: ……見つかっちゃったわね……
+es: ...Vaya, me descubrieron...

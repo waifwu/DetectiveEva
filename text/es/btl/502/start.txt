@@ -1,0 +1,51 @@
+@1365 [subtitle]
+ja: エヴァって何なんだろう……
+es: ¿Qué es un Eva, en realidad...?
+
+@1470 [subtitle]
+ja: エヴァに乗るのも……死徒と戦うのも……
+es: Subir al Eva... Luchar contra los Ángeles...
+
+@1714 [subtitle]
+ja: シンジ……
+es: Shinji...
+
+@1944 [subtitle]
+ja: ボクは……ボクは……父さんに……
+es: Yo... Yo lo hacía... para que mi padre...
+
+@2197 [subtitle]
+ja: なのに、どうして……
+es: Y aun así, ¿por qué...?
+
+@2318 [subtitle]
+ja: どうしてエヴァが父さんを殺すんだよ！
+es: ¡¿Por qué un Eva tuvo que matar a mi padre?!
+
+@2369 [subtitle]
+ja: どうして、父さんを殺したのが初号機なんだよ！
+es: ¡¿Por qué fue justo la Unidad 01 la que lo mató?!
+
+@3214 [subtitle]
+ja: バカヤロウ……バカヤロウッ！！
+es: Maldito... ¡¡Maldito!!
+
+@3616 [subtitle]
+ja: 教えてくれよ！
+es: ¡Dímelo!
+
+@3747 [subtitle]
+ja: なんで、おまえは父さんを殺したんだよ！
+es: ¡¿Por qué mataste a mi padre?!
+
+@3833 [subtitle]
+ja: なんで、勝手に動くんだよ！
+es: ¡¿Por qué te mueves por tu cuenta?!
+
+@3912 [subtitle]
+ja: 勝手に動けるなら答えろよ！
+es: ¡Si puedes moverte por tu cuenta, contéstame!
+
+@4023 [subtitle]
+ja: 答えてくれよ！
+es: ¡Contéstame, por favor!

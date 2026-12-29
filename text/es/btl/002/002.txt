@@ -1,0 +1,15 @@
+@80 [radio]
+ja: 次はジャンプ
+es: Ahora, el salto.
+
+@162 [radio]
+ja: ついでだから言っちゃうけど
+es: Y ya que estamos, te lo digo de una vez:
+
+@228 [radio]
+ja: つかむはＬ２ボタンとＲ２ボタンに設定してあるわ
+es: L2 y R2 sirven para agarrar.
+
+@318 [radio]
+ja: △ボタンでジャンプ/Ｌ２ボタン・Ｒ２ボタンでつかむ
+es: △ para saltar/L2 o R2 para agarrar

@@ -1,0 +1,335 @@
+@5121 シンジ
+ja: （静かだ……誰もいない）
+es: (Qué silencio... No hay nadie.)
+
+@5203 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+
+@5246 シンジ
+ja: わかりました
+es: Entendido.
+
+@5322 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+es: (¿Y si voy al lugar donde encontré a Aoi?)
+
+@5411 シンジ
+ja: 誰かいませんか！
+es: ¡¿Hay alguien ahí?!
+
+@5457 シンジ
+ja: （……反応なしっと）
+es: (...Nadie contesta.)
+
+@5579 ケンスケ
+ja: くそおおおぉぉぉ！　まさかパットだったなんて……僕の純真な心はズタズタだ！
+es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi puro corazón quedó hecho pedazos!
+
+@5660 シンジ
+ja: 純真かな……？
+es: ¿Puro...?
+
+@5712 ケンスケ
+ja: いや、待てよ！　パットはパットで……ありか！？
+es: ¡No, espera! El relleno también... ¡¿tiene lo suyo?!
+
+@5780 ケンスケ
+ja: 胸を大きく見せたいと言うあの綾波らしくない行為がギャップとなって……
+es: Querer que el pecho se le vea más grande, algo tan impropio de Ayanami... Es justo ese contraste lo que...
+
+@5858 シンジ
+ja: （……もういいや。放っておこう）
+es: (...Ya basta. Mejor lo dejo solo.)
+
+@5966 シンジ
+ja: （……もう放っておこう）
+es: (...Mejor lo dejo solo.)
+
+@6038 シンジ
+ja: （静かだ……人の気配もない）
+es: (Qué silencio... No se siente ni un alma.)
+
+@6183 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@6288 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@6408 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+es: (Las 10... Maldición, ¿lo lograré?)
+
+@6506 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+es: (No. Nada de quejas. Está en juego la vida de Ayanami.)
+
+@6614 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+es: (Voy a conseguir una prueba, cueste lo que cueste.)
+
+@6694 シンジ
+ja: （誰かから話を聞こう。それが１番の情報になる）
+es: (Voy a hablar con alguien. Es la mejor fuente de información.)
+
+@6792 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@6893 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@7013 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@7113 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@7214 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@7301 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@7398 シンジ
+ja: （病院に行こう。本部の誰かに聞いてみよう……）
+es: (Iré al hospital. Le preguntaré a alguien del cuartel general...)
+
+@7446
+ja: 会話
+es: Hablar
+
+@7790 シンジ
+ja: （特に目に付くものはないなぁ）
+es: (No hay nada que llame la atención.)
+
+@7894 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+es: (...Aquí no parece haber nadie. Tengo que encontrarlos pronto, o el Ángel...)
+
+@7990 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@8092 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+
+@8189 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
+es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más eficaz preguntarle a alguien.)
+
+@8332 シンジ
+ja: （とりあえず、廊下に異常はなさそうだ）
+es: (Por lo pronto, no parece haber nada raro en el pasillo.)
+
+@8405 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+
+@8575 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@8680 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@8804 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+es: (Si voy examinando las cosas una por una, tardaré demasiado. Mejor le pregunto a alguien por el caso.)
+
+@8907 シンジ
+ja: （今は聴取に専念した方がいいよ）
+es: (Ahora es mejor concentrarme en los interrogatorios.)
+
+@8998 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@9100 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@9172 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@9241 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@9332 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@9410 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@9521 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@9621 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@9722 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@9809 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@9906 シンジ
+ja: （病院に行こう。本部の誰かに聞いてみよう……）
+es: (Iré al hospital. Le preguntaré a alguien del cuartel general...)
+
+@9954
+ja: 調べる
+es: Examinar
+
+@10325 ケンスケ
+ja: おい碇、メガネ、ちゃんとアオイ先生に返したんだろうな？
+es: Oye, Ikari, le devolviste las gafas a la profesora Aoi, ¿no?
+
+@10426 シンジ
+ja: うん、返したよ。でも、メガネ使ってなかったよ。そんなに目が悪くないのかなぁ
+es: Sí, se las devolví. Pero no las estaba usando. ¿Será que no ve tan mal?
+
+@10496 ケンスケ
+ja: そんなことないさ。かなりのド近眼だぜ
+es: Para nada. Es miope como un topo.
+
+@10546 シンジ
+ja: もしかしたら、コンタクトに変えるつもりかもね
+es: A lo mejor piensa cambiarse a lentes de contacto.
+
+@10601 ケンスケ
+ja: ないない！　いいか、アオイ先生はな、昔、事故で失明寸前になって、大手術をしたんだ。だから、コンタクトは使えないんだ。だからこそ、アオイ先生の素顔というのは本当に貴重なんだよ
+es: ¡Imposible! Escucha: hace años, la profesora Aoi casi quedó ciega en un accidente y pasó por una operación muy seria. Por eso no puede usar lentes de contacto. ¡Y por eso mismo verla sin gafas es algo tan valioso!
+
+@10734 シンジ
+ja: うーん……
+es: Mmm...
+
+@10909 ケンスケ
+ja: ああ、メガネも捨てがたいけど、素顔もイイよなぁ～
+es: Aaah, con gafas es irresistible, pero sin ellas también es tan lindaaa...
+
+@10981 シンジ
+ja: そんなに違うかな？
+es: ¿Tanta diferencia hay?
+
+@11039 ケンスケ
+ja: バカ！　おまえは何にも分かってないな！　見ろ、この写真を！
+es: ¡Idiota! ¡No entiendes nada! ¡Mira esta foto!
+
+@11278 シンジ
+ja: これは……
+es: Esto es...
+
+@11331 ケンスケ
+ja: 昨日撮ったアオイ先生の写真だ。ほら、比べてみるとわかるだろ？　どっちもすばらしいって……
+es: Una foto de la profesora Aoi que tomé ayer. Mira, si las comparas se nota, ¿no? Que de las dos formas es maravillosa...
+
+@11423 シンジ
+ja: ……ううん……アレ？　これ……この奥に写ってるのって誰かな？
+es: ...Mmm... ¿Eh? Oye... ¿quién es la que sale aquí al fondo?
+
+@11546 ケンスケ
+ja: さあ、誰かな？
+es: Ni idea, ¿quién será?
+
+@11601 シンジ
+ja: キミ、見てないの？　現場にいたんだろう？
+es: ¿No la viste? Tú estabas ahí, ¿no?
+
+@11654 ケンスケ
+ja: 愛は盲目って言うだろう？　アオイ先生以外の女なんて、見えてても覚えてないって
+es: Dicen que el amor es ciego, ¿no? A cualquier mujer que no sea la profesora Aoi, aunque la vea, no la recuerdo.
+
+@11739 シンジ
+ja: ちょっと、拡大してみてよ
+es: Amplíala un poco.
+
+@11800 ケンスケ
+ja: あ、ああ……
+es: S-sí...
+
+@11994 シンジ
+ja: この顔は……！！
+es: ¡Esta cara es...!
+
+@12051 ケンスケ
+ja: あれ、これ殺された子じゃないか！？
+es: Un momento, ¡¿esta no es la chica a la que mataron?!
+
+@12115 シンジ
+ja: 見つけた！！　これで、綾波さんを助けられるかもしれない！！
+es: ¡La encontré! ¡Con esto quizá pueda salvar a Ayanami!
+
+@12193 ケンスケ
+ja: 綾波を助ける？　どうなってんの？
+es: ¿Salvar a Ayanami? ¿De qué estás hablando?
+
+@12256 シンジ
+ja: とにかく、この画像は証拠としてもらっていくよ！
+es: ¡En todo caso, me llevo esta imagen como prueba!
+
+@12328 ケンスケ
+ja: 何言ってんだよ！　貴重なアオイ先生の写真を渡せるもんかよ！　そんな権利、オマエにはない！
+es: ¡¿Qué dices?! ¡¿Cómo te voy a dar una foto tan valiosa de la profesora Aoi?! ¡No tienes ningún derecho!
+
+@12404 シンジ
+ja: あるよ！　その証拠にコレがある！
+es: ¡Sí lo tengo! ¡Y aquí está la prueba!
+
+@12539 ケンスケ
+ja: そ、それは……！　幻のネルフ手帳！
+es: ¡E-eso es...! ¡La legendaria identificación de NERV!
+
+@12588 シンジ
+ja: 苦情はネルフまでどうぞ！
+es: ¡Las quejas, a NERV, por favor!
+
+@12917 ミサト
+ja: ♪証言よ、審判に勝て！　どうもでした～
+es: ¡Testimoniooo, conviértete en victoriaaa! ¡Gracias, muchas gracias!
+
+@13006 キール
+ja: たっぷりフルコーラスを聞いてしまったが、この歌が本件とどう関係するというのだ……
+es: Al final escuchamos la canción completa, pero ¿qué relación tiene con el presente caso...?
+
+@13095 ミサト
+ja: ふ、ふふっ……それは、審判の過程で明らかになるわ……
+es: Je, jeje... Eso quedará claro en el transcurso del juicio...
+
+@13170 カヲル
+ja: ミサトさん……憐れですね……そんな見え透いたウソで、時間稼ぎをするのはあなたの価値を下げるだけですよ？
+es: Misato... Qué lástima me da... Ganar tiempo con una mentira tan evidente no hace más que rebajar su valor, ¿sabe?
+
+@13270 ミサト
+ja: あたしの価値なんていくら下がったっていいわ！　この審判で勝てさえすれば安いものよ！　むしろおつりが来るわね！
+es: ¡Mi valor puede bajar todo lo que quiera! ¡Con tal de ganar este juicio, me sale barato! ¡Hasta me sobra cambio!
+
+@13373 レイ
+ja: …………
+es: ...
+
+@13426 ミサト
+ja: それはともかく、ちょっとだけ私の話を聞いてください。ある日、お隣のスミスさんちの庭に大きなクマが……
+es: Dejando eso de lado, escuchen un momento lo que les voy a contar. Un día, en el jardín de los Smith, los vecinos de al lado, apareció un oso enorme...
+
+@13592 シンジ
+ja: あとは、死徒に襲われたネルフ隊員さんに、この写真を見せて、裏が取れれば、綾波さんを救えるはずだ。病院へ行かなきゃ……
+es: Ahora solo falta mostrarle esta foto al guardia de NERV al que atacó el Ángel. Si él lo confirma, podré salvar a Ayanami. Tengo que ir al hospital...

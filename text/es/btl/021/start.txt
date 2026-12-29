@@ -1,0 +1,3 @@
+@1990 [help]
+ja: 駅前にいる弐号機のもとへ向かえ！
+es: ¡Ve hasta la Unidad 02, frente a la estación!

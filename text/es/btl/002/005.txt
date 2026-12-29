@@ -1,0 +1,3 @@
+@66 [radio]
+ja: 目標は完全に沈黙しました！
+es: ¡El objetivo quedó en completo silencio!

@@ -1,0 +1,3 @@
+@1545 [help]
+ja: 死徒を踏み潰せ！
+es: ¡Aplasta al Ángel!

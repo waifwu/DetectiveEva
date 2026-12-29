@@ -7,8 +7,8 @@ import { afterEach, test } from 'node:test';
 import { READY } from '../engine/battle/fight.mjs';
 import { ADVANCES } from '../engine/latin.mjs';
 import { textWidth } from '../engine/letters.mjs';
-import { useEnglish } from '../engine/translation.mjs';
-import { readEnglish } from '../text/english.mjs';
+import { useTexts } from '../engine/translation.mjs';
+import { readTexts } from '../text/texts.mjs';
 import { readUnits } from '../text/units.mjs';
 import { signsOf } from '../web/pad-keys.mjs';
 import { lineOf } from '../web/windows/hud/controls-line.mjs';
@@ -23,8 +23,8 @@ import { listScripts, readScript } from './files.mjs';
 
 const FIGHTS = [...READY];
 const OTHERS = DEVICES.filter((device) => device !== 'gamepad');
-const english = readEnglish();
-const LANGUAGES = [['English', english], ['Japanese', null]];
+const english = readTexts('en');
+const LANGUAGES = [['English', english], ['Spanish', readTexts('es')], ['Japanese', null]];
 
 /** A button of a PlayStation, and a stick for who hasn't any. */
 const ITS_BUTTONS = /[□△○×✕]|[LRＬＲ][12１２]/;
@@ -35,7 +35,7 @@ const talks = listScripts('btl').flatMap((path) => readUnits(readScript(path)).f
 const said = [...new Set([...talks, ...Object.keys(english.words)])];
 const namesItsPad = (text) => ITS_BUTTONS.test(text) || ITS_STICKS.test(text);
 
-afterEach(() => useEnglish(null));
+afterEach(() => useTexts(null));
 
 async function openFight({ device = 'keys', ...options } = {}) {
   let drawn = [];
@@ -58,11 +58,11 @@ async function openFight({ device = 'keys', ...options } = {}) {
   return { page, fight, hud, now, windowsOf, texts, line };
 }
 
-test('no text of a fight asks for a button that is not there, in either language', () => {
+test('no text of a fight asks for a button that is not there, in any language', () => {
   const asking = said.filter(namesItsPad);
   assert.ok(asking.length >= 20, `${asking.length} texts`);
   for (const [language, words] of LANGUAGES) {
-    useEnglish(words);
+    useTexts(words);
     for (const device of OTHERS) {
       for (const source of asking) {
         const text = wordingOf(source, device);
@@ -89,7 +89,7 @@ test('every text in other words is one of the game, and with a PlayStation gamep
 
 test('the texts in other words have room where they are shown', async () => {
   for (const [language, words] of LANGUAGES) {
-    useEnglish(words);
+    useTexts(words);
     for (const device of OTHERS) {
       for (const source of Object.keys(WORDINGS)) {
         const lines = wordingOf(source, device)?.split('/') ?? [];
@@ -104,7 +104,7 @@ test('the texts in other words have room where they are shown', async () => {
 
 test('the help in the pause says it with what the player has', async () => {
   const help = 'Ｌ２ボタン・Ｒ２ボタンで「つかむ」/触手を引き抜いて助けろ！'.split('/');
-  useEnglish(english);
+  useTexts(english);
   const read = {};
   for (const device of DEVICES) {
     const page = await makeDesk();
@@ -120,7 +120,7 @@ test('the help in the pause says it with what the player has', async () => {
 });
 
 test('a line of the radio and a big text name our keys, and all their letters come', async () => {
-  useEnglish(english);
+  useTexts(english);
   const { page, fight, windowsOf, texts, now } = await openFight({ id: 2, kinds: ['Talk'] });
   const { talk } = fight;
   talk.call(1);
@@ -144,7 +144,7 @@ test('a line of the radio and a big text name our keys, and all their letters co
 
 test('every fight has its controls in one line at the lower edge of the picture', async () => {
   for (const [language, words] of LANGUAGES) {
-    useEnglish(words);
+    useTexts(words);
     for (const id of FIGHTS) {
       for (const device of ['keys', 'gamepad', 'xbox']) {
         const { line } = await openFight({ id, device, kinds: [] });
@@ -162,7 +162,7 @@ test('every fight has its controls in one line at the lower edge of the picture'
 });
 
 test('the line names the controls that the list in the pause has', () => {
-  useEnglish(english);
+  useTexts(english);
   for (const id of FIGHTS.filter((n) => n !== 4)) {
     const listed = controlsOf(id, 'keys').map(({ control }) => control);
     for (const { control } of lineOf(fakeFight({ id }), 'keys')) assert.ok(listed.includes(control), `fight ${id}: ${control}`);
@@ -170,7 +170,7 @@ test('the line names the controls that the list in the pause has', () => {
 });
 
 test('the line is there only while the player can do something', async () => {
-  useEnglish(english);
+  useTexts(english);
   const { page, fight, line, now } = await openFight({ kinds: [] });
   const read = () => {
     page.run(2);
@@ -195,7 +195,7 @@ test('the line is there only while the player can do something', async () => {
 });
 
 test('the line follows what the controls do at the moment', () => {
-  useEnglish(english);
+  useTexts(english);
   const bowling = { way: 0, limit: 100, isAiming: false };
   const fight = fakeFight({ id: 11, kinds: [], bowling });
   const read = (device = 'keys') => lineOf(fight, device).map(({ control, does }) => `${control} ${does}`).join(', ');

@@ -1,0 +1,83 @@
+@172 リツコ
+ja: 目標、完全に沈黙
+es: El blanco guarda silencio total.
+
+@236 シンジ
+ja: はぁ……はぁ……はぁ……
+es: Ah... Ah... Ah...
+
+@279 マヤ
+ja: 参号機、シンクロ率低下。パイロット、気絶しましたが命に別状はありません
+es: La tasa de sincronización de la Unidad 03 está bajando. El piloto se desmayó, pero su vida no corre peligro.
+
+@416 アスカ
+ja: やったわね、シンジ！
+es: ¡Lo lograste, Shinji!
+
+@458 シンジ
+ja: …………ふう
+es: ...Uf.
+
+@545 カヲル
+ja: シンジ君。キミの前には不可能犯罪などという言葉は意味をなさないようだね。キミはまさに人類の希望だよ。そして、ボクの……
+es: Shinji, parece que ante ti las palabras "crimen imposible" pierden todo sentido. Eres de verdad la esperanza de la humanidad. Y también mi...
+
+@795 シンジ
+ja: トウジ……ごめん
+es: Toji... Perdóname.
+
+@890 ミサト
+ja: シンジ君。あなたは友達を守ったのよ。胸を張っていいわ
+es: Shinji, protegiste a tu amigo. Puedes estar orgulloso.
+
+@972 アスカ
+ja: あんた、やるときはやるじゃない！　今回は、誉めてあげるわ
+es: ¡Vaya, cuando hace falta sí que cumples! ¡Por esta vez, te felicito!
+
+@1032 シンジ
+ja: アスカ……ミサトさん……
+es: Asuka... Misato...
+
+@1076 ミサト
+ja: でもね、これだけは覚えておいて。自分の歯は、自分で守らなきゃならないの。そのために……
+es: Pero no olvides nunca una cosa: cada uno tiene que cuidar sus propios dientes. Y para eso...
+
+@1169 シンジ
+ja: そのために？
+es: ¿Para eso?
+
+@1207 ミサト
+ja: これよりエヴァ可動全機を対象に、臨時歯科検診を行います！　各搭乗員は、エントリープラグ内へ！
+es: ¡Ahora mismo haremos una revisión dental extraordinaria a todos los Evas operativos! ¡Pilotos, a sus Entry Plugs!
+
+@1284 シンジ・アスカ
+ja: えええええええ～っ！？
+es: ¡¿Quéééééé?!
+
+@1412 レイ
+ja: 名推理は、健康な歯から
+es: Las grandes deducciones empiezan por unos dientes sanos.
+
+@1550 キール
+ja: 事態は深刻と言えよう
+es: La situación puede calificarse de grave.
+
+@1623 委員Ｂ
+ja: 左様。多数のエヴァ量産機が大破し、参号機も碇の手に落ちた。被害は甚大だよ
+es: En efecto. Un gran número de Evas de producción en serie quedó destrozado, y la Unidad 03 cayó en manos de Ikari. Los daños son inmensos.
+
+@1722 委員Ａ
+ja: 我々が、どれだけ失ったのか見当もつかん
+es: Ni siquiera podemos calcular cuánto hemos perdido.
+
+@1804 委員Ｃ
+ja: これも碇の首に鈴を付けておかないからだ
+es: Esto ocurre por no haberle puesto un cascabel a Ikari.
+
+@1886 委員Ｄ
+ja: 鈴は付いている。ただ鳴らなかっただけだ
+es: El cascabel lo lleva. Simplemente, no sonó.
+
+@1937 キール
+ja: 鳴らない鈴に、意味はない。今度は、鈴に動いてもらおう
+es: Un cascabel que no suena no tiene sentido. Esta vez, haremos que el cascabel se mueva.

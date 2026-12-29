@@ -1,0 +1,55 @@
+@1593 [help]
+ja: 「□ボタン」でビルに音叉を当て/死徒の位置を確認し接近したら、/「×ボタン」の音叉を至近距離で/当てて死徒を実体化させろ！
+es: Pulsa □ para golpear un edificio con el/diapasón y localizar al Ángel. Acércate y pulsa/× para golpear el diapasón contra tu rodilla./¡Así se materializará el Ángel!
+
+@1985 [radio]
+ja: 繰り返しになるけど　もう一度説明するわ
+es: Ya te lo dije, pero te lo explico otra vez.
+
+@2080 [radio]
+ja: シンジくん　死徒が潜んでいそうな場所で
+es: Shinji, ve adonde creas que se esconde el Ángel
+
+@2152 [radio]
+ja: 音叉を叩くのよ
+es: y golpea el diapasón.
+
+@2179 [radio]
+ja: ビルでも何でも叩けるものは
+es: Puedes golpearlo contra un edificio
+
+@2245 [radio]
+ja: どんなものでも叩いて構わないから
+es: o contra cualquier otra cosa que encuentres.
+
+@2281 [radio]
+ja: 音叉から発生する干渉波が
+es: Las ondas de interferencia del diapasón
+
+@2346 [radio]
+ja: 死徒を実体化してくれるわ
+es: harán que el Ángel se materialice.
+
+@2378 [radio]
+ja: 実体化した死徒はレイが叩く
+es: Cuando se materialice, Rei lo atacará.
+
+@2439 [radio]
+ja: はい
+es: Sí.
+
+@2513 [radio]
+ja: シンジくん　レイの零号機の動きも考えながら
+es: Shinji, sin perder de vista a la Unidad 00 de Rei,
+
+@2611 [radio]
+ja: 死徒を探し出すのよ！
+es: ¡encuentra al Ángel!
+
+@2655 [radio]
+ja: はい
+es: Sí.
+
+@2715 [radio]
+ja: 　　　□ボタンでビルに音叉を当てる/　　　×ボタンでひざに音叉を当てる//ビルに当てた干渉波では死徒を実体化させる/ことはできないが位置を確認することができる//死徒に接近し至近距離でひざに音叉を当てて/死徒を実体化させることで零号機が攻撃する
+es: □ para golpear un edificio con el diapasón/× para golpear el diapasón contra tu rodilla//Golpear un edificio revela dónde está el Ángel,/pero no hace que se materialice.//Acércate y golpea el diapasón contra tu rodilla./El Ángel se materializará y la Unidad 00 podrá atacar.

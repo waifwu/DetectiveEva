@@ -1,0 +1,231 @@
+@492 シンジ
+ja: （静かだ……誰もいない）
+es: (Qué silencio... No hay nadie.)
+
+@574 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+
+@617 シンジ
+ja: わかりました
+es: Entendido.
+
+@693 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+es: (¿Y si voy al lugar donde encontré a Aoi?)
+
+@782 シンジ
+ja: 誰かいませんか！
+es: ¡¿Hay alguien ahí?!
+
+@828 シンジ
+ja: （……反応なしっと）
+es: (...Nadie contesta.)
+
+@908 シンジ
+ja: （静かだ……人の気配もない）
+es: (Qué silencio... No se siente ni un alma.)
+
+@1048 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@1153 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@1401 シンジ
+ja: 実験というのは、具体的にどういった内容のものなんですか？
+es: ¿En qué consisten exactamente esos experimentos?
+
+@1475 カエデ
+ja: 基本的にはペーパーテストみたいなものをやるだけです
+es: Básicamente, solo hace algo parecido a un examen escrito.
+
+@1546 シンジ
+ja: テスト？
+es: ¿Un examen?
+
+@1596 カエデ
+ja: 世界の未解決事件そのもの。マルドゥック式テストとほとんど同じ内容だと思うけど
+es: Casos reales de todo el mundo que siguen sin resolver. Creo que es prácticamente igual que la prueba Marduk.
+
+@1680 シンジ
+ja: あのテストか……でも、なんでそのせいで具合が悪くなったりするんですか？
+es: Ah, esa prueba... Pero ¿por qué iba a sentirse mal por eso?
+
+@1761 カエデ
+ja: 単に解けないのよ。でも彼女、絶対にギブアップしないから……
+es: Simplemente, no logra resolverlos. Pero ella nunca se da por vencida, así que...
+
+@1836 シンジ
+ja: なるほど……寝不足ですか
+es: Ya entiendo... No duerme lo suficiente.
+
+@1894 カエデ
+ja: そうなんです
+es: Exacto.
+
+@1976 シンジ
+ja: （あのテスト……そこまで難しかったか？）
+es: (Esa prueba... ¿De verdad era tan difícil?)
+
+@2084 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@2185 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@2305 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@2405 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@2506 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@2593 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@2690 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@2742
+ja: 会話
+es: Hablar
+
+@2886 シンジ
+ja: （特に目に付くものはないなぁ）
+es: (No hay nada que llame la atención.)
+
+@2990 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+es: (...Aquí no parece haber nadie. Tengo que encontrarlos pronto, o el Ángel...)
+
+@3086 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@3188 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+
+@3285 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
+es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más eficaz preguntarle a alguien.)
+
+@3406 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+
+@3571 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@3676 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@3802 シンジ
+ja: （カエデさんに話を聞いてみよう）
+es: (Voy a hablar con Kaede.)
+
+@3888 シンジ
+ja: （綾波さんは体が丈夫じゃない。だけど、アオイさんを襲った彼女は健康そうだった……やっぱり、その時の彼女は死徒だと考えられるが、まだ断定は出来ない、か……）
+es: (Ayanami no tiene buena salud. Pero la que atacó a Aoi parecía sana... Es probable que en ese momento fuera el Ángel, como pensaba, aunque todavía no puedo asegurarlo...)
+
+@4040 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@4142 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@4214 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@4283 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@4374 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@4452 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@4563 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@4663 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@4764 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@4851 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@4948 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@5000
+ja: 調べる
+es: Examinar
+
+@5245 シンジ
+ja: 昨日の事件のこと、もう聞いても大丈夫ですか？
+es: ¿Ya está en condiciones de hablar de lo que pasó ayer?
+
+@5328 カエデ
+ja: 私とサツキは、街で発生した事件の現場で採取された、死徒の細胞を持って、理科室へ向かうところでした
+es: Satsuki y yo íbamos al laboratorio de ciencias con células del Ángel, recogidas en la escena del caso que hubo en la ciudad.
+
+@5424 シンジ
+ja: 分析はリツコさんの担当じゃないんですか？
+es: ¿Los análisis no son tarea de Ritsuko?
+
+@5476 カエデ
+ja: 調べるものが多かったので、アオイも同時に分析してたんです。でも、階段に差し掛かったとき、アオイの叫び声が聞こえて、急いで美術室のほうへ行ったんです
+es: Había mucho que examinar, así que Aoi también estaba haciendo análisis. Pero al llegar a la escalera la oímos gritar y corrimos hacia el aula de arte.
+
+@5596 シンジ
+ja: そこに、死徒がいた……
+es: Y ahí estaba el Ángel...
+
+@5655 カエデ
+ja: 死徒っていうか……綾波レイが立ってたんです。すでに、ナツコちゃんは床に倒れてて、アオイが襲われそうになってました。だから、私とサツキは綾波レイに体当たりを……その後のことは覚えていません……
+es: Más que el Ángel... la que estaba ahí de pie era Rei Ayanami. Natsuko ya estaba tirada en el suelo y Aoi estaba a punto de ser atacada. Por eso Satsuki y yo embestimos a Rei Ayanami... No recuerdo nada de lo que pasó después...
+
+@5782 シンジ
+ja: 犯人はおそらく、綾波さんのクローンになった死徒です。どんなささいなことでもいいです。気になったことはありませんでしたか？
+es: El culpable es probablemente el Ángel, convertido en un clon de Ayanami. ¿Notó algo que le llamara la atención? Cualquier detalle sirve, por pequeño que sea.
+
+@5874 カエデ
+ja: ……どうだったかしら？　ただ、とても元気そうだったって言うか……健康そうな感じがしたわね
+es: ...No sé qué decirte. Solo que se la veía muy llena de energía... O sea, parecía sana.
+
+@5950 シンジ
+ja: 健康そう？　いつもは違うんですか？
+es: ¿Sana? ¿Normalmente no lo parece?
+
+@6015 カエデ
+ja: レイは、ネルフ本部で色々な実験の被験者となってるの。だから、けっこう具合が悪そうにしてることが多いの……気のせいかしらね？
+es: Rei es sujeto de pruebas en varios experimentos del cuartel general de NERV. Por eso muchas veces tiene mala cara... ¿Serán imaginaciones mías?

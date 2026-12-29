@@ -1,0 +1,223 @@
+@845 シンジ
+ja: ……よかった。ボク、消えてないみたいだ
+es: ...Qué alivio. Parece que no desaparecí.
+
+@895 レイ
+ja: そうね
+es: Eso parece.
+
+@951 アスカ
+ja: ちぇっ……このレーンが死徒だっていう線はハズレみたいね
+es: Rayos... Parece que la teoría de que esta pista es el Ángel no dio en el blanco.
+
+@1025 シンジ
+ja: 『ちぇっ』って……ひどいよ、アスカ……
+es: ¿Cómo que "rayos"? Qué mala eres, Asuka...
+
+@1222 国分寺
+ja: えと……捜査は終わりですか？　このレーン、異常なしですか？
+es: Eh... ¿Ya terminó la investigación? ¿La pista no tiene nada raro?
+
+@1298 アスカ
+ja: 異常ないとは言い切れないけど、とりあえずの調査は終了よ。後片付けよろしく
+es: No puedo asegurar que no tenga nada raro, pero por ahora terminamos. Encárguese de recoger todo.
+
+@1366 国分寺
+ja: ……はい
+es: ...Sí.
+
+@1438 アスカ
+ja: いったん、ロビーに行くわ。仕切り直しよ
+es: Volvamos un momento al vestíbulo. Hay que empezar de nuevo.
+
+@1527 レイ
+ja: どう仕切り直すの？
+es: ¿Cómo vamos a empezar de nuevo?
+
+@1583 アスカ
+ja: それをこれから考えるんでしょう！？　行くわよ！
+es: ¡¿No ves que eso es lo que vamos a pensar ahora?! ¡Andando!
+
+@1846 レイ
+ja: ……で、どう仕切り直すの？
+es: ...Bueno, ¿y cómo vamos a empezar de nuevo?
+
+@1912 アスカ
+ja: うるさいわね！　今、考えてるんだから……
+es: ¡Qué pesada! ¡Lo estoy pensando!
+
+@1985 シンジ
+ja: でも、問題の第１０レーンでボウリングをしてみても、何も起こらなかったわけだし
+es: Pero jugamos a los bolos en la famosa pista 10 y no pasó nada.
+
+@2141 アスカ
+ja: 何！？
+es: ¡¿Qué?!
+
+@2191 シンジ
+ja: ネルフシーバーが反応してる！？
+es: ¡¿El transceptor de NERV está reaccionando?!
+
+@2252 レイ
+ja: 近いわね……というか、死徒の反応は……まさに今ここで出ている
+es: Está cerca... Mejor dicho, la reacción del Ángel... viene de aquí mismo, ahora.
+
+@2314 アスカ
+ja: なんですってぇ！？
+es: ¡¿Qué dices?!
+
+@2438 アスカ
+ja: 何！？　死徒が出たの！？
+es: ¡¿Qué?! ¡¿Apareció el Ángel?!
+
+@2496 レイ
+ja: 違うわ。外
+es: No. Afuera.
+
+@2548 アスカ
+ja: え？
+es: ¿Eh?
+
+@3910 アスカ
+ja: 塔が１本増えてる！？
+es: ¡¿Hay una torre más?!
+
+@3994 シンジ
+ja: ホントだ……
+es: Es verdad...
+
+@4074 カヲル
+ja: この９本目の『塔』はさっきここでパターン青が検出されたのとほぼ同時に現れた。今回の一連の事件と、この『新吉祥寺ボウル』が関係あるという、何よりの証拠だと思わないかい？　シンジくん？　いや、もっとはっきり言えば、このボウリング場自体が死徒なんだ
+es: Esta novena "torre" apareció casi al mismo tiempo que se detectó aquí el patrón azul. ¿No crees que es la mejor prueba de que los incidentes y la Bolera Nuevo Kichijoji están relacionados, Shinji? No, seré más claro: la bolera misma es el Ángel.
+
+@4276 シンジ
+ja: い、いや、それは……どうかな
+es: N-no, bueno, eso... no sé yo.
+
+@4343 カヲル
+ja: 死徒と戦うには、常に迅速な対応が必要とされる。これ以上無用な犠牲を出さないためには、このボウリング場を破壊するのが１番早い
+es: Para luchar contra los Ángeles hay que actuar siempre con rapidez. Si queremos evitar más sacrificios inútiles, lo más rápido es destruir esta bolera.
+
+@4457 シンジ
+ja: 破壊！？
+es: ¡¿Destruirla?!
+
+@4514 カヲル
+ja: シンジくん、君ならわかってくれるよね？
+es: Tú sí me entiendes, ¿verdad, Shinji?
+
+@4586 シンジ
+ja: わからない！　ボクにはわからないよ！　カヲルくん！　このボウリング場の中には、トウジたちがいるかもしれないんだよ！？
+es: ¡No! ¡No te entiendo, Kaworu! ¡¿No ves que Toji y los demás podrían estar dentro de la bolera?!
+
+@4697 アスカ
+ja: そ、そうよ！　無用な犠牲を避けるっていうんなら、まず行方不明になった連中を見つけてからにしなさい！
+es: ¡E-es cierto! ¡Si quieres evitar sacrificios inútiles, primero hay que encontrar a los desaparecidos!
+
+@4799 シンジ
+ja: アスカの言うとおりだと思う。それに……いくらなんでも、このボウリング場そのものが死徒、っていうことはないんじゃないかな
+es: Creo que Asuka tiene razón. Además... no me parece posible que la bolera entera sea el Ángel.
+
+@4911 カヲル
+ja: へえ？　それじゃ、シンジくん。君には、死徒の正体がわかってるのかい？
+es: ¿Ah, sí? Entonces, Shinji, ¿tú ya sabes quién es el Ángel en realidad?
+
+@4998 シンジ
+ja: そ、それは……た、たぶん、わかってると思う……
+es: B-bueno... C-creo que sí... más o menos...
+
+@5095 アスカ
+ja: ちょっと、バカシンジ！　ホントにわかってるの？
+es: ¡Oye, Shinji idiota! ¿De verdad lo sabes?
+
+@5178 シンジ
+ja: じ、実は、まだ、はっきりとは……
+es: L-la verdad es que todavía no lo tengo claro...
+
+@5254 アスカ
+ja: アンタ、ほんとにバカぁ！？
+es: ¡¿De verdad eres idiota o qué?!
+
+@5320 カヲル
+ja: 何をもめているのかな？　死徒はどこにいるんだい？　シンジくん？
+es: ¿Qué discuten? ¿Dónde está el Ángel, Shinji?
+
+@5425 シンジ
+ja: え？　え、えーと……い、今までの手がかりを考えると……死徒はたぶん……
+es: ¿Eh? P-pues... S-según los indicios que tenemos, el Ángel quizá...
+
+@5492 カヲル
+ja: たぶん？
+es: ¿Quizá?
+
+@5685 シンジ
+ja: ここの店長が……死徒なのかも知れない
+es: Quizá el Ángel sea... el gerente de la bolera.
+
+@5780 レイ
+ja: あの国分寺とかいう人？
+es: ¿El hombre ese, Kokubunji?
+
+@5847 アスカ
+ja: そっか！　あいつ、最初から怪しいと思ってたのよね！
+es: ¡Claro! ¡A mí ese tipo me pareció sospechoso desde el principio!
+
+@5928 カヲル
+ja: なるほど。彼ならば、最初の失踪事件のときから、ずっとここにいたわけだからね
+es: Ya veo. Él ha estado aquí todo el tiempo, desde la primera desaparición.
+
+@6043 シンジ
+ja: そういうことなんだ。死徒でないにしても、彼は何かを隠しているかも知れない。とにかく、もう１度国分寺さんに話を聞いてみたいんだ。いいだろう？　カヲルくん
+es: Exacto. Y aunque no sea el Ángel, puede que esconda algo. En todo caso, quiero volver a hablar con Kokubunji. ¿Te parece bien, Kaworu?
+
+@6174 カヲル
+ja: わかったよ。だけど、手短にお願いしたいね
+es: De acuerdo. Pero te pido que seas breve.
+
+@6250 アスカ
+ja: あいつは店の中にいるはずよ！　今度こそしょっ引いてやる！
+es: ¡Tiene que estar dentro del local! ¡Esta vez me lo llevo arrestado!
+
+@6403 シンジ
+ja: 死徒はボールに化けてるんじゃ……ないかな？
+es: ¿Y si el Ángel... se hace pasar por una bola?
+
+@6502 カヲル
+ja: ボールが死徒だって？　シンジくんの発想はユニークだね
+es: ¿Una bola, el Ángel? Qué ideas tan originales tienes, Shinji.
+
+@6583 レイ
+ja: でも、ボールなら、失踪事件のどの現場にもあったはずよ
+es: Pero bolas había en todos los lugares donde desapareció alguien.
+
+@6665 カヲル
+ja: ふむ……
+es: Mmm...
+
+@6724 レイ
+ja: もっとも、失踪した人たちが同じボールをつかったのかどうか、そもそもボールを使ったのかどうかはわからないけど
+es: Aunque no sabemos si los desaparecidos usaron la misma bola. Ni siquiera si usaron alguna.
+
+@6833 シンジ
+ja: ……それもそうだね
+es: ...También es cierto.
+
+@6898 アスカ
+ja: 何をぐちゃぐちゃ言ってんのよ！　ボールが死徒のはずないじゃない！　怪しいのは、あの国分寺って店長よ！
+es: ¡¿Qué tanto murmuran?! ¡Una bola no puede ser el Ángel! ¡El sospechoso es ese gerente, Kokubunji!
+
+@7026 カヲル
+ja: ほぉ……
+es: Oh...
+
+@7086 アスカ
+ja: バカシンジは放っておいて、この私があいつをとっ捕まえて正体を暴いてやるわ！　それでどう、査察官さん！？
+es: ¡Dejemos al idiota de Shinji! ¡Yo misma atraparé a ese tipo y lo desenmascararé! ¡¿Qué te parece, señor inspector?!
+
+@7171 カヲル
+ja: ……いいだろう。多少の時間はある。その間にできるものなら、やってみたまえ
+es: ...Está bien. Tenemos algo de tiempo. Si eres capaz de hacerlo en ese rato, adelante.
+
+@7263 アスカ
+ja: やってやるわよ！　ファースト！　バカシンジ！　私について来なさい！
+es: ¡Claro que lo haré! ¡Primera! ¡Shinji idiota! ¡Síganme!

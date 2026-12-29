@@ -1,0 +1,91 @@
+@611 客Ａ
+ja: 中学生の３人連れ？　……そういえば、いたような気もするけど……覚えてないなあ
+es: ¿Tres chicos de secundaria juntos? ...Ahora que lo dices, puede que estuvieran por aquí, pero... no me acuerdo.
+
+@732 アスカ
+ja: どうみても宣伝効果あるじゃない！　張り紙無いのは忘れただけで、やっぱりあの店長の仕業よ！
+es: ¡Se mire por donde se mire, es publicidad! ¡El cartel no está porque se le olvidó, pero esto es cosa de ese gerente!
+
+@846 レイ
+ja: じゃあ、取調べする？　無駄だと思うけど
+es: Entonces, ¿lo interrogamos? Aunque creo que sería inútil.
+
+@954 アスカ
+ja: ファースト、あんたケンカ売ってるわけ？！
+es: ¡¿Estás buscando pelea, Primera?!
+
+@1065 シンジ
+ja: まあまあ、今は店長よりもトウジ達を探すのが先だよ
+es: Calma, calma. Ahora, antes que el gerente, hay que encontrar a Toji y los otros.
+
+@1156
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1207
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1258
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1338 シンジ
+ja: とりあえず、青葉さんたちに報告しなくちゃ
+es: Primero hay que informarles a Aoba y los demás.
+
+@1398 レイ
+ja: そうね。第１０レーンにいるはずよ
+es: Sí. Deben de estar en la pista 10.
+
+@1475
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1553 シンジ
+ja: （店長さん、ここにはいないみたいだ……）
+es: (Parece que el gerente no está aquí...)
+
+@1591 シンジ
+ja: （さっきまでいたのに、どこいったんだろう？）
+es: (Si estaba hace un momento... ¿Adónde habrá ido?)
+
+@1655
+ja: 会話
+es: Hablar
+
+@1783 シンジ
+ja: （大勢の人が楽しそうにボウリングをしているのが見える……アスカの言う通り宣伝効果あったのかな）
+es: (Hay muchísima gente divirtiéndose con los bolos... ¿Habrá sido buena publicidad, como dijo Asuka?)
+
+@1891
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1942
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1993
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@2071 シンジ
+ja: （お客が減った様子はないな……）
+es: (No parece que haya menos clientes...)
+
+@2126 シンジ
+ja: （っていうか、さらに増えてる気が……）
+es: (Más bien, creo que hay todavía más...)
+
+@2206
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@2283 シンジ
+ja: （店長さんは……いないな。トイレにでも行ってるのかな？）
+es: (El gerente... no está. ¿Habrá ido al baño?)
+
+@2353
+ja: 調べる
+es: Examinar

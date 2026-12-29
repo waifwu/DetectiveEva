@@ -1,6 +1,6 @@
 @1593 [help]
 ja: 「□ボタン」でビルに音叉を当て/死徒の位置を確認し接近したら、/「×ボタン」の音叉を至近距離で/当てて死徒を実体化させろ！
-en: Press □ to strike the fork on a building and/find the Angel's position. When you're right/next to it, press × to strike the fork/and make the Angel materialize!
+en: Press □ to strike a building with the tuning/fork and locate the Angel. Get close, then/press × to strike the fork against your knee/and make the Angel materialize!
 
 @1985 [radio]
 ja: 繰り返しになるけど　もう一度説明するわ
@@ -52,4 +52,4 @@ en: Right.
 
 @2715 [radio]
 ja: 　　　□ボタンでビルに音叉を当てる/　　　×ボタンでひざに音叉を当てる//ビルに当てた干渉波では死徒を実体化させる/ことはできないが位置を確認することができる//死徒に接近し至近距離でひざに音叉を当てて/死徒を実体化させることで零号機が攻撃する
-en: □ to strike the tuning fork on a building/× to strike the tuning fork on your knee//Striking a building won't make the Angel/materialize, but it does reveal its position.//Get right by the Angel, then strike your knee/to make it materialize so Unit-00 can attack.
+en: □ to strike a building with the tuning fork/× to strike the fork against your knee//Hitting a building reveals the Angel's position/but won't make it materialize.//Get close and tap the fork against your knee./The Angel will materialize so Unit-00 can attack.

@@ -1,0 +1,91 @@
+@978 アスカ
+ja: バカシンジ……
+es: Shinji idiota...
+
+@1072 レイ
+ja: アスカ……
+es: Asuka...
+
+@1109 アスカ
+ja: ファースト？　何よ。何の用！？
+es: ¿Primera? ¿Qué pasa? ¡¿Qué quieres?!
+
+@1140 レイ
+ja: 碇君のこと、心配？
+es: ¿Estás preocupada por Ikari?
+
+@1177 アスカ
+ja: 何よ！　いきなり何言うのよ！　知らないわよ！　あんなバカシンジのことなんか！
+es: ¡¿Qué?! ¡¿A qué viene eso de repente?! ¡Yo qué sé! ¡Qué me importa a mí el idiota de Shinji!
+
+@1247 レイ
+ja: …………
+es: ...
+
+@1268 アスカ
+ja: そ、そりゃ……心配じゃないこともないわよ……だけど……でも、あいつ何日も部屋に閉じこもったままで、出てくる気配もないなんて……何考えてるのよ！
+es: B-bueno... No es que no esté preocupada... Pero... es que lleva días encerrado en su cuarto y no da señales de querer salir... ¡¿En qué está pensando?!
+
+@1418 ケンスケ
+ja: 少しは私の気持ちもわかってよね……私が、どんなにこの胸を痛めているか……んもう！知らないっ！　バカシンジ！　
+es: Podrías pensar un poco en lo que siento yo... Si supieras cuánto me duele el corazón por ti... ¡Ay, ya no me importa! ¡Shinji idiota!
+
+@1531 トウジ
+ja: おおっ！　ええで、ケンスケ！　アスカの揺れる乙女心が、よーあらわれとる！　グッジョブや！
+es: ¡Oooh! ¡Muy bien, Kensuke! ¡Te salió clavadito el corazón de doncella enamorada de Asuka! ¡Buen trabajo!
+
+@1607 アスカ
+ja: ちょ……ちょっと！　何よアンタたち！　変なセリフで勝手にアフレコしないでよ！
+es: ¡O-oigan! ¡¿Qué les pasa a ustedes?! ¡¿Quién les dio permiso para doblarme con diálogos raros?!
+
+@1686 ヒカリ
+ja: アスカ。そんなに心配しなくても大丈夫よ。碇君、きっとすぐに元気になるわ
+es: Asuka, no hace falta que te preocupes tanto. Seguro que Ikari se recupera pronto.
+
+@1738 トウジ
+ja: せやな。ああ見えて、碇は強いからな。なんたって、ワシらを何度も救ってくれた、名探偵や
+es: Eso mismo. Aunque no lo parezca, Ikari es fuerte. Por algo es el gran detective que nos salvó el pellejo tantas veces.
+
+@1797 アスカ
+ja: 名探偵……か
+es: El gran detective... ¿eh?
+
+@1820 ヒカリ
+ja: そうよ。きっと今にも、あの教室のドアをガラッと開けて碇君が……
+es: Claro que sí. Seguro que en cualquier momento se abre esa puerta del aula y entra Ikari...
+
+@1930 シンジ
+ja: …………し、失礼します
+es: ...C-con permiso...
+
+@2024 シンジ
+ja: …………
+es: ...
+
+@2115 トウジ
+ja: おう！　センセ！　遅かったやないか！
+es: ¡Eh, maestro! ¡Sí que tardaste!
+
+@2166 ケンスケ
+ja: おっす！　碇！
+es: ¡Qué tal, Ikari!
+
+@2205 ヒカリ
+ja: 碇君、おはよう！
+es: ¡Buenos días, Ikari!
+
+@2255 レイ
+ja: ……おはよう
+es: ...Buenos días.
+
+@2293 アスカ
+ja: グーテンモーゲン！　バカシンジ！
+es: ¡Guten Morgen, Shinji idiota!
+
+@2354 シンジ
+ja: みんな……
+es: Amigos...
+
+@2480 シンジ
+ja: おはよう！
+es: ¡Buenos días!

@@ -1,0 +1,3 @@
+@2454 [help]
+ja: Ｌ２ボタン・Ｒ２ボタンでつかんでから/□ボタンで「投げる」ことができます
+es: Agarra con L2 o R2/y presiona □ para lanzar.

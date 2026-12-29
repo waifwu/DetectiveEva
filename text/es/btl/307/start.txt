@@ -1,0 +1,227 @@
+@1095 [subtitle]
+ja: おっそいわね！　何やってんのよ！
+es: ¡Qué lento! ¡¿Qué estás haciendo?!
+
+@1277 [subtitle]
+ja: 早く抜いてっ！
+es: ¡Sácame ya!
+
+@1628 [subtitle]
+ja: ちょ、ちょっと待って……
+es: E-espera un poco...
+
+@1885 [subtitle]
+ja: あ、バ、バカッ！　そんなに動かしたら……
+es: ¡Ah, i-idiota! Si me mueves tanto...
+
+@2008 [subtitle]
+ja: ああっ！　あ、あ、あああああ～っ！
+es: ¡Ah! ¡A-a-aaaaah!
+
+@2053 [subtitle]
+ja: 目が回るぅ～っ！
+es: ¡Me mareooo!
+
+@2131 [subtitle]
+ja: ア、アスカっ！　そんなに暴れたら……
+es: ¡A-Asuka! Si te sacudes tanto...
+
+@2229 [subtitle]
+ja: ひっこぬけないよ！
+es: ¡no puedo sacarte!
+
+@2691 [subtitle]
+ja: ん、んんんっ！
+es: ¡N-nnnngh!
+
+@2887 [subtitle]
+ja: よいしょっ！
+es: ¡Ahí va!
+
+@3025 [subtitle]
+ja: わ、わ、うわわっ！
+es: ¡U-u-uaaah!
+
+@4077 [subtitle]
+ja: バカシンジ！　いつまで倒れてんのよ！
+es: ¡Shinji idiota! ¡¿Hasta cuándo vas a estar tirado?!
+
+@4177 [subtitle]
+ja: 早く準備しなさいよ！
+es: ¡Prepárate de una vez!
+
+@4216 [subtitle]
+ja: わ、わかってるよ！
+es: ¡Y-ya sé!
+
+@4458 [subtitle]
+ja: え？　ど、どういうこと！？
+es: ¿Eh? ¡¿Q-qué significa esto?!
+
+@5020 [subtitle]
+ja: 似合うじゃないか、アスカ！
+es: ¡Te queda muy bien, Asuka!
+
+@5115 [subtitle]
+ja: 今回の作戦には、まさにピッタリだ
+es: Perfecto para esta operación.
+
+@5161 [subtitle]
+ja: あ～～ん！　いやぁぁぁ～ッ！！
+es: ¡Aaay! ¡Nooooo!
+
+@5256 [subtitle]
+ja: なによ、コレ～～ッ！！
+es: ¡¿Qué es estooo?!
+
+@5297 [subtitle]
+ja: ポジトロンハンマーを装着したエヴァ弐号機を使って
+es: Con la Unidad 02 equipada con el Martillo de Positrones
+
+@5410 [subtitle]
+ja: ボウリングをやるのさ！
+es: ¡vamos a jugar a los bolos!
+
+@6186 [subtitle]
+ja: ちょっとシンジ！　私と代わって！
+es: ¡Oye, Shinji! ¡Cámbiame el lugar!
+
+@6294 [subtitle]
+ja: なんだよ
+es: ¿Cómo?
+
+@6372 [subtitle]
+ja: 自分がやるって言ったんじゃないか！
+es: ¡Si fuiste tú la que dijo que lo haría!
+
+@6419 [subtitle]
+ja: アスカ
+es: Asuka,
+
+@6509 [subtitle]
+ja: それは弐号機専用のアタッチメントなんだ
+es: ese accesorio es exclusivo de la Unidad 02.
+
+@6556 [subtitle]
+ja: 君にしかできない
+es: Solo tú puedes hacerlo.
+
+@6662 [subtitle]
+ja: そ、そんなぁ～加持さんまでぇ～！
+es: ¡N-no! ¡Kaji, tú también!
+
+@6774 [subtitle]
+ja: って、まさか
+es: Un momento, no me digan que...
+
+@6807 [subtitle]
+ja: このオシリのとこにある穴、これって……
+es: este agujero que tengo en el trasero es...
+
+@6856 [subtitle]
+ja: 君の想像通りさ
+es: Es lo que te imaginas.
+
+@6937 [subtitle]
+ja: そこに指を入れてつかむんだ
+es: Ahí se meten los dedos para agarrarte.
+
+@7051 [subtitle]
+ja: やっぱり～！！
+es: ¡Lo sabía!
+
+@7133 [subtitle]
+ja: で、弐号機を投げるのって……
+es: Y quien va a lanzar la Unidad 02 es...
+
+@7179 [subtitle]
+ja: 初号機……ということになるな
+es: La Unidad 01... Así es.
+
+@7667 [subtitle]
+ja: いやあぁぁぁぁぁ～ッ！！
+es: ¡Nooooooo!
+
+@7944 [subtitle]
+ja: もう一度、段取りを確認するわよ？
+es: Repasemos otra vez los pasos.
+
+@8138 [subtitle]
+ja: 作戦開始と同時に
+es: En cuanto empiece la operación,
+
+@8173 [subtitle]
+ja: 初号機が死徒の中央部をねらって
+es: la Unidad 01 apuntará al centro del Ángel,
+
+@8216 [subtitle]
+ja: ポジトロンハンマーを叩き込み
+es: le estampará el Martillo de Positrones
+
+@8258 [subtitle]
+ja: １０本全てに同時にダメージを与えるの
+es: y dañará a la vez las 10 torres.
+
+@8304 [subtitle]
+ja: ポジトロンハンマーと弐号機の耐用回数は２回
+es: El martillo y la Unidad 02 solo aguantan 2 tiros.
+
+@8353 [subtitle]
+ja: ２回以内に１０本の塔すべてを倒すのよ
+es: En esos 2 tiros hay que derribar las 10 torres.
+
+@8399 [subtitle]
+ja: ２人とも、大丈夫？
+es: ¿Están bien los dos?
+
+@8438 [subtitle]
+ja: 大丈夫です
+es: Estoy bien.
+
+@8558 [subtitle]
+ja: こっちも……大丈夫よ。一応ね
+es: Yo también... estoy bien. Más o menos.
+
+@8641 [subtitle]
+ja: 作戦開始まで、あと３分
+es: Faltan 3 minutos para el inicio de la operación.
+
+@8731 [subtitle]
+ja: カウントダウン、開始します
+es: Comienza la cuenta regresiva.
+
+@8981 [subtitle]
+ja: い、行くよ……アスカ
+es: A-ahí voy... Asuka.
+
+@9478 [subtitle]
+ja: ちょっとシンジ
+es: Oye, Shinji.
+
+@9564 [subtitle]
+ja: 今、エッチなこと考えたでしょ？
+es: Acabas de pensar en algo pervertido, ¿verdad?
+
+@9611 [subtitle]
+ja: なんだよそれ？
+es: ¿De qué hablas?
+
+@9767 [subtitle]
+ja: 穴の中で指を動かしたりしたら
+es: Si mueves los dedos dentro del agujero,
+
+@9860 [subtitle]
+ja: 承知しないんだからね！
+es: ¡no te lo perdono!
+
+@9905 [subtitle]
+ja: わ、わかってるよ
+es: Y-ya sé.
+
+@10034 [subtitle]
+ja: あ～ん、どうして私がこんな目に～～
+es: Aaay... ¿Por qué tiene que pasarme esto a mí?
+
+@10190 [subtitle]
+ja: ナカヤマ作戦、スタートです
+es: Comienza la Operación Nakayama.

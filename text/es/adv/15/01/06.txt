@@ -1,0 +1,75 @@
+@212 シンジ
+ja: 父さん……
+es: Padre...
+
+@276 碇の声
+ja: 必要だから呼んだまでだ
+es: Te llamé porque te necesito. Nada más.
+
+@321 碇の声
+ja: やるなら早くしろ。でなければ、帰れ
+es: Si vas a hacerlo, hazlo ya. Si no, vete.
+
+@372 碇の声
+ja: ……キレイごとだけでは、ヒトは生きては行けんよ
+es: ...El hombre no puede vivir solo de palabras bonitas.
+
+@429 碇の声
+ja: 問題ない
+es: No hay problema.
+
+@467 碇の声
+ja: おまえには失望した……
+es: Me has decepcionado...
+
+@539 碇の声
+ja: おまえを信じている
+es: Confío en ti.
+
+@582 シンジ
+ja: ズルイよ……
+es: No es justo...
+
+@620 碇
+ja: よくやったな、シンジ
+es: Bien hecho, Shinji.
+
+@664 シンジ
+ja: 最後にそんなこと言うなんて……嫌いになれないよ……
+es: Decirme algo así justo al final... Ahora no puedo odiarte...
+
+@723 シンジ
+ja: やっと、エヴァに乗る理由がわかったのに……もっと父さんと一緒にいたかったのに……どうして……
+es: Por fin había entendido por qué subo al Eva... Quería estar más tiempo contigo, padre... ¿Por qué...?
+
+@803 シンジ
+ja: セカンドインパクトって何なの……？　人類補完計画って何なの……？　エヴァって何なんだよ……エヴァって……
+es: ¿Qué es el Segundo Impacto...? ¿Qué es el Proyecto de Complementación Humana...? ¿Y qué es el Eva...? El Eva...
+
+@889 シンジ
+ja: ボクが乗ってないのに……どうしてエヴァが動くんだよ……それとも、無意識のうちにボクが……だから、あんな夢を……
+es: Si yo no iba dentro... ¿por qué se movió el Eva...? ¿O lo hice yo, sin darme cuenta...? ¿Por eso tuve ese sueño...?
+
+@1001 シンジ
+ja: ボクは、ホントウにエヴァに乗らなかったのかな……確かめなきゃ……父さん、また後で……
+es: ¿De verdad no subí al Eva...? Tengo que comprobarlo... Padre, volveré después...
+
+@1392 シンジ
+ja: 答えてよ……父さん。僕が父さんを殺したの……？
+es: Respóndeme... padre. ¿Yo te maté...?
+
+@1457
+ja: 会話
+es: Hablar
+
+@1586 シンジ
+ja: （室内はひんやりとしている）
+es: (La sala está helada.)
+
+@1618 シンジ
+ja: （狭く、寒く、苦しい）
+es: (Es estrecha, fría y asfixiante.)
+
+@1671
+ja: 調べる
+es: Examinar

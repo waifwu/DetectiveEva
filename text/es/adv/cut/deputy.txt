@@ -1,0 +1,95 @@
+@116 日向
+ja: ゼーレが本格的に動き始めたようだけど、大丈夫なのかい、シンジ君
+es: Parece que SEELE empezó a moverse en serio. ¿Estarás bien, Shinji?
+
+@166 シンジ
+ja: ミサトさんのお父さんが犯人……
+es: El padre de Misato, el culpable...
+
+@200 シンジ
+ja: まだ、何とも言えませんよ。情報が少なすぎます
+es: Todavía no puedo decir nada. Hay muy poca información.
+
+@241 シンジ
+ja: 碇ゲンドウを殺す理由を持っている人間は、多方面に多く存在するみたいですから……
+es: Al parecer, hay mucha gente, en muchos ámbitos, con razones para matar a Gendo Ikari...
+
+@323 冬月
+ja: それは君の父が優秀すぎたからだよ
+es: Eso es porque tu padre era demasiado brillante.
+
+@405 日向
+ja: 副司令！
+es: ¡Subcomandante!
+
+@427 冬月
+ja: 任務以外で話すのは始めてだったか、碇シンジ君？
+es: ¿Es la primera vez que hablamos de algo que no sea el trabajo, Shinji Ikari?
+
+@493 シンジ
+ja: そうかもしれません
+es: Puede que sí.
+
+@544 冬月
+ja: 天才は敵を作る。碇はその言葉に当てはまる男だった
+es: Los genios se hacen enemigos. Ikari era el vivo ejemplo de eso.
+
+@586 冬月
+ja: それだけに組織の内、もちろん外にも敵は多かった
+es: Por eso tenía muchos enemigos, dentro de la organización y, desde luego, también fuera.
+
+@651 冬月
+ja: 今までこうならなかったのが不思議なくらいだ
+es: Lo extraño es que esto no haya pasado antes.
+
+@691 シンジ
+ja: 大勢から恨みを買っていた、と言うことですか
+es: ¿Quiere decir que mucha gente le guardaba rencor?
+
+@754 冬月
+ja: 恨みではない
+es: Rencor, no.
+
+@778 冬月
+ja: 近いもので言えば、妬みや羨み。そこから派生する敵視
+es: Se parecía más a la envidia y a los celos. Y a la hostilidad que nace de ellos.
+
+@845 冬月
+ja: 人間、何か攻撃対象があった方が生きやすいからな
+es: Al ser humano le resulta más fácil vivir cuando tiene a quién atacar.
+
+@910 冬月
+ja: 碇は、その恰好の的だったわけだ
+es: E Ikari era el blanco ideal.
+
+@944 シンジ
+ja: 損な役回りですね
+es: Le tocó un papel muy ingrato.
+
+@994 冬月
+ja: どう考えてもな
+es: Se mire como se mire.
+
+@1019 冬月
+ja: だが、それがあいつの仕事だった。日本……いや、世界の憎まれ役だな
+es: Pero ese era su trabajo. Ser el hombre más odiado de Japón... no, del mundo entero.
+
+@1093 冬月
+ja: 君は、碇のことが嫌いだったかね？
+es: Y tú, ¿odiabas a Ikari?
+
+@1152 シンジ
+ja: ……わかりません
+es: ...No lo sé.
+
+@1202 冬月
+ja: 眠ったあいつと会えば、何か分かるかもしれん
+es: Quizá entiendas algo cuando lo veas, ahora que descansa.
+
+@1265 冬月
+ja: 碇に、会ってやってくれ。あいつも、それを望んでいるだろう
+es: Ve a ver a Ikari. Estoy seguro de que él también lo desea.
+
+@1312 シンジ
+ja: ……はい
+es: ...Sí.

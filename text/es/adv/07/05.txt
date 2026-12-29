@@ -1,0 +1,179 @@
+@540 カヲル
+ja: どうやら、今回もキミの推理が正しかったようだね。キミの観察力と分析能力は、敬意に値するよ
+es: Parece que esta vez también acertaste en tu deducción. Tu capacidad de observación y de análisis merece todo mi respeto.
+
+@655 シンジ
+ja: い、いや……そんなことは……っていうか、ホントにこの事件、これで終わりなのかな……
+es: N-no... No es para tanto... Pero ¿de verdad este caso se termina así...?
+
+@747 カヲル
+ja: どういうことだい？
+es: ¿A qué te refieres?
+
+@808 シンジ
+ja: いや、まだ少しひっかかることがあって……たとえば、最初の事件の時、伍号機はなぜ途中で殺人をやめたのか……とか
+es: Es que todavía hay cosas que no me cuadran... Por ejemplo, ¿por qué la Unidad 05 dejó de matar a la mitad en el primer incidente...?
+
+@974 アスカ
+ja: あいたたた……
+es: Ay, ay, ay...
+
+@1053 シンジ
+ja: あ。ごめんね、アスカ。大丈夫だった？
+es: Ah. Perdóname, Asuka. ¿Estás bien?
+
+@1143 アスカ
+ja: 大丈夫じゃないわよ！　あんた、もう少し上手く死徒を退治できなかったの！？
+es: ¡Claro que no estoy bien! ¡¿No podías acabar con el Ángel con un poco más de cuidado?!
+
+@1230 レイ
+ja: でも碇くんがいなかったら、あなたは死んでいた
+es: Pero sin Ikari estarías muerta.
+
+@1304 アスカ
+ja: な、何よ！　ファースト！　いつでもバカシンジの味方ばっかり！　あんたたち、マジでデキてるんじゃないの！？
+es: ¡¿Q-qué dices, Primera?! ¡Siempre te pones de parte del idiota de Shinji! ¡¿No será que de verdad hay algo entre ustedes?!
+
+@1407 レイ
+ja: 違うわ
+es: No.
+
+@1490 ミサト
+ja: はいはーい、あんたたちー。いつまでも青春してないで、さっさとお仕事済ませちゃいなさーい！
+es: ¡A veeer, chicos! ¡Dejen los dramas de juventud para después y terminen el trabajo!
+
+@1601 アスカ
+ja: わ、わかったわよ……
+es: Y-ya entendí...
+
+@1688 ミサト
+ja: ケガのないように、気を付けて作業するのよ？　事件は解決したけど、家に帰るまでが捜査ですからね～
+es: Trabajen con cuidado para no lastimarse, ¿eh? El caso está resuelto, ¡pero la investigación no termina hasta que uno llega a casa!
+
+@1787 アスカ
+ja: 遠足じゃないっての！
+es: ¡Que esto no es una excursión!
+
+@1891 シンジ
+ja: 本当に、解決したのかな……
+es: ¿De verdad estará resuelto...?
+
+@1936 シンジ
+ja: そうだよ、まだ気になることが……
+es: Claro, todavía hay cosas que me intrigan...
+
+@2342 シンジ
+ja: カヲル君には黙ってたけど、少なくとも四号機殺しの凶器は、伍号機の剣じゃない。参号機のナイフなんだ。それは一体、何を意味するのか……
+es: No se lo dije a Kaworu, pero al menos el arma que mató a la Unidad 04 no fue la espada de la Unidad 05, sino el cuchillo de la Unidad 03. ¿Qué significará eso...?
+
+@2441 シンジ
+ja: つまり、犯人は１人とは限らないってことか……？
+es: ¿O sea que puede haber más de un culpable...?
+
+@2586 シンジ
+ja: 伍号機は、なぜ殺されなきゃならなかったんだ？　しかも、素手で首を引きちぎられて……それに、その犯人は誰？
+es: ¿Por qué tuvieron que matar a la Unidad 05? Y encima, arrancándole la cabeza con las manos... Además, ¿quién lo hizo?
+
+@2672 シンジ
+ja: つまり、犯人は１人とは限らないってことか……？
+es: ¿O sea que puede haber más de un culpable...?
+
+@2800 シンジ
+ja: いや、やっぱり気のせいか
+es: No, serán imaginaciones mías.
+
+@2929 リツコ
+ja: ミサト、悪いけど、まだみんなを帰すわけにはいかないわ。もうひと仕事してもらわないと
+es: Misato, lo siento, pero todavía no podemos dejar que se vayan. Les queda un trabajo más.
+
+@3032 ミサト
+ja: あ、そっか
+es: Ah, es cierto.
+
+@3088 レイ
+ja: 仕事？
+es: ¿Trabajo?
+
+@3147 リツコ
+ja: １時間後に、量産機の補充が２機届くことになっているの。念のため、今夜いっぱい警備をお願い
+es: Dentro de 1 hora llegan 2 unidades de producción en serie de reemplazo. Por si acaso, quiero que hagan guardia toda la noche.
+
+@3265 アスカ
+ja: え～！？　私たちが！？
+es: ¡¿Quééé?! ¡¿Nosotros?!
+
+@3308 ミサト
+ja: まあ、そういわずに手伝ってよ。基地のほうも今、復旧作業で大変なんだから
+es: Vamos, no digas eso y ayúdennos. En la base también andan locos con las reparaciones.
+
+@3417 シンジ
+ja: わかりました。それじゃボクは……
+es: Entendido. Entonces yo...
+
+@3731 シンジ
+ja: ここで量産機が来るのを待ってればいいんですね？
+es: Basta con esperar aquí a que lleguen las unidades de producción en serie, ¿no?
+
+@3813 リツコ
+ja: そうよ。でも、待つまでもなさそう
+es: Sí. Aunque parece que no hará falta esperar.
+
+@3863 シンジ
+ja: え？
+es: ¿Eh?
+
+@5328 シンジ
+ja: もう少し、死徒の死体を調べてみたいんですが
+es: Quisiera examinar un poco más el cadáver del Ángel.
+
+@5424 カヲル
+ja: シンジ君は慎重だね。常に捜査に完全を期すその姿勢には、感服するしかないよ
+es: Qué prudente eres, Shinji. No puedo más que admirar esa forma tuya de investigar siempre a la perfección.
+
+@5536 シンジ
+ja: いや……ちょっと気になることがあって
+es: No... Es que hay algo que me intriga.
+
+@5634 リツコ
+ja: そう。それじゃ、レイとアスカは、ケイジへの機材搬入を手伝って
+es: Bien. Entonces, Rei y Asuka, ayuden a llevar el equipo a la Jaula.
+
+@5726 レイ
+ja: わかったわ
+es: Entendido.
+
+@5816 アスカ
+ja: はいはい。やればいいんでしょ
+es: Ya, ya. Lo hago y listo, ¿no?
+
+@5914 カヲル
+ja: ボクも手伝おう。シンジ君の捜査を妨げたくはないからね
+es: Yo también ayudaré. No quiero entorpecer la investigación de Shinji.
+
+@6018 シンジ
+ja: さて……何を見てみようか
+es: A ver... ¿Qué examino?
+
+@6242 シンジ
+ja: 量産機をケイジに入れる前に、もう１度参号機を調べてみたいんですが
+es: Antes de meter en la Jaula las unidades de producción en serie, quisiera volver a examinar la Unidad 03.
+
+@6333 リツコ
+ja: 参号機を？
+es: ¿La Unidad 03?
+
+@6413 カヲル
+ja: シンジ君。参号機とその搭乗者は死徒じゃないと言い出したのは、キミだったんじゃないのかい？
+es: Shinji, ¿no fuiste tú quien dijo que ni la Unidad 03 ni su piloto eran el Ángel?
+
+@6491 シンジ
+ja: うん。だけど、どうしても気になることがあって
+es: Sí. Pero hay algo que no me deja tranquilo.
+
+@6547 リツコ
+ja: わかったわ。それなら、私も行くわ
+es: De acuerdo. En ese caso, voy contigo.
+
+@6597 シンジ
+ja: はい、お願いします
+es: Sí, por favor.

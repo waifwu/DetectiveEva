@@ -1,0 +1,107 @@
+@477 シンジ
+ja: さっきも思ったけど……殺害現場にしては綺麗すぎるな。争った形跡もないし、まったく乱れた様子が見られない
+es: Ya lo pensé antes, pero... está demasiado limpio para ser la escena de un asesinato. No hay señales de lucha ni nada fuera de lugar.
+
+@565 捜査員Ａ
+ja: 今のところ、犯人を示す痕跡は見つかっていません
+es: Por el momento no se ha hallado ningún rastro que apunte al culpable.
+
+@624 シンジ
+ja: 死徒はどんな形態をとっているんだろう。この前の事件のときみたいに、人をコピーしているのか……それとも……
+es: ¿Qué forma tendrá el Ángel? ¿Estará copiando a una persona, como en el caso anterior... o quizá...?
+
+@713 捜査員Ａ
+ja: 現在、監視カメラを解析中です。わかり次第、連絡が入ります
+es: Se están analizando las imágenes de la cámara de seguridad. Nos avisarán en cuanto se sepa algo.
+
+@777 シンジ
+ja: カメラに死徒の姿が映っていればいいけど……
+es: Ojalá la cámara haya captado al Ángel...
+
+@929 シンジ
+ja: （部屋からは何も見つかっていない。しかも、争った形跡もない……）
+es: (En el aula no se encontró nada. Y tampoco hay señales de lucha...)
+
+@999 シンジ
+ja: （だけど、被害者は首の骨を折られて即死……状況が繋がってくれないなぁ）
+es: (Pero a la víctima le rompieron el cuello y murió en el acto... No logro que las piezas encajen.)
+
+@1072 シンジ
+ja: （腕力のある死徒とか……今の段階だと、そんな推理しかできないか……くそっ！）
+es: (Un Ángel con mucha fuerza en los brazos... Por ahora no puedo deducir más que eso... ¡Maldición!)
+
+@1229 シンジ
+ja: （情報が全然足りない……これじゃ推理どころじゃないな）
+es: (Me falta muchísima información... Así es imposible deducir nada.)
+
+@1424 シンジ
+ja: 蓋が開いたままだ。弾いてる最中に襲われたのかな
+es: La tapa sigue abierta. ¿Habrán atacado a la profesora mientras tocaba?
+
+@1484 捜査員Ａ
+ja: ピアノに目立った外傷はありませんが……
+es: El piano no presenta daños visibles, pero...
+
+@1557 シンジ
+ja: あれ？　この楽譜は……
+es: ¿Eh? Esta partitura...
+
+@1684 シンジ
+ja: やっぱり、委員長のだ。音楽室に忘れていった楽譜って、これのことだよな？
+es: Sí, es la de la delegada. La partitura que olvidó en el aula de música es esta, ¿no?
+
+@1772 シンジ
+ja: 譜面台に置いてあるってことは……もしかして、那智先生もこの曲を弾いてた……？
+es: Si está en el atril... ¿será que la profesora Nachi también tocaba esta pieza...?
+
+@1942 シンジ
+ja: （ピアノに外傷はない、か……蓋が開いていたってことは、先生はピアノを弾いてのかな？）
+es: (El piano no tiene daños... Si la tapa estaba abierta, ¿será que la profesora lo estaba tocando?)
+
+@2141 シンジ
+ja: 委員長が言ってた通り、本当に古いや……曲にも全然覚えがない。誰が作った曲なんだろう？
+es: Es muy vieja, tal como dijo la delegada... Y la pieza no me suena de nada. ¿Quién la habrá compuesto?
+
+@2239 シンジ
+ja: 持ち物に名前を書いておくなんて、律儀だな。それにこの書き込み……そっか、いつも間違える場所ってここなんだ……
+es: Hasta escribe su nombre en sus cosas, qué aplicada. Y esta anotación... Ah, claro, este es el lugar donde siempre se equivoca...
+
+@2455 ミサト
+ja: シンジ君、そっちの状況はどう？
+es: Shinji, ¿cómo va todo por ahí?
+
+@2504 シンジ
+ja: はい、大体のところは……
+es: Bien, ya vi casi todo...
+
+@2550 ミサト
+ja: そろそろ監視カメラの解析結果が出るわ。あたしとリツコは先に向かってるわね
+es: Pronto tendremos el resultado del análisis de la cámara de seguridad. Ritsuko y yo nos adelantamos.
+
+@2620 シンジ
+ja: わかりました
+es: De acuerdo.
+
+@3036 日向
+ja: 波長パターン青！　死徒出現！
+es: ¡Longitud de onda con patrón azul! ¡Apareció un Ángel!
+
+@3114 青葉
+ja: 場所は第壱中学校。またしても、学校全体が覆われています！
+es: El lugar es la Primera Escuela Secundaria. ¡Otra vez abarca toda la escuela!
+
+@3320 リツコ
+ja: なんですって？　またなの！？
+es: ¿Cómo dices? ¡¿Otra vez?!
+
+@3463 ミサト
+ja: シンジ君、聞こえた？　すぐに捜索して！
+es: Shinji, ¿oíste? ¡Empieza a buscar de inmediato!
+
+@3546 シンジ
+ja: はい！
+es: ¡Sí!
+
+@3627 ミサト
+ja: どうなってんのよ……もう
+es: Pero ¿qué está pasando...? Ay...

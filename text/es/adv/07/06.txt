@@ -1,0 +1,43 @@
+@1026 アスカ
+ja: ウソっ！　また……
+es: ¡No puede ser! Otra vez...
+
+@1091 ミサト
+ja: うかつだったわ……
+es: Qué descuido el nuestro...
+
+@1285 ミサト
+ja: 見ての通り、被害者は九号機と十号機。参号機は……またも重傷を負いつつ、生き延びてるわ
+es: Como ven, las víctimas son las Unidades 09 y 10. La Unidad 03... volvió a quedar gravemente herida, pero sobrevivió.
+
+@1383 シンジ
+ja: ……どうして？　どうしてこんなことが！？
+es: ...¿Por qué? ¡¿Por qué pasó esto?!
+
+@1459 リツコ
+ja: 基地の復旧作業で０時３０分から４０分の間、ケイジが無人になったわ。その隙を突かれたのよ
+es: Por las reparaciones de la base, la Jaula se quedó vacía entre las 0:30 y las 0:40. Aprovecharon ese descuido.
+
+@1558 アスカ
+ja: ケイジが無人って……なんでそんなことに
+es: ¿Que la Jaula se quedó vacía...? ¿Cómo pudo pasar algo así?
+
+@1609 リツコ
+ja: ネルフだって、人手が無尽蔵にあるわけじゃないわ。死徒の電磁波攻撃に加えて、昨夜の台風でも基地施設に大きな被害が出ていたのよ
+es: NERV tampoco tiene personal ilimitado. Además del ataque electromagnético del Ángel, el tifón de anoche causó grandes daños en las instalaciones.
+
+@1702 シンジ
+ja: それじゃ、目撃者もいないんですか？
+es: Entonces, ¿tampoco hay testigos?
+
+@1751 リツコ
+ja: そうね。もちろん、カメラも復旧してないわ
+es: No. Y, por supuesto, las cámaras siguen sin funcionar.
+
+@1827 カヲル
+ja: 破壊された死徒を過度に恐れるよりも、こちらの警備にボクたちをつけるべきでしたね
+es: En vez de temer tanto a un Ángel destruido, debió ponernos a vigilar aquí.
+
+@1898 ミサト
+ja: いまさら言っても仕方ないわ。とにかく、現場検証をはじめてちょうだい
+es: Ya no tiene caso lamentarse. Empiecen a examinar la escena.

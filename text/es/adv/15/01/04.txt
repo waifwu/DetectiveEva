@@ -1,0 +1,199 @@
+@680 シンジ
+ja: （……話すって、エヴァと？　何やってんだろ、僕は……）
+es: (...¿Hablar? ¿Con un Eva? Pero ¿qué estoy haciendo...?)
+
+@795 リツコ
+ja: エヴァの検査はしておきます。シンジ君は病院へいきなさい
+es: Nosotros nos encargaremos de examinar el Eva. Tú ve al hospital, Shinji.
+
+@864
+ja: 会話
+es: Hablar
+
+@993 シンジ
+ja: （現場……司令執務室に向かわないと）
+es: (La escena del crimen... Tengo que ir al despacho del comandante.)
+
+@1171 シンジ
+ja: （初号機の臀部に付着したコンクリの粉は、間違いなく執務室に散らばったその破片と材質が一致するだろう）
+es: (El polvo de concreto pegado a los glúteos de la Unidad 01 tiene que ser del mismo material que los fragmentos esparcidos por el despacho.)
+
+@1263
+ja: 調べる
+es: Examinar
+
+@1494 シンジ
+ja: ……これじゃない…………
+es: ...No es esto...
+
+@1644 シンジ
+ja: ……コンクリートのカケラだ……やっぱり……
+es: ...Trozos de concreto... Lo sabía...
+
+@1831 ミサト
+ja: まさかとは思ったけど……今回も、エヴァが凶器に使われたのね
+es: Esperaba equivocarme... Así que esta vez también usaron un Eva como arma.
+
+@1934 シンジ
+ja: ええ、父さんは、エヴァ初号機のオシリに敷かれて死んだみたいです……でも、ボクはエヴァを動かしてません
+es: Sí. Parece que mi padre murió aplastado bajo el trasero de la Unidad 01... Pero yo no moví el Eva.
+
+@2037 ミサト
+ja: ……加持君殺しの犯人が碇司令だと思ってたのに、その碇司令が同じ手口で殺されるなんて……一体、どうなってるの……？
+es: ...Creía que el comandante Ikari había matado a Kaji, y ahora lo matan a él de la misma manera... ¿Qué está pasando aquí...?
+
+@2125 シンジ
+ja: とぼけなくてもいいですよ、ミサトさん……
+es: No hace falta que disimule, Misato...
+
+@2193 ミサト
+ja: なに、とぼけるって？
+es: ¿Disimular? ¿De qué hablas?
+
+@2235 シンジ
+ja: 葛城博士が殺され、加持さんが殺され、そして今度は碇司令が殺された。葛城博士と、加持さんの件はともかく、今回の件について最も強い動機を持つ人物は２人います
+es: Mataron al doctor Katsuragi, mataron a Kaji y ahora, al comandante Ikari. Dejando de lado los dos primeros casos, en este hay dos personas con un motivo más fuerte que nadie.
+
+@2358 シンジ
+ja: ミサトさんとリツコさんです
+es: Usted y Ritsuko.
+
+@2418 シンジ
+ja: ミサトさんは、愛する人を２人も奪った碇ゲンドウへの復讐を
+es: Usted quería vengarse de Gendo Ikari, que le quitó a dos seres queridos.
+
+@2478 シンジ
+ja: リツコさんは、恥を忍んで愛人関係を告白したのに、救わんとした碇ゲンドウに全否定され、復讐を誓った
+es: Ritsuko se tragó la vergüenza y confesó que era su amante para salvarlo, pero Gendo Ikari lo negó todo. Entonces juró vengarse.
+
+@2558 シンジ
+ja: 思惑の合致した２人は、ダミーシステムによりエヴァ初号機を操縦し、碇ゲンドウを殺害した……
+es: Las dos querían lo mismo. Manejaron la Unidad 01 con el Sistema Dummy y asesinaron a Gendo Ikari...
+
+@2649 ミサト
+ja: ちょっと、何言ってんのよ！
+es: ¡Oye! ¡¿Qué estás diciendo?!
+
+@2694 シンジ
+ja: 客観的に状況を分析しただけです。少なくとも、ゼーレのやり方なら逮捕するのに十分な状況ですよ
+es: Solo analicé la situación con objetividad. Al menos para los métodos de SEELE, basta y sobra para una detención.
+
+@2786 ミサト
+ja: シンジ君、確かにあたしは碇司令が怪しいと思ってたし、今も思ってる。でも、疑いだけでヒトを殺すようなことはしない。神に誓ったっていいわ
+es: Shinji, es cierto que sospechaba del comandante Ikari, y todavía sospecho. Pero yo no mato a nadie por una simple sospecha. Te lo juro por Dios.
+
+@2903 シンジ
+ja: ……そうですよね。ミサトさんは人を殺したりしませんよね。ボクの推理が間違ってますよね
+es: ...Claro que no. Usted no mataría a nadie, ¿verdad? Mi deducción está equivocada, ¿verdad?
+
+@2993 ミサト
+ja: …………
+es: ...
+
+@3029 シンジ
+ja: でももういいや。ボクががんばっても褒めてくれる人はいないから……もう、どうでもいいや……
+es: Pero ya da lo mismo. Por más que me esfuerce, no queda nadie que me felicite... Ya nada me importa...
+
+@3126 リツコ
+ja: シンジ君……
+es: Shinji...
+
+@3226 カヲル
+ja: やあ、捜査かい。ご苦労様
+es: Hola. ¿Investigando? Buen trabajo.
+
+@3327 ミサト
+ja: あなた、ここで何をしてるの？
+es: ¿Qué haces tú aquí?
+
+@3373 カヲル
+ja: 犯人を確保したので、とりあえず伝えておこうと思ってね
+es: Detuvimos al culpable. Pensé que debía avisarles.
+
+@3452 ミサト
+ja: えっ、犯人を？　一体誰なの……？
+es: ¿Al culpable? ¿Quién es...?
+
+@3521 カヲル
+ja: キミたちも良く知っている人物さ……連れて来てくれるかい？
+es: Alguien a quien ustedes conocen muy bien... ¿Pueden traerlo?
+
+@3741 ミサト
+ja: うそ…………
+es: No puede ser...
+
+@3814 葛城博士
+ja: ミサト……！
+es: ¡Misato...!
+
+@3852 カヲル
+ja: 彼の名は葛城ヒデアキ
+es: Se llama Hideaki Katsuragi.
+
+@3918 シンジ
+ja: 葛城ヒデアキ……ミサトさんのお父さん……
+es: Hideaki Katsuragi... El padre de Misato...
+
+@3994 カヲル
+ja: そう、南極調査隊の隊長にして、１５年前に亡くなったはずの、葛城博士だよ
+es: Así es. El jefe de la expedición antártica, que supuestamente murió hace 15 años: el doctor Katsuragi.
+
+@4062 葛城博士
+ja: ミサト……ミサトなんだな……？
+es: Misato... Eres tú, Misato, ¿verdad...?
+
+@4109 ミサト
+ja: ほんとに……お父……さん……なの……？
+es: ¿De verdad... eres tú... papá...?
+
+@4172 葛城博士
+ja: 夢でも幽霊でもない、私だよ……ミサト……！
+es: No soy un sueño ni un fantasma. Soy yo... ¡Misato...!
+
+@4225 ミサト
+ja: ……生きてたのね……お父さん……
+es: ...Estabas vivo... papá...
+
+@4274 葛城博士
+ja: ミサト……！
+es: ¡Misato...!
+
+@4312 リツコ
+ja: でも、どうして葛城博士が碇司令殺害の犯人なの？　動機は？
+es: Pero ¿por qué el doctor Katsuragi sería el asesino del comandante Ikari? ¿Cuál es el motivo?
+
+@4372 カヲル
+ja: それは、そのうち明らかになると思いますよ
+es: Creo que eso se aclarará muy pronto.
+
+@4424 ミサト
+ja: お父さん……
+es: Papá...
+
+@4463 葛城博士
+ja: …………
+es: ...
+
+@4499 カヲル
+ja: ミサトさん、あなたにも聞きたいことがあります。任意同行ということでご一緒願えますか？
+es: Misato, también tengo preguntas para usted. ¿Podría acompañarnos, de forma voluntaria?
+
+@4573 ミサト
+ja: ……ええ……
+es: ...Sí...
+
+@4875 レイ
+ja: 碇君
+es: Ikari.
+
+@4930 シンジ
+ja: 何？
+es: ¿Qué pasa?
+
+@4963 レイ
+ja: 碇司令の検死が終わったわ。病院で会えるそうよ
+es: Terminó la autopsia del comandante Ikari. Dicen que puedes verlo en el hospital.
+
+@5033 シンジ
+ja: ありがとう。今、行くよ……
+es: Gracias. Ahora voy...

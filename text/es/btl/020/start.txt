@@ -1,0 +1,3 @@
+@706 [help]
+ja: Ｌ１ボタン・Ｒ１ボタンのターゲットで/乙号機を見失わないように戦え！
+es: ¡Fija al Tipo B con L1 o R1 y lucha/sin perderlo de vista!

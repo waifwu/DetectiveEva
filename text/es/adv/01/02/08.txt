@@ -1,0 +1,235 @@
+@190 シンジ
+ja: 誰かいませんか？　あっ
+es: ¿Hay alguien aquí? Ah...
+
+@304 ？？？
+ja: あ……
+es: Ah...
+
+@386 シンジ
+ja: あの、ここは危険ですよ。早く避難したほうが……
+es: Oye, este lugar es peligroso. Deberías ponerte a salvo cuanto antes...
+
+@447 ？？？
+ja: ……
+es: ...
+
+@554 シンジ
+ja: ご、ご協力どうも……気をつけて……
+es: G-gracias por tu colaboración... Ten cuidado...
+
+@661 シンジ
+ja: なんなんだろう、あの子……
+es: ¿Qué le pasará a esa chica...?
+
+@820 リツコ
+ja: シンジ君、さっきアオイが目を覚ましたとの報告があったわ
+es: Shinji, me informan que Aoi despertó hace un momento.
+
+@890 シンジ
+ja: 本当ですか？！
+es: ¡¿De verdad?!
+
+@920 リツコ
+ja: ええ、今は保健室にいるはずよ。何か聞けるかもしれないわ、すぐに向かって
+es: Sí, ahora debería estar en la enfermería. Tal vez pueda decirnos algo. Ve enseguida.
+
+@978 シンジ
+ja: 了解です
+es: Entendido.
+
+@1191 シンジ
+ja: （なんか妙にオドオドしている女子がいるな。ひょっとして昨日のことで何か知っているかも）
+es: (Hay una chica que está extrañamente nerviosa. Quizás sepa algo de lo de ayer.)
+
+@1989 シンジ
+ja: （静かだ……誰もいない）
+es: (Qué silencio... No hay nadie.)
+
+@2071 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+
+@2114 シンジ
+ja: わかりました
+es: Entendido.
+
+@2190 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+es: (¿Y si voy al lugar donde encontré a Aoi?)
+
+@2279 シンジ
+ja: （話すって言っても、さっきの子はもう行っちゃったし……）
+es: (¿Hablar? Pero si la chica de antes ya se fue...)
+
+@2377 シンジ
+ja: （静かだ……人の気配もない）
+es: (Qué silencio... No se siente ni un alma.)
+
+@2517 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@2622 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@2871 シンジ
+ja: （３時２５分……確かに僕が死体を確認した後の時間だ……でも、幽霊なんかいるのか？いや、主観に惑わされちゃダメだ。話にあった事実だけを見るんだ）
+es: (Las 3:25... Es después de la hora en que vi el cadáver, seguro... Pero ¿existen los fantasmas? No, no debo dejarme llevar por lo que yo crea. Tengo que fijarme solo en los hechos que me contó.)
+
+@3030 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@3131 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@3251 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@3351 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@3452 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@3539 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@3636 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@3688
+ja: 会話
+es: Hablar
+
+@3832 シンジ
+ja: （特に目に付くものはないなぁ）
+es: (No hay nada que llame la atención.)
+
+@3936 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+es: (...Aquí no parece haber nadie. Tengo que encontrarlos pronto, o el Ángel...)
+
+@4032 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@4134 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+
+@4250 シンジ
+ja: （さっきの子、ネルフの関係者だったのかな？）
+es: (¿Esa chica de antes sería alguien de NERV?)
+
+@4338 シンジ
+ja: （頭の中で何かが引っかかってる。なんだろう……）
+es: (Hay algo que me da vueltas en la cabeza. ¿Qué será...?)
+
+@4437 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+
+@4602 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@4707 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@4829 シンジ
+ja: （あの女の子に話を聞いてみよう）
+es: (Voy a hablar con esa chica.)
+
+@4899 シンジ
+ja: （冷静に話をまとめていこう）
+es: (Voy a ordenar con calma lo que me han contado.)
+
+@4988 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@5090 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@5162 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@5231 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@5322 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@5400 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@5511 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@5611 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@5712 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@5799 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@5896 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@5948
+ja: 調べる
+es: Examinar
+
+@6153 マリモ
+ja: 昨日、綾波さん……見なかった……でも
+es: Ayer, a Ayanami... no la vi... Pero...
+
+@6224 シンジ
+ja: でも？
+es: ¿Pero?
+
+@6259 マリモ
+ja: 学校の子が殺されたんでしょう……
+es: Mataron a una chica de la escuela, ¿no...?
+
+@6307 シンジ
+ja: ええ、この子なんですけど、見てもらえますか？
+es: Sí, a esta chica. ¿Podrías mirar la foto?
+
+@6391 マリモ
+ja: ええ、この子が……？　昨日見かけた気がする……皆が逃げているのと逆の方向に、無表情で何も考えてない感じで。印象的だったからたぶん間違いないと思うわ……でも写真と違って……肌は真っ白だったような？
+es: Sí. ¿Es ella...? Creo que la vi ayer... Iba en dirección contraria a todos los que huían, inexpresiva, como si no pensara en nada. Me impresionó, así que estoy casi segura... Pero, a diferencia de la foto... ¿no tenía la piel blanquísima?
+
+@6535 シンジ
+ja: ……場所と時刻を覚えてますか？
+es: ...¿Recuerdas dónde y a qué hora fue?
+
+@6582 マリモ
+ja: ごめんなさい良く覚えてないけど……場所は保健室前だったと思うわ
+es: Perdona, no me acuerdo muy bien... Pero creo que fue frente a la enfermería.
+
+@6630 シンジ
+ja: （みんなが逃げていた時って言うと……ボクが来る少し前だから、３時２０分から３０分の間くらいかな）
+es: (Cuando todos huían... Eso fue un poco antes de que yo llegara, así que sería entre las 3:20 y las 3:30, más o menos.)

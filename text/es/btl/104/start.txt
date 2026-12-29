@@ -1,0 +1,11 @@
+@727 [subtitle]
+ja: その声は……！
+es: ¡Esa voz es...!
+
+@922 [subtitle]
+ja: ボクは、ネルフの捜査官、碇シンジです！
+es: ¡Soy Shinji Ikari, investigador de NERV!
+
+@1364 [subtitle]
+ja: ネルフは被告、綾波レイの完全な無実を主張します！
+es: ¡NERV sostiene la total inocencia de la acusada, Rei Ayanami!

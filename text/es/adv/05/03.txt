@@ -1,0 +1,223 @@
+@311 ヒカリ証言１
+ja: あたし、帰り際に、音楽室に忘れ物をしてたのを思い出して、それを取りに行ったの
+es: Cuando ya me iba a casa, recordé que había olvidado algo en el aula de música y volví a buscarlo.
+
+@381 シンジ
+ja: 忘れ物？
+es: ¿Que habías olvidado algo?
+
+@437 ヒカリ証言２
+ja: ええ、楽譜なんだけど……放課後に少し練習したときに、そのまま置き忘れちゃったの
+es: Sí, una partitura... Practiqué un poco después de clases y la dejé allí olvidada.
+
+@508 ミサト
+ja: ずいぶん練習熱心なのね
+es: Le pones mucho empeño a la práctica, ¿eh?
+
+@571 ヒカリ証言３
+ja: そんな……いつも同じところで間違えちゃって
+es: Qué va... Siempre me equivoco en el mismo lugar.
+
+@624 シンジ
+ja: そういえば、確かに放課後、ピアノが聞こえてたな……
+es: Ahora que lo dices, sí, después de clases se oía un piano...
+
+@701 ヒカリ証言４
+ja: ごめんね、下手だったでしょ。鈴原なんかあたしがミスする度にからかうのよ。わざわざ練習中に見にきたりして
+es: Perdón, qué mal sonaba, ¿verdad? Suzuhara se burla de mí cada vez que fallo. Hasta va a propósito a verme practicar.
+
+@784 ミサト
+ja: ほ～お……青春じゃな～い
+es: Ajá... ¡Ay, la juventud!
+
+@828 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@866 レイ
+ja: ……それで、音楽室に着いたときには、もう？
+es: ...Y cuando llegaste al aula de música, ¿ya estaba...?
+
+@939 ヒカリ証言５
+ja: ええ……すごくやさしい先生だったのに……
+es: Sí... Y era una profesora tan amable...
+
+@1080 ヒカリ証言１
+ja: あたし、帰り際に、音楽室に忘れ物をしてたのを思い出して、それを取りに行ったの
+es: Cuando ya me iba a casa, recordé que había olvidado algo en el aula de música y volví a buscarlo.
+
+@1175 シンジ
+ja: それって、何時ごろ？
+es: ¿A qué hora fue eso?
+
+@1219 ヒカリ
+ja: しっかり時計を見てたわけじゃないけど……ほら、理科準備室の前で碇君に会ったじゃない？　あの後すぐに帰り支度をしてて、気づいたから……
+es: No es que mirara bien el reloj... Pero nos encontramos frente a la sala de preparación de ciencias, ¿recuerdas? Justo después me puse a recoger mis cosas para irme, y me di cuenta...
+
+@1319 シンジ
+ja: 大体、１７時３０分ころかな……
+es: Entonces, alrededor de las 17:30...
+
+@1368 ヒカリ
+ja: たぶん、それくらいだと思う
+es: Creo que más o menos a esa hora.
+
+@1486 ヒカリ証言２
+ja: ええ、楽譜なんだけど……放課後に少し練習したときに、そのまま置き忘れちゃったの
+es: Sí, una partitura... Practiqué un poco después de clases y la dejé allí olvidada.
+
+@1582 シンジ
+ja: そういえば、あんまり聞いたことのない曲だったけど……何ていう曲なの？
+es: Por cierto, esa pieza no me sonaba mucho... ¿Cómo se llama?
+
+@1650 ヒカリ
+ja: さあ……あの楽譜は、たまたま古本屋で見つけたものなの。かなり古ぼけてるし、無名の作曲家のものじゃないかしら？
+es: Quién sabe... Esa partitura la encontré por casualidad en una librería de segunda mano. Está muy gastada; quizá sea de algún compositor desconocido.
+
+@1808 ヒカリ証言３
+ja: そんな……いつも同じところで間違えちゃって
+es: Qué va... Siempre me equivoco en el mismo lugar.
+
+@1886 シンジ
+ja: そんなに難しい曲なの？
+es: ¿Tan difícil es esa pieza?
+
+@1931 ヒカリ
+ja: ううん、あたしが下手なだけ。ちょうど曲が転調する手前のところで、止まっちゃうのよね。だから、いつもそこで終わり
+es: No, es que yo toco mal. Siempre me detengo justo antes de que la pieza cambie de tonalidad. Por eso, siempre termino ahí.
+
+@2020 シンジ
+ja: じゃ、曲の最後までは弾けたことないんだ？
+es: Entonces, ¿nunca has podido tocarla hasta el final?
+
+@2074 ヒカリ
+ja: ええ……練習はしてるんだけど……
+es: No... Y eso que practico, pero...
+
+@2194 ヒカリ証言４
+ja: ごめんね、下手だったでしょ。鈴原なんかあたしがミスする度にからかうのよ。わざわざ練習中に見にきたりして
+es: Perdón, qué mal sonaba, ¿verdad? Suzuhara se burla de mí cada vez que fallo. Hasta va a propósito a verme practicar.
+
+@2302 シンジ
+ja: え？　いや、そんな、下手だなんて……
+es: ¿Eh? No, para nada, no tocas mal...
+
+@2377 ミサト
+ja: んーなことよりっ、わざわざ練習を見に来るなんて、やっぱあなたたち、デキてるワケ？
+es: ¡Eso qué importa! Si se toma la molestia de ir a verte practicar... ¿No será que ustedes dos son novios?
+
+@2451 ヒカリ
+ja: ち、違いますっ！　鈴原は単に、あたしのことをからかってるだけで！
+es: ¡N-No, para nada! ¡Suzuhara solo va para burlarse de mí!
+
+@2517 ミサト
+ja: んふふふ……若い、若い
+es: Ji, ji, ji... Ay, qué jóvenes son.
+
+@2562 シンジ
+ja: …………
+es: ...
+
+@2670 ヒカリ証言５
+ja: ええ……すごくやさしい先生だったのに……
+es: Sí... Y era una profesora tan amable...
+
+@2747 シンジ
+ja: 那智先生って、理科の先生だろ？　どうして音楽室に？
+es: La profesora Nachi es la de ciencias, ¿no? ¿Qué hacía en el aula de música?
+
+@2806 ヒカリ
+ja: キョウコ先生も趣味でピアノを弾いてたの。放課後たまに音楽室を使ってて、あたしも練習中によく会ったわ
+es: La profesora Kyoko también tocaba el piano, por afición. A veces usaba el aula de música después de clases, y me la encontraba a menudo cuando practicaba.
+
+@2889 シンジ
+ja: そうだったんだ……
+es: Conque era eso...
+
+@2932 ヒカリ
+ja: あたしよりずっと上手だった。時間のあるときは、何曲か聴かせてもらったりもしてたの……
+es: Tocaba mucho mejor que yo. Cuando tenía tiempo, hasta me dejaba escucharle algunas piezas...
+
+@3145 ミサト
+ja: こんなところかしらね。シンジ君、まだ聞きたいことはある？
+es: Creo que con esto basta. Shinji, ¿te queda algo por preguntar?
+
+@3313 シンジ
+ja: すみません、もう少しだけ……
+es: Perdón, solo un poco más...
+
+@3361 ミサト
+ja: なるべく手短にね
+es: Que sea lo más breve posible, ¿sí?
+
+@3482 シンジ
+ja: とりあえず、こんなところで……
+es: Por ahora, con esto basta...
+
+@3551 ミサト
+ja: そうね……じゃ、とりあえず彼女の身柄はこちらで預かりましょ。他にも何か出てくるかもしれないし
+es: Bien... Entonces, de momento, ella queda bajo nuestra custodia. Puede que surja algo más.
+
+@3652 ヒカリ
+ja: えっ……あの、家に帰れないんですか？
+es: ¿Eh...? Disculpe, ¿no puedo volver a casa?
+
+@3702 ミサト
+ja: んー、悪いけど、そういうことになるわね。大丈夫よ、別に取って食おうってワケじゃないから
+es: Mmm, lo siento, pero así es. Tranquila, que no te vamos a comer.
+
+@3790 ヒカリ
+ja: …………
+es: ...
+
+@3849 トウジ
+ja: ちょお、待ってください、姉さん。どうもキナ臭い話やないか
+es: Un momento, señorita. Este asunto me huele mal.
+
+@3909 シンジ
+ja: あの……黙ってた方がいいと思うよ……？
+es: Eh... Creo que es mejor que te quedes callado...
+
+@3960 トウジ
+ja: やかまし、お前が黙っとれ。大体、いいんちょは死体を発見しただけやろが。証言っちゅーものは今取った。それやったら、もうお役ゴメンになるはずやないか！
+es: ¡El que se calla eres tú! A ver, la delegada solo encontró el cuerpo, ¿no? Y ya le tomaron el testimonio. ¡Entonces ya no tienen por qué molestarla más!
+
+@4065 ミサト
+ja: そう簡単にはいかないのよ。お役所事情ってのがあってね
+es: No es tan fácil. Cosas de la burocracia, ¿sabes?
+
+@4123 トウジ
+ja: ……まさか、疑っとるんやないやろな、いいんちょのことを！？
+es: ...¡¿No estarán sospechando de la delegada?!
+
+@4184 ヒカリ
+ja: あ、あたし……何もしてません！！
+es: ¡Y-Yo... yo no hice nada!
+
+@4232 ミサト
+ja: あのねぇ……
+es: Ay, a ver...
+
+@4270 トウジ
+ja: いいんちょは潔白や！　人殺しなんかするようなヤツやない！　なんなら俺が証明したる
+es: ¡La delegada es inocente! ¡No es de las que andan matando gente! ¡Si hace falta, yo se lo demuestro!
+
+@4342 ヒカリ
+ja: 鈴原……
+es: Suzuhara...
+
+@4393 ミサト
+ja: ……青春もいいけど、時と場合を考えてほしいのよね……
+es: ...La juventud está muy bien, pero todo tiene su momento y su lugar...
+
+@4451 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@4490 ミサト
+ja: しょうがないわ。一応、カレの証言も聞きましょう。それで気が済むんならね
+es: Qué remedio. Escuchemos también su testimonio. Si con eso se queda tranquilo...
+
+@4557 トウジ
+ja: おう、やったるわ！
+es: ¡Claro que sí, allá voy!

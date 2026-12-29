@@ -1,0 +1,1023 @@
+@210 シンジ
+ja: この写真を見てください
+es: Mire esta foto, por favor.
+
+@434 シンジ
+ja: あなたを襲ったのは、この子に間違いありませんか？
+es: ¿Está seguro de que fue esta chica quien lo atacó?
+
+@495 ネルフ隊員
+ja: ……一瞬のことでしたから……でも、綾波レイではなく、この子だったと思います……
+es: ...Fue solo un instante... Pero creo que no era Rei Ayanami, sino esta chica...
+
+@580 シンジ
+ja: 思います、か……証言としては弱い。あの、他に何か覚えていませんか？　どんな些細なことでもいいんです
+es: Lo cree, ¿eh...? Es débil como testimonio. Disculpe, ¿no recuerda nada más? Cualquier detalle sirve, por pequeño que sea.
+
+@678 ネルフ隊員
+ja: ……ううん……うっ、アタマが割れるように痛い……！
+es: ...Mmm... ¡Ugh, la cabeza...! ¡Se me parte de dolor...!
+
+@734 看護士
+ja: すみませんが、これ以上のお話は……
+es: Lo siento, pero no puede seguir hablando...
+
+@797 シンジ
+ja: わかりました。協力ありがとうございました。お大事に
+es: Entiendo. Gracias por su colaboración. Que se mejore.
+
+@946 シンジ
+ja: あの……監視カメラの映像とかってないんですか？　綾波さんが病室を出入りしたことがわかるような……
+es: Disculpe... ¿no tendrá alguna grabación de las cámaras de seguridad? Algo donde se vea a Ayanami entrando o saliendo de su habitación...
+
+@1052 看護士
+ja: プライバシーの問題がありますから、そういうのは……
+es: Es una cuestión de privacidad, así que eso no...
+
+@1123 シンジ
+ja: そうですか……
+es: Ya veo...
+
+@1161 看護士
+ja: それより、彼女の持ち物、持っていっていただけませんか？　こちらで処分するわけにも行きませんし……
+es: Por cierto, ¿podría llevarse las pertenencias de ella? No podemos tirarlas sin más...
+
+@1258 シンジ
+ja: 持ち物……はあ……
+es: ¿Sus pertenencias...? Eh, bueno...
+
+@1390 シンジ
+ja: 何か手がかりはないかな……
+es: ¿No habrá alguna pista...?
+
+@1623 シンジ
+ja: 綾波さんの匂いがする……
+es: Huele a Ayanami...
+
+@1699 シンジ
+ja: ……って、そういう問題じゃない。このケガ……こんなケガをしたのに、まだ犯人を追いかけようとしてたなんて……
+es: ...Bueno, eso no viene al caso. Estas heridas... Pensar que, herida así, todavía quería perseguir al culpable...
+
+@1882 シンジ
+ja: こここここれは……見ちゃダメだ、見ちゃダメだ見ちゃダメだ見ちゃダメだ……でも、捜査なんだ、こ、これは……
+es: E-e-e-esto es... No debo mirar, no debo mirar, no debo mirar, no debo mirar... Pero es una investigación, a-así que esto...
+
+@1987 シンジ
+ja: …………
+es: ...
+
+@2148 シンジ
+ja: 父さんの写真だ……どうして、こんなもの持ってるんだろ……
+es: Es una foto de mi padre... ¿Por qué tendrá algo así...?
+
+@2333 シンジ
+ja: このメガネ……綾波さんのものにしてはずいぶんおっさんクサイな……
+es: Estas gafas... Para ser de Ayanami, son muy de señor mayor...
+
+@2440 シンジ
+ja: ず、ずいぶん度の強いメガネだな。目が悪いのかな……メガネといえば、アオイさんはメガネなしで書類が読めるのかな……
+es: V-vaya, qué graduación tan fuerte. ¿Tendrá mala vista...? Hablando de gafas, ¿podrá Aoi leer documentos sin las suyas...?
+
+@2736 シンジ
+ja: それにしても……彼女のケガ、やっぱり歩けるような状態じゃないよ……ん？　ケガ……！？
+es: Aun así... con esas heridas, Ayanami no estaba en condiciones de caminar... ¿Eh? ¡¿Heridas...?!
+
+@2855 シンジ
+ja: ケガ……そうか、監視カメラに映った綾波さんは……！！
+es: Las heridas... ¡Claro! ¡La Ayanami que captó la cámara de seguridad...!
+
+@3083 ミサト
+ja: そしたらスミスのやつ、こういったんですよ。『おいおい、それはウチのワイフだよ！』
+es: Y entonces Smith dice: "¡Oye, oye, esa es mi esposa!"
+
+@3188 ミサト
+ja: あ、あの……面白くなかったかしら？
+es: E-eh... ¿No les pareció gracioso?
+
+@3278 キール
+ja: 当たり前だ！　我々をバカにする気か！　これ以上歌も寒いジョークも必要ない！　さあ、証明してみせろ！　綾波レイの無実を！
+es: ¡Por supuesto que no! ¡¿Nos toma por tontos?! ¡No necesitamos más canciones ni chistes sin gracia! ¡Vamos, demuéstrelo! ¡Demuestre la inocencia de Rei Ayanami!
+
+@3385 ミサト
+ja: ……それは……
+es: ...Bueno, eso...
+
+@3440 キール
+ja: できんというのならば、審判はここまでとし、結審する
+es: Si no puede, el juicio termina aquí y se dictará sentencia.
+
+@3513 ミサト
+ja: そ、その前に、もうひとつお話が……
+es: A-antes de eso, tengo otra historia...
+
+@3598 キール
+ja: やめろと言っているのだ！
+es: ¡Le he dicho que basta!
+
+@3675 ミサト
+ja: ……くっ
+es: ...Agh.
+
+@3769 レイ
+ja: …………
+es: ...
+
+@3821 カヲル
+ja: ミサトさん。あなたの努力には、心から敬意を表しますよ。でも、ここまでのようですね。キール委員長、審判を！
+es: Misato, le expreso mi más sincero respeto por su esfuerzo. Pero parece que hasta aquí ha llegado. ¡Presidente Keel, el veredicto!
+
+@3921 キール
+ja: うむ……では、審判を下す。被告、綾波レイは……死徒……
+es: Mmm... Entonces, dictaré el veredicto. La acusada, Rei Ayanami, es... un Ángel...
+
+@4012 シンジ
+ja: 異議あり！
+es: ¡Protesto!
+
+@4800 シンジ
+ja: 繰り返します。ネルフは被告、綾波レイの完全な無実を主張します！
+es: Repito: ¡NERV sostiene la completa inocencia de la acusada, Rei Ayanami!
+
+@5016 キール
+ja: よかろう。そこまで言うからには、確たる証拠があるのだろうな？
+es: Muy bien. Si se atreve a afirmar tal cosa, será porque tiene pruebas sólidas, ¿no es así?
+
+@5141 シンジ
+ja: あります
+es: Las tengo.
+
+@5193 キール
+ja: ならば、証明してみせるが良い。改めて審判を始めよう。ゼーレ代表、渚カヲル、始めよ
+es: Entonces, demuéstrelo. Que se inicie de nuevo el juicio. Kaworu Nagisa, representante de SEELE, comienza.
+
+@5305 カヲル
+ja: はい……
+es: Sí...
+
+@5457 カヲル
+ja: 碇シンジ君、いきなりだけど、ボクはキミの主張を全面的に否定する。今回の事件は、２つの殺人事件からなっている
+es: Shinji Ikari, perdona la brusquedad, pero rechazo por completo tu afirmación. Este caso se compone de dos asesinatos.
+
+@5541 カヲル
+ja: 昨日の午後、吉祥寺区で発生した第１の事件。被害者は、殺害された１年Ａ組の香椎ユキと多数の警察官
+es: El primer caso ocurrió ayer por la tarde en el distrito de Kichijoji. Las víctimas son Yuki Kashii, de la clase 1-A, que fue asesinada, y numerosos policías.
+
+@5619 カヲル
+ja: 第壱中学の美術室前で起こった第２の事件。被害者は加古ナツコと、軽傷を負ったネルフ隊員３名
+es: El segundo caso se produjo frente al aula de arte de la Primera Escuela Secundaria. Las víctimas son Natsuko Kako y tres guardias de NERV, que sufrieron heridas leves.
+
+@5694 カヲル
+ja: 事件の犯人は謎の生命体・死徒だ。自在に姿を変化させる死徒だが、第２の事件では、犯行の様子をネルフの隊員たちが目撃し、監視カメラにも記録されている
+es: El culpable es el Ángel, una forma de vida misteriosa. Puede cambiar de apariencia a voluntad, pero en el segundo caso los guardias de NERV presenciaron el crimen, y la cámara de seguridad también lo grabó.
+
+@5843 カヲル
+ja: そう、そしてその死徒とは……ご覧の通り、被告・綾波レイに他なりません！
+es: Y ese Ángel, como pueden ver, ¡no es otro que la acusada, Rei Ayanami!
+
+@5957 レイ
+ja: …………
+es: ...
+
+@6010 カヲル
+ja: これは、いわば『現行犯』なのです
+es: Fue sorprendida, por así decirlo, "en flagrante delito".
+
+@6105 シンジ
+ja: 確かに、ボクを含め、多くの人々が『死徒』の犯行を目撃しました。しかし、それは『綾波さん』ではありません
+es: Es cierto que mucha gente, incluido yo, vio al "Ángel" cometer el crimen. Pero no era "Ayanami".
+
+@6235 キール
+ja: キミは、渚カヲルの説明を聞いていなかったのかね？
+es: ¿Acaso no escuchó la explicación de Kaworu Nagisa?
+
+@6308 シンジ
+ja: 聞いていました。だから、訂正したんです。ボクたちが見たのは『死徒』であって、そこにいる本物の綾波さんではないと！
+es: La escuché. Por eso la corrijo. ¡Lo que vimos fue al "Ángel", no a la verdadera Ayanami, que está ahí!
+
+@6413 カヲル
+ja: 本物の綾波レイ……？
+es: ¿La verdadera Rei Ayanami...?
+
+@6472 シンジ
+ja: 本物の綾波さんは、その時、病院にいました
+es: La verdadera Ayanami estaba en el hospital en ese momento.
+
+@6541 カヲル
+ja: アリバイはない
+es: No tiene coartada.
+
+@6597 シンジ
+ja: アリバイなんて問題じゃない。問題なのは、なぜ、綾波さんが病院にいたか、ってことだよ。そして、それは、彼女が死徒ではない証拠なんだ
+es: La coartada no es lo importante. Lo importante es por qué Ayanami estaba en el hospital. Y esa es la prueba de que ella no es el Ángel.
+
+@6710 カヲル
+ja: …………？
+es: ¿...?
+
+@6764 キール
+ja: 碇シンジ、わかるように証拠を提示せよ
+es: Shinji Ikari, presente una prueba que podamos entender.
+
+@6831 シンジ
+ja: はい……
+es: Sí...
+
+@7186 キール
+ja: 本当にそれは証拠となるのかね？
+es: ¿De verdad eso constituye una prueba?
+
+@7241 シンジ
+ja: は、はい……たぶん……
+es: S-sí... Tal vez...
+
+@7292 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+es: En un tribunal no valen palabras tan vagas como "tal vez", Shinji.
+
+@7359 ミサト
+ja: シンジ君、偽者と比較するには本物しかないでしょう。頭では理解しているはずよ、しっかりして
+es: Shinji, para comparar a una impostora solo sirve la auténtica, ¿no? En el fondo ya lo sabes. ¡Concéntrate!
+
+@7443 シンジ
+ja: は、はい
+es: S-sí.
+
+@7565 キール
+ja: それが証拠だと言うのかね？
+es: ¿Afirma usted que eso es una prueba?
+
+@7618 シンジ
+ja: え、えっと……
+es: E-eh...
+
+@7665 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+es: Shinji... Estoy profundamente decepcionado. No pensé que esto fuera todo lo que podías dar...
+
+@7735 ミサト
+ja: シンジ君……
+es: Shinji...
+
+@7781 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+es: Presidente Keel, continuar es una pérdida de tiempo. Dicte sentencia, por favor.
+
+@7843 キール
+ja: うむ、そのようだな
+es: Mmm, así parece.
+
+@7892 キール
+ja: 被告、綾波レイを有罪とする！
+es: ¡Se declara culpable a la acusada, Rei Ayanami!
+
+@7946 シンジ
+ja: そんな……
+es: No...
+
+@7990 レイ
+ja: ……さようなら
+es: ...Adiós.
+
+@8052 シンジ
+ja: こんなはずじゃ……
+es: Esto no tenía que terminar así...
+
+@8112 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+es: (Declararon culpable a Ayanami y SEELE se la llevó. No pude salvarla...)
+
+@8180 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+es: (Y este caso fue para mí el primero y el último...)
+
+@8337 シンジ
+ja: ボクの提示する証拠は……！
+es: ¡La prueba que presento es...!
+
+@8419 シンジ
+ja: 被告人、綾波レイ、本人です！
+es: ¡La propia acusada, Rei Ayanami!
+
+@8493 キール
+ja: からかっているのか、碇シンジ
+es: ¿Se está burlando, Shinji Ikari?
+
+@8550 シンジ
+ja: ボクは大マジメですよ、キール委員長。ここにいる彼女と、監視カメラの映像の彼女を見比べてください！
+es: Hablo muy en serio, presidente Keel. ¡Comparen a la Ayanami que está aquí con la de las imágenes de la cámara de seguridad!
+
+@8664 シンジ
+ja: 画像の綾波さんは返り血を浴びてはいるものの、無傷です。しかし、ここにいる綾波さんは、体中に大ケガを負っています。これは昨日、新吉祥寺駅前で死徒との交戦中に受けた傷です。そして、それが綾波さんが入院した理由なんです。だから、彼女が病院にいたことが、彼女が死徒ではない、という大きな証拠なんです
+es: La Ayanami de la imagen está salpicada de sangre, pero ilesa. En cambio, la que está aquí tiene heridas graves por todo el cuerpo. Se las hizo el Ángel ayer, en la lucha frente a la estación de Nuevo Kichijoji. Por eso estaba internada. ¡Y eso es una gran prueba de que ella no es el Ángel!
+
+@8852 キール
+ja: ……なるほど
+es: ...Ya veo.
+
+@8931 ミサト
+ja: シンジ君、ナイス！
+es: ¡Muy bien, Shinji!
+
+@8995 カヲル
+ja: 喜ぶのはまだ早い。碇シンジ君、キミの主張は一理あるが、穴だらけだ
+es: Es pronto para alegrarse. Shinji Ikari, tu argumento tiene algo de razón, pero está lleno de huecos.
+
+@9069 シンジ
+ja: …………？
+es: ¿...?
+
+@9117 カヲル
+ja: さっきも言ったように、綾波レイにはアリバイがない。第四武州病院に彼女が存在した記録は午後２時４０分まで。その後明確な理由もなく忽然と姿をけしてしまった。そして、それは、死徒が学校で暴れていた時間と一致する
+es: Como ya dije, Rei Ayanami no tiene coartada. En el Cuarto Hospital Bushu solo consta su presencia hasta las 14:40. Después desapareció de repente, sin motivo claro. Y eso coincide con la hora en que el Ángel causaba estragos en la escuela.
+
+@9262 ミサト
+ja: あっ……！
+es: ¡Ah...!
+
+@9312 カヲル
+ja: でもね、碇シンジ君。ここにいる綾波レイを拘束したのは君自身だよ。しかも死徒によって破壊された理科室でね
+es: Pero verás, Shinji Ikari: a la Rei Ayanami que está aquí la detuviste tú mismo. Y nada menos que en el laboratorio de ciencias que destrozó el Ángel.
+
+@9406 キール
+ja: なるほど。渚カヲルの主張は、非常に合理的だと言える
+es: Ya veo. El argumento de Kaworu Nagisa es sumamente lógico.
+
+@9474 シンジ
+ja: …………ふふっ
+es: ...Je.
+
+@9524 キール
+ja: 碇シンジ、その笑みは何を意味する？
+es: Shinji Ikari, ¿qué significa esa sonrisa?
+
+@9584 シンジ
+ja: カヲル君の言うとおりなら、おかしな点があります
+es: Si es como dice Kaworu, hay algo extraño.
+
+@9650 キール
+ja: おかしな点？
+es: ¿Algo extraño?
+
+@9699 シンジ
+ja: 仮に死徒が街で綾波さんに出会ったとしましょう。でも、どうしてわざわざ綾波さんに擬態する必要があるんですか？　他の人間にだって擬態できるのに、綾波さんになって、わざわざ病院に行く必要はないはずです
+es: Supongamos que el Ángel se topó con Ayanami en la ciudad. ¿Por qué iba a molestarse en adoptar justo su forma? Podía hacerse pasar por cualquier otra persona. No tenía ninguna necesidad de convertirse en Ayanami e ir hasta el hospital.
+
+@9839 カヲル
+ja: 綾波レイに擬態することで、何らかのメリットがあるに違いない
+es: Sin duda, adoptar la forma de Rei Ayanami le da alguna ventaja.
+
+@9911 シンジ
+ja: それは何ですか？
+es: ¿Cuál?
+
+@9962 カヲル
+ja: 調査中とだけ言っておこう
+es: Digamos solamente que lo estamos investigando.
+
+@10017 ミサト
+ja: 苦しいわね、渚カヲル！
+es: ¡Eso suena muy forzado, Kaworu Nagisa!
+
+@10071 カヲル
+ja: だが、死徒が綾波レイ以外の人物に擬態しているという証拠はない
+es: Pero no hay ninguna prueba de que el Ángel haya adoptado la forma de alguien que no sea Rei Ayanami.
+
+@10144 シンジ
+ja: 証拠ならあります……！
+es: ¡Sí que la hay...!
+
+@10198 カヲル
+ja: 何……？
+es: ¿Qué...?
+
+@10245 キール
+ja: ならば、その証拠を提示せよ！
+es: ¡Entonces, presente esa prueba!
+
+@10619 キール
+ja: 本当にそれは証拠となるのかね？
+es: ¿De verdad eso constituye una prueba?
+
+@10674 シンジ
+ja: は、はい……たぶん……
+es: S-sí... Tal vez...
+
+@10725 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+es: En un tribunal no valen palabras tan vagas como "tal vez", Shinji.
+
+@10792 ミサト
+ja: 何やってるの、シンジ君。死徒が人間に擬態できる証拠よ。落ち着いて考えてみれば、すぐにわかるはずよ
+es: ¿Qué haces, Shinji? Necesitas una prueba de que el Ángel puede adoptar forma humana. Si lo piensas con calma, lo sabrás enseguida.
+
+@10880 シンジ
+ja: は、はい
+es: S-sí.
+
+@11005 キール
+ja: それが証拠だと言うのかね？
+es: ¿Afirma usted que eso es una prueba?
+
+@11058 シンジ
+ja: え、えっと……
+es: E-eh...
+
+@11105 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+es: Shinji... Estoy profundamente decepcionado. No pensé que esto fuera todo lo que podías dar...
+
+@11175 ミサト
+ja: シンジ君……
+es: Shinji...
+
+@11221 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+es: Presidente Keel, continuar es una pérdida de tiempo. Dicte sentencia, por favor.
+
+@11283 キール
+ja: うむ、そのようだな
+es: Mmm, así parece.
+
+@11332 キール
+ja: 被告、綾波レイを有罪とする！
+es: ¡Se declara culpable a la acusada, Rei Ayanami!
+
+@11386 シンジ
+ja: そんな……
+es: No...
+
+@11430 レイ
+ja: ……さようなら
+es: ...Adiós.
+
+@11477 シンジ
+ja: こんなはずじゃ……
+es: Esto no tenía que terminar así...
+
+@11537 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+es: (Declararon culpable a Ayanami y SEELE se la llevó. No pude salvarla...)
+
+@11605 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+es: (Y este caso fue para mí el primero y el último...)
+
+@11856 シンジ
+ja: 証拠は……これです！
+es: La prueba es... ¡esta!
+
+@11960 カヲル
+ja: これは……？　美術室前で殺害された、加古ナツコ……！
+es: ¿Es...? ¡Natsuko Kako, la chica asesinada frente al aula de arte...!
+
+@12035 シンジ
+ja: そう、タイムスタンプを見てもらえばわかるように、事件後に撮影された、被害者・加古ナツコの写真です
+es: Así es. Es una foto de la víctima, Natsuko Kako. Y, como pueden ver por la fecha y la hora, fue tomada después del crimen.
+
+@12132 キール
+ja: 事件後だと？　殺害された人物が、事件後に撮影されているということは……つまり……
+es: ¿Después del crimen? Que hayan fotografiado a la víctima después del crimen significa... que...
+
+@12221 シンジ
+ja: そう、死徒は綾波さんの姿を捨て、加古ナツコに擬態したんです！
+es: Así es. ¡El Ángel abandonó la forma de Ayanami y adoptó la de Natsuko Kako!
+
+@12300 ミサト
+ja: シンジ君、よくこんな写真見つけたわね！　どう、渚カヲル？
+es: ¡Shinji, qué bueno que encontraste una foto así! ¿Y ahora qué, Kaworu Nagisa?
+
+@12469 カヲル
+ja: どうもなにも、この写真では、何の証拠にもなりませんよ、葛城ミサトさん？
+es: Y ahora nada. Esta foto no prueba nada, Misato Katsuragi.
+
+@12553 ミサト
+ja: えっ……？
+es: ¿Eh...?
+
+@12607 カヲル
+ja: よく見てください。この写真に写っている女の子は、非常に色白だ。でも、殺害された加古ナツコは……
+es: Mírela bien. La chica que aparece en esta foto es sumamente pálida. Pero la Natsuko Kako asesinada...
+
+@12725 ミサト
+ja: ああっ……小麦色だわ！
+es: ¡Ah...! ¡Tenía la piel tostada!
+
+@12785 シンジ
+ja: さすがはカヲル君。良く気づいたね
+es: No esperaba menos de ti, Kaworu. Bien observado.
+
+@12850 カヲル
+ja: キミの地道な捜査には敬服する。しかし、この写真に写っているのは彼女そっくりの別人の可能性が高い。死徒が彼女をコピーしたなら、こんな色白にはならないはずだ
+es: Admiro tu paciente investigación. Pero lo más probable es que la chica de esta foto sea otra persona idéntica a ella. Si el Ángel la hubiera copiado, no sería tan pálida.
+
+@12975 ミサト
+ja: くっ……！
+es: ¡Agh...!
+
+@13029 シンジ
+ja: そうかな……
+es: ¿Tú crees...?
+
+@13084 カヲル
+ja: えっ……？
+es: ¿Eh...?
+
+@13138 シンジ
+ja: 色白だからこそ、ボクは、これが死徒だと言ってるんだよ！
+es: ¡Justamente porque es pálida digo que es el Ángel!
+
+@13214 ミサト
+ja: シンジ君……！？
+es: ¡¿Shinji...?!
+
+@13271 キール
+ja: どういうことかね？　我々にわかるように、根拠を提示した上で、説明したまえ
+es: ¿Qué quiere decir? Explíquelo de modo que podamos entenderlo, y con fundamentos.
+
+@13356 シンジ
+ja: はい。色白の彼女が死徒だという根拠は……
+es: Sí. El fundamento para decir que la chica pálida es el Ángel es...
+
+@13724 キール
+ja: 本当にそれは証拠となるのかね？
+es: ¿De verdad eso constituye una prueba?
+
+@13779 シンジ
+ja: は、はい……たぶん……
+es: S-sí... Tal vez...
+
+@13830 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+es: En un tribunal no valen palabras tan vagas como "tal vez", Shinji.
+
+@13897 ミサト
+ja: しっかりして、シンジ君。今は何の話をしているかわかっていれば、すぐにわかるはずよ！
+es: Concéntrate, Shinji. ¡Si tienes claro de qué estamos hablando, lo sabrás enseguida!
+
+@13978 シンジ
+ja: は、はい
+es: S-sí.
+
+@14105 キール
+ja: それが証拠だと言うのかね？
+es: ¿Afirma usted que eso es una prueba?
+
+@14158 シンジ
+ja: え、えっと……
+es: E-eh...
+
+@14205 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+es: Shinji... Estoy profundamente decepcionado. No pensé que esto fuera todo lo que podías dar...
+
+@14275 ミサト
+ja: シンジ君……
+es: Shinji...
+
+@14321 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+es: Presidente Keel, continuar es una pérdida de tiempo. Dicte sentencia, por favor.
+
+@14383 キール
+ja: うむ、そのようだな
+es: Mmm, así parece.
+
+@14432 キール
+ja: 被告、綾波レイを有罪とする！
+es: ¡Se declara culpable a la acusada, Rei Ayanami!
+
+@14486 シンジ
+ja: そんな……
+es: No...
+
+@14530 レイ
+ja: ……さようなら
+es: ...Adiós.
+
+@14592 シンジ
+ja: こんなはずじゃ……
+es: Esto no tenía que terminar así...
+
+@14652 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+es: (Declararon culpable a Ayanami y SEELE se la llevó. No pude salvarla...)
+
+@14720 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+es: (Y este caso fue para mí el primero y el último...)
+
+@14912 シンジ
+ja: ここに、根拠があります！
+es: ¡Aquí está el fundamento!
+
+@15034 シンジ
+ja: 死徒は、人間の血を吸い、そこから抽出したＤＮＡをコピーし、その体内で再生することで、自らをクローン化します。つまり、その人間の本来あるべき姿に変化するわけです
+es: El Ángel absorbe la sangre de una persona, extrae de ella el ADN, lo copia y lo reproduce dentro de su cuerpo para convertirse en un clon. Es decir, toma la apariencia que esa persona tiene por naturaleza.
+
+@15162 キール
+ja: その理屈はわかった。だから何だというのだ？
+es: Entiendo la teoría. ¿Y qué con eso?
+
+@15232 シンジ
+ja: 被害者の加古ナツコは、死体検分からもわかるように、全身こんがりと日焼けしていました
+es: Como se comprobó al examinar el cadáver, la víctima, Natsuko Kako, estaba bronceada de pies a cabeza.
+
+@15322 カヲル
+ja: …………
+es: ...
+
+@15375 シンジ
+ja: ですが、もともとの肌は小麦色ではないのです！　死徒が加古ナツコのＤＮＡを使って自分をクローン化したのなら、その肌の色は……
+es: ¡Pero ese no era su color de piel natural! Si el Ángel usó el ADN de Natsuko Kako para convertirse en un clon, el color de su piel...
+
+@15485 シンジ
+ja: 白いはずです
+es: Tiene que ser blanco.
+
+@15544 シンジ
+ja: もちろん、加古ナツコそっくりの色白な生徒が、第壱中学にいないことの裏付けも取ってあります
+es: Por supuesto, también comprobé que en la Primera Escuela Secundaria no hay ninguna alumna pálida que sea idéntica a Natsuko Kako.
+
+@15637 ミサト
+ja: すごい、すごいわ、シンジ君！
+es: ¡Increíble! ¡Eres increíble, Shinji!
+
+@15779 キール
+ja: ならば死徒は今、その生徒に成りすましていると言うのかね？
+es: Entonces, ¿quiere decir que el Ángel se está haciendo pasar ahora por esa alumna?
+
+@15856 シンジ
+ja: そうは思いません。残念ながら、その後、街での彼女の目撃情報はありません。おそらく、別の人物になりすましていると考えられます
+es: No lo creo. Por desgracia, nadie ha vuelto a verla en la ciudad desde entonces. Lo más probable es que se esté haciendo pasar por otra persona.
+
+@15966 カヲル
+ja: 何だって！？　キミは、その人物に心当たりがあるのかい？
+es: ¡¿Cómo?! ¿Tienes idea de quién es esa persona?
+
+@16042 シンジ
+ja: ……もちろん
+es: ...Por supuesto.
+
+@16097 カヲル
+ja: …………！！
+es: ¡¡...!!
+
+@16152 キール
+ja: ならば、その人物とは誰なのだ？
+es: Entonces, ¿quién es esa persona?
+
+@16216 シンジ
+ja: それは……
+es: Es...
+
+@16563 キール
+ja: 本当にその人物が死徒なのかね？
+es: ¿De verdad esa persona es el Ángel?
+
+@16618 シンジ
+ja: は、はい……たぶん……
+es: S-sí... Tal vez...
+
+@16669 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+es: En un tribunal no valen palabras tan vagas como "tal vez", Shinji.
+
+@16736 ミサト
+ja: 最も疑わしいのは誰なのか。思い当たる人物がいるんじゃないの？
+es: ¿Quién es la persona más sospechosa? ¿No se te ocurre alguien?
+
+@16806 シンジ
+ja: は、はい
+es: S-sí.
+
+@16929 キール
+ja: その人物が死徒だと言うのかね？
+es: ¿Afirma usted que esa persona es el Ángel?
+
+@16984 シンジ
+ja: え、えっと……
+es: E-eh...
+
+@17031 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+es: Shinji... Estoy profundamente decepcionado. No pensé que esto fuera todo lo que podías dar...
+
+@17101 ミサト
+ja: シンジ君……
+es: Shinji...
+
+@17147 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+es: Presidente Keel, continuar es una pérdida de tiempo. Dicte sentencia, por favor.
+
+@17209 キール
+ja: うむ、そのようだな
+es: Mmm, así parece.
+
+@17258 キール
+ja: 被告、綾波レイを有罪とする！
+es: ¡Se declara culpable a la acusada, Rei Ayanami!
+
+@17312 シンジ
+ja: そんな……
+es: No...
+
+@17356 レイ
+ja: ……さようなら
+es: ...Adiós.
+
+@17418 シンジ
+ja: こんなはずじゃ……
+es: Esto no tenía que terminar así...
+
+@17478 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+es: (Declararon culpable a Ayanami y SEELE se la llevó. No pude salvarla...)
+
+@17546 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+es: (Y este caso fue para mí el primero y el último...)
+
+@17749 シンジ
+ja: ……この人、最上アオイです
+es: ...Ella, Aoi Mogami.
+
+@17813 ミサト
+ja: アオイが……！？　ウソでしょ？
+es: ¡¿Aoi...?! Es mentira, ¿verdad?
+
+@17871 シンジ
+ja: ウソじゃありません
+es: No es mentira.
+
+@17939 カヲル
+ja: 最上アオイを死徒だとする根拠はあるのかい？
+es: ¿Tienes fundamentos para decir que Aoi Mogami es el Ángel?
+
+@18009 シンジ
+ja: 根拠なしで、人を死徒扱いはできないよ
+es: Sin fundamentos no se puede acusar a nadie de ser un Ángel.
+
+@18078 カヲル
+ja: …………
+es: ...
+
+@18131 キール
+ja: ならば、その根拠を示すのだ
+es: Entonces, muestre ese fundamento.
+
+@18193 シンジ
+ja: はい。その根拠となるのは……
+es: Sí. El fundamento es...
+
+@18567 キール
+ja: 本当にそれは証拠となるのかね？
+es: ¿De verdad eso constituye una prueba?
+
+@18622 シンジ
+ja: は、はい……たぶん……
+es: S-sí... Tal vez...
+
+@18673 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+es: En un tribunal no valen palabras tan vagas como "tal vez", Shinji.
+
+@18740 ミサト
+ja: 今はレイの話をしていたわけじゃないのよ。気を使う必要はないわ。……真実を明かしなさい。それがあなたの使命なのよ
+es: Ahora no estamos hablando de Rei. No hace falta que andes con miramientos. ...Saca a la luz la verdad. Esa es tu misión.
+
+@18836 シンジ
+ja: は、はい
+es: S-sí.
+
+@18963 キール
+ja: それが証拠だと言うのかね？
+es: ¿Afirma usted que eso es una prueba?
+
+@19016 シンジ
+ja: え、えっと……
+es: E-eh...
+
+@19063 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+es: Shinji... Estoy profundamente decepcionado. No pensé que esto fuera todo lo que podías dar...
+
+@19133 ミサト
+ja: シンジ君……
+es: Shinji...
+
+@19179 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+es: Presidente Keel, continuar es una pérdida de tiempo. Dicte sentencia, por favor.
+
+@19241 キール
+ja: うむ、そのようだな
+es: Mmm, así parece.
+
+@19290 キール
+ja: 被告、綾波レイを有罪とする！
+es: ¡Se declara culpable a la acusada, Rei Ayanami!
+
+@19344 シンジ
+ja: そんな……
+es: No...
+
+@19388 レイ
+ja: ……さようなら
+es: ...Adiós.
+
+@19450 シンジ
+ja: こんなはずじゃ……
+es: Esto no tenía que terminar así...
+
+@19510 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+es: (Declararon culpable a Ayanami y SEELE se la llevó. No pude salvarla...)
+
+@19578 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+es: (Y este caso fue para mí el primero y el último...)
+
+@19847 シンジ
+ja: この写真です
+es: Estas fotos.
+
+@19904 シンジ
+ja: まず、１枚目の写真を見てください。この写真では、アオイさんはメガネを着用しています。彼女のメガネを拾った際に確かめましたが近眼用で、かなり強い度数のものでした。おそらく、メガネなしでは歩くのもおぼつかないはずです
+es: Primero, miren la primera foto. En ella, Aoi lleva gafas. Cuando las recogí del suelo, las revisé: son para miopía y de una graduación muy fuerte. Sin ellas, seguramente le costaría hasta caminar.
+
+@20059 ミサト
+ja: でも、２枚目の写真では、メガネなしで本を読んでるわね？
+es: Pero en la segunda foto está leyendo un libro sin gafas, ¿no?
+
+@20135 シンジ
+ja: そうなんです。これは、昨日の事件後に、相田ケンスケが盗み撮りしたアオイさんの写真です。ボクも同様の現場を目撃しましたが、アオイさんはメガネなしで名簿を読んでいました
+es: Exacto. Es una foto que Kensuke Aida le tomó a escondidas a Aoi después del crimen de ayer. Yo también presencié una escena igual: Aoi estaba leyendo una lista de alumnos sin las gafas.
+
+@20276 カヲル
+ja: コンタクトの可能性だって考えられる
+es: También es posible que use lentes de contacto.
+
+@20342 シンジ
+ja: コンタクトじゃないよ
+es: No son lentes de contacto.
+
+@20401 キール
+ja: その根拠はあるのかね？
+es: ¿Tiene algún fundamento para decirlo?
+
+@20461 シンジ
+ja: あります。これを見てください！
+es: Lo tengo. ¡Miren esto!
+
+@20819 キール
+ja: 本当にそれは証拠となるのかね？
+es: ¿De verdad eso constituye una prueba?
+
+@20874 シンジ
+ja: は、はい……たぶん……
+es: S-sí... Tal vez...
+
+@20925 カヲル
+ja: 法廷で『たぶん』なんて曖昧な言葉は通用しないよ、シンジ君
+es: En un tribunal no valen palabras tan vagas como "tal vez", Shinji.
+
+@20992 ミサト
+ja: 聞き込みの時に何を聞いたがよく思い出して。大丈夫、あなたの考えはきっと正しいから
+es: Recuerda bien lo que te contaron al interrogar a los testigos. Tranquilo, seguro que tu idea es correcta.
+
+@21072 シンジ
+ja: は、はい
+es: S-sí.
+
+@21198 キール
+ja: それが証拠だと言うのかね？
+es: ¿Afirma usted que eso es una prueba?
+
+@21251 シンジ
+ja: え、えっと……
+es: E-eh...
+
+@21298 カヲル
+ja: シンジ君……僕は心底失望したよ。君がこの程度だったなんて……
+es: Shinji... Estoy profundamente decepcionado. No pensé que esto fuera todo lo que podías dar...
+
+@21368 ミサト
+ja: シンジ君……
+es: Shinji...
+
+@21414 カヲル
+ja: キール議長。これ以上は時間の無駄です。判決を
+es: Presidente Keel, continuar es una pérdida de tiempo. Dicte sentencia, por favor.
+
+@21476 キール
+ja: うむ、そのようだな
+es: Mmm, así parece.
+
+@21545 キール
+ja: 被告、綾波レイを有罪とする！
+es: ¡Se declara culpable a la acusada, Rei Ayanami!
+
+@21599 シンジ
+ja: そんな……
+es: No...
+
+@21643 レイ
+ja: ……さようなら
+es: ...Adiós.
+
+@21705 シンジ
+ja: こんなはずじゃ……
+es: Esto no tenía que terminar así...
+
+@21765 シンジ
+ja: （綾波さんは有罪となり、ゼーレに連れて行かれてしまった。僕は綾波さんを助けられなかったんだ……）
+es: (Declararon culpable a Ayanami y SEELE se la llevó. No pude salvarla...)
+
+@21833 シンジ
+ja: （そして、この事件が、僕にとって最初で最後の事件となった……）
+es: (Y este caso fue para mí el primero y el último...)
+
+@22023 シンジ
+ja: アオイさんのプロファイルにある通り、彼女は昔、事故で失明寸前になり、それが原因で今でもコンタクトは使用できないんです。その彼女が、メガネなしで書類を読むことができるとするならば、その理由は……
+es: Como indica el perfil de Aoi, hace tiempo estuvo a punto de perder la vista en un accidente, y por eso todavía hoy no puede usar lentes de contacto. Si aun así puede leer documentos sin gafas, la razón es...
+
+@22168 シンジ
+ja: 死徒が最上アオイに擬態している。これ以外にはありえません
+es: El Ángel ha adoptado la forma de Aoi Mogami. No hay otra posibilidad.
+
+@22239 シンジ
+ja: ボクの証明は以上です
+es: Con esto termina mi demostración.
+
+@22298 ミサト
+ja: さあ、審判を！
+es: ¡Ahora, el veredicto!
+
+@22426 シンジ
+ja: キール委員長、お願いします！
+es: ¡Presidente Keel, por favor!
+
+@22471 キール
+ja: …………
+es: ...
+
+@22539 キール
+ja: 満場一致で、綾波レイを無罪とする
+es: Por unanimidad, se declara inocente a Rei Ayanami.
+
+@22646 ミサト
+ja: やったわ！
+es: ¡Lo logramos!
+
+@22716 レイ
+ja: …………
+es: ...
+
+@22802 シンジ
+ja: まだです！　すぐに死徒を確保してください！
+es: ¡Todavía no! ¡Capturen al Ángel de inmediato!
+
+@22995 カヲル
+ja: ボクです。最上アオイの確保をお願いします
+es: Soy yo. Procedan a la captura de Aoi Mogami, por favor.
+
+@23050 ゼーレ特殊部隊
+ja: 了解！　突入します！
+es: ¡Entendido! ¡Vamos a entrar!
+
+@23307 ゼーレ特殊部隊
+ja: 最上アオイ……おまえを拘束する！
+es: Aoi Mogami... ¡Queda detenida!
+
+@23400 アオイ
+ja: ……ううぅ……ウギャァァァァァァァ！！
+es: ...Uuuh... ¡¡GYAAAAAAAAAH!!
+
+@23697 日向
+ja: パターン青！　死徒です！
+es: ¡Patrón azul! ¡Es un Ángel!
+
+@23760 マヤ
+ja: 死徒、第壱中学から吉祥寺駅方面に向かって逃走！
+es: ¡El Ángel huye de la Primera Escuela Secundaria hacia la estación de Kichijoji!
+
+@23834 青葉
+ja: 市街地で巨大化を始めています！
+es: ¡Está empezando a volverse gigante en plena ciudad!
+
+@23914 碇
+ja: エヴァンゲリオン初号機を出せ
+es: Desplieguen el Evangelion Unidad 01.
+
+@24033 ミサト
+ja: 行くわよ、シンジ君！
+es: ¡Vamos, Shinji!
+
+@24095 シンジ
+ja: ええっ！？
+es: ¡¿Qué?!
+
+@24147 ミサト
+ja: おねえさんと、初体験しましょ！
+es: ¡Ven, Misato te acompaña en tu primera experiencia!

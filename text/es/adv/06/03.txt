@@ -1,0 +1,655 @@
+@163 アスカ
+ja: あ、あの野郎っ！　どこにもいないじゃないの！　さてはこの私に恐れをなして逃げたのね！
+es: ¡Ese desgraciado! ¡No está por ninguna parte! ¡Seguro que me tuvo miedo y se escapó!
+
+@258 シンジ
+ja: いや……いたよ
+es: No... Sí estaba.
+
+@312 アスカ
+ja: ええっ～！？　どこよ、どこにいたのよ！　て言うか、なんでしょっ引いて来ないの！　あんた一体何考えてんのよ～っ！！
+es: ¡¿Quéééé?! ¡¿Dónde?! ¡¿Dónde estaba?! Mejor dicho, ¡¿por qué no lo trajiste arrestado?! ¡¿En qué estabas pensando?!
+
+@416 シンジ
+ja: お、落ち着いて！　いたけど、今はいないんだよ！
+es: ¡C-cálmate! ¡Estaba, pero ahora ya no está!
+
+@471 アスカ
+ja: はぁ！？　あんた今、あの店長がいたって言ったじゃないの！
+es: ¡¿Qué?! ¡Si acabas de decir que el gerente estaba!
+
+@531 シンジ
+ja: だから、さっきはいたらしいんだけど、今はいないんだ！
+es: ¡Digo que hace un rato parece que estaba, pero ahora no está!
+
+@609 レイ
+ja: ……どういうこと？
+es: ...¿Qué quieres decir?
+
+@665 シンジ
+ja: このディスプレイを見てよ
+es: Miren esta pantalla.
+
+@781 レイ
+ja: コクブンジ……店長の名前
+es: Kokubunji... El nombre del gerente.
+
+@840 アスカ
+ja: な、なによ！　あいつ、ここにいたって言うの？
+es: ¡¿Q-qué?! ¿O sea que estuvo aquí?
+
+@893 レイ
+ja: そういうことね
+es: Eso significa.
+
+@947 シンジ
+ja: 店長さんも、このレーンを調べようとしたんだろうね……
+es: Supongo que el gerente también quiso examinar esta pista...
+
+@1020 アスカ
+ja: 何よ……何なのよ！　そうすると、あいつも消えちゃったってこと？
+es: ¿Qué...? ¡¿Qué es esto?! ¿Entonces él también desapareció?
+
+@1098 シンジ
+ja: そういうことかも知れない
+es: Puede que sí.
+
+@1142 アスカ
+ja: それって……どういうことよ
+es: Y eso... ¿qué significa?
+
+@1202 シンジ
+ja: あっ……そうか！　そういうことだったのか！！
+es: Ah... ¡Claro! ¡Así que era eso!
+
+@1271 アスカ
+ja: な、何よ！　急に大きな声出したりして！
+es: ¡¿Q-qué te pasa?! ¡No grites así de repente!
+
+@1322 シンジ
+ja: 死徒の正体が……ようやくわかった気がする
+es: Creo que por fin sé... qué es el Ángel en realidad.
+
+@1389 アスカ
+ja: ホント！？　どこ！　どこなのよ！　死徒はどこにいるの！？　早く言いなさいよ！
+es: ¡¿De verdad?! ¡¿Dónde?! ¡¿Dónde está el Ángel?! ¡Dilo de una vez!
+
+@1459 シンジ
+ja: 死徒はたぶん……
+es: El Ángel, probablemente...
+
+@1682 シンジ
+ja: この第１０レーンだ！　レーン自体が、死徒だったんだよ！
+es: ¡Es la pista 10! ¡La pista misma era el Ángel!
+
+@1816 アスカ
+ja: ふ～～～ん……
+es: Mmm... Ajá...
+
+@1879 レイ
+ja: …………
+es: ...
+
+@1939 シンジ
+ja: いなくなった７人の共通点は、この第１０レーンでボウリングをしたことなんだ。つまり、この場所でボウリングをすると、レーンに化けていた死徒が活動を開始して、ボールを投げた人間を飲み込んで……
+es: Lo que tienen en común los 7 desaparecidos es que jugaron en esta pista 10. O sea, cuando alguien juega aquí, el Ángel que se hace pasar por la pista se activa y se traga a quien tiró la bola...
+
+@2066 アスカ
+ja: ……アンタ。もう帰っていいわよ
+es: ...Oye. Ya puedes irte a tu casa.
+
+@2130 レイ
+ja: 休んだほうがいいわ
+es: Deberías descansar.
+
+@2190 シンジ
+ja: え？　え？　な、なに？　ボク、何かおかしなこと言ったかな？
+es: ¿Eh? ¿Eh? ¿Q-qué? ¿Dije algo raro?
+
+@2275 カヲル
+ja: いやいや、とても素直で、シンジ君らしい発想だよ
+es: No, no. Es una idea muy inocente, muy propia de ti, Shinji.
+
+@2332 アスカ
+ja: ……って言うかさ、あんた、本物のバカでしょ？
+es: ...A ver, tú eres idiota de verdad, ¿no?
+
+@2424 シンジ
+ja: な、なんでだよっ！？
+es: ¡¿P-por qué?!
+
+@2509 アスカ
+ja: はぁ！？　わかんないっての！？　だからあんたはバカなのよっ！　さっきあんたは、その第１０レーンでボウリングをしたばっかりでしょうが！
+es: ¡¿Qué?! ¡¿No te das cuenta?! ¡Por eso eres idiota! ¡Si tú mismo acabas de jugar en la pista 10!
+
+@2637 シンジ
+ja: ……あ
+es: ...Ah.
+
+@2674 アスカ
+ja: それなのに！　アンタは！　消えもせずに！ここにいるんでしょうが！！
+es: ¡Y sin embargo! ¡Tú! ¡No desapareciste! ¡Y estás aquí parado!
+
+@2771 シンジ
+ja: あああああっ！　そうだっ！！
+es: ¡¡Aaaaah!! ¡Es verdad!
+
+@2819 アスカ
+ja: もうちょっとアタマ使っていきなさいよね！はい！　やり直し！
+es: ¡A ver si usas un poco más la cabeza! ¡Anda! ¡Otra vez!
+
+@2999 シンジ
+ja: このスコアラーだよ。これが死徒なんだ
+es: Es este marcador. Este es el Ángel.
+
+@3108 アスカ
+ja: はぁ！？　この点数計算しかできなそうな機械が死徒！？　あんた、何を言い出すのよ！
+es: ¡¿Qué?! ¡¿Esta máquina que solo parece servir para sumar puntos es el Ángel?! ¡¿Qué estás diciendo?!
+
+@3182 シンジ
+ja: でも、死徒はどんな形でも取り得るっていうことだから、別にこの機械に化けていたとしてもおかしくないよ。それに、このスコアラーが死徒だと考えると、全てのつじつまが合うんだ
+es: Pero los Ángeles pueden tomar cualquier forma, así que no sería raro que se hiciera pasar por esta máquina. Además, si suponemos que el marcador es el Ángel, todo encaja.
+
+@3320 レイ
+ja: どういうこと？
+es: ¿Qué quieres decir?
+
+@3361 シンジ
+ja: まず、このボウリング場に来て失踪した６人について考えて見たんだ。ボウリング場に来て行方がわからなくなったのは、この第１０レーンを使った人間だけ。他のレーン、第１レーンから第９レーンで遊んでいた人たちは、誰も失踪していない
+es: Primero pensé en las 6 personas que desaparecieron en esta bolera. Solo se esfumaron los que usaron la pista 10. De los que jugaban en las otras, de la pista 1 a la 9, no desapareció nadie.
+
+@3697 アスカ
+ja: だったら、レーン自体が死徒だって言う可能性は？
+es: ¿Entonces por qué no podría ser el Ángel la pista misma?
+
+@4067 シンジ
+ja: それは、さっきボクが確かめたじゃないか。アスカも見ただろ？
+es: Eso lo comprobé hace un rato. Tú también lo viste, Asuka.
+
+@4155 アスカ
+ja: う……それは……そうね
+es: Ugh... Eso... Es verdad.
+
+@4291 シンジ
+ja: で、レーンではなくて、何か６人……いや、国分寺さんをいれて７人だけど、彼らが共通して触ったものは何かって考えた。最初はボールも考えたんだけど、ボールは違う
+es: Entonces pensé: si no es la pista, ¿qué tocaron todos ellos, los 6... no, los 7, contando a Kokubunji? Al principio pensé en la bola, pero la bola no es.
+
+@4421 アスカ
+ja: なぜ？
+es: ¿Por qué?
+
+@4813 アスカ
+ja: はあ！？　あんた馬鹿！？
+es: ¡¿Qué?! ¡¿Eres idiota?!
+
+@4866 シンジ
+ja: ど、どうしてだよ……
+es: ¿P-por qué...?
+
+@4936 カヲル
+ja: はははっ。その答えじゃ、そういわれても仕方ないね
+es: Ja, ja, ja. Con esa respuesta, es normal que te lo diga.
+
+@4981 カヲル
+ja: 確かにその証拠も重要だけど、順序が違うよ、シンジ君。少し教えすぎかな？
+es: Esa prueba también es importante, sí, pero te equivocas de orden, Shinji. ¿Te estaré ayudando demasiado?
+
+@5056 シンジ
+ja: 順序……よし、もう一度！
+es: El orden... ¡Bien, otra vez!
+
+@5213 カヲル
+ja: …………
+es: ...
+
+@5257 アスカ
+ja: …………
+es: ...
+
+@5300 レイ
+ja: …………
+es: ...
+
+@5344 シンジ
+ja: み、みんな、どうしたんだよ。黙っちゃってさ……
+es: ¿Q-qué les pasa? ¿Por qué se quedan callados...?
+
+@5426 カヲル
+ja: 理由はいうまでもないよ、シンジ君。自分でもわかっているだろう？
+es: No hace falta decir el motivo, Shinji. Tú también lo sabes, ¿verdad?
+
+@5497 アスカ
+ja: サードチルドレンがこんなものなんて……同じチルドレンとして恥ずかしいわ
+es: Que el Tercer Elegido no dé para más... Como Elegida que soy, me da vergüenza.
+
+@5571 レイ
+ja: 碇君、調子でも悪いの？
+es: Ikari, ¿te sientes mal?
+
+@5642 シンジ
+ja: い、いや……そんなことは……
+es: N-no... No es eso...
+
+@5697 アスカ
+ja: 死徒がらみの事件を連続で解決したって聞いてたけど、まるで嘘だったみたいね
+es: Me habían dicho que resolviste varios casos de Ángeles seguidos, pero parece que era puro cuento.
+
+@5774 アスカ
+ja: あんた邪魔だから、隅っこで私の華麗な推理を聞いてなさい！
+es: ¡Estorbas! ¡Quédate en un rincón y escucha mi brillante deducción!
+
+@5877 シンジ
+ja: （そのあと、アスカは事件をとんとん拍子で解決に導いた）
+es: (Después de eso, Asuka resolvió el caso en un abrir y cerrar de ojos.)
+
+@5925 シンジ
+ja: （それからも、アスカは次々と難事件を解決して、父さんからも信頼されるようにもなっていった）
+es: (Y siguió resolviendo un caso difícil tras otro, hasta ganarse también la confianza de mi padre.)
+
+@5991 シンジ
+ja: （僕はずっと、父さんから褒めてもらえないだろう……）
+es: (A mí, mi padre no me va a felicitar nunca...)
+
+@6188 シンジ
+ja: トウジたちは、ボールを持ってくる前に消えてしまってるようなんだ。それに対して……
+es: Al parecer, Toji y los demás desaparecieron antes de ir a buscar las bolas. En cambio...
+
+@6616 アスカ
+ja: はあ！？　あんた馬鹿！？
+es: ¡¿Qué?! ¡¿Eres idiota?!
+
+@6669 シンジ
+ja: ど、どうしてだよ……
+es: ¿P-por qué...?
+
+@6739 カヲル
+ja: はははっ。その答えじゃ、そういわれても仕方ないね
+es: Ja, ja, ja. Con esa respuesta, es normal que te lo diga.
+
+@6784 カヲル
+ja: 今はボールの話をしているんだよ。まず最初にボウリングをしようとしていたのは誰なのか……少し教えすぎかな？
+es: Ahora hablamos de las bolas. Quiénes fueron los primeros que quisieron jugar... ¿Te estaré ayudando demasiado?
+
+@6857 シンジ
+ja: 最初に……よし、もう一度！
+es: Los primeros... ¡Bien, otra vez!
+
+@7013 カヲル
+ja: …………
+es: ...
+
+@7057 アスカ
+ja: …………
+es: ...
+
+@7100 レイ
+ja: …………
+es: ...
+
+@7144 シンジ
+ja: み、みんな、どうしたんだよ。黙っちゃってさ……
+es: ¿Q-qué les pasa? ¿Por qué se quedan callados...?
+
+@7226 カヲル
+ja: 理由はいうまでもないよ、シンジ君。自分でもわかっているだろう？
+es: No hace falta decir el motivo, Shinji. Tú también lo sabes, ¿verdad?
+
+@7297 アスカ
+ja: サードチルドレンがこんなものなんて……同じチルドレンとして恥ずかしいわ
+es: Que el Tercer Elegido no dé para más... Como Elegida que soy, me da vergüenza.
+
+@7371 レイ
+ja: 碇君、調子でも悪いの？
+es: Ikari, ¿te sientes mal?
+
+@7442 シンジ
+ja: い、いや……そんなことは……
+es: N-no... No es eso...
+
+@7497 アスカ
+ja: 死徒がらみの事件を連続で解決したって聞いてたけど、まるで嘘だったみたいね
+es: Me habían dicho que resolviste varios casos de Ángeles seguidos, pero parece que era puro cuento.
+
+@7574 アスカ
+ja: あんた邪魔だから、隅っこで私の華麗な推理を聞いてなさい！
+es: ¡Estorbas! ¡Quédate en un rincón y escucha mi brillante deducción!
+
+@7677 シンジ
+ja: （そのあと、アスカは事件をとんとん拍子で解決に導いた）
+es: (Después de eso, Asuka resolvió el caso en un abrir y cerrar de ojos.)
+
+@7725 シンジ
+ja: （それからも、アスカは次々と難事件を解決して、父さんからも信頼されるようにもなっていった）
+es: (Y siguió resolviendo un caso difícil tras otro, hasta ganarse también la confianza de mi padre.)
+
+@7791 シンジ
+ja: （僕はずっと、父さんから褒めてもらえないだろう……）
+es: (A mí, mi padre no me va a felicitar nunca...)
+
+@7987 シンジ
+ja: 青葉さんたちの時は、一応ボールが置いてあった。この点から考えると、ボールが失踪に関係してるとは考えにくいよ
+es: En el caso de Aoba y los demás, sí había una bola. Visto así, cuesta creer que la bola tenga que ver con las desapariciones.
+
+@8093 アスカ
+ja: それはわかったわよ。でも、なぜスコアラーなの！？
+es: Eso ya lo entendí. ¡¿Pero por qué el marcador?!
+
+@8149 シンジ
+ja: 実はちょっと前から、疑いは持ってたんだ
+es: La verdad es que hace rato que sospechaba de él.
+
+@8543 シンジ
+ja: 違う……これじゃないぞ
+es: No... No es esto.
+
+@8594 シンジ
+ja: ……スコアラーに関係するもの。それを提示すればいいんだ
+es: ...Algo relacionado con el marcador. Eso es lo que tengo que presentar.
+
+@8661 アスカ
+ja: あんた、心の声を口に出しすぎ……
+es: Oye, estás pensando en voz alta...
+
+@8814 カヲル
+ja: …………
+es: ...
+
+@8858 アスカ
+ja: …………
+es: ...
+
+@8901 レイ
+ja: …………
+es: ...
+
+@8945 シンジ
+ja: み、みんな、どうしたんだよ。黙っちゃってさ……
+es: ¿Q-qué les pasa? ¿Por qué se quedan callados...?
+
+@9027 カヲル
+ja: 理由はいうまでもないよ、シンジ君。自分でもわかっているだろう？
+es: No hace falta decir el motivo, Shinji. Tú también lo sabes, ¿verdad?
+
+@9098 アスカ
+ja: サードチルドレンがこんなものなんて……同じチルドレンとして恥ずかしいわ
+es: Que el Tercer Elegido no dé para más... Como Elegida que soy, me da vergüenza.
+
+@9172 レイ
+ja: 碇君、調子でも悪いの？
+es: Ikari, ¿te sientes mal?
+
+@9243 シンジ
+ja: い、いや……そんなことは……
+es: N-no... No es eso...
+
+@9298 アスカ
+ja: 死徒がらみの事件を連続で解決したって聞いてたけど、まるで嘘だったみたいね
+es: Me habían dicho que resolviste varios casos de Ángeles seguidos, pero parece que era puro cuento.
+
+@9375 アスカ
+ja: あんた邪魔だから、隅っこで私の華麗な推理を聞いてなさい！
+es: ¡Estorbas! ¡Quédate en un rincón y escucha mi brillante deducción!
+
+@9495 シンジ
+ja: （そのあと、アスカは事件をとんとん拍子で解決に導いた）
+es: (Después de eso, Asuka resolvió el caso en un abrir y cerrar de ojos.)
+
+@9543 シンジ
+ja: （それからも、アスカは次々と難事件を解決して、父さんからも信頼されるようにもなっていった）
+es: (Y siguió resolviendo un caso difícil tras otro, hasta ganarse también la confianza de mi padre.)
+
+@9609 シンジ
+ja: （僕はずっと、父さんから褒めてもらえないだろう……）
+es: (A mí, mi padre no me va a felicitar nunca...)
+
+@9801 シンジ
+ja: そのきっかけになったのは、青葉さんたちがスコアラーに入れた名前なんだ
+es: Lo que me hizo sospechar fueron los nombres que Aoba y los demás escribieron en el marcador.
+
+@9888 アスカ
+ja: 名前？
+es: ¿Los nombres?
+
+@9923 シンジ
+ja: そう。あの３人が、スコアラーになんて入力していたか、思い出してみてよ
+es: Sí. Acuérdense de lo que escribieron esos tres en el marcador.
+
+@10004 アスカ
+ja: ……そういえば『ヒュウガミサト』とか『アカギマヤ』とか、バカな名前を入れて……ああああっ！！
+es: ...Ahora que lo dices, pusieron nombres tontos, como "Misato Hyuga" y "Maya Akagi"... ¡¡Aaaaah!!
+
+@10082 シンジ
+ja: そうなんだ……スコアラーに名前を入れられた、リツコさんとミサトさんも、突然姿を消してるんだよ
+es: Exacto... Ritsuko y Misato, cuyos nombres pusieron en el marcador, también desaparecieron de repente.
+
+@10175 アスカ
+ja: そして、国分寺も、スコアラーに名前を入れたために消えたって言うの？
+es: ¿Y dices que Kokubunji también desapareció por poner su nombre en el marcador?
+
+@10255 シンジ
+ja: たぶん、そういうことだと思う。さっき、このボウリング場で死徒のパターンが検出されたのも、国分寺さんが消えた時なんじゃないかと思うんだ
+es: Probablemente. Creo que, cuando se detectó hace un rato el patrón de Ángel en esta bolera, fue el momento en que desapareció Kokubunji.
+
+@10368 アスカ
+ja: そ、そんなバカなことって……
+es: P-pero qué cosa más absurda...
+
+@10414 シンジ
+ja: でも、相手は死徒だからね
+es: Pero es que se trata de un Ángel.
+
+@10478 レイ
+ja: どんなバカらしく、現実味のないことでも、平気で実現してしまう。それが死徒の怖いところ
+es: Por absurda e irreal que sea una cosa, la hacen realidad como si nada. Eso es lo temible de los Ángeles.
+
+@10552 アスカ
+ja: う……
+es: Ugh...
+
+@10623 カヲル
+ja: ……なるほど。筋は通っているみたいだね
+es: ...Ya veo. Parece que tiene lógica.
+
+@10689 カヲル
+ja: しかし、今の話は全て、状況証拠を寄せ集めた推論に過ぎない。立証することはできるのかい？
+es: Sin embargo, todo eso no es más que una deducción hecha con pruebas circunstanciales. ¿Puedes demostrarlo?
+
+@10806 シンジ
+ja: …………
+es: ...
+
+@10857 カヲル
+ja: どうなんだい？　シンジくん。立証できないのならば、やはり僕としては、このボウリング場そのものを死徒とみなして、破壊するしかないな
+es: ¿Y bien, Shinji? Si no puedes demostrarlo, no me queda más que considerar que la bolera misma es el Ángel y destruirla.
+
+@10974 シンジ
+ja: ……立証は、できるよ
+es: ...Sí puedo demostrarlo.
+
+@11016 カヲル
+ja: へえ、どうやって？　ぜひ聞かせて欲しいな
+es: ¿Ah, sí? ¿Cómo? Me encantaría oírlo.
+
+@11289 シンジ
+ja: このスコアラーを、破壊すればいいんだよ！
+es: ¡Basta con destruir este marcador!
+
+@11386 レイ
+ja: ……？
+es: ¿...?
+
+@11445 カヲル
+ja: なるほどね。疑わしきは早めに処分する。キミも、死徒対策の基本が身についてきたようだね。シンジ君
+es: Ya veo. Ante la duda, eliminar cuanto antes. Parece que tú también vas dominando lo básico de la lucha contra los Ángeles, Shinji.
+
+@11568 アスカ
+ja: おおっしゃぁ！　それじゃ、さっそく本部に戻って、エヴァで再出撃よ！
+es: ¡Muy bien! ¡Entonces volvemos ya al cuartel general y salimos otra vez con los Evas!
+
+@11656 レイ
+ja: 待って
+es: Espera.
+
+@11710 シンジ
+ja: どうしたの、綾波さん？
+es: ¿Qué pasa, Ayanami?
+
+@11754 レイ
+ja: いなくなった７人は、どうなるの？
+es: ¿Qué va a pasar con los 7 desaparecidos?
+
+@11820 シンジ
+ja: そ、それは……きっと、死徒を倒せばみんな帰ってくるさ！
+es: B-bueno... ¡Seguro que vuelven todos cuando derrotemos al Ángel!
+
+@11922 アスカ
+ja: そうよ！　とにかく目の前の敵をぶったたく！　事件解決にはこれが一番なのよ！
+es: ¡Eso! ¡Hay que machacar al enemigo que tenemos delante! ¡No hay mejor manera de resolver un caso!
+
+@12008 レイ
+ja: ……そう
+es: ...Ya.
+
+@12062 シンジ
+ja: …………
+es: ...
+
+@12117 アスカ
+ja: こら！　バカシンジ！　なにボケーっとしてんのよ！　行くわよ！
+es: ¡Oye, Shinji idiota! ¡¿Qué haces ahí en las nubes?! ¡Vamos!
+
+@12198 シンジ
+ja: わ、わかったよ！
+es: ¡Y-ya voy!
+
+@12305 ゲンドウ
+ja: エヴァンゲリオン、発進
+es: Evangelion, lanzamiento.
+
+@12434 シンジ
+ja: このスコアラーに、誰かが名前を入れてみればいいんだ。そして、名前を入れた人間が消えれば……
+es: Basta con que alguien ponga su nombre en este marcador. Y si la persona que puso su nombre desaparece...
+
+@12553 アスカ
+ja: このスコアラーが死徒であることがはっきりする……というわけね
+es: Quedará claro que el marcador es el Ángel... ¿Es eso?
+
+@12636 カヲル
+ja: シンプルかつ、確実な立証方法だね。さすがだよ、シンジ君。しかし、誰が名前を入れるんだい？
+es: Una demostración sencilla y segura. Muy propio de ti, Shinji. Pero ¿quién va a poner su nombre?
+
+@12727 シンジ
+ja: それは……
+es: Pues...
+
+@12808 シンジ
+ja: ……ボクがやるよ
+es: ...Lo haré yo.
+
+@12863 カヲル
+ja: キミが？　……それは困るね
+es: ¿Tú? ...Eso no me conviene.
+
+@12947 アスカ
+ja: なんであんたが困るのよ！
+es: ¡¿Y por qué no te conviene a ti?!
+
+@13006 カヲル
+ja: フッ……こっちのことさ
+es: Je... Cosas mías.
+
+@13070 レイ
+ja: …………
+es: ...
+
+@13121 シンジ
+ja: でも、カヲル君。ボクがやるのが１番だと思うんだ。それが……一番いい
+es: Pero, Kaworu, creo que lo mejor es que lo haga yo. Es... lo mejor.
+
+@13242 アスカ
+ja: ま、待ちなさいよ。この件を仕切るのはあたしよ！？　あんたにそんないいカッコは……
+es: E-espera un momento. ¡¿No soy yo la que está a cargo de este caso?! No voy a dejar que te luzcas así...
+
+@13314 シンジ
+ja: うん。この事件を仕切るのはアスカだよね。だから……ボクが消えた後のことは、アスカに任せるよ
+es: Sí. La que está a cargo de este caso eres tú, Asuka. Por eso... dejo en tus manos lo que venga después de que yo desaparezca.
+
+@13406 アスカ
+ja: ……あんた
+es: ...Shinji.
+
+@13443 シンジ
+ja: 大丈夫。アスカと綾波さんが、きっと助けてくれるって、ボクは信じてるから。だから……怖くないよ
+es: Tranquila. Confío en que tú y Ayanami me van a salvar. Por eso... no tengo miedo.
+
+@13553 レイ
+ja: …………
+es: ...
+
+@13671 シンジ
+ja: ん！？　綾波さん！　何してるんだ！？
+es: ¡¿Eh?! ¡Ayanami! ¡¿Qué haces?!
+
+@13720 レイ
+ja: 私がやるわ
+es: Lo haré yo.
+
+@13772 シンジ
+ja: ダメだよ！　ボクがやる！　そんな危険なこと、綾波さんにさせられないよ！
+es: ¡No! ¡Lo hago yo! ¡No puedo dejar que hagas algo tan peligroso, Ayanami!
+
+@13838 レイ
+ja: 大丈夫。私が消えても、代わりはいるもの
+es: Está bien. Aunque yo desaparezca, hay quien me reemplace.
+
+@13939 シンジ
+ja: え！？
+es: ¡¿Eh?!
+
+@14252 シンジ
+ja: 綾波さん！？
+es: ¡¿Ayanami?!
+
+@14316 アスカ
+ja: ファースト！！
+es: ¡Primera!
+
+@14537 カヲル
+ja: どうやら、今回も正解にたどり着いたようだね。さすがだよ、シンジ君
+es: Parece que esta vez también diste con la respuesta correcta. Impresionante, Shinji.
+
+@14657 アスカ
+ja: 何のん気なこと言ってんのよ！
+es: ¡¿Cómo puedes hablar con tanta calma?!
+
+@14736 シンジ
+ja: 綾波さん……
+es: Ayanami...
+
+@14935 サツキ
+ja: パターン青！！　死徒です！！
+es: ¡Patrón azul! ¡Es un Ángel!
+
+@15002 カエデ
+ja: さっきの何倍もの強い反応です！
+es: ¡La reacción es muchísimo más fuerte que la anterior!
+
+@15068 碇
+ja: どこだ？
+es: ¿Dónde?
+
+@15125 サツキ
+ja: 新吉祥寺区。例の『塔』からです！
+es: En Nuevo Kichijoji. ¡Viene de esas "torres"!
+
+@15344 シンジ
+ja: うわあぁぁッ！
+es: ¡Uaaaaah!
+
+@15404 アスカ
+ja: 何よ今度は！？
+es: ¡¿Y ahora qué?!
+
+@15464 カヲル
+ja: ……市街地の『塔』の方で、何かがあったようだね。行ってみよう
+es: ...Parece que algo pasó en la ciudad, en la zona de las "torres". Vamos a ver.

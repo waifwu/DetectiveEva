@@ -4,7 +4,7 @@ en: The girl who saved Shinji from an Angel attack./Wounded in the fight and tak
 
 @377 [evidence]
 ja: 相田ケンスケからもらった綾波レイの写真。/聞きこみ捜査に使えそうだ。
-en: Photo of Rei Ayanami, from Kensuke Aida./Should come in handy for asking around.
+en: Photo of Rei Ayanami from Kensuke Aida./It should come in handy when asking around.
 
 @475 [evidence]
 ja: 第壱中学校指定の制服。/血まみれでボロボロになってしまっている。
@@ -64,15 +64,15 @@ en: Angels copy human DNA./They reproduce it inside their own bodies./That's how
 
 @1634 [evidence]
 ja: 北斗マリモ、３時２５分頃/ナツコの幽霊を目撃。/
-en: Marimo Hokuto, around 3:25:/Saw Natsuko's ghost./
+en: Marimo Hokuto saw Natsuko's ghost/at around 3:25 p.m./
 
 @1677 [evidence]
 ja: 大垣ナガラ、３時３３分/ナツコの幽霊を目撃。
-en: Nagara Ogaki, 3:33:/Saw Natsuko's ghost.
+en: Nagara Ogaki saw Natsuko's ghost/at 3:33 p.m.
 
 @1753 [evidence]
 ja: 綾波レイが犯行を犯した現場を捉えた写真。/服には血液が付着しているが、破けている/部分は見られない。
-en: Photo that caught Rei Ayanami at the scene/of her crime. Her clothes have blood on them/but don't appear to be torn anywhere.
+en: Photo of Rei Ayanami at the crime scene./Her clothes are bloodstained but show/no signs of tearing.
 
 @1848 [evidence]
 ja: メルキオール担当のオペレーター。/死徒に襲われ負傷してしまう。/
@@ -84,7 +84,7 @@ en: Years ago, a bad accident nearly blinded her,/and her eyesight has been poor
 
 @1991 [evidence]
 ja: メガネ着用のアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ３：３７。/理科室から外をうかがっている/様子を激写した、とのこと。/片隅に小さく、肌の白い加古ナツコが/写っている。これは確実な証拠となるだろう。
-en: Photo of Aoi wearing her glasses./Time stamp: April 3, 3:37 p.m./Apparently a candid shot of her peering out/of the science lab./In one corner, very small, is a pale-skinned/Natsuko Kako. This should be solid evidence.
+en: Photo of Aoi wearing her glasses./Time stamp: April 3, 3:37 p.m./It shows her peering out of the science lab./In one corner, you can just make out/Natsuko Kako. Her skin is pale./This should be solid evidence.
 
 @2145 [evidence]
 ja: メガネをかけてないアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ５：０２。/話によれば、眼鏡をかけずに/本を読んでいたらしい……。
@@ -92,7 +92,7 @@ en: Photo of Aoi without her glasses./Time stamp: April 3, 5:02 p.m./Apparently 
 
 @2261 [evidence]
 ja: カバンの中には学用品の他/血で汚れてしまった制服や/下着などが入っている/色々な意味で、精神的に不衛生だ……。
-en: The bag holds school supplies, along with/a uniform, underwear, etc., stained with blood./Bad for my mental hygiene, in so many ways...
+en: Along with school supplies, the bag contains/a bloodstained uniform and underwear./This can't be good for my mental health...
 
 @2349 [evidence]
 ja: １年Ａ組　香椎ユキ（１３）。/死徒が最初に擬態した人物。/綾波レイが死徒に襲われた彼女を/確認している。ネルフの隊員である姉がいる。
@@ -132,7 +132,7 @@ en: Held the music room's security camera footage./Destroyed by the killer after
 
 @3471 [evidence]
 ja: 被害者・薩摩ミミの私物。/ヒカリとの練習のために/教室に持ち込んだもの。/ちなみに運んだのは相田ケンスケらしい。
-en: Personal property of the victim, Mimi Satsuma./Brought to the classroom for her practice/with Hikari. Apparently Kensuke Aida did/the actual carrying.
+en: Mimi Satsuma's personal keyboard./She brought it to class to practice with/Hikari. Apparently Kensuke Aida was the one/who actually carried it.
 
 @3573 [evidence]
 ja: 洞木ヒカリの楽譜のコピー。/被害者・薩摩ミミが、/自分でも弾いてみたいと思い、/コピーを頼んだらしい。
@@ -180,7 +180,7 @@ en: Tried bowling on Lane 10./Nothing unusual happened.
 
 @4633 [evidence]
 ja: エヴァ参号機　/口周りの拘束具が破壊されている。/口周りには血が付着。/右手で顔を押さえるような/姿勢をとっているのはなぜだろうか？
-en: Eva Unit-03./The restraints around its mouth are broken,/and there's blood around it, too./Why is it holding its right hand to its face/like that?
+en: Eva Unit-03. Its mouth restraints are broken,/and there's blood around its mouth./Why is it holding its right hand to its face?
 
 @4754 [evidence]
 ja: ボディのあちこちに、/刃物による切り傷がある。/使用された凶器はエヴァ用の/両刃剣と思われる。
@@ -200,7 +200,7 @@ en: Eva Unit-05./Found dead, its head severed./The stump is ragged, as if the he
 
 @5163 [evidence]
 ja: エヴァの中で眠ってしまったトウジは、/「どこかが痛いのだが、/どこが痛いのかわからない」/という悪夢を見ていた。
-en: Toji fell asleep inside the Eva and had/a nightmare: something hurt, but he couldn't/tell where.
+en: Toji fell asleep inside the Eva and had/a nightmare. He was in pain but couldn't/tell where it hurt.
 
 @5268 [evidence]
 ja: 六号機。/胸のＳ２機関を両刃剣で一突きされ、死亡。

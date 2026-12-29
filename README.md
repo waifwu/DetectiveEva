@@ -6,7 +6,7 @@ A rewrite of the PlayStation 2 game 名探偵エヴァンゲリオン (*Meitante
 
 - The whole story: six chapters, the 3D cutscenes, the ending, the picture gallery and the music room
 - All 17 fights of the story
-- English and Japanese, which can be switched at any moment
+- English, Spanish and Japanese, which can be switched at any moment
 - Keyboard, mouse, touch and gamepad
 - 40 save files, a quick save, hints and a flowchart that leads back to earlier points
 - A page in EXTRA with what was cut from the game: deleted dialogue, unused places, pictures, recordings and prototype fights
@@ -46,6 +46,7 @@ Then open http://localhost:8130. That is the front page, with Play, About, Contr
 
 | Address | What it does |
 |---|---|
+| http://localhost:8130/play?es | Starts in Spanish |
 | http://localhost:8130/play?ja | Starts in Japanese |
 | http://localhost:8130/play?all | Opens every chapter and all of EXTRA, without changing your own record |
 | http://localhost:8130/play?plain | Simple menus instead of the game's animated windows. Fights are skipped and count as won |
@@ -79,9 +80,11 @@ Controls on the front page lists all of them. So does the help in the game (H), 
 | Q, ← → | Lock on, change the target |
 | Esc, P | Pause |
 
-## Changing the English
+## Changing the translations
 
-The translation is in `text/en`, one file for each script, with the Japanese above every line. Change an `en:` line, reload the page, and it is there. `words.txt` has the names, places, choices and menus. [`text/en/PICTURES.md`](text/en/PICTURES.md) explains the pictures with English words.
+The English is in `text/en` and the Spanish in `text/es`, one file for each script, with the Japanese above every line. Change an `en:` or `es:` line, reload the page, and it is there. `words.txt` has the names, places, choices and menus. [`text/en/PICTURES.md`](text/en/PICTURES.md) explains the pictures with English words.
+
+The Spanish was made from the Japanese and is neutral Latin American. Of the pictures it has only the plain cards with chapters, places, dates and times, and shows the English ones otherwise. `swift tools/cards.swift` draws the cards again from the list in it (macOS only).
 
 ## Put it on Cloudflare
 
@@ -130,7 +133,7 @@ They need the game's files, too, and `data/packs` besides.
 | `engine` | The story, the windows and the fights, without a screen |
 | `web` | The front page, and the game's page: drawing, sound, input, menus |
 | `formats` | Readers for the game's file formats |
-| `text` | The English text and pictures |
+| `text` | The English and Spanish text and pictures |
 | `test` | Tests, and pages that show single figures, scenes and windows |
 | `tools` | The tools above |
 | `research` | Notes on how the original's fights work. Comments in the code call `research/fights` "specs" |
@@ -143,4 +146,4 @@ They need the game's files, too, and `data/packs` besides.
 
 ## Rights
 
-The game, its story, art, sound and characters belong to their owners. The English text and pictures in `text/en` are based on them, and so is the icon in `web/icon`, which is drawn from the game's own save icon. three.js is under the MIT licence, see [`web/vendor/three/LICENSE`](web/vendor/three/LICENSE).
+The game, its story, art, sound and characters belong to their owners. The text and pictures in `text/en` and `text/es` are based on them, and so is the icon in `web/icon`, which is drawn from the game's own save icon. three.js is under the MIT licence, see [`web/vendor/three/LICENSE`](web/vendor/three/LICENSE).

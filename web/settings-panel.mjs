@@ -2,6 +2,7 @@
 
 import { language } from '../engine/translation.mjs';
 import { byId, el } from './dom.mjs';
+import { LANGUAGES, NAMES } from './language.mjs';
 import { LOUDEST } from './settings.mjs';
 
 /** Those of the fights come with the fights. */
@@ -37,10 +38,10 @@ export class SettingsPanel {
         languages.setCustomValidity('');
         if (await changeLanguage(languages.value)) return;
         languages.value = language();
-        languages.setCustomValidity("The English texts can't be loaded. Check the connection to the server.");
+        languages.setCustomValidity("The texts of that language can't be loaded. Check the connection to the server.");
         languages.reportValidity();
       },
-    }, el('option', { value: 'en' }, 'English'), el('option', { value: 'ja', lang: 'ja' }, '日本語'));
+    }, ...LANGUAGES.map((one) => el('option', { value: one, lang: one }, NAMES[one])));
     this.#showLanguage = () => {
       languages.value = language();
       languages.setCustomValidity('');

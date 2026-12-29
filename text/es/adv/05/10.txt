@@ -1,0 +1,855 @@
+@273 シンジ
+ja: これでひと通り、現場は見てきたわけだね
+es: Con esto ya vimos todas las escenas del crimen, ¿no?
+
+@365 レイ
+ja: 碇君の意見は？
+es: ¿Qué opinas tú, Ikari?
+
+@404 シンジ
+ja: ……そうだな……ボクがひっかかってるのは……
+es: ...A ver... Lo que me tiene intrigado es...
+
+@774 シンジ
+ja: 楽譜、かな……
+es: La partitura, creo...
+
+@827 レイ
+ja: 楽譜……委員長の？
+es: La partitura... ¿la de la delegada?
+
+@883 シンジ
+ja: どうも気になるんだ。タイトルも作曲者もわからない、あの古い楽譜が……
+es: No me la quito de la cabeza. Esa partitura vieja, sin título ni compositor conocidos...
+
+@963 レイ
+ja: だけど、第２の事件の被害者・香椎エリカは楽譜に触れてもいないはずだし、第３の事件の被害者・薩摩ミミが持っていたのはコピーよ
+es: Pero Erika Kashii, la víctima del segundo caso, ni siquiera tuvo la partitura en sus manos, y lo que tenía Mimi Satsuma, la víctima del tercero, era una copia.
+
+@1071 シンジ
+ja: そうなんだけど……
+es: Sí, pero...
+
+@1111 レイ
+ja: もう１度よく考えて。本当にあの楽譜が気になるの？
+es: Piénsalo bien otra vez. ¿De verdad es la partitura lo que te intriga?
+
+@1182 シンジ
+ja: …………
+es: ...
+
+@1369 シンジ
+ja: やっぱり楽譜だ
+es: Sí, es la partitura.
+
+@1422 レイ
+ja: そう……わかった
+es: Ya veo... De acuerdo.
+
+@1639 カヲル
+ja: ご招待ありがとう。朗報を期待していいのかな？
+es: Gracias por la invitación. ¿Puedo esperar buenas noticias?
+
+@1693 シンジ
+ja: ああ。ボクなりに考えて出した結論だよ
+es: Sí. Es la conclusión a la que llegué a mi manera.
+
+@1743 シンジ
+ja: ボクは……死徒の正体を、この楽譜だと考える！
+es: ¡Creo que la verdadera identidad del Ángel... es esta partitura!
+
+@1812 カヲル
+ja: 楽譜……？
+es: ¿La partitura...?
+
+@1849 シンジ
+ja: そう。この委員長の楽譜こそが、死徒なんだ！
+es: Sí. ¡Esta partitura de la delegada es el Ángel!
+
+@1917 カヲル
+ja: 悪いけど、納得できないな。何故そう思ったんだい？
+es: Lo siento, pero no me convences. ¿Por qué piensas eso?
+
+@1973 シンジ
+ja: それは、こういうことさ……
+es: Es por lo siguiente...
+
+@2384 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
+
+@2456 シンジ
+ja: こ、これじゃない……？
+es: ¿N-No es esto...?
+
+@2506 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+es: Tranquilo, Ikari. Trata de recordar en qué caso se encontró el piano.
+
+@2560 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+es: Si lo ordenas paso a paso, lo verás.
+
+@2620 シンジ
+ja: う、うん……わかったよ
+es: S-Sí... Está bien.
+
+@2749 カヲル
+ja: ……んん、それに何の意味があるのか、僕にはわからないな
+es: ...Mmm, no entiendo qué sentido tiene eso.
+
+@2834 レイ
+ja: 私も……残念だけど
+es: Yo tampoco... por desgracia.
+
+@2883 シンジ
+ja: え？
+es: ¿Eh?
+
+@2944 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+es: Shinji, ¿podrías decirme por qué presentaste eso como prueba de peso?
+
+@3020 シンジ
+ja: えっと……それは……
+es: Eh... Es que...
+
+@3070 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+es: No me digas que lo dijiste al azar.
+
+@3135 シンジ
+ja: …………
+es: ...
+
+@3179 カヲル
+ja: 答えられないということは、その通りみたいだね
+es: Si no puedes responder, parece que así fue.
+
+@3241 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+es: Lo siento, pero con esto no puedo liberar a Hikari Horaki.
+
+@3293 シンジ
+ja: …………
+es: ...
+
+@3337 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+
+@3419 シンジ
+ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+es: (Después de eso no encontré ninguna pista para resolver el caso, y se llevaron a la delegada como si fuera el Ángel...)
+
+@3484 シンジ
+ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
+es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+
+@3651 シンジ
+ja: まず、第１の事件の被害者・那智キョウコ先生が弾いていたピアノの譜面台には、委員長が置き忘れた楽譜が残されていた
+es: Primero: en el atril del piano que tocaba la víctima del primer caso, la profesora Kyoko Nachi, estaba la partitura que la delegada había olvidado.
+
+@3738 カヲル
+ja: 彼女が意図的に忘れた可能性もある。もちろん、被害者を殺害する機会を得るためにね
+es: También puede que la olvidara a propósito. Para tener ocasión de matar a la víctima, claro.
+
+@3809 シンジ
+ja: そうだね。けど、それは後だ。次はこれ……
+es: Es cierto. Pero eso lo veremos después. Lo siguiente es esto...
+
+@4210 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
+
+@4282 シンジ
+ja: こ、これじゃない……？
+es: ¿N-No es esto...?
+
+@4332 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+es: Tranquilo, Ikari. Trata de recordar en qué caso se encontró el piano.
+
+@4386 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+es: Si lo ordenas paso a paso, lo verás.
+
+@4446 シンジ
+ja: う、うん……わかったよ
+es: S-Sí... Está bien.
+
+@4575 カヲル
+ja: ……んん、それに何の意味があるのか、僕にはわからないな
+es: ...Mmm, no entiendo qué sentido tiene eso.
+
+@4660 レイ
+ja: 私も……残念だけど
+es: Yo tampoco... por desgracia.
+
+@4709 シンジ
+ja: え？
+es: ¿Eh?
+
+@4770 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+es: Shinji, ¿podrías decirme por qué presentaste eso como prueba de peso?
+
+@4846 シンジ
+ja: えっと……それは……
+es: Eh... Es que...
+
+@4896 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+es: No me digas que lo dijiste al azar.
+
+@4961 シンジ
+ja: …………
+es: ...
+
+@5005 カヲル
+ja: 答えられないということは、その通りみたいだね
+es: Si no puedes responder, parece que así fue.
+
+@5067 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+es: Lo siento, pero con esto no puedo liberar a Hikari Horaki.
+
+@5119 シンジ
+ja: …………
+es: ...
+
+@5163 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+
+@5245 シンジ
+ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+es: (Después de eso no encontré ninguna pista para resolver el caso, y se llevaron a la delegada como si fuera el Ángel...)
+
+@5310 シンジ
+ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
+es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+
+@5479 シンジ
+ja: 第３の事件の被害者・薩摩ミミ先生。彼女は以前から委員長の楽譜に興味を持っていたそうだ
+es: La víctima del tercer caso, la profesora Mimi Satsuma. Al parecer, hacía tiempo que le interesaba la partitura de la delegada.
+
+@5553 カヲル
+ja: 被害者は楽譜のコピーを持っていたそうだね
+es: Y según dicen, la víctima tenía una copia de la partitura.
+
+@5605 シンジ
+ja: うん。つまり、２人の被害者に共通するのは、楽譜なんだ
+es: Sí. O sea, lo que las dos víctimas tienen en común es la partitura.
+
+@5679 レイ
+ja: ……でも、碇君。楽譜の持ち主は委員長だし、薩摩ミミはそのコピーを持っていただけよ
+es: ...Pero, Ikari, la dueña de la partitura es la delegada, y Mimi Satsuma solo tenía una copia.
+
+@5751 シンジ
+ja: この楽譜は委員長が偶然手に入れたもので、タイトルもなければ作曲者もわからない古いものだ。ボクも少しだけ聴いたけど、全然知らない曲だった
+es: Esta partitura llegó a manos de la delegada por casualidad; es vieja, sin título ni compositor conocidos. Yo también la oí un poco, y no reconocí la pieza en absoluto.
+
+@5867 カヲル
+ja: 那智キョウコ、薩摩ミミ、洞木ヒカリ……この楽譜に興味を持ったのは、事実上この３人に絞られるということかい？
+es: Kyoko Nachi, Mimi Satsuma, Hikari Horaki... ¿Dices que, en la práctica, las únicas interesadas en esta partitura son estas tres personas?
+
+@5952 シンジ
+ja: そうだよ。この楽譜が死徒だと仮定して、曲に興味を持った人間だけを狙ってるんだとしたら……
+es: Exacto. Si suponemos que esta partitura es el Ángel y que solo ataca a quienes se interesan por la pieza...
+
+@6045 シンジ
+ja: 委員長は、死徒どころか、むしろ死徒のターゲットだったんだ！
+es: ¡Entonces la delegada, lejos de ser el Ángel, era más bien su blanco!
+
+@6122 レイ
+ja: 確かに、第１の事件と第３の事件については、わずかな時間の差で、委員長が殺されていてもおかしくはない状況ではあったけど……
+es: Es cierto que, en el primer caso y en el tercero, por una mínima diferencia de tiempo la muerta podría haber sido la delegada, pero...
+
+@6229 シンジ
+ja: だろう？　だから……
+es: ¿Verdad? Por eso...
+
+@6288 カヲル
+ja: 第２の事件についてはどう説明するんだい？ネルフ鑑識課職員・香椎エリカ……彼女はこの楽譜には一切触ったことがないはずだ
+es: ¿Y cómo explicas el segundo caso? Erika Kashii, de Criminalística de NERV... Ella jamás tuvo esta partitura en sus manos.
+
+@6378 シンジ
+ja: 香椎さんは音楽室で那智先生がこの曲を弾いていた映像を見たのかもしれない。それで興味を持ったんだとしたら……
+es: Quizá Kashii vio las imágenes de la profesora Nachi tocando esta pieza en el aula de música. Si eso despertó su interés...
+
+@6463 カヲル
+ja: 強引だな。それだと、あの曲を偶然耳にした人物はすべてターゲットになる可能性があるってことになるよ。例えば鈴原君だって……
+es: Eso es muy forzado. Entonces podría ser su blanco cualquiera que haya oído la pieza por casualidad. Suzuhara, por ejemplo...
+
+@6555 シンジ
+ja: トウジの場合、気になってるのは音楽じゃなくて、委員長本人みたいだけど……
+es: Creo que a Toji lo que le interesa no es la música, sino la delegada...
+
+@6638 カヲル
+ja: いずれにせよ、他にも彼女たちがあの曲を弾いているところを耳にした人物は多いはずだ。学校内で聞いてみれば、すぐにわかることだろう
+es: En todo caso, debe de haber muchas más personas que las oyeron tocar esa pieza. Basta con preguntar en la escuela para saberlo.
+
+@6748 シンジ
+ja: …………
+es: ...
+
+@6798 レイ
+ja: 碇君？
+es: ¿Ikari?
+
+@6833 シンジ
+ja: なんだろう……今、何か引っかかったような……
+es: ¿Qué será...? Siento que algo de lo que dijimos es importante...
+
+@6902 カヲル
+ja: まだ楽譜が死徒だと言い張るつもりかい？
+es: ¿Sigues empeñado en que la partitura es el Ángel?
+
+@6953 シンジ
+ja: ……違う。そうじゃなくて……
+es: ...No. No es eso, es que...
+
+@7013 レイ
+ja: 碇君。まだ結論を出すには早かったんじゃないかしら
+es: Ikari. ¿No era demasiado pronto para sacar una conclusión?
+
+@7069 シンジ
+ja: ……そうだね。やっぱりもう少し考えてみるよ
+es: ...Sí. Voy a pensarlo un poco más.
+
+@7137 カヲル
+ja: そうかい？　君がそう言うなら、待ってみよう
+es: ¿Sí? Si tú lo dices, esperaré.
+
+@7205 シンジ
+ja: 本当にごめん……
+es: De verdad, perdóname...
+
+@7346 レイ
+ja: 碇君。少し考えをまとめて
+es: Ikari. Ordena un poco tus ideas.
+
+@7390 シンジ
+ja: ああ……
+es: Sí...
+
+@7578 シンジ
+ja: ピアノ、かな……
+es: El piano, creo...
+
+@7632 レイ
+ja: ピアノ？　音楽室の？
+es: ¿El piano? ¿El del aula de música?
+
+@7674 シンジ
+ja: すべての事件は音楽室から始まってる。ましてあのピアノは、被害者が死ぬ直前まで弾いていただろうものだ。どうしても、気になる
+es: Todos los casos empiezan en el aula de música. Y además, lo más probable es que la víctima tocara ese piano hasta justo antes de morir. No me lo quito de la cabeza.
+
+@7765 レイ
+ja: だけど、第２・第３の事件の被害者たちは？彼女たちは事件発生時、あのピアノに触れてもいないわ
+es: Pero ¿y las víctimas del segundo y el tercer caso? Cuando ocurrieron los hechos, ellas ni siquiera tocaron ese piano.
+
+@7857 シンジ
+ja: そうなんだけど……
+es: Sí, pero...
+
+@7912 レイ
+ja: もう一度よく考えて。本当にあのピアノが気になるの？
+es: Piénsalo bien otra vez. ¿De verdad es el piano lo que te intriga?
+
+@7984 シンジ
+ja: …………
+es: ...
+
+@8173 シンジ
+ja: やっぱりピアノだ
+es: Sí, es el piano.
+
+@8212 レイ
+ja: そう……わかった
+es: Ya veo... De acuerdo.
+
+@8392 カヲル
+ja: ご招待ありがとう。朗報を期待していいのかな？
+es: Gracias por la invitación. ¿Puedo esperar buenas noticias?
+
+@8446 シンジ
+ja: ああ。ボクなりに考えて出した結論だよ
+es: Sí. Es la conclusión a la que llegué a mi manera.
+
+@8496 シンジ
+ja: ボクは……死徒の正体を、このピアノだと考える！
+es: ¡Creo que la verdadera identidad del Ángel... es este piano!
+
+@8566 カヲル
+ja: ピアノ……？
+es: ¿El piano...?
+
+@8604 シンジ
+ja: そう。この音楽室のピアノこそが、死徒なんだ！
+es: Sí. ¡Este piano del aula de música es el Ángel!
+
+@8673 カヲル
+ja: 悪いけど、納得できないな。何故そう思ったんだい？
+es: Lo siento, pero no me convences. ¿Por qué piensas eso?
+
+@8729 シンジ
+ja: それは……
+es: Es que...
+
+@9116 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
+
+@9188 シンジ
+ja: こ、これじゃない……？
+es: ¿N-No es esto...?
+
+@9238 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+es: Tranquilo, Ikari. Trata de recordar en qué caso se encontró el piano.
+
+@9292 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+es: Si lo ordenas paso a paso, lo verás.
+
+@9352 シンジ
+ja: う、うん……わかったよ
+es: S-Sí... Está bien.
+
+@9481 カヲル
+ja: ……んん、それに何の意味があるのか、ボクにはわからないな
+es: ...Mmm, no entiendo qué sentido tiene eso.
+
+@9567 レイ
+ja: 私も……残念だけど
+es: Yo tampoco... por desgracia.
+
+@9616 シンジ
+ja: え？
+es: ¿Eh?
+
+@9677 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+es: Shinji, ¿podrías decirme por qué presentaste eso como prueba de peso?
+
+@9753 シンジ
+ja: えっと……それは……
+es: Eh... Es que...
+
+@9803 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+es: No me digas que lo dijiste al azar.
+
+@9868 シンジ
+ja: …………
+es: ...
+
+@9912 カヲル
+ja: 答えられないということは、その通りみたいだね
+es: Si no puedes responder, parece que así fue.
+
+@9974 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+es: Lo siento, pero con esto no puedo liberar a Hikari Horaki.
+
+@10026 シンジ
+ja: …………
+es: ...
+
+@10070 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+
+@10152 シンジ
+ja: （その後、ボクは事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+es: (Después de eso no encontré ninguna pista para resolver el caso, y se llevaron a la delegada como si fuera el Ángel...)
+
+@10218 シンジ
+ja: （ボクはネルフの仕事を避け、第３新東京市からも離れた。もうボクが、死徒の事件に関わることはないだろう……）
+es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+
+@10386 シンジ
+ja: まず、第１の事件の被害者・那智キョウコ先生は、趣味でピアノを弾いていた。たまに放課後、この音楽室のピアノを借りていたそうだ
+es: Primero: la víctima del primer caso, la profesora Kyoko Nachi, tocaba el piano por afición. A veces, después de clases, pedía prestado este piano del aula de música.
+
+@10479 カヲル
+ja: 音楽室のピアノを借りていたのは、洞木ヒカリも同じだろう？
+es: Hikari Horaki también usaba el piano del aula de música, ¿no?
+
+@10539 シンジ
+ja: そうだね。けど、それは後だ。次はこれ……
+es: Es cierto. Pero eso lo veremos después. Lo siguiente es esto...
+
+@10937 カヲル
+ja: シンジ君、それがなんだっていうんだい？　冗談にしては笑えないよ
+es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
+
+@11009 シンジ
+ja: こ、これじゃない……？
+es: ¿N-No es esto...?
+
+@11059 レイ
+ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
+es: Tranquilo, Ikari. Trata de recordar en qué caso se encontró el piano.
+
+@11113 レイ
+ja: 順に従って整理していけば、見えてくるはずだわ
+es: Si lo ordenas paso a paso, lo verás.
+
+@11173 シンジ
+ja: う、うん……わかったよ
+es: S-Sí... Está bien.
+
+@11302 カヲル
+ja: ……んん、それに何の意味があるのか、僕にはわからないな
+es: ...Mmm, no entiendo qué sentido tiene eso.
+
+@11387 レイ
+ja: 私も……残念だけど
+es: Yo tampoco... por desgracia.
+
+@11436 シンジ
+ja: え？
+es: ¿Eh?
+
+@11497 カヲル
+ja: シンジ君、なぜそれを有力な証拠として挙げたのか、教えてくれないかな？
+es: Shinji, ¿podrías decirme por qué presentaste eso como prueba de peso?
+
+@11573 シンジ
+ja: えっと……それは……
+es: Eh... Es que...
+
+@11623 カヲル
+ja: まさか、適当に言っただけ、なんてことはないよね？
+es: No me digas que lo dijiste al azar.
+
+@11688 シンジ
+ja: …………
+es: ...
+
+@11732 カヲル
+ja: 答えられないということは、その通りみたいだね
+es: Si no puedes responder, parece que así fue.
+
+@11794 カヲル
+ja: 悪いけど、これじゃあ桐木ヒカリさんを釈放するわけにはいかないよ
+es: Lo siento, pero con esto no puedo liberar a Hikari Horaki.
+
+@11846 シンジ
+ja: …………
+es: ...
+
+@11890 カヲル
+ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
+es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+
+@11972 シンジ
+ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
+es: (Después de eso no encontré ninguna pista para resolver el caso, y se llevaron a la delegada como si fuera el Ángel...)
+
+@12037 シンジ
+ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
+es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+
+@12204 シンジ
+ja: 第３の事件の被害者・薩摩ミミ先生。彼女は音楽教師で、当然日常的にこのピアノを弾いている
+es: La víctima del tercer caso, la profesora Mimi Satsuma. Era profesora de música, así que naturalmente tocaba este piano a diario.
+
+@12279 カヲル
+ja: そりゃそうさ。事実上、彼女はこの音楽室の主なんだから
+es: Por supuesto. En la práctica, era la dueña y señora de esta aula de música.
+
+@12337 シンジ
+ja: うん。つまり、２人の被害者に共通するのは、このピアノを弾いていた人間、ということなんだ
+es: Sí. O sea, lo que las dos víctimas tienen en común es que tocaban este piano.
+
+@12428 レイ
+ja: ……でも、碇君。彼の言う通り、ピアノを弾いていたのは委員長も同じよ
+es: ...Pero, Ikari. Como él dice, la delegada también tocaba el piano.
+
+@12510 シンジ
+ja: このピアノは許可さえ取れば誰でも弾くことができる。だけど、わざわざピアノを借りる人はほとんどいなかったそうだ
+es: Cualquiera puede tocar este piano si pide permiso. Pero dicen que casi nadie se tomaba la molestia de pedirlo.
+
+@12611 カヲル
+ja: 那智キョウコ、薩摩ミミ、洞木ヒカリ……頻繁にこのピアノに触れていたのは、事実上この３人に絞られるということかい？
+es: Kyoko Nachi, Mimi Satsuma, Hikari Horaki... ¿Dices que, en la práctica, solo estas tres personas usaban con frecuencia este piano?
+
+@12699 シンジ
+ja: そうだよ。このピアノが死徒だと仮定して、ピアノを弾いた人間をターゲットにしていたとしたら……
+es: Exacto. Si suponemos que este piano es el Ángel y que su blanco es la gente que lo ha tocado...
+
+@12777 シンジ
+ja: 委員長は、死徒どころか、むしろ死徒のターゲットだったんだ！
+es: ¡Entonces la delegada, lejos de ser el Ángel, era más bien su blanco!
+
+@12854 レイ
+ja: 確かに、第１の事件と第３の事件については、わずかな時間の差で、委員長が殺されていてもおかしくない状況ではあったけど……
+es: Es cierto que, en el primer caso y en el tercero, por una mínima diferencia de tiempo la muerta podría haber sido la delegada, pero...
+
+@12945 シンジ
+ja: だろう？　だから……
+es: ¿Verdad? Por eso...
+
+@13002 カヲル
+ja: 第２の事件についてはどう説明するんだい？ネルフ鑑識課職員・香椎エリカ……彼女はこのピアノには一切触ったことがないはずだ
+es: ¿Y cómo explicas el segundo caso? Erika Kashii, de Criminalística de NERV... Ella jamás tocó este piano.
+
+@13110 シンジ
+ja: それは……まだわからない。もしかしたら、第２の事件だけは犯人が別にいるのかもしれないし……
+es: Eso... todavía no lo sé. Quizá solo el segundo caso tenga otro culpable...
+
+@13202 カヲル
+ja: その考えはむしろ僕には有り難いね。何せ、第２の事件には洞木ヒカリのアリバイがある。その事件だけが別人の犯行だとしたら、ますます彼女が死徒であると証明しやすい
+es: Esa idea más bien me favorece. Al fin y al cabo, Hikari Horaki tiene coartada para el segundo caso. Si solo ese fuera obra de otra persona, sería aún más fácil probar que ella es el Ángel.
+
+@13327 シンジ
+ja: そ、そんな……
+es: N-No puede ser...
+
+@13382 レイ
+ja: 碇君……本当にこのピアノが死徒だというの？
+es: Ikari... ¿De verdad crees que este piano es el Ángel?
+
+@13435 シンジ
+ja: …………
+es: ...
+
+@13637 シンジ
+ja: ……ごめん。やっぱりもう少し考えてみるよ
+es: ...Perdón. Voy a pensarlo un poco más.
+
+@13706 カヲル
+ja: そうかい？　君がそう言うなら、もう少しだけ待ってみよう
+es: ¿Sí? Si tú lo dices, esperaré un poco más.
+
+@13781 シンジ
+ja: 本当にごめん……
+es: De verdad, perdóname...
+
+@13908 レイ
+ja: 碇君。少し考えをまとめて
+es: Ikari. Ordena un poco tus ideas.
+
+@13952 シンジ
+ja: ああ……
+es: Sí...
+
+@14119 シンジ、おもむろに通信を入れる
+ja: ……ミサトさん。すぐにエヴァの出撃許可をください
+es: ...Misato. Autorice ahora mismo la salida del Eva, por favor.
+
+@14175 ミサト
+ja: え？　出撃って……
+es: ¿Eh? ¿La salida...?
+
+@14216 シンジ
+ja: お願いします！　死徒を出現させ、せん滅します
+es: ¡Por favor! ¡Haré aparecer al Ángel y lo aniquilaré!
+
+@14270 ミサト
+ja: ……わかったわ
+es: ...Está bien.
+
+@14349 カヲル
+ja: 何をするつもりだい？
+es: ¿Qué piensas hacer?
+
+@14391 シンジ
+ja: ……ピアノを、壊すんだ
+es: ...Voy a destruir el piano.
+
+@14450 レイ
+ja: 碇君……
+es: Ikari...
+
+@14486 シンジ
+ja: 攻撃を加えられれば、嫌でも姿を現すさ……この推理が絶対に正しいと、ボクはきっと証明してみせる！
+es: Si lo ataco, tendrá que mostrarse, le guste o no... ¡Voy a demostrar que mi deducción es absolutamente correcta!
+
+@14598 ミサト
+ja: シンジ君。ごめんなさい、今はちょっと無理だわ
+es: Shinji. Lo siento, ahora mismo no se puede.
+
+@14654 シンジ
+ja: なんでですか？
+es: ¿Por qué?
+
+@14678 ミサト
+ja: 初号機は、整備で朝まで使えないらしいの。零号機ならだせるんだけど……
+es: La Unidad 01 está en mantenimiento y no se podrá usar hasta la mañana. La Unidad 00 sí podría salir, pero...
+
+@14746 シンジ
+ja: わかりました。明日の朝、エヴァで出撃します
+es: De acuerdo. Mañana por la mañana saldré con el Eva.
+
+@14784 ミサト
+ja: 了解
+es: Entendido.
+
+@15011 レイ
+ja: ピアノでも、楽譜でもないということ？
+es: ¿Quieres decir que no es ni el piano ni la partitura?
+
+@15061 シンジ
+ja: うん。たとえば、なぜピアノが消えるかといえば
+es: Sí. Por ejemplo, el piano queda descartado por lo siguiente...
+
+@15445 レイ
+ja: ……だから？
+es: ...¿Y?
+
+@15490 シンジ
+ja: ごめん、これじゃないや……
+es: Perdón, no es esto...
+
+@15541 シンジ
+ja: ……もう１度、気を取り直して
+es: ...Bien, lo intento de nuevo.
+
+@15670 レイ
+ja: …………
+es: ...
+
+@15712 シンジ
+ja: ……あ、綾波さん？
+es: ...¿A-Ayanami?
+
+@15758 レイ
+ja: 碇君、疲れているのよ。本部に戻って休んだ方がいいわ
+es: Ikari, estás cansado. Será mejor que vuelvas al cuartel general a descansar.
+
+@15822 シンジ
+ja: きゅ、急に何を……僕は疲れてなんていないよ
+es: ¿A-A qué viene eso...? Yo no estoy cansado.
+
+@15880 レイ
+ja: 後は、私に任せて
+es: Del resto me encargo yo.
+
+@15992 ミサト
+ja: シンジ君？
+es: ¿Shinji?
+
+@16018 シンジ
+ja: あ、ミサトさん
+es: Ah, Misato.
+
+@16046 ミサト
+ja: シンジ君、もういいわ。あなたは帰ってきて
+es: Shinji, ya es suficiente. Vuelve.
+
+@16087 シンジ
+ja: え？
+es: ¿Eh?
+
+@16148 シンジ
+ja: （その後、僕はすぐにネルフの一員ではなくなった。解任させられたんだ）
+es: (Poco después dejé de ser miembro de NERV. Me destituyeron.)
+
+@16203 シンジ
+ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
+es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene que ver conmigo.)
+
+@16354 シンジ
+ja: 第３の事件の被害者・薩摩ミミ先生も、やはり殺される直前まで演奏していたようだけど……それはピアノじゃなく、彼女の私物であるこのキーボードなんだ。ここでピアノという可能性は消える
+es: La víctima del tercer caso, la profesora Mimi Satsuma, también estuvo tocando hasta justo antes de que la mataran... Pero no el piano, sino este teclado, que era suyo. Con esto, el piano queda descartado.
+
+@16488 レイ
+ja: ……それなら楽譜は？
+es: ...¿Y la partitura?
+
+@16530 シンジ
+ja: 楽譜そのものについては、ちょっと迷ったんだ。でもね……
+es: La partitura en sí me hizo dudar un poco. Pero, verás...
+
+@16896 レイ
+ja: ……だから？
+es: ...¿Y?
+
+@16941 シンジ
+ja: ごめん、これじゃないや……
+es: Perdón, no es esto...
+
+@16992 シンジ
+ja: ……もう１度、気を取り直して
+es: ...Bien, lo intento de nuevo.
+
+@17121 レイ
+ja: …………
+es: ...
+
+@17163 シンジ
+ja: ……あ、綾波さん？
+es: ...¿A-Ayanami?
+
+@17209 レイ
+ja: 碇君、疲れているのよ。本部に戻って休んだ方がいいわ
+es: Ikari, estás cansado. Será mejor que vuelvas al cuartel general a descansar.
+
+@17273 シンジ
+ja: きゅ、急に何を……僕は疲れてなんていないよ
+es: ¿A-A qué viene eso...? Yo no estoy cansado.
+
+@17331 レイ
+ja: 後は、私に任せて
+es: Del resto me encargo yo.
+
+@17443 ミサト
+ja: シンジ君？
+es: ¿Shinji?
+
+@17469 シンジ
+ja: あ、ミサトさん
+es: Ah, Misato.
+
+@17497 ミサト
+ja: シンジ君、もういいわ。あなたは帰ってきて
+es: Shinji, ya es suficiente. Vuelve.
+
+@17538 シンジ
+ja: え？
+es: ¿Eh?
+
+@17599 シンジ
+ja: （その後、僕はすぐにネルフの一員ではなくなった。解任させられたんだ）
+es: (Poco después dejé de ser miembro de NERV. Me destituyeron.)
+
+@17654 シンジ
+ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
+es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene que ver conmigo.)
+
+@17805 シンジ
+ja: 那智先生はともかく、薩摩先生が持っていたのはコピーなんだよ。楽譜そのものが死徒だとしたら、薩摩先生が殺されるのはおかしい
+es: Dejando aparte a la profesora Nachi, lo que tenía la profesora Satsuma era una copia. Si la partitura misma fuera el Ángel, no tendría sentido que la mataran a ella.
+
+@17912 レイ
+ja: …………
+es: ...
+
+@17948 シンジ
+ja: それに、何より重要なのは、第２の事件の被害者である香椎さんは、このピアノにも楽譜にも触れたことがないってことなんだ
+es: Además, lo más importante es que Kashii, la víctima del segundo caso, nunca tocó este piano ni tuvo la partitura en sus manos.
+
+@18036 レイ
+ja: 確かにそうね
+es: Es verdad.
+
+@18074 シンジ
+ja: 前にも言った通り、ボクはこの３つの事件はすべて同一犯だと思ってる。だからこそ、３人の事件すべてに共通する条件が存在しない限り、死徒とは断定できないんだ
+es: Como ya dije, creo que los tres casos son obra del mismo culpable. Por eso, mientras no haya una condición común a los tres, no se puede afirmar que algo sea el Ángel.
+
+@18180 レイ
+ja: それは、第２の事件にアリバイのある委員長は死徒じゃない、という根拠にもなるわね
+es: Eso también es un argumento para decir que la delegada, con su coartada en el segundo caso, no es el Ángel.
+
+@18251 シンジ
+ja: そうさ。だからこそボクは、なんとかして死徒の正体を突き止めたい……
+es: Eso es. Por eso mismo quiero descubrir como sea la verdadera identidad del Ángel...
+
+@18315 レイ
+ja: わかったわ。もう１度、２人で状況を整理してみましょう
+es: De acuerdo. Repasemos la situación una vez más, los dos juntos.

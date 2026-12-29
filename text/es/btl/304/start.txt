@@ -1,0 +1,67 @@
+@4360 [subtitle]
+ja: 何これ！　エヴァ！？　誰が乗ってるのよ！
+es: ¡¿Qué es eso?! ¡¿Un Eva?! ¡¿Quién lo pilota?!
+
+@4482 [subtitle]
+ja: エヴァンゲリオン乙型……
+es: El Evangelion Tipo B...
+
+@4578 [subtitle]
+ja: ゼーレ査察官専用のエヴァンゲリオンさ
+es: El Evangelion exclusivo de los inspectores de SEELE.
+
+@4858 [subtitle]
+ja: カヲルくん！
+es: ¡Kaworu!
+
+@4924 [subtitle]
+ja: で、その乙型を持ち出して、何をしようっての？
+es: ¿Y qué piensas hacer con ese Tipo B?
+
+@5023 [subtitle]
+ja: このボウリング場を、破壊するんだよ
+es: Voy a destruir esta bolera.
+
+@5112 [subtitle]
+ja: ええっ！？
+es: ¡¿Eh?!
+
+@5202 [subtitle]
+ja: 何ですって！？
+es: ¡¿Qué dices?!
+
+@5289 [subtitle]
+ja: あんた、さっきと話が違うじゃないのよ！
+es: ¡Oye, eso no fue lo que dijiste antes!
+
+@5439 [subtitle]
+ja: 違わないよ
+es: Sí lo fue.
+
+@5552 [subtitle]
+ja: 君たちの手柄は横取りしないといっただけさ
+es: Solo dije que no les quitaría el mérito.
+
+@5600 [subtitle]
+ja: 死徒がここにいることを確かめてくれたのは
+es: Confirmaron que el Ángel está aquí,
+
+@5648 [subtitle]
+ja: 君たちの手柄だよ
+es: y ese mérito es de ustedes.
+
+@5686 [subtitle]
+ja: 認めないわよ！　そんな屁理屈！
+es: ¡No acepto un sofisma así!
+
+@5771 [subtitle]
+ja: なんと言われようと
+es: Digan lo que digan,
+
+@5871 [subtitle]
+ja: このボウリング場は限りなく怪しい
+es: esta bolera es de lo más sospechosa.
+
+@5915 [subtitle]
+ja: まずはこの映像を見てくれ
+es: Primero, miren estas imágenes.

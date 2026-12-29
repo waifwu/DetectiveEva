@@ -1,0 +1,95 @@
+@1207 冬月
+ja: 完成したばかりの新型、ドイツからエヴァ参号機、アメリカからエヴァ四号機。それに極秘に開発が進んでいたエヴァ量産機……よく、あちらさんが手放したものだな
+es: Los nuevos modelos recién terminados: de Alemania, la Unidad 03; de Estados Unidos, la Unidad 04. Y además, las unidades de producción en serie que se desarrollaban en secreto... Me sorprende que se hayan desprendido de ellas.
+
+@1312 碇
+ja: 零号機が実験中に暴走した、あの一件が漏れたらしい
+es: Parece que se filtró lo de la Unidad 00, que perdió el control durante un experimento.
+
+@1392 碇
+ja: 比較的安定しているはずの零号機で事故が起これば、腰が引けるのは無理もない
+es: Si hay un accidente con la Unidad 00, que se supone que es relativamente estable, es lógico que se acobarden.
+
+@1459 冬月
+ja: スパイ……あるいは、罠。はたまたそのどちらでもなく……
+es: Un espía... o una trampa. O quizá ninguna de las dos cosas, sino...
+
+@1552 碇
+ja: 問題ない
+es: No hay problema.
+
+@1587 冬月
+ja: ……そうか。それにしても、この様子。エヴァの見本市と言ったところか
+es: ...Ya veo. De todos modos, qué panorama. Se diría que es una feria de Evas.
+
+@1650 碇
+ja: そうだな
+es: Así es.
+
+@1698 冬月
+ja: １０分後にシンクロテスト、明日の朝が起動実験だ。フォース・チルドレンは？
+es: En 10 minutos, la prueba de sincronización. Mañana por la mañana, la prueba de activación. ¿Y el Cuarto Elegido?
+
+@1764 碇
+ja: 問題ない。もう参号機に……
+es: No hay problema. Ya está en la Unidad 03...
+
+@1905 碇
+ja: ……
+es: ...
+
+@1938 冬月
+ja: ……停電か？
+es: ...¿Un apagón?
+
+@1974 碇
+ja: らしいな
+es: Eso parece.
+
+@5000 シンジ
+ja: こ、これが……エヴァ同士の殺人現場……！
+es: ¡A-así que esta es... la escena de un asesinato entre Evas!
+
+@5082 アスカ
+ja: ウソ……
+es: No puede ser...
+
+@5148 リツコ
+ja: 被害者は、ドイツから到着したばかりの参号機。アメリカから到着したばかりの四号機。そして、先行量産型の五号機
+es: Las víctimas son la Unidad 03, recién llegada de Alemania; la Unidad 04, recién llegada de Estados Unidos; y la Unidad 05, el modelo previo de la producción en serie.
+
+@5233 シンジ
+ja: エヴァがそんなに作られてたなんて……
+es: No sabía que habían construido tantos Evas...
+
+@5283 リツコ
+ja: この３機が、シンクロ実験の準備のため、このケイジに入っていたところで、基地全体のシステムがバックアップも含めて突然ダウンしたの。このうち、参号機は重傷を負ったものの、命は取り止めたわ
+es: Estas 3 unidades estaban en la Jaula, en preparación para la prueba de sincronización, cuando de pronto cayó el sistema de toda la base, incluidos los respaldos. De las tres, la Unidad 03 resultó gravemente herida, pero salvó la vida.
+
+@5435 レイ
+ja: 参号機はどうしたの？
+es: ¿Dónde está la Unidad 03?
+
+@5477 リツコ
+ja: その場で応急処置を行い、まだケイジ内にとどめてあるわ
+es: Recibió primeros auxilios allí mismo y sigue en la Jaula.
+
+@5535 シンジ
+ja: だ、大丈夫なんですか？
+es: ¿E-está bien?
+
+@5578 リツコ
+ja: 大丈夫よ。エヴァは人造人間とは言っても、人間ほど脆弱ではないわ。それに……現時点では、他の場所に移すわけにはいかないのよ。死徒だという疑いが、晴れていない以上はね
+es: Está bien. Un Eva será un humano artificial, pero no es tan frágil como un humano. Además... por ahora no podemos trasladarla a otro lugar. No mientras siga la sospecha de que es un Ángel.
+
+@5691 シンジ
+ja: ……そうですか
+es: ...Entiendo.
+
+@5760 ミサト
+ja: とにかく、捜査開始よ。シンジ君は、被害者の捜査。レイとアスカは手分けして、演習場の周囲に犯人の遺留品がないか調べて
+es: En fin, empecemos la investigación. Shinji, tú examina a las víctimas. Rei y Asuka, repártanse los alrededores del campo de maniobras y busquen si el culpable dejó algo.
+
+@5850 一同
+ja: 了解
+es: Entendido.

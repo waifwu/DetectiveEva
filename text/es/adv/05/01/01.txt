@@ -1,0 +1,239 @@
+@314 シンジ
+ja: とにかく、死徒を探さなきゃ……
+es: Antes que nada, tengo que encontrar al Ángel...
+
+@670 シンジ
+ja: あ……
+es: Ah...
+
+@752 レイ
+ja: あっちは保健室ね
+es: Por ahí se va a la enfermería.
+
+@817 シンジ
+ja: 委員長か……誰に聞いたんだろ……
+es: La delegada... ¿Quién se lo habrá contado?
+
+@1129 ケンスケ
+ja: あっ、碇！
+es: ¡Ah, Ikari!
+
+@1172 シンジ
+ja: ２人とも……まだ残ってたの？　早く帰った方がいいよ
+es: ¿Ustedes dos... siguen aquí? Mejor váyanse pronto a casa.
+
+@1255 トウジ
+ja: 言われんでも帰る
+es: Ya me iba, no hace falta que me lo digas.
+
+@1323 ケンスケ
+ja: まーたそういうこと言って。素直じゃないねぇ
+es: Otra vez con eso. Nunca dices lo que sientes, ¿eh?
+
+@1401 トウジ
+ja: やかましい！
+es: ¡Cállate!
+
+@1446 ケンスケ
+ja: 委員長が連れて行かれずに済んで、思わず涙ぐんでたくせに
+es: Y eso que casi lloras de alivio cuando no se llevaron a la delegada.
+
+@1511 トウジ
+ja: 誰がじゃ！　ちっと目から鼻水出ただけやっ
+es: ¡¿Quién lloró?! ¡Solo me salieron unos mocos por los ojos!
+
+@1588 レイ
+ja: ……汚い
+es: ...Qué asco.
+
+@1630 トウジ
+ja: 何やと！？
+es: ¡¿Cómo dices?!
+
+@1694 シンジ
+ja: 綾波さん！　いいから、行こう
+es: ¡Ayanami! Ya déjalo, vámonos.
+
+@1768 ケンスケ
+ja: トウジもその辺にしときなよ。碇、頑張ってくれよな
+es: Y tú también déjalo ya, Toji. Mucho ánimo, Ikari.
+
+@1848 シンジ
+ja: う、うん。ありがとう……
+es: S-sí. Gracias...
+
+@2432 シンジ
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@2543 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+es: Solo ayer murieron dos personas... Maldición, lo voy a encontrar cueste lo que cueste.
+
+@2614 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+es: Ikari, no te precipites. Está bien tener ganas, pero primero hagamos lo que nos toca.
+
+@2696 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+es: ...Tienes razón. Bien, vamos primero a las dos escenas del crimen de ayer.
+
+@2829 シンジ
+ja: 綾波さん、急ごう！また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@2887 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@2942 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@3016 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@3079 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@3129 シンジ
+ja: ………………
+es: ...
+
+@3219 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@3268 レイ
+ja: うん
+es: Sí.
+
+@3387 レイ
+ja: 現場検証に行きましょう
+es: Vamos a examinar la escena.
+
+@3415 シンジ
+ja: ２－Ａの教室だったね
+es: Era el aula 2-A, ¿no?
+
+@3514 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+es: Ayanami, perdona, pero ¿puedo ir a ver cómo está la delegada?
+
+@3582 レイ
+ja: 構わないわ
+es: Está bien.
+
+@3627 シンジ
+ja: ありがとう
+es: Gracias.
+
+@3720 レイ
+ja: 外に出ている時間はないわ。早く現場を見て回りましょう
+es: No hay tiempo para estar afuera. Recorramos rápido las escenas.
+
+@3786 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@3837
+ja: 会話
+es: Hablar
+
+@3969 シンジ
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@4085 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+es: (Esta no es una de las escenas del crimen de ayer. Lo dejaré para después.)
+
+@4206 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@4277 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@4323 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@4457 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+es: (Lo que debo investigar ahora es a la nueva víctima.)
+
+@4568 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+es: (Aquí ya no queda nada que revisar. Ya examinamos la escena...)
+
+@4687 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう一度全部見てみよう）
+es: (No tengo tiempo para revisar un lugar así. Volveré a ver todas las escenas del crimen.)
+
+@4765
+ja: 調べる
+es: Examinar
+
+@5055 レイ
+ja: 碇君、何か見つかった？
+es: Ikari, ¿encontraste algo?
+
+@5120 シンジ
+ja: ううん、何も……綾波さんは？
+es: No, nada... ¿Y tú, Ayanami?
+
+@5169 レイ
+ja: こっちも、特に異常は見つからなかったわ
+es: Yo tampoco encontré nada anormal.
+
+@5241 シンジ
+ja: …………
+es: ...
+
+@5297 レイ
+ja: 何？
+es: ¿Qué?
+
+@5353 シンジ
+ja: あ、あのさ……綾波さんは、どうして死徒と戦ってるの？
+es: Eh, este... Ayanami, ¿tú por qué luchas contra los Ángeles?
+
+@5414 レイ
+ja: どうしてそんなこと訊くの？
+es: ¿Por qué me preguntas eso?
+
+@5480 シンジ
+ja: ……ごめん。なんでもない……
+es: ...Perdón. No es nada...
+
+@5547 レイ
+ja: …………
+es: ...
+
+@5869 シンジ
+ja: あ、西校舎の様子はどう？　綾波さん
+es: Ah, ¿cómo está el edificio oeste, Ayanami?
+
+@5908 レイ
+ja: 今のところ異常は見つからないわ。私はもう少し西校舎を調べるから、碇君は東校舎をお願い
+es: Por ahora, sin anomalías. Yo revisaré un poco más el edificio oeste. Encárgate tú del este.
+
+@5997 シンジ
+ja: うん。でも、反応だけあって死徒が姿を見せていないということは、どこかに隠れているのかな？
+es: Sí. Pero si hay señal y el Ángel no se deja ver, ¿será que está escondido en alguna parte?
+
+@6087 レイ
+ja: そうね。普段あまり人のいない理科室や、家庭科室があやしいわね
+es: Puede ser. El laboratorio de ciencias y el aula de economía doméstica son sospechosos. Normalmente casi no hay nadie.
+
+@6164 シンジ
+ja: わかった。綾波さんも気をつけて
+es: De acuerdo. Ten cuidado tú también, Ayanami.
+
+@6357 シンジ
+ja: （西校舎は綾波さんにまかせて、東校舎をもう少し調べてみよう）
+es: (Le dejo el edificio oeste a Ayanami. Voy a revisar un poco más el edificio este.)

@@ -1,0 +1,67 @@
+@64 本屋の店員
+ja: いらっしゃいませー
+es: ¡Bienvenido!
+
+@161 シンジ
+ja: この子を探してるんですけど、見かけませんでしたか？
+es: Estoy buscando a esta chica. ¿No la ha visto?
+
+@317 本屋の店員
+ja: んん……どっかで見たような……えっと……そうだ、ＳＡＹＹＯＵに入っていくのを見たわよ
+es: Mmm... Me parece que la vi en algún lado... A ver... ¡Ah, sí! La vi entrar en el SAYYOU.
+
+@392 シンジ
+ja: ＳＡＹＹＯＵですね？　ありがとうございます
+es: En el SAYYOU, ¿verdad? Muchas gracias.
+
+@704 本屋の店員
+ja: ありがとうございましたー
+es: ¡Gracias por su visita!
+
+@814 本屋の店員
+ja: ありがとうございましたー
+es: ¡Gracias por su visita!
+
+@1000 本屋の店員
+ja: 何をお探しですか？
+es: ¿Qué está buscando?
+
+@1146 本屋の店員
+ja: えっと……さっきの子なら、ＳＡＹＹＯＵに入っていくのを見たわよ
+es: A ver... A la chica de hace un rato la vi entrar en el SAYYOU.
+
+@1235 シンジ
+ja: ＳＡＹＹＯＵですね？　ありがとうございます
+es: En el SAYYOU, ¿verdad? Muchas gracias.
+
+@1289 本屋の店員
+ja: いらっしゃいませー
+es: ¡Bienvenido!
+
+@1439 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+es: (No puede haber ido muy lejos... Qué raro.)
+
+@1553 シンジ
+ja: （店内は……異常なし）
+es: (Dentro de la tienda... nada anormal.)
+
+@1629 シンジ
+ja: （特に異常はない）
+es: (No hay nada fuera de lo normal.)
+
+@1712 シンジ
+ja: （ゆっくり調べている暇なんてない。ＳＡＹＹＯＵに行こう！）
+es: (No tengo tiempo para examinar con calma. ¡Voy al SAYYOU!)
+
+@1812 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+es: (Ya no hace falta examinar esta zona. Ahora debo seguir a esa chica, Ayanami.)
+
+@1872
+ja: 調べる
+es: Examinar
+
+@2013 シンジ
+ja: （情報は掴んだ。もうその必要はないよ）
+es: (Ya conseguí la información. No hace falta.)

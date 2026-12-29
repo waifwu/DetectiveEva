@@ -1,0 +1,27 @@
+@453 シンジ
+ja: おかえり……収穫は？
+es: Ya volvieron... ¿Encontraron algo?
+
+@541 アスカ
+ja: 前置きはナシで始めましょ！
+es: ¡Dejémonos de rodeos y empecemos!
+
+@804 シンジ
+ja: （せっかく２人が調査してきてくれたんだ。話を聞かなくちゃ）
+es: (Se tomaron la molestia de investigar por mí. Tengo que escucharlas.)
+
+@1084 アスカ
+ja: ちょっとちょっと、せっかく情報持ってきてあげたんだから、私たちの話を聞いてよ
+es: Oye, oye, que te trajimos información. Escucha lo que tenemos que decirte.
+
+@1182 シンジ
+ja: あ、ごめん。ちゃんと聞くよ
+es: Ah, perdón. Las escucho.
+
+@1272 レイ
+ja: 碇君、何をしているの？
+es: Ikari, ¿qué haces?
+
+@1342 シンジ
+ja: う、うん……ちょっと緊張しちゃって。話はちゃんと聞くよ
+es: S-sí... Es que me puse un poco nervioso. Ahora sí las escucho.

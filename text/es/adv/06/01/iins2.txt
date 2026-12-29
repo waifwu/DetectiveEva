@@ -1,0 +1,31 @@
+@225 アスカ
+ja: ネルフシーバーの警告！？
+es: ¡¿La alarma del transceptor de NERV?!
+
+@319 シンジ
+ja: どこかでパターン青が感知されたんだ！
+es: ¡Detectaron un patrón azul en alguna parte!
+
+@390 アスカ
+ja: どこ？　場所は！
+es: ¿Dónde? ¡¿En qué lugar?!
+
+@434 シンジ
+ja: 死徒に近づけば音が大きくなるはずなんだけど……
+es: Si nos acercamos al Ángel, el sonido debería ser más fuerte...
+
+@493 アスカ
+ja: それぐらいのこと、言われなくたって知ってるわよ！　ついて来なさい！
+es: ¡Eso ya lo sé sin que me lo digas! ¡Síganme!
+
+@602 シンジ
+ja: アスカ、そっちなの？
+es: Asuka, ¿es por ahí?
+
+@670 レイ
+ja: ……音はやんだわ。今はどっちに行っても同じこと
+es: ...El sonido paró. Ahora da lo mismo hacia dónde vayamos.
+
+@746 シンジ
+ja: はぁ……それじゃあ、アスカについて行ってみようか
+es: Ay... Entonces, sigamos a Asuka.

@@ -3,6 +3,7 @@
 
 import { language } from '../../engine/translation.mjs';
 import { labelWidth, languageRow } from '../../engine/window-labels.mjs';
+import { LANGUAGES } from '../language.mjs'; // in the order of its words
 import { LOUDEST, applyLevels, levelsOf, partOf } from '../settings.mjs';
 import { Buttons } from './buttons.mjs';
 import { SOUNDS, soundCursor } from './choice.mjs';
@@ -214,8 +215,12 @@ const FULL_SCREEN = { label: 'フルスクリーン', gloss: 'Full screen', node
  * the rows of the original move `down` for it, so that all five are equally far apart. Where the browser has no full screen,
  * it takes that place, and the others stay.
  */
-const LANGUAGE = { label: '言語', gloss: 'Language', words: [['English', 'English'], ['日本語', 'Japanese']], up: { below: 42.5, first: 55 } };
-const NAMES = ['en', 'ja']; // of its words
+const LANGUAGE = { label: '言語', gloss: 'Language', words: [['English', 'English'], ['Español', 'Spanish'], ['日本語', 'Japanese']], up: { below: 42.5, first: 55 } };
+/** Without its texts. */
+const MISSING = {
+  en: '英語のテキストを読み込めませんでした。\nサーバーを確認してください。',
+  es: 'スペイン語のテキストを読み込めませんでした。\nサーバーを確認してください。',
+};
 const nodesOf = ({ node, first, words }) => [node, ...words.map((_, i) => first + i)];
 const SAMPLE = 300; // the text area of window 030
 
@@ -259,7 +264,8 @@ export class DisplayPage extends Page {
         const { length } = this.#rows[index].words;
         const value = this.#valueOf(index) + step;
         // Two words don't go round: left is one and right the other, or a key that is held would switch again and again.
-        if (length === 2) this.#set(index, Math.min(1, Math.max(0, value)));
+        // Neither do the languages, which the game has to load.
+        if (length === 2 || this.#rows[index] === LANGUAGE) this.#set(index, Math.min(length - 1, Math.max(0, value)));
         else this.#set(index, (value + length) % length);
       },
       ...waysOut(this),
@@ -276,7 +282,7 @@ export class DisplayPage extends Page {
   }
 
   #valueOf(row) {
-    if (this.#rows[row] === LANGUAGE) return NAMES.indexOf(language());
+    if (this.#rows[row] === LANGUAGE) return LANGUAGES.indexOf(language());
     const { setting } = this.#rows[row];
     return setting ? this.#game.settings[setting] : Number(!this.#isFull);
   }
@@ -298,7 +304,7 @@ export class DisplayPage extends Page {
     const { setting } = this.#rows[row];
     this.desk.play(SOUNDS.move);
     if (this.#rows[row] === LANGUAGE) {
-      this.#changeLanguage(NAMES[value]);
+      this.#changeLanguage(value);
       return;
     }
     if (!setting) {
@@ -311,11 +317,11 @@ export class DisplayPage extends Page {
   }
 
   /** The game opens this page anew then, in the other language. */
-  async #changeLanguage(name) {
-    if (await this.#game.changeLanguage(name) || !this.isOpen) return;
+  async #changeLanguage(value) {
+    if (await this.#game.changeLanguage(LANGUAGES[value]) || !this.isOpen) return;
     this.desk.open(new Notice({
-      text: '英語のテキストを読み込めませんでした。\nサーバーを確認してください。',
-      about: "The English texts can't be loaded. Check the connection to the server.",
+      text: MISSING[LANGUAGES[value]],
+      about: `The ${LANGUAGE.words[value][1]} texts can't be loaded. Check the connection to the server.`,
       done: () => {},
     }));
   }
@@ -331,7 +337,7 @@ export class DisplayPage extends Page {
     if (this.#rows[row]?.node) this.#words.lit.add(this.#rows[row].node);
     const { name, values } = this.#ownLabels;
     name.lit = this.#rows[row] === LANGUAGE;
-    values.forEach((label, value) => { label.lit = NAMES[value] === language(); });
+    values.forEach((label, value) => { label.lit = LANGUAGES[value] === language(); });
   }
 
   #startSample() {

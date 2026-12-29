@@ -1,7 +1,7 @@
 // The plate for names, window 011, made as small as a button and with a word on it: for the way back, and for the keys
 // in the help. In the original both are buttons of the pad.
 
-import { isEnglish } from '../../engine/translation.mjs';
+import { isTranslated } from '../../engine/translation.mjs';
 
 /** Its number, for `openWindow` and for loading its files early. */
 export const PLATE = 11;
@@ -18,7 +18,7 @@ export function shapePlate(window, { text, x, y, width, height, size }) {
   window.moveNode(NODE, { scaleX: width / FILE.width, scaleY: height / FILE.height });
   window.hiddenNodes.add(OTHER_NODE);
   window.setText(TEXT, text);
-  Object.assign(window.areas.get(TEXT), { size, room: isEnglish() ? width - 14 : Infinity });
+  Object.assign(window.areas.get(TEXT), { size, room: isTranslated() ? width - 14 : Infinity });
 }
 
 /** The colour of its word. */

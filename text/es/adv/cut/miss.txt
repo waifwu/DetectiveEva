@@ -1,0 +1,23 @@
+@80 シンジ
+ja: しまった……！！
+es: ¡Maldición!
+
+@179 アスカ
+ja: 何やってんのよ、バカシンジ！！　もう１回よ！
+es: ¡¿Qué haces, Shinji idiota?! ¡Otra vez!
+
+@256 加持
+ja: ダメだ、アスカ！　それ以上投げれば、君も弐号機もバラバラになるぞ！
+es: ¡No, Asuka! ¡Si te lanza una vez más, tú y la Unidad 02 acabarán hechas pedazos!
+
+@321 アスカ
+ja: じゃあ、どうすればいいの！？
+es: ¡¿Entonces qué hago?!
+
+@391 カヲル
+ja: シンジ君、どいて！
+es: ¡Shinji, apártate!
+
+@431 シンジ・アスカ
+ja: えっ？
+es: ¿Eh?

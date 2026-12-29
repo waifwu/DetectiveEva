@@ -1,0 +1,87 @@
+@989 シンジ
+ja: …………
+es: ...
+
+@1026 ミサト
+ja: 自分のせいだ、なんて思ってるんでしょ？
+es: Estás pensando que es culpa tuya, ¿verdad?
+
+@1136 シンジ
+ja: …………
+es: ...
+
+@1173 ミサト
+ja: あなたはよくやったわ。初めてのエヴァで、あそこまでやれたことだけでも、ミラクルなんだから。シドいのは、死徒よ
+es: Hiciste un gran trabajo. Era tu primera vez en un Eva, y haber llegado hasta ahí ya es un milagro. El malo es el Ángel, que de angelito no tiene nada.
+
+@1298 シンジ
+ja: …………
+es: ...
+
+@1351 ミサト
+ja: ごめん。流して
+es: Perdón. Haz como que no oíste nada.
+
+@1944 シンジ
+ja: …………
+es: ...
+
+@2026 ミサト
+ja: いい眺めでしょ？
+es: Linda vista, ¿no?
+
+@2081 シンジ
+ja: ボクがもっと上手く、エヴァを操縦できていれば、街は……
+es: Si yo hubiera manejado mejor el Eva, la ciudad...
+
+@2155 ミサト
+ja: あなたがいなければ、この街はなくなってたかもしれない。シンジ君が守ったのよ、この街を
+es: Sin ti, esta ciudad quizás ya no existiría. Tú la protegiste, Shinji.
+
+@2244 シンジ
+ja: ……父さんは何か言ってましたか？
+es: ...¿Mi padre dijo algo?
+
+@2291 ミサト
+ja: …………
+es: ...
+
+@2341 シンジ
+ja: …………
+es: ...
+
+@2376 ミサト
+ja: あなたは立派によくやったわ。自信を持ちなさい
+es: Lo hiciste muy bien, de verdad. Ten confianza en ti.
+
+@2444 シンジ
+ja: ……はい
+es: ...Sí.
+
+@2511 シンジ
+ja: ミサトさん
+es: Misato.
+
+@2563 ミサト
+ja: なに？
+es: ¿Qué?
+
+@2613 シンジ
+ja: 死徒って一体何なんですか？　どうして、人間を襲うんですか？
+es: ¿Qué son en realidad los Ángeles? ¿Por qué atacan a la gente?
+
+@2688 ミサト
+ja: ……それは、あたしたちにも分からない。きっと、これからの戦いの中で、見えて来るはずよ
+es: ...Nosotros tampoco lo sabemos. Pero seguro que lo iremos descubriendo en las batallas que vienen.
+
+@2776 シンジ
+ja: これからの、戦い……
+es: Las batallas que vienen...
+
+@2833 ミサト
+ja: がんばってね……ちがうな、がんばりましょう、シンジ君
+es: Da lo mejor de ti... No, así no. Demos lo mejor los dos, Shinji.
+
+@2905 シンジ
+ja: ……はい、ミサトさん
+es: ...Sí, Misato.

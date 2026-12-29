@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import test from 'node:test';
 
-import { isEnglish, useEnglish } from '../engine/translation.mjs';
+import { language, useTexts } from '../engine/translation.mjs';
 import { applySettings, levelsOf, readSettings, writeSettings } from '../web/settings.mjs';
 import { Frame } from '../web/windows/frame.mjs';
 import { DisplayPage, VolumePage } from '../web/windows/options.mjs';
@@ -92,7 +92,7 @@ async function openOptions({ start = 0, isCalm, hasFullScreen = false, ...change
       game.languages.push(name);
       if (!game.canChange) return false;
       await null; // as the real one, which waits for the key press to be over
-      useEnglish(name === 'en' ? { words: {}, messages: {} } : null);
+      useTexts(name === 'ja' ? null : { language: name, words: {}, messages: {} });
       page.desk.reopen();
       return true;
     },
@@ -111,7 +111,7 @@ async function openOptions({ start = 0, isCalm, hasFullScreen = false, ...change
 const ROWS = ['Voices in the story', 'Music in the story', 'Effects in the story', 'Voices in fights', 'Music in fights', 'Effects in fights'];
 const lit = (window) => [...window.lit].sort((a, b) => a - b);
 /** Those of the row for the language, which has no nodes. */
-const ownLabels = (window) => window.labels.slice(-3).map(({ word, lit: isLit }) => [word, isLit]);
+const ownLabels = (window) => window.labels.slice(-4).map(({ word, lit: isLit }) => [word, isLit]);
 const middleOf = (page, label) => {
   const [, top, , bottom] = page.groups.flatMap(({ items }) => items).find((item) => item.label === label).box;
   return (top + bottom) / 2;
@@ -217,10 +217,10 @@ test('nothing but the values is lit while the cursor is on the tabs', async () =
   const page = await openOptions({ start: 1 });
   const [words] = page.inPage.windows;
   assert.deepEqual(lit(words), [109, 115, 121]); // the first row is for the language, and has labels of its own
-  assert.deepEqual(ownLabels(words), [['言語', true], ['English', false], ['日本語', true]]);
+  assert.deepEqual(ownLabels(words), [['言語', true], ['English', false], ['Español', false], ['日本語', true]]);
   page.tap('down');
   assert.deepEqual(lit(words), [101, 109, 115, 121]);
-  assert.deepEqual(ownLabels(words), [['言語', false], ['English', false], ['日本語', true]]);
+  assert.deepEqual(ownLabels(words), [['言語', false], ['English', false], ['Español', false], ['日本語', true]]);
   page.tap('cancel');
   assert.deepEqual(lit(words), [109, 115, 121]);
   page.click('Skip: off'); // the mouse reaches the page from there
@@ -254,7 +254,7 @@ test('without a full screen the first row is for the language, and the others ar
   const [words] = page.inPage.windows;
   for (const node of [100, 105, 106]) assert.ok(words.hiddenNodes.has(node));
   const labels = page.shown();
-  assert.equal(labels.length, 2 + 1 + 4 + 17); // tabs, the way back, rows and values
+  assert.equal(labels.length, 2 + 1 + 4 + 18); // tabs, the way back, rows and values
   for (const label of ['フルスクリーン', 'ON', 'OFF']) assert.ok(!labels.includes(label));
   assert.deepEqual([101, 102, 103].map((node) => Math.round(words.node(node).y)), [162, 221, 277]);
   assert.equal(Math.round(middleOf(page, '言語')), 107);
@@ -264,7 +264,7 @@ test('the full screen has the first row, in the place of the vibration, and foll
   const page = await openOptions({ start: 1, hasFullScreen: true });
   const [words] = page.inPage.windows;
   const { fullScreen } = page.game;
-  assert.equal(page.shown().length, 2 + 1 + 5 + 19);
+  assert.equal(page.shown().length, 2 + 1 + 5 + 20);
   const rows = ['フルスクリーン', '言語', '文字表示速度', 'オートテキスト', 'メッセージスキップ'].map((label) => middleOf(page, label));
   rows.slice(1).forEach((y, i) => assert.ok(Math.abs(y - rows[i] - 42.5) < 1.5, `${rows}`)); // equally far apart
   assert.deepEqual([page.caption, lit(words)], ['Full screen: off', [100, 106, 109, 115, 121]]);
@@ -293,7 +293,7 @@ test('the full screen has the first row, in the place of the vibration, and foll
 });
 
 test('the language changes at once, and the page is there again with the cursor in its place', async (t) => {
-  t.after(() => useEnglish(null));
+  t.after(() => useTexts(null));
   const page = await openOptions({ start: 1, hasFullScreen: true });
   page.tap('down');
   assert.equal(page.caption, 'Language: Japanese');
@@ -302,29 +302,38 @@ test('the language changes at once, and the page is there again with the cursor 
   page.tap('left');
   await settle();
   page.run(20);
-  assert.deepEqual([page.game.languages, isEnglish(), where(page)], [['en'], true, 'page']);
+  assert.deepEqual([page.game.languages, language(), page.caption, where(page)], [['es'], 'es', 'Language: Spanish', 'page']);
+  assert.deepEqual(ownLabels(page.inPage.windows[0]), [['言語', true], ['English', false], ['Español', true], ['日本語', false]]);
+  page.tap('left');
+  await settle();
+  page.run(20);
+  page.tap('left'); // it doesn't go round to Japanese
+  await settle();
+  assert.deepEqual([page.game.languages, language(), where(page)], [['es', 'en'], 'en', 'page']);
   assert.deepEqual(page.groups.flatMap(({ items }) => items).filter(({ pressed }) => pressed).map(({ gloss }) => gloss),
     ['Full screen: off', 'Language: English', 'Text speed: normal', 'Auto speed: normal', 'Skip: every line']);
-  assert.deepEqual(ownLabels(page.inPage.windows[0]), [['言語', true], ['English', true], ['日本語', false]]);
+  assert.deepEqual(ownLabels(page.inPage.windows[0]), [['言語', true], ['English', true], ['Español', false], ['日本語', false]]);
   page.click('Language: Japanese');
   await settle();
   page.run(20);
-  assert.deepEqual([isEnglish(), page.caption], [false, 'Language: Japanese']);
+  assert.deepEqual([language(), page.caption], ['ja', 'Language: Japanese']);
   page.tap('cancel', 'cancel');
   assert.equal(page.frame.isOpen, false);
   page.run(100);
   assert.deepEqual([page.desk.isEmpty ?? true, page.shown()], [true, []]);
 });
 
-test('without the English texts the page stays Japanese and says why', async () => {
+test('without the texts of a language the page stays as it is and says why', async () => {
   const page = await openOptions({ start: 1 });
   page.game.canChange = false;
-  page.click('Language: English');
-  await settle();
-  page.run(20);
-  assert.match(page.told, /can't be loaded/);
-  page.tap('confirm');
-  page.run(60);
+  for (const name of ['English', 'Spanish']) {
+    page.click(`Language: ${name}`);
+    await settle();
+    page.run(20);
+    assert.match(page.told, new RegExp(`The ${name} texts can't be loaded`));
+    page.tap('confirm');
+    page.run(60);
+  }
   assert.deepEqual([page.caption, where(page)], ['Language: Japanese', 'page']);
 });
 

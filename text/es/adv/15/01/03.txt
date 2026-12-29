@@ -1,0 +1,83 @@
+@341 ネルフ隊員
+ja: 現場検証は先ほど全て終了しました。執務室は崩落の危険があるので、現在封鎖中です
+es: Acabamos de terminar toda la inspección de la escena. El despacho está clausurado porque hay peligro de derrumbe.
+
+@427 シンジ
+ja: ……そうですか、わかりました
+es: ...Ah, ya veo. Entendido.
+
+@783 シンジ
+ja: （調べなきゃ……僕が。調べなきゃ……）
+es: (Tengo que investigar... Tengo que hacerlo yo. Tengo que investigar...)
+
+@890 シンジ
+ja: （ケイジに行こう）
+es: (Voy a la Jaula.)
+
+@917 シンジ
+ja: （証拠は、そこにあるはずだ）
+es: (La prueba tiene que estar ahí.)
+
+@992
+ja: 病院に行っているので本来よばれない
+es: (En realidad, ahora tendría que estar en el hospital.)
+
+@1053
+ja: （話をしている場合じゃない……、はやくエヴァに乗って証明しないと）
+es: (No es momento de charlar... Tengo que subir al Eva cuanto antes y demostrarlo.)
+
+@1111
+ja: 会話
+es: Hablar
+
+@1243 シンジ
+ja: 現場に行こう……仕事をしなくちゃ
+es: Iré a la escena del crimen... Tengo que hacer mi trabajo.
+
+@1347 シンジ
+ja: （廊下がいつもより長く感じる……）
+es: (El pasillo se me hace más largo que de costumbre...)
+
+@1382 シンジ
+ja: （気のせいだ、きっと……）
+es: (Son ideas mías. Seguro...)
+
+@1483 シンジ
+ja: （廊下がいつもより長く感じる……）
+es: (El pasillo se me hace más largo que de costumbre...)
+
+@1518 シンジ
+ja: （気のせいだ、きっと……）
+es: (Son ideas mías. Seguro...)
+
+@1638 シンジ
+ja: （廊下をすれ違う人は、必ずボクに目を向ける）
+es: (Todos los que se cruzan conmigo en el pasillo se me quedan mirando.)
+
+@1679 シンジ
+ja: （初号機が父さんを殺したっていう情報が、もう流れ始めているのだろう）
+es: (Ya debe de haber corrido la noticia de que la Unidad 01 mató a mi padre.)
+
+@1732 シンジ
+ja: （つまり、この視線は、ボクが碇ゲンドウを殺したんじゃないか、という疑惑の視線）
+es: (O sea que esas miradas son de sospecha. Piensan que quizá yo maté a Gendo Ikari.)
+
+@1790 シンジ
+ja: （違う。僕じゃない）
+es: (No. No fui yo.)
+
+@1841 シンジ
+ja: （今、それを証明してやるよ）
+es: (Ahora mismo se lo voy a demostrar.)
+
+@1874 シンジ
+ja: （エヴァに乗れば、全部わかるんだ）
+es: (Cuando suba al Eva, lo sabré todo.)
+
+@1976 シンジ
+ja: （エヴァに乗れば、全部わかるんだ）
+es: (Cuando suba al Eva, lo sabré todo.)
+
+@2041
+ja: 調べる
+es: Examinar

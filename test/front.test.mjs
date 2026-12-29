@@ -1,10 +1,11 @@
-// The front page: what its links lead to, and that everything on it is there in both languages.
+// The front page: what its links lead to, and that everything on it is there in every language.
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { LANGUAGES } from '../web/language.mjs';
 import { PAGES } from '../web/windows/help-pages.mjs';
 import { FRESH } from '../site.mjs';
 import { GAME } from './files.mjs';
@@ -36,15 +37,28 @@ test('each figure leads to a section, and Play to the game', () => {
   assert.ok(FRESH['/play']);
 });
 
-test('every text of it stands there in English and in Japanese', () => {
-  const body = html.slice(html.indexOf('<body>'));
+test('every text of it stands there in English, in Spanish and in Japanese', () => {
+  const body = html.slice(html.indexOf('<body>'), html.indexOf('<p class="switches"'));
   const languages = all(body, /<\w+[^>]* lang="(\w+)"/g);
   assert.ok(languages.length > 30);
-  languages.forEach((language, i) => assert.equal(language, i % 2 ? 'ja' : 'en', `text ${i}`));
+  languages.forEach((language, i) => assert.equal(language, LANGUAGES[i % 3], `text ${i}`));
   const japanese = /[぀-ヿ一-鿿]/;
-  for (const [, tag, text] of body.matchAll(/<(\w+) lang="en">([^<]*)</g)) assert.doesNotMatch(text, japanese, tag);
+  for (const [, tag, text] of body.matchAll(/<(\w+) lang="(?:en|es)">([^<]*)</g)) assert.doesNotMatch(text, japanese, tag);
   const items = (language) => body.split(`<div lang="${language}">`)[1].split('</div>')[0].match(/<(li|p|h3)\b/g);
-  assert.deepEqual(items('ja'), items('en'));
+  for (const language of ['es', 'ja']) assert.deepEqual(items(language), items('en'), language);
+  assert.deepEqual(all(html.slice(html.indexOf('<p class="switches"')), /<a lang="(\w+)"/g), LANGUAGES);
+});
+
+test('the table of the keys has its Spanish', () => {
+  const [, table] = /const SPANISH = \{(.*?)\n\};/s.exec(read('../web/front.mjs'));
+  const known = new Map(Object.entries(new Function(`return {${table}}`)()));
+  for (const { title, lines } of PAGES.filter((page) => page.lines.every(({ keys }) => keys))) {
+    assert.ok(known.has(title), title);
+    for (const { label, keys, said } of lines) {
+      assert.ok(known.has(label), label);
+      if (said) assert.ok(known.has(keys[0]), keys[0]);
+    }
+  }
 });
 
 test('its pictures and files are all there', () => {

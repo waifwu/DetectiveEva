@@ -1,0 +1,627 @@
+@127 キール
+ja: 証人は氏名と職業を
+es: Que la testigo diga su nombre y su profesión.
+
+@210 ミサト
+ja: 葛城ミサト。国連直属、対死徒特務機関ネルフ。作戦部所属。階級は一尉
+es: Misato Katsuragi. Agencia especial Anti-Ángel NERV, bajo el mando directo de la ONU. Departamento de Operaciones. Rango: capitana.
+
+@316 シンジ
+ja: 被告人と区別しやすいよう、ミサトさんとお呼びします。まず最初に、あなたの考える今回の事件の犯人を教えてください
+es: Para no confundirla con el acusado, la llamaré Misato. Primero que nada, díganos quién cree que es el culpable de este caso.
+
+@421 ミサト
+ja: 加持君を殺し、碇司令を殺した犯人は……死徒。１５年前、あたしと父を襲った最初の死徒よ。父ではないわ
+es: El que mató a Kaji y al comandante Ikari es... un Ángel. El primer Ángel, el que hace 15 años nos atacó a mi padre y a mí. No es mi padre.
+
+@519 シンジ
+ja: それはなぜですか？
+es: ¿Por qué lo cree?
+
+@578 ミサト
+ja: もし、そこにいる父が本物なら、父には２人を殺す動機がないからよ
+es: Porque, si el hombre que está ahí es de verdad mi padre, no tenía motivos para matar a ninguno de los dos.
+
+@682 カヲル
+ja: 異議あり！　セカンドインパクトの発生に被害者や冬月氏が関わっていたのなら、葛城博士にとって、それは十分な動機になりえるのではありませんか？
+es: ¡Protesto! Si la víctima y el señor Fuyutsuki tuvieron que ver con el Segundo Impacto, ¿no sería eso motivo suficiente para el doctor Katsuragi?
+
+@801 ミサト
+ja: それは、父がそのことを知っていれば、という前提だわ。碇司令や冬月副司令は、そんな簡単に悪巧みのシッポを出すようなヒトたちじゃないわ
+es: Eso suponiendo que mi padre lo supiera. Ni el comandante Ikari ni el subcomandante Fuyutsuki son de los que dejan ver tan fácilmente sus intrigas.
+
+@952 冬月
+ja: ……エライ言われようだな
+es: ...Vaya manera de hablar de nosotros.
+
+@1029 カヲル
+ja: 証拠があっても、ですか？
+es: ¿Aunque haya pruebas?
+
+@1093 ミサト
+ja: えっ？
+es: ¿Eh?
+
+@1145 カヲル
+ja: キール委員長、ゼーレは葛城博士の動機を裏付ける証拠を提出します
+es: Presidente Keel, SEELE presenta una prueba que respalda el motivo del doctor Katsuragi.
+
+@1225 キール
+ja: ……それは何かね？
+es: ...¿Y cuál es?
+
+@1332 アスカ
+ja: シンジ！　あれって、この前の取引のテープよ？　ここで出されて大丈夫なの？
+es: ¡Shinji! ¿Esa no es la cinta del trato del otro día? ¿No importa que la saquen aquí?
+
+@1400 シンジ
+ja: ……いつかは出さなきゃならないものだから
+es: ...Algún día tenía que salir.
+
+@1451 レイ
+ja: 様子を見ましょう
+es: Veamos qué pasa.
+
+@1508 カヲル
+ja: お聞きください
+es: Escuchen, por favor.
+
+@1632
+ja: ガフの扉が開くと同時に熱滅却処理を開始
+es: En cuanto se abra la Puerta de Guf, inicien la eliminación térmica.
+
+@1680
+ja: 表面の発光を止めろ！予定限界値を超えている！
+es: ¡Detengan la luminiscencia de la superficie! ¡Supera el límite previsto!
+
+@1732
+ja: 槍だ、槍を引き戻せ！
+es: ¡La Lanza! ¡Retiren la Lanza!
+
+@1771
+ja: ＡＴフィールドが、全て解放されていきます
+es: ¡Se están liberando todos los Campos AT!
+
+@1820
+ja: コンマ１秒でいい！　やつ自身にアンチＡＴフィールドに干渉可能な、エネルギーを絞り出させるんだ！
+es: ¡Basta una décima de segundo! ¡Oblíguenlo a generar la energía necesaria para interferir con el Anti-Campo AT!
+
+@1896
+ja: ダメだ……セカンドインパクトはもう止められない……そうか、これはすべて……人類補完計画は……始まっていたのか！
+es: Es inútil... Ya no se puede detener el Segundo Impacto... Claro, todo esto era... ¡El Proyecto de Complementación Humana... ya había comenzado!
+
+@2084 ミサト
+ja: これは……！
+es: ¡Esto es...!
+
+@2139 カヲル
+ja: そう、セカンドインパクト発生時の現場の音声記録です。殺された加持リョウジが、あなたのペットであるペンペンの首輪に隠しておいたマイクロチップに収録されていました。便宜上、ペンペンファイルと呼びましょう
+es: Así es: el registro de audio del lugar en el momento del Segundo Impacto. Estaba en un microchip que el asesinado Ryoji Kaji escondió en el collar de Penpen, la mascota de usted. Para simplificar, llamémoslo Archivo Penpen.
+
+@2288 ミサト
+ja: 加持君が……
+es: Kaji...
+
+@2343 カヲル
+ja: このペンペンファイルが本物であるかどうかは、キール委員長がよくご存知のはずです
+es: Si este Archivo Penpen es auténtico o no, el presidente Keel debe saberlo muy bien.
+
+@2431 キール
+ja: …………
+es: ...
+
+@2484 カヲル
+ja: 注目すべきは、最後の１人がしゃべっている部分です
+es: Presten atención a la parte donde habla la última persona.
+
+@2593
+ja: ダメだ……セカンドインパクトはもう止められない……そうか、これはすべて……人類補完計画は……始まっていたのか！
+es: Es inútil... Ya no se puede detener el Segundo Impacto... Claro, todo esto era... ¡El Proyecto de Complementación Humana... ya había comenzado!
+
+@2727 カヲル
+ja: この声に、聞き覚えはありませんか？
+es: ¿Reconoce esta voz?
+
+@2794 ミサト
+ja: ……あるわ
+es: ...Sí.
+
+@2848 カヲル
+ja: それは、誰ですか？
+es: ¿De quién es?
+
+@2907 ミサト
+ja: 葛城ヒデアキ……あたしの父よ
+es: De Hideaki Katsuragi... De mi padre.
+
+@2970 カヲル
+ja: そう、被告人です。そして、この音声記録では、被告がセカンドインパクトが人為的に引き起こされたことに気づいています。それは同時に、被告が被害者への憎しみを抱く動機となっているのです
+es: Exacto, del acusado. Y en esta grabación el acusado se da cuenta de que el Segundo Impacto fue provocado por la mano del hombre. Eso, a la vez, le dio un motivo para odiar a la víctima.
+
+@3110 シンジ
+ja: 異議あり！　セカンドインパクトを起こしたのが被害者なのかどうかは、このファイルでは証明できません！
+es: ¡Protesto! ¡Este archivo no demuestra que la víctima haya provocado el Segundo Impacto!
+
+@3208 キール
+ja: 異議を認める
+es: Se admite la protesta.
+
+@3263 カヲル
+ja: しかし、関わっていないという証拠もない
+es: Pero tampoco hay pruebas de que no tuviera nada que ver.
+
+@3332 ミサト
+ja: ……その可能性は否定できないわね。でも、それなら、ますます、父が犯人である可能性は低くなるわ
+es: ...No puedo negar esa posibilidad. Pero, en ese caso, es todavía menos probable que mi padre sea el culpable.
+
+@3427 シンジ
+ja: それはなぜですか？
+es: ¿Por qué lo cree?
+
+@3486 ミサト
+ja: 碇司令への復讐心はあっても、加持君を殺す理由がないからよ
+es: Porque, aunque quisiera vengarse del comandante Ikari, no tenía razón para matar a Kaji.
+
+@3563 シンジ
+ja: なぜそう言いきれるのですか？
+es: ¿Cómo puede estar tan segura?
+
+@3627 ミサト
+ja: 碇司令への復讐を果たしたいのであれば、加持君の協力が……加持君がつかんだ秘密が絶対に必要だからよ
+es: Porque para vengarse del comandante Ikari necesitaba a toda costa la ayuda de Kaji... el secreto que Kaji había descubierto.
+
+@3724 シンジ
+ja: 秘密……？　ペンペンファイルのことですか？
+es: ¿El secreto...? ¿Se refiere al Archivo Penpen?
+
+@3795 ミサト
+ja: それだけじゃないわ
+es: No solo a eso.
+
+@3853 シンジ
+ja: （……来た、これだ……）
+es: (...Aquí viene. Esto es...)
+
+@3914 シンジ
+ja: それだけじゃない？　その秘密を、ここで提示していただけますか？
+es: ¿No solo a eso? ¿Podría revelar aquí ese secreto?
+
+@3995 ミサト
+ja: ええ、もちろん……加持君は殺される直前、あたしに『あるもの』を託した
+es: Por supuesto... Justo antes de que lo mataran, Kaji me confió "algo".
+
+@4078 シンジ
+ja: 殺される直前？　もしかして……
+es: ¿Justo antes de que lo mataran? No será...
+
+@4191 ミサトの声
+ja: うげっ！！　やだ、ヘンなもの入れないでよ。こんなときにもう。何……
+es: ¡Puaj! ¡No, no me metas cosas raras! Y en un momento así... ¿Qué es...?
+
+@4257 加持の声
+ja: プレゼントさ。８年ぶりの
+es: Un regalo. El primero en 8 años.
+
+@4303 ミサトの声
+ja: えっ……
+es: ¿Eh...?
+
+@4340 加持の声
+ja: 最後かも知れないがな……
+es: Aunque quizá sea el último...
+
+@4431 シンジ
+ja: 『あるもの』というのは、このファイルのなかで、加持さんが『プレゼント』と言っているものですか？
+es: Ese "algo"... ¿es lo que Kaji llama "regalo" en este archivo?
+
+@4528 ミサト
+ja: そうよ。あの時に加持君から渡されたカプセルのなかには『マイクロチップ』が隠されてたわ。そして、その中には……
+es: Sí. En la cápsula que me dio Kaji aquella vez había un "microchip" escondido. Y dentro de él...
+
+@4644 シンジ
+ja: その中には？
+es: ¿Dentro de él?
+
+@4700 ミサト
+ja: 信じられないようなモノが詰まってた……
+es: Había cosas increíbles...
+
+@4768 シンジ
+ja: ……それは何ですか？
+es: ...¿Qué cosas?
+
+@4828 ミサト
+ja: 人類補完計画の秘密よ……！
+es: ¡El secreto del Proyecto de Complementación Humana...!
+
+@5010 キール
+ja: そこまでだ。人類補完計画？　まるでＳＦ映画に出てきそうな話を、この神聖なる法廷に持ち出されてはかなわん
+es: Basta. ¿El Proyecto de Complementación Humana? No toleraré que se traiga a este sagrado tribunal una historia que parece sacada de una película de ciencia ficción.
+
+@5110 カヲル
+ja: いえ、最後まで聞いてみましょう。作り話なら、メッキはすぐに剥がれますよ
+es: No, escuchémosla hasta el final. Si es un cuento, se vendrá abajo enseguida.
+
+@5194 キール
+ja: むうう……よかろう
+es: Hmmm... Está bien.
+
+@5252 カヲル
+ja: 聞かせてください
+es: La escuchamos.
+
+@5328 ミサト
+ja: 『人類補完計画』は、『死海文書』に基づき、人類補完委員会と呼ばれる組織によって進められている『禁断の計画』よ
+es: El "Proyecto de Complementación Humana" es un "plan prohibido" basado en los "Manuscritos del Mar Muerto". Lo lleva a cabo una organización llamada Comité de Complementación Humana.
+
+@5431 シンジ
+ja: 人類補完委員会……死海文書……
+es: El Comité de Complementación Humana... Los Manuscritos del Mar Muerto...
+
+@5496 ミサト
+ja: 死海文書とは、１９４７年、イスラエルとヨルダンの国境沿いにある湖で発見された、世界最古のものとされる聖書のことよ
+es: Se dice que los Manuscritos del Mar Muerto son la Biblia más antigua del mundo. Se descubrieron en 1947 junto a un lago en la frontera entre Israel y Jordania.
+
+@5601 シンジ
+ja: 死海文書……それには何がかかれているのですか？
+es: Los Manuscritos del Mar Muerto... ¿Qué dicen?
+
+@5674 ミサト
+ja: この地球を作り、ヒトを作りしもの。あたしたちが神と呼ぶものの言葉……そして、その中に、それは書かれている。できそこないの群体として既に行き詰まった人類を、完全な単体としての生物へと人工進化させる方法が……
+es: Son las palabras de quien creó esta Tierra y creó al hombre, de aquel a quien llamamos Dios... Y allí está escrito cómo hacer que la humanidad, un conjunto de seres imperfectos que ya no puede avanzar, evolucione artificialmente hasta ser un solo organismo perfecto...
+
+@5825 カヲル
+ja: 行き詰まった人類を、完全な単体としての生物へと進化させる方法？　具体的にはそれはどういうことなのですか？
+es: ¿Cómo hacer que una humanidad que ya no puede avanzar evolucione hasta ser un solo organismo perfecto? ¿Qué significa eso en concreto?
+
+@5927 ミサト
+ja: 神から生まれたヒトは、知恵を手に入れ、火を手に入れることで、他の生物たちの上に立った。長い年月をかけ、科学を発達させ、核という太陽を手に入れ、様々なものを手に入れて、ヒトは神に近づこうとして来た。でも、ヒトと神の間には決定的な違い、壁があった……その壁とは……
+es: El hombre, nacido de Dios, obtuvo el saber y el fuego, y se alzó sobre los demás seres. Con los siglos desarrolló la ciencia, consiguió un sol, el átomo, y mucho más, para acercarse a Dios. Pero entre ambos había una diferencia decisiva, un muro... Y ese muro es...
+
+@6106 シンジ
+ja: 命……
+es: La vida...
+
+@6159 ミサト
+ja: そう、限りある命。ヒトが神になるには、不死の命を得るしかない。そして、その方法が『死海文書』には書いてあったのよ
+es: Exacto, una vida que se acaba. Para ser Dios, el hombre tiene que obtener la vida inmortal. Y la manera de lograrlo estaba escrita en los "Manuscritos del Mar Muerto".
+
+@6264 シンジ
+ja: ヒトが神になる方法……
+es: La manera de que el hombre se convierta en Dios...
+
+@6325 ミサト
+ja: ヒトが永遠の命を手に入れるためには、神の園にある『生命の樹の実』を食べるしかない
+es: Para obtener la vida eterna, el hombre tiene que comer el "fruto del Árbol de la Vida", que está en el jardín de Dios.
+
+@6414 シンジ
+ja: 生命の樹の実？　そんな樹がこの世界のどこかにあるんですか？　また、あるとして、そこに至る具体的なプロセスは？
+es: ¿El fruto del Árbol de la Vida? ¿Existe un árbol así en alguna parte del mundo? Y si existe, ¿cómo se llega concretamente hasta él?
+
+@6518 ミサト
+ja: 残念だけど、加持君のマイクロチップに、その部分は記録されてなかった……
+es: Por desgracia, esa parte no estaba en el microchip de Kaji...
+
+@6602 シンジ
+ja: それはどうしてですか？
+es: ¿Por qué no?
+
+@6663 ミサト
+ja: ……発見された『死海文書』は、完全ではなかったそうよ。おそらく、その欠けた部分に、ヒトが生命の樹へと至る方法が書かれていたに違いないわ
+es: ...Al parecer, los "Manuscritos del Mar Muerto" que se hallaron no estaban completos. Seguro que en la parte que falta decía cómo puede llegar el hombre al Árbol de la Vida.
+
+@6779 キール
+ja: 具体的な方法がわからずして、人類補完計画など進められないのではないか？
+es: Sin saber el método concreto, ¿no sería imposible llevar adelante el Proyecto de Complementación Humana?
+
+@6864 ミサト
+ja: おそらく人類補完委員会は、その欠落部分を持っているわ
+es: Es probable que el Comité de Complementación Humana tenga la parte que falta.
+
+@6939 キール
+ja: …………
+es: ...
+
+@6993 ミサト
+ja: そして、その内容も、これまでにわかった事実から十分推測できるわ。そのキーワードは、光の巨人よ
+es: Y con lo que hemos averiguado hasta ahora se puede deducir bastante bien lo que dice. La clave es el Gigante de Luz.
+
+@7088 シンジ
+ja: 光の巨人……それは、セカンドインパクトの際に目撃されたという、エヴァに良く似たアレですか？
+es: El Gigante de Luz... ¿Es aquello tan parecido a un Eva que dicen que se vio durante el Segundo Impacto?
+
+@7183 ミサト
+ja: ええ。加持君のチップによれば、セカンドインパクト発生の数ヶ月以上前に、南極で『巨人』が発見された。それは、神より生まれし、最初のヒト『アダム』だった
+es: Sí. Según el chip de Kaji, varios meses antes del Segundo Impacto se descubrió un "gigante" en la Antártida. Era "Adán", el primer hombre, nacido de Dios.
+
+@7329 アスカ
+ja: アダムと……エヴァ……
+es: Adán y... Eva...
+
+@7390 ミサト
+ja: ヒトが神の『生命の樹』に至るには『アダム』が必要だった。でも、そのアダムには『魂』がなかった。ただの『器』でしかなかったの。ヒトは、アダムに魂を宿すため、様々な実験を繰り返し、やがて、ひとつの答えを見出した
+es: Para llegar al "Árbol de la Vida" de Dios, el hombre necesitaba a "Adán". Pero ese Adán no tenía "alma". Era solo un "recipiente". Para darle un alma, el hombre repitió muchos experimentos, hasta que encontró una respuesta.
+
+@7542 シンジ
+ja: その答えとは……？
+es: ¿Y cuál era...?
+
+@7601 ミサト
+ja: ヒトとアダムの融合……
+es: La fusión del hombre con Adán...
+
+@7695 ミサト
+ja: そうよ。ヒトはアダムと融合することによって、彼の『魂』になるってことがわかったのよ……あとは時間をかけてでも、その融合の方法を見つければいいはずだった……
+es: Sí. Descubrieron que, al fusionarse con Adán, el hombre se convertiría en su "alma"... En teoría, solo quedaba encontrar, aunque tomara tiempo, la forma de lograr esa fusión...
+
+@7821 シンジ
+ja: はずだった……？
+es: ¿En teoría...?
+
+@7879 ミサト
+ja: 調査が進むうちに、ヒトは見つけてしまったの……『ガフの部屋』を
+es: Pero, a medida que avanzaba la investigación, el hombre encontró algo... La "Cámara de Guf".
+
+@7981 レイ
+ja: ガフの部屋……生まれてくる子供の魂が集まっているといわれる部屋のことね……
+es: La Cámara de Guf... La sala donde se dice que se reúnen las almas de los niños que van a nacer...
+
+@8068 ミサト
+ja: そう、そのガフの部屋には、様々な『魂』が眠っていた。すなわち、あたしたちが『死徒』と呼ぶ生命体が……
+es: Sí. Y en esa Cámara de Guf dormían muchas "almas". Es decir, los seres vivos que llamamos "Ángeles"...
+
+@8161 シンジ
+ja: 死徒が……！？
+es: ¡¿Los Ángeles...?!
+
+@8218 ミサト
+ja: 生まれる前の魂が集まる部屋に、死徒がいる。これが意味するものは何か
+es: En la sala donde se reúnen las almas antes de nacer, hay Ángeles. ¿Qué significa eso?
+
+@8300 シンジ
+ja: ……まさか、アダムの魂は……
+es: ...No me diga que el alma de Adán...
+
+@8364 ミサト
+ja: ええ……アダムと融合できる権利を持つのは、ヒトだけではなかったの
+es: Sí... El hombre no era el único con derecho a fusionarse con Adán.
+
+@8445 カヲル
+ja: となると、アダムの魂たりえる存在として、ヒトと死徒は等しいものと言えるのではありませんか？
+es: Entonces, si ambos pueden ser el alma de Adán, ¿no cabría decir que el hombre y el Ángel son iguales?
+
+@8540 ミサト
+ja: その通り。『死徒』は『別の可能性』だったの。ヒトの形を捨てた人類なのよ……あたしたち人類も『死徒』なのよ
+es: Exacto. Los "Ángeles" eran "otra posibilidad". Una humanidad que abandonó la forma humana... Y nosotros, los humanos, también somos "Ángeles".
+
+@8768 キール
+ja: 静粛に！
+es: ¡Silencio en la sala!
+
+@8821 シンジ
+ja: ミサトさん、続けてください
+es: Misato, continúe, por favor.
+
+@8884 ミサト
+ja: アダムと融合できる死徒は、ただひとつ。人類は、他の死徒が目覚める前に、アダムとの融合をしようと必死になった。しかし……
+es: Solo un Ángel puede fusionarse con Adán. La humanidad hizo lo imposible por lograr esa fusión antes de que despertaran los demás Ángeles. Pero...
+
+@9036 ミサト
+ja: あの日、実験は失敗し、あるいは失敗させられ、アダムは暴走し、大爆発は起こった……人類の希望を託した『神の器』も消滅してしまった
+es: Aquel día, el experimento falló, o lo hicieron fallar. Adán perdió el control y hubo una enorme explosión... Hasta el "recipiente de Dios", en el que la humanidad puso sus esperanzas, desapareció.
+
+@9148 シンジ
+ja: これが、セカンドインパクトの正体……
+es: Eso fue en realidad el Segundo Impacto...
+
+@9299 ミサト
+ja: いいえ、それだけじゃないわ。セカンドインパクトの後、長い間、ヒトが南極に近づけなかったのはなぜかわかる？
+es: No, hay algo más. ¿Saben por qué nadie pudo acercarse a la Antártida durante tanto tiempo después del Segundo Impacto?
+
+@9401 アスカ
+ja: 死徒の爆発によって、おびただしい量の残留放射能が検出されたからでしょ？
+es: Porque la explosión del Ángel dejó una cantidad enorme de radiactividad, ¿no?
+
+@9486 ミサト
+ja: ええ、でもよく考えてみて？　あなたたちが死徒を倒した後、放射能は検出されたかしら？
+es: Sí, pero piénsenlo bien. Después de que ustedes vencían a un Ángel, ¿alguna vez se detectó radiactividad?
+
+@9577 シンジ・アスカ
+ja: あっ……！
+es: ¡Ah...!
+
+@9637 レイ
+ja: まさか……
+es: No puede ser...
+
+@9692 ミサト
+ja: そのまさか……核兵器が使われたのよ。アダムには、万が一の暴走に備え、自爆用の核兵器がセットされていたの。そして、同じく南極で見つかったガフの部屋……死徒の寝床にも、核がセットされた
+es: Pues así fue... Usaron armas nucleares. Adán llevaba una para autodestruirse, por si perdía el control. Y en la Cámara de Guf, hallada también en la Antártida... en el lecho de los Ángeles, colocaron otras.
+
+@9831 カヲル
+ja: 自分たちが失敗しても、他の死徒にはアダムはやらない。そういうことですか？
+es: Aunque ellos fracasaran, no dejarían a Adán en manos de otro Ángel. ¿Es eso?
+
+@9917 ミサト
+ja: そうよ……すべての死徒を殺すため、そして、ガフの部屋を破壊することで新たな死徒の誕生を抑制するために、あの日、核が使われたのよ
+es: Sí... Aquel día usaron armas nucleares para matar a todos los Ángeles y destruir la Cámara de Guf, de modo que no nacieran otros nuevos.
+
+@10029 シンジ
+ja: じゃあ、ボクたちが戦っている死徒は何なんですか？
+es: Entonces, ¿qué son los Ángeles contra los que luchamos?
+
+@10103 ミサト
+ja: いい質問ね。核でガフの部屋は吹っ飛んだ。でも、死徒を殺すことはできなかった。死徒にダメージを与え、覚醒を遅らせるのがやっとだったのよ
+es: Buena pregunta. Las armas nucleares volaron la Cámara de Guf. Pero no pudieron matar a los Ángeles. A lo sumo los dañaron y retrasaron su despertar.
+
+@10219 アスカ
+ja: それが、１５年だったってワケね
+es: Y ese retraso fue de 15 años, ¿no?
+
+@10295 ミサト
+ja: 死徒は１５年かかってようやく覚醒した。でも、完全な姿ではなかった。だから、同類であるヒトを殺し、そのエネルギーを食らうことで、完全体になり……そして、今度こそアダムと融合しようとしたのよ
+es: Los Ángeles tardaron 15 años en despertar. Pero su forma no estaba completa. Por eso mataban a los humanos, sus semejantes, y devoraban su energía para completarse... Y esta vez sí querían fusionarse con Adán.
+
+@10437 カヲル
+ja: セカンドインパクトでアダムは消えたのでは……？
+es: ¿Pero Adán no desapareció en el Segundo Impacto...?
+
+@10510 ミサト
+ja: エヴァシリーズは、アダムから作られたものよ。死徒は、エヴァにアダムのニオイを感じたんでしょうね。でも、それだけじゃない
+es: La serie Eva se creó a partir de Adán. Supongo que los Ángeles percibieron en los Evas el olor de Adán. Pero hay algo más.
+
+@10618 シンジ
+ja: …………？
+es: ¿...?
+
+@10673 ミサト
+ja: 爆発したオリジナルのアダムの細胞片から再生された、もう１つのアダム。加持君は、ドイツからそれを運んできたの
+es: Otro Adán, regenerado a partir de fragmentos de células del Adán original, el que explotó. Kaji lo trajo desde Alemania.
+
+@10776 アスカ
+ja: ええっ、加持さんが？
+es: ¿Qué? ¿Kaji?
+
+@10836 ミサト
+ja: その証拠に、あなたたちの出発直前、ドイツに死徒が現れたのよ
+es: La prueba es que, justo antes de que ustedes partieran, apareció un Ángel en Alemania.
+
+@10915 アスカ
+ja: あいつは……加持さんを狙ってたのね！？
+es: ¡¿Ese Ángel... iba tras Kaji?!
+
+@10966 シンジ
+ja: そのアダムは、今どこにあるんですか？
+es: ¿Dónde está ahora ese Adán?
+
+@11034 ミサト
+ja: 加持君から碇司令の手に渡り……おそらく、回収された
+es: Pasó de Kaji a manos del comandante Ikari... y probablemente ya lo recuperaron.
+
+@11108 シンジ
+ja: だから、死徒は父さんを襲ったんですね……
+es: Por eso el Ángel atacó a mi padre...
+
+@11178 ミサト
+ja: どうしても、アダムが欲しかったのよ……人類補完委員会の連中は
+es: Querían a Adán a cualquier precio... los del Comité de Complementación Humana.
+
+@11258 シンジ
+ja: 人類補完委員会……？　それって、ヘンじゃないですか。人類補完委員会の目的は、ヒトの進化であり、父さんもそのことは知っていたはずです。それなら、父さんを殺す理由なんてないよ！
+es: ¿El Comité...? Pero eso es raro. El objetivo del Comité de Complementación Humana es la evolución del hombre, y mi padre también debía saberlo. ¡Entonces no tenían ninguna razón para matarlo!
+
+@11375 レイ
+ja: 碇司令が、人類補完計画を阻止しようとしていたのなら……
+es: Si el comandante Ikari intentaba impedir el Proyecto de Complementación Humana...
+
+@11452 ミサト
+ja: そうじゃないことはわかってるわ
+es: Sabemos que no era así.
+
+@11517 アスカ
+ja: だとしたら、なんで人類補完委員会が碇司令を狙わなきゃならないワケ？
+es: Entonces, ¿por qué el Comité de Complementación Humana tendría que ir tras el comandante Ikari?
+
+@11600 ミサト
+ja: 可能性は、ただ１つ
+es: Solo hay una posibilidad.
+
+@11659 シンジ
+ja: まさか……まさか、人類補完委員会の正体は……死徒！？
+es: No puede ser... ¡¿Los del Comité de Complementación Humana son en realidad... Ángeles?!
+
+@11717 アスカ
+ja: そんなことって、アリ？
+es: ¿Eso es posible?
+
+@11760 シンジ
+ja: そうか……人類をウラから操り、自分たちがアダムと融合することで、究極の生命体『神』になろうと企む死徒がいる！　そう考えると、このパズルのピースが、すべてキチンと収まるよ！
+es: Claro... ¡Hay Ángeles que manejan a la humanidad desde las sombras y quieren fusionarse con Adán para convertirse en "Dios", el ser vivo supremo! ¡Visto así, todas las piezas del rompecabezas encajan a la perfección!
+
+@12036 キール
+ja: 静粛に！　碇シンジよ。仮に、その死徒が存在するとして、それは、誰だと言うのだ？
+es: ¡Silencio en la sala! Shinji Ikari. Suponiendo que ese Ángel exista, ¿quién dice usted que es?
+
+@12353 アスカ
+ja: 私が手を貸すまでもないわね。この中で１番怪しい奴を選べばいいのよ！
+es: Para esto no necesitas mi ayuda. ¡Solo elige al más sospechoso de los que están aquí!
+
+@12458 レイ
+ja: 碇君にとって、誰が信用できて、誰が信用できないか。そう考えてみれば、簡単に答えが出るはず
+es: Ikari, ¿en quién puedes confiar y en quién no? Si lo piensas así, la respuesta debería ser fácil.
+
+@12647 キール
+ja: ん、その人物が死徒だというのか？
+es: ¿Hm? ¿Dice que esa persona es el Ángel?
+
+@12704 シンジ
+ja: え～っと……は、はい！
+es: Eeeh... ¡S-sí!
+
+@12755 キール
+ja: ふむ……ゼーレ側。ネルフ側のこの発言に対してどうか？
+es: Hmm... SEELE, ¿qué opina de esta declaración de NERV?
+
+@12821 カヲル
+ja: 絶望したよ、シンジ君。根拠もなく、人を死徒だとは言えないという言葉は、嘘だったようだね
+es: Me decepcionas, Shinji. Decías que no se puede llamar Ángel a alguien sin pruebas, pero parece que era mentira.
+
+@12905 アスカ
+ja: ったく……何やってんのよ、こんな簡単な問題に
+es: Pero bueno... ¿Qué haces? ¡Con una pregunta tan fácil!
+
+@12947 レイ
+ja: 碇君、もう間違えられないわ。慎重に
+es: Ikari, ya no puedes equivocarte. Ten cuidado.
+
+@12985 シンジ
+ja: え、違うの……？　う、うん、もう間違えないよ
+es: Eh, ¿no era...? S-sí, no volveré a equivocarme.
+
+@13028 アスカ
+ja: 誰が１番怪しいか。直感で行きなさい！！
+es: ¿Quién es el más sospechoso? ¡Guíate por la intuición!
+
+@13189 カヲル
+ja: …………はぁ……キール委員長、判決を
+es: ...Ah... Presidente Keel, el veredicto, por favor.
+
+@13247 キール
+ja: うむ……
+es: Sí...
+
+@13285 シンジ
+ja: ちょ、ちょっと待ってください！！
+es: ¡E-espere un momento, por favor!
+
+@13342 ミサト
+ja: シンジ君……もういいわ……
+es: Shinji... Ya es suficiente...
+
+@13390 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@13431 カヲル
+ja: 見苦しいな、シンジ君。テキトーなことを言った君には、もう発言権はないんだよ。わかるよね？
+es: Qué penoso, Shinji. Dijiste lo primero que se te ocurrió, así que ya no tienes derecho a hablar. Lo entiendes, ¿verdad?
+
+@13515 シンジ
+ja: うっ……
+es: Ngh...
+
+@13558
+ja: 裁決は出された。言うまでもなく、僕らの負け……ミサトさんのお父さんは、死徒として逮捕された
+es: Se dictó el fallo. Ni falta hace decirlo: perdimos... El padre de Misato fue arrestado como Ángel.
+
+@13617
+ja: 大きすぎた失態を間近で見ていたゼーレは、すぐさま僕をネルフから解任した
+es: SEELE, que vio de cerca mi enorme error, me destituyó de NERV en el acto.
+
+@13666
+ja: 僕の居場所は、もうどこにもなくて、ただ部屋と学校を行き来する日々が続いていくだろう……
+es: Ya no hay lugar para mí en ninguna parte. Supongo que mis días seguirán así, yendo y viniendo entre mi cuarto y la escuela...
+
+@13872 シンジ
+ja: 人類をウラから操り、神になろうとする死徒の正体、それは……キール・ロレンツ委員長、あなたです！
+es: El Ángel que maneja a la humanidad desde las sombras y quiere convertirse en Dios es... ¡usted, presidente Keel Lorenz!

@@ -1,0 +1,227 @@
+@254 ミサト証言１
+ja: 被害者は香椎エリカ、２７歳。ネルフ鑑識課の職員よ。死因は……見ての通り、首の骨を折られて即死
+es: La víctima es Erika Kashii, de 27 años. Trabajaba en el Departamento de Criminalística de NERV. Causa de la muerte... Como ves, le rompieron el cuello; murió en el acto.
+
+@352 ミサト証言２
+ja: 私たちは死徒の反応を感知してからすぐに、この視聴覚室を目指したわ。入ってみたら、出迎えてくれたのは死体だったってワケ
+es: En cuanto detectamos la señal del Ángel, vinimos directo a esta sala audiovisual. Y al entrar, nos recibió un cadáver.
+
+@534 リツコ証言１
+ja: 死亡推定時刻は、１９時３０分から２０時５０分の間よ
+es: La hora estimada de la muerte es entre las 19:30 y las 20:50.
+
+@653 リツコ証言２
+ja: 破損されたのは、彼女が調べていた監視カメラのデータと映像装置一式ね
+es: Lo destruido son los datos de la cámara de seguridad que ella analizaba y todo el equipo de video.
+
+@877 ミサト証言１
+ja: 被害者は香椎エリカ、２７歳。ネルフ鑑識課の職員よ。死因は……見ての通り、首の骨を折られて即死
+es: La víctima es Erika Kashii, de 27 años. Trabajaba en el Departamento de Criminalística de NERV. Causa de la muerte... Como ves, le rompieron el cuello; murió en el acto.
+
+@984 シンジ
+ja: 那智先生と同じか……
+es: Igual que la profesora Nachi...
+
+@1028 ミサト
+ja: 手口からみて、同一犯の仕業ね
+es: Por el método, es obra del mismo culpable.
+
+@1076 シンジ
+ja: 彼女は、ここに１人だったんですか？
+es: ¿Estaba sola aquí?
+
+@1127 ミサト
+ja: ええ。彼女は１人で例の音楽室の映像をチェックしていたらしいわ。他の職員にも確認は取ってあるわよ
+es: Sí. Al parecer, revisaba ella sola las imágenes del aula de música. Ya lo confirmamos con el resto del personal.
+
+@1412 ミサト証言２
+ja: 私たちは死徒の反応を感知してからすぐに、この視聴覚室を目指したわ。入ってみたら、出迎えてくれたのは死体だったってワケ
+es: En cuanto detectamos la señal del Ángel, vinimos directo a esta sala audiovisual. Y al entrar, nos recibió un cadáver.
+
+@1531 シンジ
+ja: そのとき、何か死徒の形跡はなかったんですか？
+es: ¿Y no había ningún rastro del Ángel en ese momento?
+
+@1587 ミサト
+ja: 残念ながら。姿も気配も匂いも、何ひとつ感じられなかったわ
+es: Por desgracia, no. Ni figura, ni presencia, ni olor: no percibimos nada de nada.
+
+@1649 シンジ
+ja: 一体、どこに消えたんだろう……
+es: ¿Adónde habrá desaparecido...?
+
+@1912 リツコ証言１
+ja: 死亡推定時刻は、１９時３０分から２０時５０分の間よ
+es: La hora estimada de la muerte es entre las 19:30 y las 20:50.
+
+@1998 シンジ
+ja: もう割り出したんですか？
+es: ¿Ya pudieron calcularla?
+
+@2044 リツコ
+ja: 彼女がこの場所で１人になったのが１９時３０分のことらしいの。それから私たちがここに来るまで、視聴覚室には誰も来なかったという話よ
+es: Al parecer, se quedó sola aquí a las 19:30. Y dicen que, desde entonces hasta que llegamos nosotras, nadie vino a la sala audiovisual.
+
+@2168 レイ
+ja: カギは？
+es: ¿Con llave?
+
+@2206 リツコ
+ja: かかっていなかったわ
+es: No, estaba sin llave.
+
+@2453 リツコ証言２
+ja: 破損されたのは、彼女が調べていた監視カメラのデータと映像装置一式ね
+es: Lo destruido son los datos de la cámara de seguridad que ella analizaba y todo el equipo de video.
+
+@2547 シンジ
+ja: データって……まさか……
+es: Los datos... No me diga que...
+
+@2593 リツコ
+ja: 残念ながら、ご推察の通りよ。音楽室の映像データは、これで永遠にお蔵入りね
+es: Por desgracia, es justo lo que piensas. Las imágenes del aula de música no las verá nunca nadie.
+
+@2663 シンジ
+ja: バックアップは取ってないんですか？
+es: ¿No hicieron una copia de seguridad?
+
+@2714 リツコ
+ja: もちろん取ってあったわ。ただ、そこに転がってる壊れたディスクの中だけど
+es: Claro que la hicimos. Solo que está en ese disco roto que ves ahí tirado.
+
+@2809 レイ
+ja: 証拠隠滅のつもりかしら
+es: ¿Habrá querido destruir las pruebas?
+
+@2854 リツコ
+ja: わからないけどね。そうだとしたら、結構な知能犯ってことになるわね
+es: No se sabe. Pero si es así, nos enfrentamos a un criminal bastante inteligente.
+
+@3172 ミサト
+ja: どう？　まだ聞きたいことはある？
+es: ¿Y bien? ¿Quieres preguntar algo más?
+
+@3341 シンジ
+ja: すみません、もう少しだけ……
+es: Perdón, solo un poco más...
+
+@3389 ミサト
+ja: わかったわ
+es: De acuerdo.
+
+@3577 シンジ
+ja: いえ、大体わかりました。ありがとうございます
+es: No, ya me quedó casi todo claro. Muchas gracias.
+
+@3666 ミサト
+ja: しっかし、弱ったわね……データがなくなっちゃったんじゃ、捜査もまた振り出しからよ
+es: Pero qué problema... Sin los datos, la investigación vuelve al punto de partida.
+
+@3799 リツコ
+ja: 仕切り直しね。現場の保存だけしたら、後は明日に持ち越しましょう
+es: Hay que empezar de nuevo. Aseguremos la escena y dejemos lo demás para mañana.
+
+@3898 ミサト
+ja: そうね。まぁ、考えようによっては、良かったこともないとは言えないわ
+es: Sí. Aunque, según cómo se mire, también hay algo bueno.
+
+@4006 シンジ
+ja: え？
+es: ¿Eh?
+
+@4084 ミサト
+ja: あなたのクラスの委員長さんの嫌疑は晴れたってことよ
+es: Que la delegada de tu clase queda libre de sospecha.
+
+@4157 レイ
+ja: 彼女は私が本部に送り届けたわ。犯行がその後に起こったということは……
+es: Yo la llevé al cuartel general. Si el crimen ocurrió después de eso...
+
+@4240 シンジ
+ja: そうか……委員長にはアリバイがあるんだ
+es: Claro... La delegada tiene coartada.
+
+@4308 ミサト
+ja: そういうコト。さ、本部に戻って、彼女を家に帰してあげましょ。あの熱血少年もこれで安心でしょうよ
+es: Eso es. Vamos, volvamos al cuartel general y dejemos que se vaya a casa. Así también se quedará tranquilo ese muchacho tan apasionado.
+
+@4523 ミサト
+ja: さてと……すっかり遅くなっちゃったわね。シンジ君とレイはもう帰っていいわ。捜査は明日よ
+es: Bueno... Se hizo tardísimo. Shinji, Rei, ya pueden irse a casa. La investigación sigue mañana.
+
+@4614 レイ
+ja: 了解
+es: Entendido.
+
+@4666 シンジ
+ja: あの、ミサトさんは？
+es: ¿Y usted, Misato?
+
+@4708 ミサト
+ja: オトナはまだやることがあんの。遠慮しないで帰りなさい
+es: Los adultos todavía tenemos cosas que hacer. No te preocupes y vete a casa.
+
+@4781 シンジ
+ja: はい……お疲れさまでした
+es: Sí... Hasta mañana. Gracias por todo.
+
+@4942 カヲル
+ja: お疲れさま、シンジ君
+es: Buen trabajo, Shinji.
+
+@5018 シンジ
+ja: カヲル君……
+es: Kaworu...
+
+@5104 カヲル
+ja: 大変だったね。聞いたよ、姿なき死徒だって？
+es: Qué día tan difícil. Ya me contaron: un Ángel invisible, ¿no?
+
+@5172 シンジ
+ja: うん……でも、きっと見つけてみせるよ
+es: Sí... Pero lo voy a encontrar, ya verás.
+
+@5237 カヲル
+ja: 頼もしいな。けど……せっかくの容疑者を解放するのは、ちょっと感心できないね
+es: Qué confianza inspiras. Aunque... dejar libre a la sospechosa que por fin teníamos no me parece muy acertado.
+
+@5321 シンジ
+ja: 容疑者……まさか、委員長のこと？　彼女にはちゃんとアリバイがあるんだ。拘束する理由はないよ
+es: La sospechosa... ¿Te refieres a la delegada? Ella tiene una coartada. No hay motivo para retenerla.
+
+@5416 カヲル
+ja: そうかな？　第２の殺人のときはそうかもしれないけど、最初の殺人に対してのアリバイは、まだ立証されていないはずだ
+es: ¿Tú crees? Quizá para el segundo asesinato sí, pero su coartada para el primero todavía no está probada.
+
+@5518 シンジ
+ja: ２つの事件は同一人物の犯行だよ。彼女は……違う
+es: Los dos crímenes son obra de la misma persona. Ella... no fue.
+
+@5573 カヲル
+ja: それも、今の段階では確実じゃない。シンジ君、希望的観測だけでは裁きは覆せないよ
+es: Tampoco eso es seguro a estas alturas. Shinji, con esperanzas y nada más no se cambia un veredicto.
+
+@5659 シンジ
+ja: …………
+es: ...
+
+@5739 カヲル
+ja: キミは本当に、やさしいね。けど……その優しさが、その頬の痛みと引き換えにしたものなら、少々問題だな
+es: Eres muy bueno, de verdad. Pero... si esa bondad se compró con el dolor de tu mejilla, tenemos un pequeño problema.
+
+@5896 シンジ
+ja: 違う……
+es: Te equivocas...
+
+@6049 トウジ
+ja: ……頼むで、転校生
+es: ...Cuento contigo, nuevo.
+
+@6137 シンジ
+ja: そんなんじゃない。委員長の疑いは晴れたんだ。だから帰した、それだけだ
+es: No es eso. La delegada quedó libre de sospecha. Por eso la dejamos ir, nada más.
+
+@6241 シンジ
+ja: ボクは……優しくなんか、ない
+es: Yo... no tengo nada de bueno.

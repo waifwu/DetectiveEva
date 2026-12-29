@@ -1,0 +1,39 @@
+@268 ミサト
+ja: シンジ君、状況は？
+es: Shinji, ¿cómo está la situación?
+
+@331 シンジ
+ja: 死徒の殺害映像に映っていた３名の生存を確認しました。被害者は１名
+es: Confirmé que las tres personas que aparecían en el video del asesinato cometido por el Ángel están con vida. Hay una sola víctima.
+
+@397 ミサト
+ja: 了解よ。リツコが殺害現場でシンジ君の意見を聞きたいそうなの。行ける？
+es: Entendido. Ritsuko quiere saber tu opinión en la escena del crimen. ¿Puedes ir?
+
+@465 シンジ
+ja: はい
+es: Sí.
+
+@538 ミサト
+ja: シンジ君、まだ１人いるはずよ。手遅れになる前に急いで見つけ出して
+es: Shinji, todavía debe de quedar una persona. Encuéntrala rápido, antes de que sea demasiado tarde.
+
+@614 シンジ
+ja: わ、わかりました
+es: E-entendido.
+
+@676 ミサト
+ja: シンジ君、校内にはあと２人いるはずよ。確保を急いで
+es: Shinji, en la escuela todavía deben de quedar dos personas. Date prisa y ponlas a salvo.
+
+@738 シンジ
+ja: 了解です。他の場所を探します
+es: Entendido. Buscaré en otros lugares.
+
+@796 ミサト
+ja: シンジ君、他にも生存者がいるはずよ。探してちょうだい
+es: Shinji, tiene que haber más supervivientes. Búscalos.
+
+@859 シンジ
+ja: わかりました。他の場所を見てきます
+es: Entendido. Voy a mirar en otros lugares.

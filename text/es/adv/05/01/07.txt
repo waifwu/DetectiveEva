@@ -1,0 +1,363 @@
+@571 レイ
+ja: 第一の事件、那智キョウコ殺害現場よ
+es: El primer caso: la escena del asesinato de Kyoko Nachi.
+
+@624 シンジ
+ja: 昨日、大体は見たんだけど……
+es: Ayer ya vi casi todo, pero...
+
+@673 レイ
+ja: どこか気になるところはある？
+es: ¿Hay algo que te llame la atención?
+
+@1001 シンジ
+ja: 那智先生は、殺されたときもピアノを弾いてたのかな？
+es: ¿La profesora Nachi estaría tocando el piano cuando la mataron?
+
+@1086 レイ
+ja: 弾いていた可能性が高いとは思うわ
+es: Creo que es muy probable.
+
+@1161 シンジ
+ja: そうだよな……ピアノの蓋は開いていたし、遺体が倒れていた位置を考えると、先生はピアノの前に座っていたようだし
+es: Sí... La tapa del piano estaba abierta y, por la posición en que cayó el cuerpo, parece que estaba sentada frente a él.
+
+@1254 レイ
+ja: 遺体のすぐ側にあるのに、ピアノには傷ひとつないもの
+es: El cuerpo estaba justo al lado, pero el piano no tiene ni un rasguño.
+
+@1319 シンジ
+ja: そうだね。普通、殺されそうになったら抵抗くらいするものなのに。暴れた形跡もないってことは……相手に気づく前に殺されたか
+es: Es verdad. Cuando a uno lo van a matar, lo normal es que al menos se resista. Si no hay señales de forcejeo... la mataron antes de que notara a su agresor.
+
+@1417 レイ
+ja: あるいは、顔見知りの犯行
+es: O fue alguien conocido.
+
+@1489 シンジ
+ja: 綾波さん……委員長を疑ってるの？
+es: Ayanami... ¿sospechas de la delegada?
+
+@1563 レイ
+ja: 一般論よ
+es: Hablo en general.
+
+@1881 シンジ
+ja: もし委員長が犯人だとしても、首を折るなんてことできるとは思えない
+es: Aunque la culpable fuera la delegada, no creo que pudiera romperle el cuello a nadie.
+
+@1953 レイ
+ja: 確かにそうね。女子中学生の力じゃとても無理だわ
+es: Es verdad. Una alumna de secundaria no tiene tanta fuerza.
+
+@1995 レイ
+ja: 彼女が死徒なら、話は別だけど
+es: Si ella es el Ángel, es otra historia.
+
+@2049 シンジ
+ja: 委員長が死徒……
+es: La delegada, un Ángel...
+
+@2191 レイ
+ja: 考えていても仕方ないわ。推理する段階ではないもの
+es: No sirve de nada pensarlo. Todavía no es momento de sacar conclusiones.
+
+@2256 シンジ
+ja: ……うん
+es: ...Sí.
+
+@2484 シンジ
+ja: 委員長が置き忘れた楽譜、ピアノの譜面台の上にあったんだ。わざわざ開いた形で
+es: La partitura que la delegada dejó olvidada estaba en el atril del piano. Y además, abierta.
+
+@2579 レイ
+ja: それがどうかしたの？
+es: ¿Y qué pasa con eso?
+
+@2648 シンジ
+ja: うん……どう、ってわけじゃないんだけど……もしかしたら、那智先生はあの楽譜の曲を弾いてたのかもって
+es: Bueno... nada en concreto, pero... quizás la profesora Nachi estaba tocando la pieza de esa partitura.
+
+@2736 レイ
+ja: それが事件と関係あるの？
+es: ¿Tiene que ver con el caso?
+
+@2808 シンジ
+ja: いや……別に……
+es: No... En realidad, no...
+
+@2874 レイ
+ja: ……そう
+es: ...Ya veo.
+
+@2937 シンジ
+ja: ……この楽譜、いつ委員長に返してあげられるのかな？
+es: ...¿Cuándo podremos devolverle esta partitura a la delegada?
+
+@3020 レイ
+ja: 事件が解決すれば、すぐにでも
+es: En cuanto se resuelva el caso.
+
+@3074 シンジ
+ja: そうだよな……
+es: Claro...
+
+@3483 シンジ
+ja: 早く委員長に楽譜を返してあげたいよ
+es: Quiero devolverle pronto su partitura a la delegada.
+
+@3540 レイ
+ja: 彼女、きっと喜ぶわ
+es: Seguro que se alegrará.
+
+@3943 レイ
+ja: 碇君。まずは教室の現場検証が必要だわ
+es: Ikari. Primero hay que examinar la escena del aula.
+
+@3997 シンジ
+ja: ……そうだね、ごめん
+es: ...Es verdad, perdón.
+
+@4332 レイ
+ja: 第１の事件、那智キョウコ殺害現場よ
+es: El primer caso: la escena del asesinato de Kyoko Nachi.
+
+@4402 シンジ
+ja: もう１度、じっくり見てみよう
+es: Mirémosla otra vez con calma.
+
+@4451 レイ
+ja: どこか気になるところはある？
+es: ¿Hay algo que te llame la atención?
+
+@4854 シンジ
+ja: ごく普通の、ピアノなんだよな……
+es: Es un piano de lo más normal...
+
+@4928 レイ
+ja: そうね。念のため調べたそうだけど、特に音も狂ってないし、どこにも異常はないそうよ
+es: Sí. Lo revisaron por si acaso, pero no está desafinado y no tiene ninguna anomalía.
+
+@5028 シンジ
+ja: 音楽室のピアノは、先生の許可があれば誰でも弾かせてもらえるんだっけ？
+es: El piano del aula de música lo puede tocar cualquiera si un profesor le da permiso, ¿no?
+
+@5101 レイ
+ja: そうね。もっとも、わざわざ許可をもらう人はあまりいないみたい
+es: Sí. Aunque parece que casi nadie se molesta en pedirlo.
+
+@5171 シンジ
+ja: そうなんだ？
+es: ¿Ah, sí?
+
+@5216 レイ
+ja: たぶん、これからはますます弾く人が減るでしょうね
+es: Supongo que ahora lo tocarán todavía menos.
+
+@5299 シンジ
+ja: そうだね。殺された人が弾いていたピアノなんて、誰も触れたがらないだろうし
+es: Claro. Nadie querrá ni acercarse a un piano que tocaba alguien a quien mataron.
+
+@5414 シンジ
+ja: ……なんだか、悲しいね……
+es: ...Qué triste, ¿no...?
+
+@5730 シンジ
+ja: （特に気になる点はないな……音も狂っていないらしいし）
+es: (No hay nada que me llame la atención... Y dicen que tampoco está desafinado.)
+
+@5948 シンジ
+ja: この楽譜って、一体どれくらい前のものなんだろう……端の方は黄ばんでるし、タイトルもなければ、作曲者の名前もない
+es: ¿De cuándo será esta partitura...? Los bordes están amarillentos, y no tiene título ni nombre del compositor.
+
+@6042 レイ
+ja: 気になるの？
+es: ¿Te intriga?
+
+@6107 シンジ
+ja: 気になるっていうか……ちょっと不思議な感じがする。一体誰が何のために書いた曲なんだろうって
+es: No sé si me intriga, pero... tiene algo extraño. Me pregunto quién habrá escrito esta pieza y para qué.
+
+@6204 レイ
+ja: それは、書いた本人にしかわからないわね
+es: Eso solo lo sabe quien la escribió.
+
+@6282 シンジ
+ja: まぁ、そうなんだけどね。委員長には悪いけど、今度はちゃんとした演奏で終わりまで聴いてみたいな
+es: Bueno, sí, claro. Con perdón de la delegada, la próxima vez me gustaría escucharla bien tocada y hasta el final.
+
+@6600 シンジ
+ja: この楽譜の曲、途中で曲調が変わるんだ。そういう曲って、演奏するのが難しいんだよ
+es: La pieza de esta partitura cambia de carácter a la mitad. Las piezas así son difíciles de tocar.
+
+@6679 レイ
+ja: 碇君もピアノを弾くの？
+es: ¿Tú también tocas el piano, Ikari?
+
+@6730 シンジ
+ja: いや、僕は別の楽器を……少しだけだけど
+es: No, yo toco otro instrumento... aunque solo un poco.
+
+@6787 レイ
+ja: その曲調が事件に関係あるの？
+es: ¿Ese cambio tiene que ver con el caso?
+
+@6841 シンジ
+ja: いや、それはないと思うけど……
+es: No, no creo...
+
+@6991 レイ
+ja: 楽譜は十分調べたわ
+es: La partitura ya la examinamos bastante.
+
+@7020 シンジ
+ja: うん、そうだね
+es: Sí, es verdad.
+
+@7768
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@7874 ネルフ隊員
+ja: ここは私に任せてください
+es: Déjeme esto a mí.
+
+@7928 シンジ
+ja: お願いします
+es: Se lo encargo.
+
+@8010 ネルフ隊員
+ja: しかし、夜の音楽室は不気味ですね。ベートーベンやバッハたちがこちらを見ているようで……
+es: Pero qué miedo da el aula de música de noche. Es como si Beethoven, Bach y los demás nos estuvieran mirando...
+
+@8073 ネルフ隊員
+ja: ……だ、誰かと交代してもらおうかな
+es: ...Q-quizás le pida a alguien que me reemplace.
+
+@8132 シンジ
+ja: む、無理しないで下さいね
+es: N-no se esfuerce demasiado, ¿eh?
+
+@8208 ネルフ隊員
+ja: に、逃げていいですか？
+es: ¿P-puedo huir?
+
+@8261 シンジ
+ja: それはダメです
+es: Eso no.
+
+@8288 ネルフ隊員
+ja: ……ですよね
+es: ...Me lo imaginaba.
+
+@8454 シンジ
+ja: ここはもう捜査したから大丈夫かな
+es: Aquí ya investigamos, creo que está bien.
+
+@8516 レイ
+ja: そうね、もう１つの殺害現場に向かいましょう
+es: Sí, vamos a la otra escena del crimen.
+
+@8676 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@8735 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@8790 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@8864 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@8927 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@8977 シンジ
+ja: ………………
+es: ...
+
+@9094 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@9143 レイ
+ja: うん
+es: Sí.
+
+@9264 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+es: Ayanami, perdona, pero ¿puedo ir a ver cómo está la delegada?
+
+@9332 レイ
+ja: 構わないわ
+es: Está bien.
+
+@9377 シンジ
+ja: ありがとう
+es: Gracias.
+
+@9480 レイ
+ja: 時間がないわ。早く他の現場も見て回りましょう
+es: No hay tiempo. Vamos rápido a recorrer las otras escenas.
+
+@9542 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@9606
+ja: 会話
+es: Hablar
+
+@9743
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@9902 シンジ
+ja: （ピアノの他には大太鼓とシンバル、あと木琴がある。準備室にはもっとたくさんの楽器があるんだろうな）
+es: (Además del piano hay un bombo, unos platillos y un xilófono. En la sala de preparación habrá muchos más instrumentos.)
+
+@9993 シンジ
+ja: （……チェロ、ずいぶん弾いてないな）
+es: (...El chelo. Hace mucho que no lo toco.)
+
+@10124 シンジ
+ja: 早く死徒を見つけないと
+es: Hay que encontrar pronto al Ángel.
+
+@10153 シンジ
+ja: とにかく、ここから出て、他の教室を見てみよう
+es: En fin, salgamos de aquí y veamos las otras aulas.
+
+@10317 シンジ
+ja: （ここはもう調べたよ。もう１つの殺害現場に向かおう）
+es: (Aquí ya revisé. Vamos a la otra escena del crimen.)
+
+@10466 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@10537 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@10583 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@10742 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+es: (Aquí ya no queda nada que revisar. Ya examinamos la escena...)
+
+@10886 シンジ
+ja: （ここはもう調べつくしたかな。残りのまだ調べてない殺害現場に急ごう）
+es: (Creo que aquí ya lo revisé todo. Voy rápido a la escena del crimen que me falta por examinar.)
+
+@10975
+ja: 調べる
+es: Examinar

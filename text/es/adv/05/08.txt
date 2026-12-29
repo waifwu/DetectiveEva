@@ -1,0 +1,83 @@
+@292 シンジ
+ja: うわっ……！
+es: ¡Uah...!
+
+@363 レイ
+ja: ……ひどい
+es: ...Es horrible.
+
+@400 シンジ
+ja: この人は……？
+es: ¿Quién es...?
+
+@453 レイ
+ja: 音楽の薩摩ミミ先生ね
+es: La profesora de música, Mimi Satsuma.
+
+@511 シンジ
+ja: そんな……
+es: No puede ser...
+
+@547 レイ
+ja: 委員長を見てくるわ。あなたは本部に連絡を
+es: Voy a ver a la delegada. Tú avisa al cuartel general.
+
+@614 シンジ
+ja: あ、ああ……
+es: S-Sí...
+
+@758 ミサト
+ja: シンジ君、死徒の反応が消えたわ。そっちは？
+es: Shinji, la señal del Ángel desapareció. ¿Y por ahí?
+
+@826 シンジ
+ja: ……教室で死体を発見しました。被害者は……音楽の薩摩ミミ先生です
+es: ...Encontré un cadáver en el aula. La víctima es... la profesora de música, Mimi Satsuma.
+
+@890 ミサト
+ja: なんてこと……！　すぐにそちらへ向かうわ。あなたはその場で待機しててちょうだい
+es: ¡No puede ser...! Voy para allá enseguida. Tú espera ahí mismo.
+
+@961 シンジ
+ja: はい……
+es: Sí...
+
+@1030 シンジ
+ja: 今回も、第１発見者は委員長、か……
+es: Otra vez fue la delegada quien descubrió el cuerpo...
+
+@1246 シンジ
+ja: ミサトさん、委員長は……
+es: Misato, la delegada...
+
+@1290 ミサト
+ja: ずいぶん錯乱してたけど、やっと落ち着いたわ。……ムリもないわね、２度目の殺人現場だもの。ひどいようなら鎮静剤を使おうと思ってたんだけど……しっかりした子ね
+es: Estaba muy alterada, pero por fin se calmó. ...No es para menos: es la segunda escena de un asesinato que ve. Si seguía mal, pensaba darle un sedante, pero... es una chica fuerte.
+
+@1399 シンジ
+ja: …………
+es: ...
+
+@1450 ミサト
+ja: 今なら話を聞けるわよ。事情聴取、始めてちょうだい
+es: Ahora sí puedes hablar con ella. Empieza a tomarle declaración.
+
+@1506 シンジ
+ja: ……はい
+es: ...Sí.
+
+@1614 シンジ
+ja: 委員長……大丈夫？
+es: Delegada... ¿estás bien?
+
+@1673 ヒカリ
+ja: 碇君……
+es: Ikari...
+
+@1726 リツコ
+ja: 事情聴取ね。現場で見たことをすべて話してちょうだい。できるわね？
+es: Vamos a tomarte declaración. Cuéntanos todo lo que viste en el lugar. ¿Podrás hacerlo?
+
+@1808 ヒカリ
+ja: ……はい……
+es: ...Sí...

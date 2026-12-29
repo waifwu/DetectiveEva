@@ -1,0 +1,619 @@
+@321 シンジ
+ja: こ、これは……！
+es: ¡E-esto es...!
+
+@385 アスカ
+ja: シンジ……加持さんが……加持さんが……っ！
+es: Shinji... Kaji está... ¡Kaji está...!
+
+@457 シンジ
+ja: アスカ……
+es: Asuka...
+
+@496 アスカ
+ja: イヤ……っ！！！　私、こんなの認めない……っ！
+es: ¡¡No...!! ¡Yo esto no lo acepto...!
+
+@574 レイ
+ja: ここは私と碇君で捜査するわ。あなたは休んでいたほうがいいと思う
+es: Aquí investigaremos Ikari y yo. Creo que tú deberías descansar.
+
+@656 アスカ
+ja: 冗談じゃないわよ。私は加持さんを殺したヤツを、絶対に許さない！　許さないんだから！　わかってる！？　シンジ！？
+es: ¡Ni en broma! ¡No voy a perdonar jamás al que mató a Kaji! ¡No lo voy a perdonar! ¡¿Entendiste, Shinji?!
+
+@812 アスカ
+ja: 加持さん……加持さぁん……うううっ……うっ……うわああぁああん！
+es: Kaji... Kajiii... Uuuh... Snif... ¡Buaaaaah!
+
+@895 シンジ
+ja: アスカ……やっぱり、この件はボクたちがやるよ。アスカは、戻ったほうが……
+es: Asuka... Mejor nos encargamos nosotros de este caso. Tú deberías volver y...
+
+@965 アスカ
+ja: ううっ……なによぉ……なんなのよぉ……あんたたち、そんなに私が邪魔なの……？
+es: Uuuh... ¿Qué...? ¿Qué les pasa...? ¿Tanto les estorbo a ustedes dos...?
+
+@1053 シンジ
+ja: そ、そういうわけじゃないよ。ただ、かなりショックを受けたと思うし……
+es: N-no es eso. Es que esto tiene que haber sido un golpe muy fuerte para ti...
+
+@1121 アスカ
+ja: だから……私が、足手まといになるっていうの？　捜査の邪魔だって言うの？　そうなの？
+es: O sea... ¿que voy a ser una carga? ¿Que voy a estorbar en la investigación? ¿Es eso?
+
+@1213 シンジ
+ja: ……そんな
+es: ...No, yo...
+
+@1252 アスカ
+ja: ……ハッキリ言いなさいよ……どうよ……どうなのよ！　バカシンジっ！
+es: ...Dímelo claro... ¿Y bien...? ¡¿Y bien?! ¡Shinji idiota!
+
+@1397 アスカ
+ja: 冗談じゃないわ……マジ、冗談じゃないわよ……捜査から外されてたまるもんですか。加持さんを殺したホシは、私が挙げるのよ。私が、この手でっ！
+es: Ni en broma... Ni loca, ¿me oyes...? No voy a dejar que me saquen de esta investigación. Al asesino de Kaji lo atrapo yo. ¡Yo, con mis propias manos!
+
+@1530 アスカ
+ja: シンジ！　ファースト！　捜査を始めるわよ！
+es: ¡Shinji! ¡Primera! ¡Empezamos a investigar!
+
+@1601 シンジ
+ja: ……わかった。行こう、アスカ！
+es: ...Está bien. ¡Vamos, Asuka!
+
+@1767 カエデ
+ja: シンジ君、赤木博士が現場に来られないとのことなので、代わりに私が鑑識を行います
+es: Shinji, la doctora Akagi no puede venir a la escena, así que yo me encargo del trabajo de criminalística en su lugar.
+
+@1840 サツキ
+ja: 私は検視を担当するわ。現場の状況で詳しく知りたいことがあったら、私たちに聞いてちょうだい
+es: Y yo, del examen del cuerpo. Si quieren saber algo más sobre la escena, pregúntennos a nosotras.
+
+@1940 シンジ
+ja: 了解です
+es: Entendido.
+
+@2348 シンジ
+ja: （今は調べる方が先。ディスカッションは、その後だ）
+es: (Ahora lo primero es investigar. Ya lo discutiremos después.)
+
+@2474 シンジ
+ja: 人の手形……巨人、か……
+es: Una huella de mano humana... Un gigante...
+
+@2526 シンジ
+ja: どうしたのよ。本部に帰るんじゃなかったの？
+es: ¿Qué pasa? ¿No íbamos a volver al cuartel general?
+
+@2587 シンジ
+ja: ああ、うん……
+es: Ah, sí...
+
+@2649
+ja: 会話
+es: Hablar
+
+@2858 レイ
+ja: もう十分調査をしたけど、まだ何か気になることがあるの？
+es: Ya investigamos lo suficiente. ¿Todavía te preocupa algo?
+
+@2925 シンジ
+ja: いや、大丈夫。本部に帰ろう
+es: No, está bien. Volvamos al cuartel general.
+
+@2993
+ja: 調べる
+es: Examinar
+
+@5103 シンジ
+ja: 口から血が垂れてる以外は、どこにも傷はない……
+es: Aparte de la sangre que le cae de la boca, no tiene heridas en ninguna parte...
+
+@5185 サツキ
+ja: 死体の死後硬直の状況から見て、殺害時刻は昨晩の深夜０時から、発見時刻の６時の間だと思われるわ。下半身がこの状況だから、胃の内容物などから死亡時刻を推定するのは無理そうね
+es: Por el rigor mortis, calculo que murió entre las 0:00 de anoche y las 6:00, la hora en que lo encontraron. Con la parte inferior del cuerpo así, parece imposible afinar más la hora por el contenido del estómago.
+
+@5328 アスカ
+ja: 加持さん……まるで眠ってるみたい……
+es: Kaji... Es como si estuviera durmiendo...
+
+@5452 シンジ
+ja: （この状態で死亡推定時刻を絞るのは難しいだろう……）
+es: (En este estado va a ser difícil precisar la hora de la muerte...)
+
+@5518 レイ
+ja: 上半身に外傷はないわね
+es: No hay heridas externas en la parte superior del cuerpo.
+
+@5570 シンジ
+ja: ああ。口からの血は内臓破裂によるものだろうね
+es: Sí. La sangre de la boca debe de ser por la rotura de órganos internos.
+
+@5633 アスカ
+ja: 苦しかったかな……？
+es: ¿Habrá sufrido...?
+
+@5684 シンジ
+ja: わからないけど、表情からして即死だったかもしれない
+es: No lo sé, pero por su expresión, quizá murió en el acto.
+
+@5789 シンジ
+ja: （微笑みを浮かべるその表情は、まるで眠っているようだ……）
+es: (Con esa leve sonrisa, parece que estuviera dormido...)
+
+@5859 シンジ
+ja: 何で笑っていられるんだろう……？
+es: ¿Cómo es que puede estar sonriendo...?
+
+@5915 レイ
+ja: わからない
+es: No lo sé.
+
+@5961 アスカ
+ja: ……加持さん。犯人は、必ず私が！
+es: ...Kaji. ¡Te juro que atraparé al culpable!
+
+@6157 シンジ
+ja: 人間の身体が……こんなにペチャンコになるなんて……信じられないよ……
+es: Que un cuerpo humano... quede así de aplastado... Es increíble...
+
+@6250 サツキ
+ja: 相当な圧力が加えられたみたいね
+es: Parece que le aplicaron una presión enorme.
+
+@6322 シンジ
+ja: 一体どうやって……
+es: Pero ¿cómo...?
+
+@6367 サツキ
+ja: 少なくとも、一般の人間には不可能ね。戦車や巨大な車でひけば、こうなるかもしれないけど……それにしては、死体の表面がキレイな気もするし……
+es: Para una persona normal, desde luego, sería imposible. Si lo hubiera arrollado un tanque o un vehículo gigantesco, quizá quedaría así... Pero la superficie del cuerpo está demasiado limpia para eso...
+
+@6492 シンジ
+ja: 犯人が死徒であるという可能性は？
+es: ¿Es posible que el culpable sea un Ángel?
+
+@6544 サツキ
+ja: それもあると思って、昨日から今日にかけて、死徒の波長が検出されなかったか、調べてもらってるわ
+es: También lo pensé, así que pedí que revisen si entre ayer y hoy se detectó la longitud de onda de algún Ángel.
+
+@6707 シンジ
+ja: どれだけの重さがあればこんなことができるんだろう？
+es: ¿Cuánto peso haría falta para hacer algo así?
+
+@6772 レイ
+ja: 戦車はだいたい５０トンくらいの重さね。大型車なら２０トンくらいかしら？
+es: Un tanque pesa unas 50 toneladas. Un vehículo pesado, ¿unas 20, quizá?
+
+@6848 アスカ
+ja: でも、タイヤの跡がないわよ。それに轢かれたなら、もっと損傷が激しいはずよ
+es: Pero no hay marcas de neumáticos. Y si lo hubiera arrollado algo así, el cuerpo estaría mucho más dañado.
+
+@6925 シンジ
+ja: やっぱり、死徒の仕業なのか……？
+es: ¿Entonces sí que fue obra de un Ángel...?
+
+@7021 シンジ
+ja: 別の箇所を調べてみよう
+es: Examinemos otra parte.
+
+@7073 アスカ
+ja: 絶対に犯人の手がかりを見つけてやるんだから！
+es: ¡Voy a encontrar una pista del culpable, cueste lo que cueste!
+
+@7230 シンジ
+ja: すごい血だと思ったけど……ほとんどが潰れたスイカなんだ……
+es: Pensé que era muchísima sangre... pero casi todo es sandía aplastada...
+
+@7318 サツキ
+ja: 状況から判断して、犯人と争った形跡はないし、一撃で加持さんは殺されたと考えられるわね
+es: A juzgar por la escena, no hay señales de lucha con el culpable. Todo indica que a Kaji lo mataron de un solo golpe.
+
+@7419 アスカ
+ja: ……犯人は、どうやって加持さんのスキを突いたのかしら……
+es: ...¿Cómo habrá hecho el culpable para tomar desprevenido a Kaji...?
+
+@7564 シンジ
+ja: それにしても出血が少なすぎる気がするんだけど……？
+es: Aun así, ¿no hay demasiado poca sangre...?
+
+@7629 レイ
+ja: そうね。下が土だからっていう理由もあるけれど、それでも……
+es: Sí. En parte será porque el suelo es de tierra, pero aun así...
+
+@7699 アスカ
+ja: 急激に大きなエネルギーが加わって死に至った場合出血は少なくなるのよ
+es: Cuando alguien muere porque recibe de golpe una energía muy grande, sangra poco.
+
+@7773 アスカ
+ja: 電車に轢かれたりした死体は出血が少ないのと同じね
+es: Es lo mismo que con los cuerpos arrollados por un tren: sangran poco.
+
+@7838 シンジ
+ja: へぇ、そうなの？
+es: Vaya, ¿en serio?
+
+@7886 レイ
+ja: 意外と物知りね
+es: Sabes más de lo que parece.
+
+@7934 アスカ
+ja: あんたらね……それでも探偵？　もっと医学とか勉強したら？
+es: Oigan, ustedes dos... ¿Y se hacen llamar detectives? ¿Por qué no estudian un poco más de medicina?
+
+@8042 シンジ
+ja: 急激に大きなエネルギーが加わったか……
+es: Una energía muy grande, de golpe...
+
+@8102 アスカ
+ja: まぁ、それが何だかまでは、分からないけど
+es: Aunque qué fue exactamente, eso ya no lo sé.
+
+@8262 シンジ
+ja: 加持さんの育ててたスイカ……こんなに立派に育ったのに、結局、加持さんは食べずに……
+es: Las sandías que cultivaba Kaji... Crecieron así de hermosas y al final él no llegó a comerlas...
+
+@8362 サツキ
+ja: いいえ、加持さんは食べたみたいよ。ほっぺたにスイカの種が……
+es: No, parece que Kaji sí comió. Tiene una semilla de sandía en la mejilla...
+
+@8497 レイ
+ja: 種ありスイカ……
+es: Sandía con semillas...
+
+@8558 シンジ
+ja: 美味しかったのかな……
+es: ¿Habrá estado rica...?
+
+@8625 アスカ
+ja: 加持さんが愛情込めて育てたスイカよ。美味しかったに決まってるわ……
+es: Es una sandía que Kaji cultivó con todo su cariño. Claro que estaba rica...
+
+@8712 シンジ
+ja: そうだね……
+es: Tienes razón...
+
+@8835 シンジ
+ja: （形のいい大玉のスイカだ）
+es: (Es una sandía grande y bien formada.)
+
+@8889 シンジ
+ja: 加持さんは毎年スイカを作っているの？
+es: ¿Kaji cultiva sandías todos los años?
+
+@8947 レイ
+ja: そうね。収穫があるとよく持ってきていたわ
+es: Sí. Cuando había cosecha, solía traernos.
+
+@9008 アスカ
+ja: 私も何度かもらったことあるわよ
+es: A mí también me regaló varias veces.
+
+@9064 シンジ
+ja: 犯人は、加持さんがここに来ることを知っていたのか……？
+es: ¿Sabía el culpable que Kaji vendría aquí...?
+
+@9193 レイ
+ja: もし、犯人が彼がここに来ることを知っていたのなら、待ち伏せていた可能性もある
+es: Si el culpable sabía que vendría, es posible que lo estuviera esperando escondido.
+
+@9272 アスカ
+ja: 死徒だったら厄介ね。頭がそこそこ使えるってことじゃない
+es: Si es un Ángel, qué fastidio. Significa que tiene algo de cerebro.
+
+@9340 シンジ
+ja: うん。ただ、死徒だったとしても、どんな能力を持っているかで状況は変わってくる
+es: Sí. Aunque, si fuera un Ángel, todo cambia según la capacidad que tenga.
+
+@9396 シンジ
+ja: まだ結論は出さない方がいい
+es: Mejor no sacar conclusiones todavía.
+
+@9572 シンジ
+ja: 地面にもずいぶん、圧力がかかったみたいだ……
+es: El suelo también parece haber recibido una presión enorme...
+
+@9653 カエデ
+ja: コンクリート並みに固まってます。ちょっと凸凹してますが……
+es: Quedó duro como el concreto. Aunque tiene algunos desniveles...
+
+@9736 シンジ
+ja: 犯人の足跡とか遺留品なんて、分からないですよね？
+es: Entonces no se podrán encontrar huellas del culpable ni objetos que haya dejado, ¿verdad?
+
+@9796 カエデ
+ja: それが逆なんです。地面に圧力がかかったことで、周囲の地面が化石みたいになってるんです。調べれば、何か見つかるかもしれませんよ
+es: Al contrario. Con la presión, el suelo de alrededor quedó como un fósil. Si lo examinan, quizá encuentren algo.
+
+@9911 シンジ
+ja: 調べてみます
+es: Voy a examinarlo.
+
+@10060 シンジ
+ja: 圧力だけでコンクリート並みの硬さに圧縮されるなんて……
+es: Que solo con presión quede comprimido hasta ser tan duro como el concreto...
+
+@10128 シンジ
+ja: いったい、どれくらいの重さだったんだろう？
+es: ¿Cuánto pesaría lo que hizo esto?
+
+@10189 レイ
+ja: 少なくとも、普通のトラックなんかの重さでは、到底ないわね
+es: Como mínimo, el peso de un camión normal no alcanza ni de lejos.
+
+@10258 アスカ
+ja: 日本じゃ、２０トントラックくらいが１番大きいクラスなんでしょう？
+es: En Japón, los más grandes son los camiones de 20 toneladas, ¿no?
+
+@10331 アスカ
+ja: それくらいじゃ、こうはならないわ
+es: Con algo así no quedaría de esta manera.
+
+@10388 シンジ
+ja: やっぱり死徒なのか……？
+es: ¿Entonces sí que fue un Ángel...?
+
+@10516 レイ
+ja: 別の場所を調べてみましょう
+es: Examinemos otro lugar.
+
+@10570 アスカ
+ja: さすがに、ここからの収穫はもうなさそうだもんね
+es: Sí, de aquí ya no parece que vayamos a sacar nada más.
+
+@10634 シンジ
+ja: ああ、わかった
+es: Sí, está bien.
+
+@10826 シンジ
+ja: ネルフ支給のハンドガンだ。加持さんのかな？
+es: Es una pistola reglamentaria de NERV. ¿Será la de Kaji?
+
+@10967 シンジ
+ja: サツキさん、ちょっといいですか？
+es: Satsuki, ¿tiene un momento?
+
+@11024 サツキ
+ja: ええ、何かしら？
+es: Sí, ¿qué pasa?
+
+@11050 シンジ
+ja: この銃から指紋は取りましたか？
+es: ¿Tomaron las huellas dactilares de esta pistola?
+
+@11106 サツキ
+ja: さっき鑑識の方から結果が届いたところよ
+es: Criminalística me acaba de mandar el resultado.
+
+@11143 シンジ
+ja: やっぱり、加持さんのものですか？
+es: ¿Son de Kaji, entonces?
+
+@11177 サツキ
+ja: ええ。指紋は一致しているわ
+es: Sí. Las huellas coinciden.
+
+@11268 シンジ
+ja: （銃は加持さんのものだけど、一体誰に向けたんだろう……）
+es: (La pistola es de Kaji, pero ¿a quién le habrá apuntado...?)
+
+@11495 シンジ
+ja: 薬莢が落ちてるってことは……誰かがこの銃を使ったんだな
+es: Si hay un casquillo en el suelo... es que alguien usó esta pistola.
+
+@11581 アスカ
+ja: どこかに銃弾があるはずね
+es: La bala tiene que estar en alguna parte.
+
+@11763 シンジ
+ja: 加持さんの銃の薬莢だな……
+es: Es un casquillo de la pistola de Kaji...
+
+@11938 シンジ
+ja: 銃弾？　加持さんの銃の弾かな
+es: ¿Una bala? ¿Será de la pistola de Kaji?
+
+@12038 シンジ
+ja: 地面に向けて銃を撃ったのかな……
+es: ¿Habrá disparado contra el suelo...?
+
+@12110 カエデ
+ja: いえ、弾丸の先端が変型していることから考えて、何かに跳ね返り、地面に刺さったものと思われます
+es: No. La punta de la bala está deformada, así que debió de rebotar en algo y clavarse en el suelo.
+
+@12211 レイ
+ja: でも、地面に刺さっていたのなら、上から跳ね返って来たことになるわ……
+es: Pero si está clavada en el suelo, tuvo que rebotar desde arriba...
+
+@12301 アスカ
+ja: となると、加持さんは空に向かって銃を撃ったってこと？
+es: Entonces, ¿Kaji disparó hacia el cielo?
+
+@12383 カエデ
+ja: そう考えるのが自然でしょうね
+es: Es lo más lógico, sí.
+
+@12448 シンジ
+ja: どういうことなんだろう？
+es: ¿Qué significa esto?
+
+@12697 シンジ
+ja: 足跡だ……加持さんの靴と同じ形か……
+es: Huellas de pisadas... Tienen la misma forma que los zapatos de Kaji...
+
+@12774 アスカ
+ja: ２、３歩分ね……前に出ようとして、犯人に倒されたのかしら？
+es: Son 2 o 3 pasos... ¿Quiso avanzar y el culpable lo derribó?
+
+@12862 シンジ
+ja: 下がったんだと思う。足跡をよく見て。つま先より、かかと側のほうが深くめり込んでるね
+es: Creo que retrocedió. Fíjate bien en las huellas. Están más hundidas del lado del talón que de la punta.
+
+@12962 アスカ
+ja: あ！　分かった！　前に進むなら、つま先のほうが深くなるはずよ！？　そういうことでしょ？
+es: ¡Ah! ¡Ya entendí! Si hubiera avanzado, estaría más hundida la punta. ¡¿Es eso, no?!
+
+@13041 シンジ
+ja: そう。つまり、加持さんは後ろから襲われたわけではないということになる
+es: Exacto. Es decir, a Kaji no lo atacaron por la espalda.
+
+@13169 シンジ
+ja: 後ろから襲われたわけではない。つまり正面からってことか？
+es: No lo atacaron por la espalda. ¿Entonces fue de frente?
+
+@13237 レイ
+ja: 下側面からも考えられる
+es: También pudo ser desde un costado.
+
+@13289 アスカ
+ja: いえ、それはないわ。側面からなら、こんな体勢にはならないはずよ
+es: No, eso no. Si hubiera sido desde un costado, no habría quedado en esa postura.
+
+@13361 シンジ
+ja: ……つまり、正面からってことか
+es: ...O sea que fue de frente.
+
+@13609 アスカ
+ja: どうなってんのよ！　調べれば調べるほど、わからなくなるじゃないの！
+es: ¡¿Qué está pasando aquí?! ¡Cuanto más investigamos, menos se entiende!
+
+@13695 シンジ
+ja: 加持さんが殺害された前後に起こったことをまとめると……犯人に襲われた時、加持さんは２、３歩下がった。加持さんは銃を上空に向かって発砲し、その銃弾は跳ね返され地面に刺さった。加地さんは、強い力で下半身を圧迫された
+es: Resumamos lo que pasó en torno al asesinato: cuando lo atacaron, Kaji retrocedió 2 o 3 pasos. Disparó hacia arriba, y la bala rebotó y se clavó en el suelo. Y una fuerza enorme le aplastó la parte inferior del cuerpo.
+
+@13832 アスカ
+ja: 全然つながらないじゃない！
+es: ¡Nada de eso encaja!
+
+@13898 シンジ
+ja: そうかな……
+es: ¿Tú crees...?
+
+@13957 アスカ
+ja: えっ！？
+es: ¡¿Eh?!
+
+@14008 アスカ
+ja: どうつながるって言うの？
+es: ¿Y cómo dices que encaja?
+
+@14073 シンジ
+ja: そのヒントは、ここにあるよ
+es: La pista está aquí.
+
+@14485 アスカ
+ja: これが、何をどうつなげるヒントなの？
+es: ¿Y esto es la pista de qué, y cómo encaja con qué?
+
+@14558 レイ
+ja: これが何か？
+es: ¿Qué pasa con esto?
+
+@14635 シンジ
+ja: えっと……その、あの……ボクにもよくわからないよ……
+es: Bueno... Este... La verdad es que yo tampoco lo sé muy bien...
+
+@14740 アスカ
+ja: ちょっとしっかりしてよ
+es: ¡Oye, concéntrate!
+
+@14800 レイ
+ja: 碇君、もう１度よく考えて
+es: Ikari, piénsalo bien otra vez.
+
+@14877 シンジ
+ja: ごめん……今度こそ……
+es: Perdón... Esta vez sí...
+
+@15005 シンジ
+ja: これだよ
+es: Es esto.
+
+@15062 アスカ
+ja: これ、って……地面よね？
+es: Pero esto... es el suelo, ¿no?
+
+@15126 レイ
+ja: 圧力がかかった部分と、元の部分のどっち？
+es: ¿La parte que recibió la presión o la que quedó como estaba?
+
+@15178 シンジ
+ja: どっちもと言えば、どっちもかな
+es: Pues diría que las dos.
+
+@15225 アスカ
+ja: なによ、それ？
+es: ¿Y eso qué quiere decir?
+
+@15264 シンジ
+ja: ちょっと待って
+es: Espera un momento.
+
+@15364 シンジ
+ja: マヤさん、この現場一帯の航空写真を送ってもらえますか
+es: Maya, ¿puede enviarme una foto aérea de toda la zona?
+
+@15445 マヤ
+ja: 了解。すぐに転送します
+es: Entendido. Te la transfiero enseguida.
+
+@15672 アスカ
+ja: この写真がなんだって言うのよ？
+es: ¿Y qué tiene esta foto?
+
+@15741 シンジ
+ja: よく見て……
+es: Mírala bien...
+
+@15985 レイ
+ja: ヒトの手形……
+es: La huella de una mano humana...
+
+@16054 アスカ
+ja: 加持さんを殺したのは……巨人だって言うの！？
+es: ¡¿Me estás diciendo que a Kaji lo mató... un gigante?!
+
+@16138 シンジ
+ja: うん。そう考えると、この現場の状況はすべて説明がつくんだ。加持さんは、何らかの理由でここに来た。そこに犯人が現れ、気づいた加持さんは自分の頭上に迫る巨大な手を見て後ずさり、発砲した。そして──
+es: Sí. Así todo encaja. Kaji vino aquí por algún motivo. Entonces apareció el culpable. Kaji lo notó, vio una mano gigantesca que caía sobre su cabeza, retrocedió y disparó. Y entonces--
+
+@16362 アスカ
+ja: こんな巨大な犯人って……やっぱり死徒なのね！
+es: Un culpable así de gigantesco... ¡Entonces sí que fue un Ángel!
+
+@16439 レイ
+ja: あるいは、エヴァ
+es: O bien un Eva.
+
+@16479 アスカ
+ja: あんたバカぁ？　私たちは昨日の夜なんかにエヴァに乗ってないし、トウジの参号機だって、ドイツに出張中なのよ。この他のどこに、エヴァがあるっていうのよ？
+es: ¿Eres idiota o qué? Nosotros anoche no subimos a ningún Eva, y la Unidad 03 de Toji está de misión en Alemania. ¿Dónde va a haber otro Eva?
+
+@16584 レイ
+ja: ……ゼーレのエヴァンゲリオン乙型
+es: ...El Evangelion Tipo B de SEELE.
+
+@16632 シンジ
+ja: カヲル君が？　それはありえないよ
+es: ¿Kaworu? Eso es imposible.
+
+@16679 レイ
+ja: どうして？
+es: ¿Por qué?
+
+@16716 シンジ
+ja: だって、カヲル君はボクたちと同じ、対死徒のエキスパートなんだし。乙型が出動すれば、ネルフ本部にも伝わるはずだよ
+es: Porque Kaworu es un experto en combatir Ángeles, igual que nosotros. Y si el Tipo B hubiera salido, en el cuartel general de NERV se habrían enterado.
+
+@16802 レイ
+ja: でも、参号機に取り付いていた虫歯型の死徒のように、エヴァを操ることができる死徒なら……
+es: Pero si fuera un Ángel capaz de manejar un Eva, como el Ángel con forma de caries que se había metido en la Unidad 03...
+
+@16877 アスカ
+ja: ……それは……
+es: ...Eso...
+
+@16944 シンジ
+ja: とにかく、１度本部へ戻って、よく調べよう
+es: En todo caso, volvamos al cuartel general e investiguémoslo bien.

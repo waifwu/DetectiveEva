@@ -1,0 +1,627 @@
+@125 キール
+ja: ネルフの捜査官、碇シンジよ……私を死徒だと言うのか？
+es: Investigador de NERV, Shinji Ikari... ¿Dice usted que yo soy un Ángel?
+
+@224 シンジ
+ja: そうです。これまで積み重ねてきた証言のすべての条件を満たすのは、あなたしかいない！
+es: Sí. ¡La única persona que cumple todas las condiciones de los testimonios que hemos reunido es usted!
+
+@339 アスカ
+ja: そうよ！　大体、今まで誰も突っ込まなかったのが不思議だけど、あんたの付けてるそのゴーグル、一体何なのよ？
+es: ¡Eso! Además, me extraña que nadie lo haya dicho hasta ahora, pero ¿qué demonios es ese visor que lleva puesto?
+
+@446 レイ
+ja: 怪しすぎる
+es: Demasiado sospechoso.
+
+@483 アスカ
+ja: それを外すと死徒のバケモノの目が出てくるから、隠してるんでしょう！
+es: ¡Lo esconde porque, si se lo quita, se le ven los ojos de Ángel monstruoso!
+
+@565 キール
+ja: おのれ……言うに事欠いて！　私は断じて死徒ではない！
+es: ¡Insolentes...! ¡Decir semejante cosa! ¡Yo no soy ningún Ángel!
+
+@643 アスカ
+ja: だったら、それ外して
+es: Entonces quíteselo.
+
+@704 キール
+ja: 何？
+es: ¿Qué?
+
+@756 アスカ
+ja: その変なゴーグルを外して、あなたの目を見せてと言っているのよ！
+es: ¡Que se quite ese visor tan raro y nos enseñe los ojos!
+
+@836 キール
+ja: それはできない相談だ
+es: Eso no es posible.
+
+@896 アスカ
+ja: やっぱり、あんたが死徒なのね！
+es: ¡Lo sabía! ¡Usted es el Ángel!
+
+@962 キール
+ja: 違う！
+es: ¡No!
+
+@1015 アスカ
+ja: じゃあ、外せるでしょ？
+es: Entonces se lo puede quitar, ¿no?
+
+@1075 キール
+ja: 死徒ではないが、これは外せん！
+es: ¡No soy un Ángel, pero esto no me lo quito!
+
+@1140 アスカ
+ja: そんなので委員長が勤まるワケ？
+es: ¿Y así pretende ser presidente?
+
+@1231 ミサト
+ja: は・ず・せ……は・ず・せ……
+es: Que... se... lo... quite... Que... se... lo... quite...
+
+@1346 一同
+ja: 外せ！　外せ！　外せ！
+es: ¡Que se lo quite! ¡Que se lo quite! ¡Que se lo quite!
+
+@1424 キール
+ja: 私は死徒ではない。目も普通だ
+es: No soy un Ángel. Y mis ojos son normales.
+
+@1487 シンジ
+ja: それなら、ゴーグルを外しても問題はありませんよね？
+es: Entonces no hay problema en que se quite el visor, ¿verdad?
+
+@1561 キール
+ja: ネルフは死徒審判を強引に捻じ曲げようとしている！　渚カヲルよ、反証するのだ！
+es: ¡NERV intenta torcer por la fuerza este Juicio de Ángel! ¡Kaworu Nagisa, refútalos!
+
+@1672 カヲル
+ja: キール委員長……お言葉ですが……もう、ゴーグルを外す以外に、あなたが生き残る道はないようです。他の審判員の皆さんも……
+es: Presidente Keel... Con todo respeto... parece que la única forma de que usted sobreviva es quitarse el visor. Los demás jueces también...
+
+@1879 キール
+ja: 碇シンジよ……とどまるなら今だ
+es: Shinji Ikari... Si quiere detenerse, es ahora.
+
+@1926 キール
+ja: 私の素顔を見るか、私の話を聞くか……道は２つに１つだ。もし、私が死徒でないとわかれば『人類補完計画』という、絵空事の話はすべて無効とする。それでも良いのだな？
+es: Ver mi verdadero rostro o escuchar mis palabras... Una de dos. Si resulta que no soy un Ángel, toda esa fantasía del "Proyecto de Complementación Humana" quedará anulada. ¿Está de acuerdo?
+
+@2061 シンジ
+ja: ……かまいません
+es: ...No hay inconveniente.
+
+@2118 シンジ
+ja: キール委員長、ゴーグルを外してください！
+es: ¡Presidente Keel, quítese el visor, por favor!
+
+@2187 キール
+ja: うぬぅ……もはやここまでか。仕方あるまい。とくと見よ、我が素顔を……！
+es: Ngh... Hasta aquí llegué. No hay más remedio. ¡Contemplen bien mi verdadero rostro...!
+
+@2390 シンジ
+ja: …………！
+es: ¡...!
+
+@2578 キール
+ja: 許さん……許さんぞぉぉぉぉ！
+es: No se lo perdonaré... ¡No se lo perdonaréééé!
+
+@2726 キール
+ja: いい加減、静かにせんか！
+es: ¡Ya basta! ¡Guarden silencio!
+
+@2893 シンジ
+ja: あ、あの……すみませんでした……
+es: E-este... Perdón...
+
+@2958 キール
+ja: すみませんで済んだら、警察はいらんわ！　『人類補完計画』に関する証言は、ここまでだ
+es: ¡Si bastara con pedir perdón, no haría falta la policía! No habrá más testimonios sobre el "Proyecto de Complementación Humana".
+
+@3073 ミサト
+ja: ちょっと待って！　あんたが死徒じゃなかったからと言って、加持君のデータはウソじゃないわ！
+es: ¡Un momento! ¡Que usted no sea un Ángel no significa que los datos de Kaji sean mentira!
+
+@3166 キール
+ja: 先に確認したはずだ。汝らに残された道は、ただひとつ。本当の死徒を見つけ出し、倒すことだけ。そして、その答えは、汝らの目の前にいる……
+es: Ya lo habíamos acordado. Solo les queda un camino: encontrar al verdadero Ángel y vencerlo. Y la respuesta está ante sus ojos...
+
+@3282 ミサト
+ja: 違う！　お父さんは死徒じゃない！　ヒトよ！
+es: ¡No! ¡Papá no es un Ángel! ¡Es humano!
+
+@3352 キール
+ja: ならば証明してみせろ
+es: Entonces, demuéstrenlo.
+
+@3494 ミサト
+ja: シンジ君……どうしたら……
+es: Shinji... ¿Qué hacemos...?
+
+@3556 シンジ
+ja: ……葛城博士がヒトなのか、葛城博士に擬態した死徒なのか、それを見分けるしかありません。そのポイントとなるのは『記憶』です
+es: ...¿El doctor Katsuragi es humano, o es un Ángel que adoptó su forma? Solo queda distinguir una cosa de la otra. Y la clave está en los "recuerdos".
+
+@3665 ミサト
+ja: 記憶……
+es: Los recuerdos...
+
+@3718 シンジ
+ja: ここにいる葛城博士がＤＮＡクローンの死徒ならば、記憶がないはずです
+es: Si el doctor Katsuragi que está aquí es un Ángel clonado con su ADN, no debería tener recuerdos.
+
+@3800 ミサト
+ja: それなら、ここまでの審判の過程で、お父さんに記憶があることは証明されてるはずよ？
+es: Pero ¿no quedó demostrado ya, a lo largo del juicio, que papá tiene recuerdos?
+
+@3889 カヲル
+ja: それはどうでしょう？　葛城博士の記憶は非常にあいまいで、自分に都合の悪いことは一切答えていない。そして、彼が答えたことは、すべてボクたちが調べてわかった情報と一致している。それが何を意味するか？
+es: ¿Usted cree? Los recuerdos del doctor Katsuragi son muy vagos, y no ha respondido nada que lo perjudique. Además, todo lo que sí respondió coincide con lo que averiguamos nosotros. ¿Qué significa eso?
+
+@4035 ミサト
+ja: …………
+es: ...
+
+@4088 カヲル
+ja: 学習です
+es: Que los aprendió.
+
+@4141 シンジ
+ja: 学習……？
+es: ¿Que los aprendió...?
+
+@4195 カヲル
+ja: 死徒は、葛城博士になりきるために、情報を仕入れ、自分の記憶としたんだよ。だから、都合の悪いことは答えられないし、答えたことはボクたちの情報以上のものではない
+es: Para hacerse pasar por el doctor Katsuragi, el Ángel reunió información y la convirtió en sus recuerdos. Por eso no puede responder a lo que no le conviene, y lo que responde no va más allá de lo que sabemos nosotros.
+
+@4358 葛城博士
+ja: ……違う。私は死徒じゃない！　確かに、私の記憶はあいまいだ。だが、娘を見たときに湧き上がった感情……あれは、間違いなく、人間の心だ！
+es: ...No. ¡Yo no soy un Ángel! Es cierto que mis recuerdos son vagos. Pero lo que sentí al ver a mi hija... ¡Eso era, sin duda, un corazón humano!
+
+@4473 カヲル
+ja: 口ではなんとでも言えますよ。情に訴えても意味はありません。あなたが記憶を取り戻して、それがボクたちの知りえない情報だと証明しない限り、この状況は変わりませんよ
+es: Eso lo puede decir cualquiera. No sirve de nada apelar a los sentimientos. Mientras no recupere la memoria y demuestre que sabe algo que nosotros no podemos saber, la situación no cambiará.
+
+@4603 葛城博士
+ja: くっ……記憶……
+es: Ngh... Mis recuerdos...
+
+@4660 カヲル
+ja: そう。例えば、ミサトさんとあなただけが知っている思い出話とか……
+es: Sí. Por ejemplo, un recuerdo que solo compartan usted y Misato...
+
+@4743 葛城博士
+ja: 私とミサトの……思い出……
+es: Un recuerdo... de Misato y mío...
+
+@4805 ミサト
+ja: お父さんとあたしの……
+es: De papá y mío...
+
+@4844 葛城親子
+ja: ！！！
+es: ¡¡¡!!!
+
+@4898 葛城博士
+ja: オルゴール……オルゴールだ！
+es: La caja de música... ¡La caja de música!
+
+@4961 シンジ
+ja: オルゴール……？
+es: ¿La caja de música...?
+
+@5020 葛城博士
+ja: 南極調査に出発する前日、私はミサトにペンダント型のオルゴールを贈った。そうだ、まちがいない……
+es: El día antes de partir hacia la Antártida, le regalé a Misato una caja de música en forma de colgante. Sí, estoy seguro...
+
+@5116 カヲル
+ja: 残念ですが、それはミサトさんの１５年前のカウンセリングのカルテに、記載されています。２ページ目……
+es: Lo lamento, pero eso consta en el historial médico de la terapia de Misato, de hace 15 años. En la página 2...
+
+@5214 カヲル
+ja: 読みます……カプセルの扉を閉める時、私はお父さんにもらったペンダントを見せた。オルゴール付きのペンダントなんて、いまどき流行らないけど、嬉しかったから……それを伝えたかった……
+es: Leo... "Cuando se cerraba la puerta de la cápsula, le mostré a papá el colgante que me regaló. Los colgantes con caja de música ya no están de moda, pero me hizo feliz... Quería decírselo..."
+
+@5353 葛城博士
+ja: ……知らない。私はそんなカルテは読んでない。絶対に読んでない！
+es: ...No lo conozco. Yo no leí ese historial. ¡Le aseguro que no lo leí!
+
+@5433 カヲル
+ja: たいした演技ですね
+es: Qué gran actuación.
+
+@5516 アスカ
+ja: 葛城博士がカルテを読んだっていう証拠でもあるわけ？
+es: ¿Acaso hay pruebas de que el doctor Katsuragi leyó ese historial?
+
+@5590 カヲル
+ja: では、証明してあげるよ
+es: Entonces te lo demostraré.
+
+@5651 アスカ
+ja: えっ……
+es: ¿Eh...?
+
+@5704 カヲル
+ja: 皆さん、静かに聴いていてください。まず、１曲目……
+es: Les pido a todos que escuchen en silencio. Primero, la melodía número 1...
+
+@6023 カヲル
+ja: 続いて２曲目……
+es: Ahora, la número 2...
+
+@6200 カヲル
+ja: そして、最後の曲……
+es: Y por último...
+
+@6403 カヲル
+ja: お答えください、葛城博士……あなたが娘さんに贈ったオルゴールの曲はどれですか？
+es: Responda, doctor Katsuragi... ¿Cuál de ellas es la melodía de la caja de música que le regaló a su hija?
+
+@6493 葛城博士
+ja: …………
+es: ...
+
+@6546 ミサト
+ja: お父さん……
+es: Papá...
+
+@6603 葛城博士
+ja: 私が、私が贈ったオルゴールの曲は……わからない……
+es: La melodía de la caja de música... que yo le regalé... No lo sé...
+
+@6677 シンジ
+ja: ！！！
+es: ¡¡¡!!!
+
+@6747 カヲル
+ja: ……これで証明されたようだね。ここにいる葛城博士の記憶が、カルテの文章を元にしたものだということが
+es: ...Parece que con esto queda demostrado. Los recuerdos de este doctor Katsuragi están basados en lo que dice el historial.
+
+@6846 アスカ
+ja: どうしてよ？
+es: ¿Por qué?
+
+@6901 カヲル
+ja: カルテには、字は書けても、音を記録することはできない
+es: En un historial se pueden escribir palabras, pero no se puede grabar el sonido.
+
+@6977 アスカ
+ja: あっ……！
+es: ¡Ah...!
+
+@7031 カヲル
+ja: ちなみに、正解は１番の『残酷な天使のテーゼ』だよ
+es: Por cierto, la respuesta correcta es la número 1: "La tesis de un ángel cruel".
+
+@7106 葛城博士
+ja: ……確かに、私はその曲を知らない。だが、知らなくて当然なんだ
+es: ...Es cierto que no conozco esa melodía. Pero es natural que no la conozca.
+
+@7185 カヲル
+ja: 死徒ですからね
+es: Porque es un Ángel.
+
+@7243 葛城博士
+ja: 違う。私はそのオルゴール付ペンダントを、出発の前日、閉店時間ギリギリで買った。値段も、曲も確かめずに……ただ、目に入った形だけで選んだ。そして、そのままミサトに贈った。だから、どんな曲なのか、１度も聴いたことがないんだ
+es: No. Compré ese colgante con caja de música el día antes de partir, justo antes de que cerrara la tienda. No me fijé ni en el precio ni en la melodía... Lo elegí solo por la forma y se lo di a Misato tal cual. Por eso no la he oído ni una sola vez.
+
+@7401 シンジ
+ja: それが本当なら、オルゴールの曲を知らないことが、博士が本物である証拠になります！
+es: ¡Si eso es verdad, no conocer la melodía prueba que es el auténtico doctor Katsuragi!
+
+@7490 カヲル
+ja: ならば、証明してもらおう
+es: Entonces, que lo demuestre.
+
+@7649 カヲル
+ja: 音と同様、ペンダントの形は、カルテには記載されていません。葛城博士、あなたが本物であるならば、この中にある本物のペンダントを見つけられるはずです
+es: Igual que el sonido, la forma del colgante no figura en el historial. Doctor Katsuragi, si usted es el auténtico, podrá encontrar entre estos el verdadero colgante.
+
+@7754 葛城博士
+ja: ……ペンダントは……私がミサトに贈ったのは……これです！
+es: ...El colgante... El que le regalé a Misato es... ¡este!
+
+@7893 キール
+ja: 葛城ミサト、そのペンダントに覚えはあるか？
+es: Misato Katsuragi, ¿reconoce ese colgante?
+
+@7976 ミサト
+ja: それは……そのペンダントは……
+es: Es... Ese colgante es...
+
+@8056 ミサト
+ja: そのペンダントは……同じよ！　お父さんがあたしにくれたペンダントと同じよ！
+es: Ese colgante es... ¡el mismo! ¡El mismo que me regaló papá!
+
+@8142 シンジ
+ja: じゃあ、ここにいる葛城博士は……
+es: Entonces, este doctor Katsuragi es...
+
+@8207 ミサト
+ja: 死徒なんかじゃない！　本物のお父さんよ……あたしのお父さんよ……！
+es: ¡No es ningún Ángel! ¡Es mi padre de verdad...! ¡Es mi papá...!
+
+@8291 葛城博士
+ja: ミサト……！
+es: ¡Misato...!
+
+@8329 ミサト
+ja: お父さん……！
+es: ¡Papá...!
+
+@8509 キール
+ja: ……ネルフの主張に合理性があることはわかった。だが、合点が行かないことがある
+es: ...Reconozco que lo que sostiene NERV es razonable. Pero hay algo que no me cuadra.
+
+@8596 シンジ
+ja: なんでしょうか？
+es: ¿Qué cosa?
+
+@8653 キール
+ja: セカンドインパクトが、死徒の爆発と核爆発の複合災害であるならば、被告・葛城博士が生存できた可能性はゼロに等しい
+es: Si en el Segundo Impacto se sumaron la explosión del Ángel y una explosión nuclear, la probabilidad de que el acusado, el doctor Katsuragi, sobreviviera es prácticamente nula.
+
+@8758 アスカ
+ja: 運良く、別のシェルターに入れたんじゃないの？
+es: ¿Y si tuvo suerte y logró entrar en otro refugio?
+
+@8829 カヲル
+ja: それなら、とっくに居場所が判明しているはずだ。数々の証言から考えても、葛城博士がミサトさんをシェルターに入れた直後に爆発が起こっている。博士が爆発に巻き込まれたのは間違いない
+es: En ese caso lo habrían localizado hace mucho. Además, según todos los testimonios, la explosión ocurrió justo después de que el doctor metiera a Misato en el refugio. No hay duda de que lo alcanzó.
+
+@8965 シンジ
+ja: ……それなんですが、セカンドインパクトの爆発後から現在にいたるまで、南極周辺の海は『ＬＣＬ』で満たされています。そして、その原料はヒトです
+es: ...Sobre eso: desde la explosión del Segundo Impacto hasta hoy, el mar que rodea la Antártida está lleno de "LCL". Y ese LCL está hecho de seres humanos.
+
+@9083 キール
+ja: 海の原料がヒトとは、どういうことか？
+es: ¿Un mar hecho de seres humanos? ¿Qué quiere decir?
+
+@9150 シンジ
+ja: ＡＴフィールドを失い、個としての自我境界線を失い、原始の状態……すなわち、生命のスープとなったもの。それが、あの海の正体なんです
+es: Al perder su Campo AT, las personas perdieron la frontera del ego que las definía como individuos y volvieron a un estado primigenio... Se disolvieron en la sopa de la vida. Eso es en realidad aquel mar.
+
+@9263 キール
+ja: 待て。そのことをどこで知った？
+es: Espere. ¿Dónde se enteró de eso?
+
+@9327 シンジ
+ja: それは、ボク自身が昨日、同じ状態になったからですよ。エヴァ初号機の中で
+es: Lo sé porque ayer yo mismo quedé en ese estado. Dentro de la Unidad 01.
+
+@9411 キール
+ja: …………
+es: ...
+
+@9464 シンジ
+ja: さて、この審判の中で、葛城博士はこう証言しています
+es: Pues bien, en este juicio el doctor Katsuragi declaró lo siguiente.
+
+@9542 葛城博士
+ja: ……覚えているのは……ただ、とても温かいところにいた……心安らかな場所に。そう、母親に抱かれて眠っていた、そんな感じがする……
+es: ...Lo que recuerdo... es que estaba en un lugar muy cálido... Un lugar donde me sentía en paz. Sí, como si durmiera en brazos de mi madre...
+
+@9654 シンジ
+ja: これと同じことをボクも感じました。昨日、エヴァに取り込まれ、生命のスープになった時に……
+es: Yo sentí lo mismo. Ayer, cuando el Eva me absorbió y me disolví en la sopa de la vida...
+
+@9747 キール
+ja: …………
+es: ...
+
+@9800 シンジ
+ja: おそらく、セカンドインパクトの直後、葛城博士は生命のスープと化し、海に漂っていたのです。今回の事件の犯人は、その生命のスープを集め、もとの人間の形に戻した
+es: Es probable que, justo después del Segundo Impacto, el doctor Katsuragi se disolviera en la sopa de la vida y quedara flotando en el mar. El culpable recogió esa sopa y le devolvió al doctor su forma humana.
+
+@9926 キール
+ja: そんなことが可能なのか？
+es: ¿Es posible hacer algo así?
+
+@9987 シンジ
+ja: 生命のスープの中には、ヒトを構成していたすべての物質と、魂というべきものもすべて保存されています。再構成した肉体に、失われた自我境界線を再生し精神を安定させれば可能です！
+es: En la sopa de la vida se conserva toda la materia que formaba a la persona, y también lo que podríamos llamar su alma. ¡Si se reconstruye el cuerpo, se regenera la frontera del ego perdida y se estabiliza la mente, es posible!
+
+@10121 カヲル
+ja: サルベージか……
+es: Un salvamento...
+
+@10178 キール
+ja: それが本当だとして……なぜ、何のためにそんなことを？
+es: Suponiendo que sea verdad... ¿por qué, para qué haría alguien algo así?
+
+@10253 シンジ
+ja: 父さん……碇ゲンドウへの復讐のためです
+es: Para vengarse de mi padre... de Gendo Ikari.
+
+@10387 シンジ
+ja: 碇ゲンドウを殺害し、その罪をなすり付けるのに、葛城博士以上に扱いやすいヒトはいなかった。犯人にとっては……
+es: Para matar a Gendo Ikari y cargarle el crimen a otro, nadie era más fácil de usar que el doctor Katsuragi. Al menos para el culpable...
+
+@10472 シンジ
+ja: １度は死んだ人間が甦ったとなれば、誰でも死徒だと疑いを抱くし、死徒なら不可能犯罪も可能になる
+es: Si un muerto vuelve a la vida, cualquiera sospechará que es un Ángel. Y para un Ángel, hasta un crimen imposible es posible.
+
+@10550 シンジ
+ja: 動くはずのないエヴァを動かすことができると、誰もが考える
+es: Todos pensarán que puede mover un Eva que no debería moverse.
+
+@10627 シンジ
+ja: そして、葛城博士が死徒として処分されてしまえば、自分の犯罪の証拠は完璧に消えてしまう
+es: Y si eliminan al doctor Katsuragi por ser un Ángel, desaparecerán todas las pruebas contra el verdadero culpable.
+
+@10718 シンジ
+ja: これは、死徒の考えることじゃない。ヒトの考えた、恐るべき完全犯罪なんです！
+es: A un Ángel no se le ocurriría esto. ¡Es un crimen perfecto y espantoso, ideado por un ser humano!
+
+@10871 キール
+ja: ならば、この事件の犯人とは、一体誰なのか……？
+es: Entonces, ¿quién es el culpable de este caso...?
+
+@10943 シンジ
+ja: 父さんに恨みを持つ人物。パイロット抜きでエヴァを操縦できる人物。操縦したログをＭＡＧＩから抹消できる人物。葛城博士を生命のスープからサルベージできる人物。ミサトさんの身近にいる人物。それは……
+es: Alguien que le guardaba rencor a mi padre. Que puede controlar un Eva sin piloto. Que puede borrar de los MAGI el registro de esa operación. Que puede llevar a cabo el salvamento del doctor Katsuragi a partir de la sopa de la vida. Alguien cercano a Misato. Esa persona es...
+
+@11451 キール
+ja: ネルフの捜査官。それは真実か？
+es: Investigador de NERV. ¿Es eso verdad?
+
+@11501 シンジ
+ja: え、えーっと……
+es: Eh, e-este...
+
+@11554 アスカ
+ja: あ、すみませんっ！　今の無しで！！
+es: ¡Ah, perdón! ¡Eso no cuenta!
+
+@11592 シンジ
+ja: あ、アスカ……
+es: A-Asuka...
+
+@11643 レイ
+ja: 碇君、しっかりして。犯人は、エヴァを操れる人間、もしくはその可能性がある人間
+es: Ikari, concéntrate. El culpable es alguien que puede manejar un Eva, o que quizá podría hacerlo.
+
+@11701 レイ
+ja: それを頭に入れていれば、自然と見えてくるはずよ
+es: Si tienes eso en mente, lo verás por ti mismo.
+
+@11745 シンジ
+ja: うん、わかったよ
+es: Sí, entendido.
+
+@11798 アスカ
+ja: ったく、驚かせないでよ
+es: Uf, no me asustes así.
+
+@11850 シンジ
+ja: 犯人は……
+es: El culpable es...
+
+@11975 カヲル
+ja: ……この場面で失態とはね……シンジ君
+es: ...Equivocarte en un momento como este... Shinji.
+
+@12033 シンジ
+ja: カヲル君……何を……
+es: Kaworu... ¿Qué...?
+
+@12083 カヲル
+ja: 何を……？　そこまでいわないとわからないのかい？　じゃあ、教えてあげるよ
+es: ¿Qué...? ¿No lo entiendes si no te lo digo? Entonces te lo explicaré.
+
+@12153 カヲル
+ja: 君が指した人物は、絶対に犯人ではない、ということだよ
+es: Que la persona que señalaste no es, de ninguna manera, la culpable.
+
+@12219 キール
+ja: うむ、ネルフ側の提示した人物が一連の殺人を犯したとは思えん。ネルフ捜査官。何か根拠があってのことなのかね？
+es: Así es, no me parece que la persona señalada por NERV haya cometido esta serie de asesinatos. Investigador de NERV, ¿tiene alguna base para afirmarlo?
+
+@12312 シンジ
+ja: そ、それは……
+es: B-bueno, eso...
+
+@12354 シンジ
+ja: ふ、２人とも、何か……
+es: Us-ustedes dos, digan algo...
+
+@12410 アスカ
+ja: ……ミサトとミサトパパには悪いけど、もう無理ね
+es: ...Lo siento por Misato y su papá, pero ya no hay nada que hacer.
+
+@12453 レイ
+ja: ……碇君の発言、無責任すぎる
+es: ...Lo que dijiste fue demasiado irresponsable, Ikari.
+
+@12507 キール
+ja: ネルフ捜査官、碇シンジ。何かいうことはあるか？
+es: Investigador de NERV, Shinji Ikari. ¿Tiene algo que decir?
+
+@12570 シンジ
+ja: あっ……いえ……あの……
+es: Ah... No... Este...
+
+@12622 カヲル
+ja: シンジ君。僕はそんな君の姿を見たくはなかった……
+es: Shinji. Yo no quería verte así...
+
+@12693 キールキール
+ja: これ以上は無駄な時間のようだな。葛城ヒデアキに判決をいい渡す！
+es: Parece que seguir sería perder el tiempo. ¡Dictaré sentencia contra Hideaki Katsuragi!
+
+@12776 シンジ
+ja: （葛城博士……葛城ヒデアキは、有罪となった。僕の無責任な発言が、一組の親子を引き裂いてしまったんだ）
+es: (El doctor Katsuragi... Hideaki Katsuragi fue declarado culpable. Mis palabras irresponsables separaron a un padre y a su hija.)
+
+@12847 シンジ
+ja: （それから、ネルフシーバーは鳴らなくなった。ネルフは、僕を必要のない人間だと決めたんだと思う）
+es: (Después de eso, el transceptor de NERV dejó de sonar. Creo que NERV decidió que no me necesitaba.)
+
+@12915 シンジ
+ja: （アスカや綾波さんは、忙しそうに走り回ってる。僕がいなくても全然関係なく、毎日が続いていくんだ）
+es: (Asuka y Ayanami van de un lado a otro, muy ocupadas. Los días siguen igual sin mí, como si nada.)
+
+@12984 シンジ
+ja: （僕なんて必要なかったんだ）
+es: (Nadie me necesitaba.)
+
+@13019 シンジ
+ja: （きっと、最初から……）
+es: (Seguramente, desde el principio...)
+
+@13177 シンジ
+ja: この事件の真犯人は……赤木リツコ博士、あなた以外にあり得ません！
+es: El verdadero culpable de este caso... ¡no puede ser nadie más que usted, doctora Ritsuko Akagi!
+
+@13317 リツコ
+ja: ……シンジ君……本気で言ってるの……？
+es: ...Shinji... ¿Lo dices en serio...?
+
+@13409 シンジ
+ja: こんな重大な局面で、冗談なんて言えませんよ。リツコさん、答えてください。父さんを殺した犯人は……あなたなんですか？
+es: En un momento tan grave no haría bromas. Ritsuko, responda, por favor. Quien mató a mi padre... ¿fue usted?
+
+@13532 リツコ
+ja: 私は……私は……
+es: Yo... Yo...
+
+@13606 シンジ
+ja: （ま、まぶしい！　閃光弾……？）
+es: (¡Q-qué luz! ¿Una granada cegadora...?)
+
+@13797 シンジ
+ja: しまった、逃げられた！
+es: ¡Maldición, se escapó!
+
+@13877 カヲル
+ja: ゼーレ及び、ネルフ全隊員に告げる。碇ゲンドウ殺害の容疑者、赤木リツコが逃亡した！総力を挙げて、容疑者を確保せよ！
+es: A todo el personal de SEELE y de NERV. ¡Ritsuko Akagi, sospechosa del asesinato de Gendo Ikari, se dio a la fuga! ¡Usen todos los medios para capturarla!
+
+@14026 ミサト
+ja: シンジ君、アスカ、レイ、あなたたちもリツコを探して！
+es: ¡Shinji, Asuka, Rei, busquen también ustedes a Ritsuko!
+
+@14172 ３人
+ja: 了解！
+es: ¡Entendido!
+
+@14292 ミサト
+ja: シンジ君……
+es: Shinji...
+
+@14330 シンジ
+ja: はい……
+es: Sí...
+
+@14366 ミサト
+ja: リツコを……殺さないで……
+es: A Ritsuko... no la mates...
+
+@14411 シンジ
+ja: ……はい
+es: ...Sí.

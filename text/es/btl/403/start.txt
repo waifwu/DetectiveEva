@@ -1,0 +1,171 @@
+@1175 [subtitle]
+ja: 発進！
+es: ¡Lanzamiento!
+
+@1788 [subtitle]
+ja: ミサトさん
+es: Misato,
+
+@1872 [subtitle]
+ja: どうしていきなりエヴァで出動するんですか？
+es: ¿por qué salimos ya de entrada con los Evas?
+
+@1923 [subtitle]
+ja: 相手が死徒だからに決まってるでしょ？
+es: Porque se trata de un Ángel, está claro, ¿no?
+
+@2014 [subtitle]
+ja: それもあるけど
+es: Por eso, y también
+
+@2096 [subtitle]
+ja: 今回の被害者は……巨人だからよ
+es: porque esta vez las víctimas... son gigantes.
+
+@2438 [subtitle]
+ja: はぁ？　巨人？　日本にはそんなのがいるわけ？
+es: ¿Qué? ¿Gigantes? ¿En Japón hay de esos?
+
+@2546 [subtitle]
+ja: 　シンジ、どうなのよ？
+es: A ver, Shinji, ¿los hay?
+
+@2591 [subtitle]
+ja: そんなのいるわけないじゃないか。たとえだろ？
+es: Claro que no. Será una forma de hablar, ¿no?
+
+@2690 [subtitle]
+ja: じゃあ、何なのよ……
+es: ¿Y entonces qué es...?
+
+@2959 [subtitle]
+ja: もしかして、殺されたのは、エヴァ？
+es: ¿No será que mataron... a unos Evas?
+
+@3047 [subtitle]
+ja: ファースト、あんたまでバカになったの？
+es: Primera, ¿tú también te volviste idiota?
+
+@3152 [subtitle]
+ja: エヴァはロボットでしょうに
+es: Si los Evas son robots.
+
+@3195 [subtitle]
+ja: 人造人間はロボットじゃないわ
+es: Un humano artificial no es un robot.
+
+@3277 [subtitle]
+ja: 人造人間……
+es: Humanos artificiales...
+
+@3866 [subtitle]
+ja: 正解よ、レイ
+es: Correcto, Rei.
+
+@3924 [subtitle]
+ja: エヴァが殺された……どういうことよ？
+es: Mataron a unos Evas... ¿Cómo es eso?
+
+@4019 [subtitle]
+ja: 事件発生は、昨夜
+es: El incidente ocurrió anoche,
+
+@4189 [subtitle]
+ja: ２３時５０分から、今日の未明にかけて
+es: entre las 23:50 y la madrugada de hoy,
+
+@4235 [subtitle]
+ja: 新高尾基地が停電していた間
+es: durante el apagón en la base de Nuevo Takao.
+
+@4276 [subtitle]
+ja: 犯人は、２名の被害者たちを次々に殺害
+es: El culpable asesinó a dos víctimas, una tras otra.
+
+@4322 [subtitle]
+ja: 現場にいて重傷を負ったエヴァンゲリオン参号機は
+es: La Unidad 03, que estaba allí y quedó malherida,
+
+@4373 [subtitle]
+ja: 操縦者とともに重要参考人として
+es: sigue en la escena junto con su piloto,
+
+@4416 [subtitle]
+ja: 現場にとどめてあるわ
+es: en calidad de testigos clave.
+
+@4460 [subtitle]
+ja: 参号機の操縦者？　誰なんですか？
+es: ¿El piloto de la Unidad 03? ¿Quién es?
+
+@4547 [subtitle]
+ja: それは……
+es: Es...
+
+@4629 [subtitle]
+ja: それは……現場で本人に会えるわ
+es: Eso... Allí podrás verlo en persona.
+
+@4745 [subtitle]
+ja: そこで詳しく話を聞くことにしましょう
+es: Que nos cuente él los detalles.
+
+@4791 [subtitle]
+ja: その方がいい……と、思うわ
+es: Es lo mejor... creo yo.
+
+@4836 [subtitle]
+ja: 何よ。ミサトにしては歯切れが悪いわね
+es: ¿Qué pasa, Misato? Tú no sueles hablar entre dientes.
+
+@4927 [subtitle]
+ja: ……そう？
+es: ...¿Tú crees?
+
+@5295 [subtitle]
+ja: まあいいわ
+es: Bueno, da igual.
+
+@5398 [subtitle]
+ja: 一番怪しいヤツが捕まってるってんなら
+es: Si ya atraparon al más sospechoso,
+
+@5444 [subtitle]
+ja: 話は早いじゃない
+es: la cosa es sencilla.
+
+@5479 [subtitle]
+ja: あとは証拠固めだけでしょ？
+es: Solo falta reunir las pruebas, ¿no?
+
+@5522 [subtitle]
+ja: ……まずは現場を見てもらうしかないわね
+es: ...Primero tendrán que ver la escena.
+
+@5615 [subtitle]
+ja: ねえ、ミサトやっぱり変よ？
+es: Oye, Misato, de verdad estás rara.
+
+@5704 [subtitle]
+ja: なんだか暗くない？
+es: ¿No estás como apagada?
+
+@5743 [subtitle]
+ja: ……基地が見えたわ。あそこに降りるわよ
+es: ...Ya se ve la base. Bajaremos allí.
+
+@5861 [subtitle]
+ja: 台風が近づいてるみたいだから
+es: Parece que se acerca un tifón,
+
+@5903 [subtitle]
+ja: 早めに作業を進めるわよ
+es: así que trabajemos rápido.
+
+@5944 [subtitle]
+ja: は、はい……
+es: S-sí...
+
+@6010 [subtitle]
+ja: ……変なの
+es: ...Qué rara está.

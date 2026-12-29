@@ -1,0 +1,7 @@
+@249
+ja: 会話
+es: Hablar
+
+@323
+ja: 調べる
+es: Examinar

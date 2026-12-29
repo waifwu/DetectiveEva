@@ -1,0 +1,279 @@
+@587 アスカ
+ja: １度ならず２度までも……くぅぅぅ、悔しいぃぃぃぃ！！
+es: Primero una vez y ahora otra... ¡Aaargh, qué rabiaaa!
+
+@660 アスカ
+ja: 絶対手がかりを見つけてやるわ！　シンジ、あんたもちゃんと探しなさいよ！
+es: ¡Voy a encontrar una pista como sea! ¡Shinji, tú también busca en serio!
+
+@785 アスカ
+ja: こんな間抜け、生涯の恥よ！　ああ、もう、犯人ぶん殴りたいわ！！
+es: ¡Un ridículo así es una vergüenza para toda la vida! ¡Ah, qué ganas de darle un puñetazo al culpable!
+
+@930 レイ
+ja: これだけの惨状を作りながらも、誰にも見つかっていない。言いたくないけれど、見事ね
+es: Causó semejante desastre y nadie lo vio. No me gusta decirlo, pero es admirable.
+
+@1063 レイ
+ja: 容疑者は参号機だけ……パイロットも疑われるわ。覚悟しておきましょう
+es: La única sospechosa es la Unidad 03... También sospecharán del piloto. Hay que estar preparados.
+
+@1196 シンジ
+ja: （会話……と言っても誰もいないし）
+es: (Hablar... Pero si aquí no hay nadie.)
+
+@1230 シンジ
+ja: （今は黙々と調査に勤しもう……）
+es: (Ahora me toca investigar en silencio...)
+
+@1288
+ja: 会話
+es: Hablar
+
+@3002 シンジ
+ja: 六号機か……
+es: La Unidad 06...
+
+@3517 シンジ
+ja: 剣で胸を一突きか。ここはたしかＳ２機関でしたね……あまり抵抗した様子も見られませんね
+es: Una sola estocada en el pecho. Ahí es donde está el Motor S2, ¿verdad? No parece que se resistiera mucho.
+
+@3624 リツコ
+ja: 例によって不意打ちかしらね。無理もないわ。私たちも予想していなかったことだもの
+es: Otro ataque por sorpresa, supongo. No es de extrañar. Nosotros tampoco nos lo esperábamos.
+
+@3701 シンジ
+ja: 傷口の大きさからして、武器は両刃剣ですか？
+es: Por el tamaño de la herida, ¿fue una espada de doble filo?
+
+@3760 リツコ
+ja: ほぼ間違いないわね
+es: Casi con seguridad.
+
+@3971 シンジ
+ja: （両刃剣で胸を一突きか……激しく抵抗した様子はないな。不意打ちだったんだろう）
+es: (Una estocada en el pecho con una espada de doble filo... No parece que se resistiera mucho. Seguro que la atacaron por sorpresa.)
+
+@4173 シンジ
+ja: 自分の剣は握ったままですね。血の１滴もついていないな
+es: Sigue empuñando su propia espada. No tiene ni una gota de sangre.
+
+@4264 リツコ
+ja: 一応、構えてはいるところをみると、抵抗しようとしたのね
+es: Por lo menos estaba en guardia. Quiso resistirse.
+
+@4490 シンジ
+ja: （抵抗はしようとしたが、それ以上の速さの攻撃によって殺された……）
+es: (Intentó resistirse, pero la mataron con un ataque aún más rápido...)
+
+@4542 シンジ
+ja: （もし戦うとなったら、僕に勝ち目はあるだろうか……？）
+es: (Si me tocara pelear, ¿tendría yo alguna posibilidad...?)
+
+@4829 シンジ
+ja: これは……七号機だな
+es: Esta es... la Unidad 07.
+
+@5428 シンジ
+ja: 剣が胸を貫通して地面に突き刺さってる……
+es: La espada le atravesó el pecho y quedó clavada en el suelo...
+
+@5513 リツコ
+ja: 犯人は相当な力の持ち主のようね
+es: El culpable debe de tener una fuerza enorme.
+
+@5566 シンジ
+ja: この剣でＳ２機関を破壊されたんですね。これは、誰の剣なんだろう？
+es: Le destruyeron el Motor S2 con esta espada. ¿De quién será?
+
+@5724 リツコ
+ja: 状況から見て、伍号機の剣のようね
+es: Por la situación, parece la espada de la Unidad 05.
+
+@5851 シンジ
+ja: ……その伍号機が、七号機のすぐそばに倒れている。何か、意味があるのかな？
+es: ...Y esa Unidad 05 está tirada justo al lado de la Unidad 07. ¿Querrá decir algo?
+
+@6119 シンジ
+ja: （七号機に刺さっている剣は伍号機のもの。それで、伍号機は近くに倒れている……）
+es: (La espada clavada en la Unidad 07 es de la Unidad 05. Y la Unidad 05 está tirada cerca...)
+
+@6177 シンジ
+ja: （何かを感じさせないでもない位置だけど……予感だけじゃ話にならない）
+es: (Esa posición me hace pensar que algo pasa... pero con un presentimiento no basta.)
+
+@6339 シンジ
+ja: 真ん中から真っ二つですね
+es: Está partida justo por la mitad.
+
+@6416 リツコ
+ja: 伍号機の剣で刺されそうになったときに、これで身を守ろうとしたのね。でも……
+es: Cuando iban a atravesarla con la espada de la Unidad 05, intentó protegerse con esta. Pero...
+
+@6491 シンジ
+ja: 凶器は剣を貫通し、そのまま七号機のボディに突き刺さった、ということですね
+es: El arma atravesó la espada y se clavó directamente en el cuerpo de la Unidad 07, ¿verdad?
+
+@6761 シンジ
+ja: （同じ材質の剣を貫いて、さらにエヴァの装甲さえも簡単に突破している）
+es: (Atravesó una espada del mismo material y, encima, perforó sin problema el blindaje de un Eva.)
+
+@6814 シンジ
+ja: （犯人は恐ろしく力が強いと考えられる……エヴァでは太刀打ちできない相手のような気がしてくるけど……）
+es: (El culpable debe de tener una fuerza espantosa... Empiezo a pensar que un Eva no podría hacerle frente...)
+
+@6883 シンジ
+ja: （それも憶測でしかない、か……）
+es: (Aunque eso también es pura conjetura...)
+
+@7105 シンジ
+ja: こっちは八号機だな
+es: Esta es la Unidad 08.
+
+@7700 シンジ
+ja: 頭のてっぺんから、腹のあたりまで切り裂かれてる。この凶器もやっぱり……
+es: Está abierta desde la coronilla hasta el vientre. El arma, aquí también...
+
+@7800 リツコ
+ja: 切り口からして、両刃剣ね
+es: Por el corte, una espada de doble filo.
+
+@8028 シンジ
+ja: （凶器は量産型の両刃剣。外傷は、再確認するまでもない、か……）
+es: (El arma es la espada de doble filo de la producción en serie. Las heridas no hace falta ni volver a mirarlas...)
+
+@8078 シンジ
+ja: （即死だったことは間違いない）
+es: (No hay duda de que murió en el acto.)
+
+@8256 シンジ
+ja: この剣、血もついてないし、そもそもこの体勢は剣を構えようとした雰囲気じゃないな。これは、不意打ちを受けた、っていうことなんだろうか
+es: Esta espada no tiene sangre, y por la postura ni siquiera parece que intentara ponerse en guardia. ¿La habrán atacado por sorpresa?
+
+@8386 リツコ
+ja: そうね。そして、たぶん八号機が最初に殺されたのね
+es: Sí. Y es probable que la Unidad 08 fuera la primera en morir.
+
+@8603 シンジ
+ja: （剣に血は付いていない。構えを取ったようでもないから、起動前に殺されたのかもしれない）
+es: (La espada no tiene sangre. Tampoco parece que se pusiera en guardia, así que quizá la mataron antes de activarse.)
+
+@8822 シンジ
+ja: この死体、どうしてこんなところにあるんだろう？
+es: ¿Qué hace este cadáver en un lugar así?
+
+@8907 リツコ
+ja: 夕べは、参号機の足元にあったはずだけど……
+es: Anoche estaba a los pies de la Unidad 03, si no me equivoco...
+
+@9118 シンジ
+ja: （……んん、やっぱり気になるなぁ。犯人が動かしたに違いないけど、でも、何の意味があるんだ……？）
+es: (...Mmm, no deja de intrigarme. Lo tuvo que mover el culpable, pero ¿con qué intención...?)
+
+@9266 シンジ
+ja: 特に変わったところはないみたいだ
+es: No parece que haya cambiado nada.
+
+@9451 シンジ
+ja: 参号機には……動いた形跡もないし、傷もない
+es: La Unidad 03... no tiene señales de haberse movido, ni tampoco heridas.
+
+@9534 シンジ
+ja: （この状態じゃ殺人なんで到底無理だ。だけど、参号機だけが生きている。また容疑者になるだろうな……）
+es: (En este estado es imposible que matara a nadie. Pero solo ella sigue viva. Va a ser sospechosa otra vez...)
+
+@10116 シンジ
+ja: さっきの戦闘で破壊しちゃったからな。もう、粉々だよ。こんな状態になって、悪さできるんだろうか？
+es: La destruí en el combate de hace un rato. Está hecha trizas. ¿Podrá hacer algo malo en este estado?
+
+@10253 シンジ
+ja: それにしても、エヴァの両刃剣の姿を真似るなんて……
+es: Aunque mira que imitar la espada de doble filo de un Eva...
+
+@10296 シンジ
+ja: 死徒は何でもありって何度も聞いたけど、本当に何でもありだな……
+es: Me han dicho muchas veces que con los Ángeles todo es posible, y es que de verdad todo es posible...
+
+@10345 シンジ
+ja: そのうち、大気圏外から攻撃できる奴とか出てくるんじゃないかな？
+es: ¿No aparecerá un día uno que ataque desde fuera de la atmósfera?
+
+@10560 シンジ
+ja: さっきと比べて、特に変わったところはないな……って言うか、この伍号機自体が死徒だったわけじゃないしね
+es: No hay ningún cambio respecto a hace un rato... Y, después de todo, la Unidad 05 en sí no era el Ángel.
+
+@10700 シンジ
+ja: 特に調べる必要もないか。伍号機は操られていただけなんだから
+es: No hace falta examinarla. A la Unidad 05 solo la estaban manipulando.
+
+@10872 シンジ
+ja: 考えてみれば悲惨な事件だったよな。殺されたのは伍号機も含めて……５体のエヴァか
+es: Pensándolo bien, fue un caso terrible. Contando a la Unidad 05, murieron... 5 Evas.
+
+@10947 シンジ
+ja: でも、この死体、早く埋葬するなりなんなりしたほうがいいんじゃないかな。気候が気候だし……
+es: ¿No sería mejor enterrar pronto este cadáver, o algo así? Con el clima que hace...
+
+@11081 シンジ
+ja: 第１の事件が昨日の午前中だから、もう少しで３０時間か……
+es: El primer incidente fue ayer por la mañana, así que pronto se cumplirán 30 horas...
+
+@11127 シンジ
+ja: 鮮度ガタ落ち。そろそろいけない臭いが……
+es: Ya no está nada fresco. Empieza a soltar un olor que no me gusta...
+
+@11165 シンジ
+ja: うっぷ……
+es: Ugh...
+
+@11319 シンジ
+ja: これといって目新しいものは見つからないな。カンが外れたかな……
+es: No encuentro nada nuevo. Me habrá fallado la intuición...
+
+@11444 アスカ
+ja: シンジ！　何か手がかりは見つかったの！？
+es: ¡Shinji! ¡¿Encontraste alguna pista?!
+
+@11516 シンジ
+ja: それが……何も
+es: Pues... nada.
+
+@11575 アスカ
+ja: はぁ！？　それじゃ一体、何のためにここに残ってたのよ。丸っきりのムダ骨じゃない！
+es: ¡¿Qué?! ¿Y entonces para qué te quedaste aquí? ¡Fue una pérdida de tiempo total!
+
+@11667 シンジ
+ja: ま、まあ……そういうことになるかな
+es: B-bueno... Se podría decir que sí.
+
+@11736 アスカ
+ja: はあ……そんなことだろうとは思ってたわ
+es: Aaah... Ya me lo imaginaba.
+
+@11807 シンジ
+ja: ご、ごめん……
+es: P-perdón...
+
+@11865 レイ
+ja: 大丈夫。仕事はあるから
+es: No pasa nada. Hay trabajo.
+
+@11928 シンジ
+ja: え？
+es: ¿Eh?
+
+@11981 カヲル
+ja: これから僕たち４人で、例の死徒がおかしな動きをしないかどうか、朝まで監視するんだ
+es: Ahora nosotros cuatro vamos a vigilar hasta la mañana que ese Ángel no haga nada raro.
+
+@12071 カヲル
+ja: 楽しみだね、シンジ君。まるでキャンプみたいじゃないか
+es: Qué ganas tengo, Shinji. ¿No es como ir de campamento?
+
+@12149 シンジ
+ja: そ、そうだね……
+es: S-sí, claro...
+
+@12223 レイ
+ja: ……怪しい雰囲気
+es: ...Qué ambiente tan sospechoso.

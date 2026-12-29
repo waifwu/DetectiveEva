@@ -1,0 +1,215 @@
+@532 日向
+ja: 加持さんに、リツコさん、それに碇司令まで……数日の間に、３人もの人がいなくなるなんて、現実感がなさすぎるよ……
+es: Kaji, Ritsuko y hasta el comandante Ikari... Perder a tres personas en apenas unos días... No parece real...
+
+@660 青葉
+ja: ……リツコさんは、上司としては厳しかったからさ……いなくなっちまえなんて思ったこともあったけど……実際にいなくなっちまうとな……
+es: ...Ritsuko era una jefa dura, ya saben... Más de una vez pensé: "Ojalá desapareciera"... Pero ahora que de verdad ya no está...
+
+@793 マヤ
+ja: 青葉さん、そんなこと考えてたんですか？
+es: Aoba, ¿tú pensabas eso?
+
+@843 青葉
+ja: 誰だって、上司がムカつくことはあるだろう？
+es: ¿A quién no lo saca de quicio su jefe alguna vez?
+
+@911 マヤ
+ja: 青葉さんがそんなこと思わなければ……リツコセンパイは……青葉さんのバカ！
+es: Si no hubieras pensado eso... Ritsuko estaría... ¡Aoba, eres un idiota!
+
+@996 日向
+ja: おいおい……そんなにヤツ当たりしちゃ、青葉がかわいそうだよ
+es: Oye, oye... Pobre Aoba, no te desquites así con él.
+
+@1056 マヤ
+ja: だって……
+es: Es que...
+
+@1110 青葉
+ja: いいさ。それでマヤちゃんの気分が晴れるなら……
+es: Está bien. Si con eso te sientes mejor, Maya...
+
+@1164 マヤ
+ja: 青葉さん……
+es: Aoba...
+
+@1221 日向
+ja: それにしても、これからオレたちはどうなっちまうんだろうな……
+es: Y ahora, ¿qué va a ser de nosotros...?
+
+@1295 青葉・伊吹
+ja: …………
+es: ...
+
+@1501 冬月
+ja: ……では、キミたちは、まだ死徒の攻撃は終わってないというのかね？
+es: ...Entonces, ¿dicen que los ataques de los Ángeles aún no han terminado?
+
+@1607 ミサト
+ja: はい。加持君のファイルによれば、ガフの部屋に眠っていた死徒の数は合計１７。そのうち、ドイツ支部で倒されたものが４、北米支部で倒されたのが３……
+es: Así es. Según el archivo de Kaji, los Ángeles que dormían en la Cámara de Guf eran 17 en total. De ellos, la rama alemana derrotó a 4 y la de Norteamérica, a 3...
+
+@1709 冬月
+ja: 我々が倒した１０体を加えれば、合計は１７だが……
+es: Si sumamos los 10 que derrotamos nosotros, el total ya es de 17...
+
+@1824 シンジ
+ja: 違います。最後に倒した死徒は、アメリカで回収されたＳ２機関がミサトさんのお父さんを取りこんで死徒化したものです。だから、加持さんのファイルの中にあった１７体の死徒には含まれないはずです
+es: No. El último Ángel que derrotamos era el Motor S2 recuperado en Estados Unidos: absorbió al padre de Misato y se convirtió en Ángel. Por eso no debería contar entre los 17 Ángeles del archivo de Kaji.
+
+@1947 冬月
+ja: なるほど……それで、残っているのは……？
+es: Ya veo... Entonces, ¿el que queda es...?
+
+@1999 シンジ
+ja: 最初の死徒です。かつて、セカンドインパクト直前に葛城博士とミサトさんを襲ったヤツです
+es: El primer Ángel. El que atacó al doctor Katsuragi y a Misato justo antes del Segundo Impacto.
+
+@2072 冬月
+ja: なぜそう言えるのかね？
+es: ¿Y cómo puedes afirmarlo?
+
+@2115 ミサト
+ja: ……加持君のファイルによれば、南極調査隊がガフの部屋を発見した時点で、成長が済んでいたのは１６体。最後の１体は、卵の状態だったため、どんな姿なのか不明だということです
+es: ...Según el archivo de Kaji, cuando la expedición antártica descubrió la Cámara de Guf, 16 ya habían terminado de crecer. El último seguía siendo un huevo, así que no se sabe qué aspecto tiene.
+
+@2248 冬月
+ja: 正体のわからぬ１７番目の死徒か……
+es: ¿Un decimoséptimo Ángel del que no sabemos nada...?
+
+@2297 ミサト
+ja: 同時に、あたしたち人類が遭遇した最初の死徒でもあります。おそらく、セカンドインパクトの影響で目覚め、エネルギーを得るために、南極調査隊を襲ったんだと思います
+es: También es el primer Ángel con el que se topó la humanidad. Supongo que despertó por efecto del Segundo Impacto y atacó a la expedición antártica para obtener energía.
+
+@2425 冬月
+ja: ……弱いな。死徒が赤木君に擬態していた可能性……葛城博士が１７番目の死徒だった可能性……そもそも１６体しか死徒はおらず、碇の殺害に関しては、すべて赤木君の計画だった可能性……それらを完全に否定するにはいたってないように思えるが
+es: ...Es poco sólido. Que un Ángel adoptara la forma de Akagi... Que el doctor Katsuragi fuera el Ángel número 17... Que solo hubiera 16 Ángeles y el asesinato de Ikari fuera por completo un plan de Akagi... No me parece que hayan descartado del todo esas posibilidades.
+
+@2570 シンジ
+ja: でも、リツコさんが１人でこの計画を行えたとは思えません。ＭＡＧＩのアクセスログをいくら調べても改ざんの痕跡のカケラすら出てきません。いくらリツコさんといえども全く痕跡を残さずにログを書き換えることは不可能に近いと、日向さんたちも言っていました
+es: Pero no creo que Ritsuko pudiera llevar a cabo este plan sola. Por más que revisamos los registros de acceso de los MAGI, no hay ni rastro de manipulación. Hyuga y los demás dicen que reescribirlos sin dejar ninguna huella es casi imposible, incluso para Ritsuko.
+
+@2723 ミサト
+ja: 仮にＭＡＧＩのログはゴマ化せたとしても、人目に触れずにダミーシステムを準備することはできません
+es: Y aunque hubiera falseado los registros de los MAGI, no habría podido preparar el Sistema Dummy sin que nadie la viera.
+
+@2823 アスカ
+ja: だいたい、南極で回収した『生命のスープ』から葛城博士をサルベージするにしたって、そんな装置どこにあったわけ？
+es: Además, ¿de dónde iba a sacar el equipo de salvamento para recuperar al doctor Katsuragi de la "sopa de la vida" recogida en la Antártida?
+
+@2929 レイ
+ja: それに、南極で『生命のスープ』を回収するのは１人ではムリだわ
+es: Y una sola persona no puede recoger la "sopa de la vida" en la Antártida.
+
+@2990 冬月
+ja: ……確かに、説明がつかないことが多いな。それで、キミはどう考えているのかね？　最後の死徒は、次にどう動く？
+es: ...Es cierto, hay demasiadas cosas sin explicación. ¿Y usted qué opina? ¿Qué hará ahora el último Ángel?
+
+@3075 ミサト
+ja: これはあたしのカンですが、１７番目の死徒は、これまでの死徒とは違い、人類と同等かそれ以上の知恵を持っています。結果的には間違っていましたが、昨日の審判でシンジ君がキールを死徒だと考えたあの推理は案外当たっているような気がします
+es: Es solo una corazonada, pero el Ángel número 17 es distinto de los demás: tiene una inteligencia igual o superior a la humana. Shinji se equivocó ayer en el juicio al creer que Keel era un Ángel, pero siento que no iba tan desencaminado.
+
+@3238 冬月
+ja: やはり、キールが死徒だと？
+es: ¿Quiere decir que Keel sí es el Ángel?
+
+@3283 ミサト
+ja: いえ、キールではないと思います。ですが、人類補完計画に関わる組織のどこかに１７番目の死徒が紛れ込み、裏で糸を引いているのは確実だと思われます
+es: No, no creo que sea Keel. Pero estoy segura de que el Ángel número 17 se infiltró en alguna de las organizaciones ligadas al Proyecto de Complementación Humana y mueve los hilos desde las sombras.
+
+@3405 冬月
+ja: 人を知り顔を知り心を知らず……ということか
+es: Caras vemos, corazones no sabemos... ¿Es eso?
+
+@3475 アスカ
+ja: ええっ、どういう意味？
+es: ¿Eh? ¿Y eso qué significa?
+
+@3539 ミサト
+ja: 敵はすぐそばにいるかもしれない、ということわざよ
+es: Es un refrán. Quiere decir que el enemigo podría estar justo a nuestro lado.
+
+@3809 日向
+ja: エヴァ零号機、弐号機起動！
+es: ¡La Unidad 00 y la Unidad 02 se están activando!
+
+@3896 冬月
+ja: どうなっている……パイロットは誰だ？
+es: ¿Qué está pasando...? ¿Quién es el piloto?
+
+@3987 マヤ
+ja: 無人です！　零号機、弐号機ともにエントリープラグは挿入されていません！
+es: ¡Están vacías! ¡Ni la Unidad 00 ni la Unidad 02 tienen insertado el Entry Plug!
+
+@4053 冬月
+ja: 誰も乗っていない？　まさか……
+es: ¿No hay nadie a bordo? No puede ser...
+
+@4162 日向
+ja: セントラルドグマにＡＴフィールドの発生を確認！
+es: ¡Se confirma un Campo AT en el Dogma Central!
+
+@4216 冬月
+ja: エヴァか？
+es: ¿Un Eva?
+
+@4273 日向
+ja: いえ、パターン青！　まちがいありません、死徒です！！
+es: ¡No, patrón azul! ¡No hay duda, es un Ángel!
+
+@4351 冬月
+ja: なんだと？
+es: ¡¿Qué?!
+
+@4440 アナウンス
+ja: 目標は第４層を通過。なおも降下中
+es: El objetivo pasó el nivel 4. Sigue descendiendo.
+
+@4490 アナウンス
+ja: 目標は第５層を通過。なおも降下中
+es: El objetivo pasó el nivel 5. Sigue descendiendo.
+
+@4558 冬月
+ja: セントラルドグマの全隔離壁を緊急閉鎖！　少しでもいい、時間を稼げ！
+es: ¡Cierre de emergencia de todas las compuertas del Dogma Central! ¡Ganen tiempo, aunque sea un poco!
+
+@4664 マヤ
+ja: 監視モニターに人影を確認！
+es: ¡Hay una figura humana en el monitor de vigilancia!
+
+@4730 ミサト
+ja: 人影！？
+es: ¡¿Una figura humana?!
+
+@4786 マヤ
+ja: 間もなく出ます。正面モニター！
+es: Aparecerá enseguida. ¡Monitor principal!
+
+@5453 シンジ
+ja: どうして、カヲル君がセントラルドグマに！？
+es: ¡¿Qué hace Kaworu en el Dogma Central?!
+
+@5548 アスカ
+ja: １７番目の死徒は渚カヲルだって言うの？
+es: ¿O sea que el Ángel número 17 es Kaworu Nagisa?
+
+@5620 シンジ
+ja: そんな！　カヲル君が死徒だなんて、信じられないよ！
+es: ¡No! ¡No puedo creer que Kaworu sea un Ángel!
+
+@5698 ミサト
+ja: 考えるのは後よ、シンジ君！　初号機で追いかけなさい！
+es: ¡Deja eso para después, Shinji! ¡Persíguelo con la Unidad 01!
+
+@5773 シンジ
+ja: ……はい！
+es: ...¡Sí!
+
+@5881 ミサト
+ja: 渚カヲルが死徒だとして、なぜ零号機と弐号機を？
+es: Si Kaworu Nagisa es un Ángel, ¿para qué quiere la Unidad 00 y la Unidad 02?
+
+@5977 冬月
+ja: もしや、エヴァシリーズとの融合を果たすつもりなのか……
+es: ¿Acaso piensa fusionarse con la serie Eva...?

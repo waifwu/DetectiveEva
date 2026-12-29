@@ -1,0 +1,123 @@
+@1027 [subtitle]
+ja: ああっ！！
+es: ¡¡Ah!!
+
+@1389 [subtitle]
+ja: うわぁぁぁぁぁっ！
+es: ¡Uaaaaaah!
+
+@1806 [subtitle]
+ja: どうして、この２人がこんなところにいるのよ！
+es: ¡¿Qué hacen esos dos en un lugar así?!
+
+@1909 [subtitle]
+ja: ミサトさん、このまま戦ったら巻き込んじゃいます！
+es: ¡Misato, si sigo peleando aquí, ellos saldrán heridos!
+
+@2166 [subtitle]
+ja: かまわん。戦闘を続けろ
+es: No importa. Sigue luchando.
+
+@2247 [subtitle]
+ja: でも、死んじゃうよ！
+es: ¡Pero van a morir!
+
+@2401 [subtitle]
+ja: 避難勧告は出ている。我々に責任はない
+es: Ya se dio el aviso de evacuación. No es responsabilidad nuestra.
+
+@2496 [subtitle]
+ja: 僕たちは何のために戦ってるんだよ？
+es: ¿Para qué luchamos, entonces?
+
+@2678 [subtitle]
+ja: ヒトを守るためじゃないの！？
+es: ¡¿No es para proteger a la gente?!
+
+@2724 [subtitle]
+ja: そうだ
+es: Así es.
+
+@2813 [subtitle]
+ja: ２人の命を救うために、エヴァを失うわけにはいかん
+es: No podemos perder un Eva para salvar dos vidas.
+
+@2869 [subtitle]
+ja: できないよ！
+es: ¡No puedo hacerlo!
+
+@3032 [subtitle]
+ja: 何か手はないの、ミサトさん！！
+es: ¡¿No hay otra salida, Misato?!
+
+@3164 [subtitle]
+ja: ……戦いなさい、シンジ君！
+es: ...¡Lucha, Shinji!
+
+@3247 [subtitle]
+ja: ミサトさんまでそんなこと！
+es: ¡¿Usted también, Misato?!
+
+@3406 [subtitle]
+ja: 甘えないで！
+es: ¡No seas niño!
+
+@3493 [subtitle]
+ja: あなたはそういう仕事をしてるのよ！
+es: ¡Ese es tu trabajo!
+
+@3647 [subtitle]
+ja: ……うわぁぁぁぁぁ……！
+es: ...¡Uaaaaaah...!
+
+@4083 [subtitle]
+ja: ２人とも、早く乗って！
+es: ¡Suban rápido, los dos!
+
+@4162 [subtitle]
+ja: て、転校生！
+es: ¡E-El nuevo!
+
+@4231 [subtitle]
+ja: 早く！！
+es: ¡Rápido!
+
+@4633 [subtitle]
+ja: エヴァ初号機、神経系統に異常発生！
+es: ¡Unidad 01: anomalía en el sistema nervioso!
+
+@4785 [subtitle]
+ja: 異物を２つも挿入したからよ
+es: Es por meter dos cuerpos extraños.
+
+@4917 [subtitle]
+ja: 神経パルスにノイズが混じってるんだわ
+es: Causan ruido en los impulsos nerviosos.
+
+@5002 [subtitle]
+ja: シンクロ率低下！
+es: ¡Baja la tasa de sincronización!
+
+@5136 [subtitle]
+ja: 何を考えてるの！！
+es: ¡¿En qué estás pensando?!
+
+@5541 [subtitle]
+ja: シンジ君、これ以上は戦えないわ！
+es: ¡Shinji, así ya no puedes luchar!
+
+@5638 [subtitle]
+ja: 撤退しなさい！
+es: ¡Retírate!
+
+@5677 [subtitle]
+ja: …………
+es: ...
+
+@5835 [subtitle]
+ja: 綾波さん、今だ！
+es: ¡Ayanami, ahora!
+
+@6037 [subtitle]
+ja: 了解
+es: Entendido.

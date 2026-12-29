@@ -1,0 +1,31 @@
+@749 [subtitle]
+ja: シンジ君、エヴァの動かし方、戦い方は
+es: Shinji, cómo mover el Eva y cómo pelear...
+
+@1130 [subtitle]
+ja: オートナビゲーションシステムが教えてくれるわ
+es: ...te lo enseñará el sistema de navegación automática.
+
+@1179 [subtitle]
+ja: はい
+es: Sí.
+
+@1235 [subtitle]
+ja: 余計なことを考えず、感じるままに戦いなさい
+es: No pienses de más. Pelea como lo sientas.
+
+@1488 [subtitle]
+ja: 責任はあたしが持つから
+es: Yo asumo la responsabilidad.
+
+@1526 [subtitle]
+ja: ミサトさん……
+es: Misato...
+
+@1739 [subtitle]
+ja: 準備はいいわね。行くわよ……
+es: ¿Estás listo? Allá vamos...
+
+@1835 [subtitle]
+ja: エヴァンゲリオン初号機、発進！！
+es: ¡Evangelion Unidad 01, lanzamiento!

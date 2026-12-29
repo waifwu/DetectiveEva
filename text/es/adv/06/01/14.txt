@@ -1,0 +1,259 @@
+@593 通行人
+ja: おいおい、何だよあれ？　ボウリング場の広告？
+es: Oye, ¿qué es eso? ¿Un anuncio de la bolera?
+
+@633 通行人
+ja: 気合入ってるなぁ……
+es: Qué empeño le pusieron...
+
+@685 通行人
+ja: あれは何のイベントですか？
+es: ¿Para qué evento es eso?
+
+@740 通行人
+ja: あのピンにサイズ合わせたボールも見てみたいね……
+es: También me gustaría ver una bola del tamaño de esos bolos...
+
+@806 通行人
+ja: 新吉祥寺ボウルの宣伝？　あそこって人気あったっけ？
+es: ¿Publicidad de la Bolera Nuevo Kichijoji? ¿Ese lugar era popular?
+
+@873 通行人
+ja: なんだ、あの無性に倒したくなる造形は！
+es: ¡Pero qué forma tienen! ¡Dan unas ganas locas de derribarlos!
+
+@941
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1020 徳さん
+ja: 最近ね、変な噂を耳にしたんだよ
+es: Hace poco oí un rumor extraño, ¿sabe?
+
+@1082 シンジ
+ja: 変な噂……？
+es: ¿Un rumor extraño...?
+
+@1111 徳さん
+ja: ええ。なんでも、セカンドインパクトは人為的に引き起こされたもので、その引き金を引いた人物は永遠の命を得た、とか
+es: Sí. Dicen que el Segundo Impacto fue provocado por el hombre, y que quien apretó el gatillo obtuvo la vida eterna.
+
+@1213 シンジ
+ja: 永遠の命？
+es: ¿La vida eterna?
+
+@1265 アスカ
+ja: ものすご～くデマっぽいわね
+es: Eso suena a puro, purísimo cuento.
+
+@1301 徳さん
+ja: まぁ、噂だからからね
+es: Bueno, es solo un rumor.
+
+@1401 徳さん
+ja: 永遠の命なんて、誰も信じませんよねえ
+es: Nadie se cree eso de la vida eterna, ¿verdad?
+
+@1466 アスカ
+ja: 信じてるやつの顔が見てみたいわね
+es: Me gustaría verle la cara a quien se lo crea.
+
+@1594 アスカ
+ja: そうよ、そうよ！　中学生３人が見つからずに店外へ出るなんて不可能に等しいわ！
+es: ¡Eso, eso! ¡Es casi imposible que tres de secundaria salgan del local sin que nadie los vea!
+
+@1674 アスカ
+ja: ってことは、まだ店内にいるってことじゃない！　ファースト、あんたは気づかなかったの？
+es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
+
+@1757 レイ
+ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
+es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+
+@1836 アスカ
+ja: 言ってくれるじゃない……
+es: Mira nada más lo que dice...
+
+@1890 シンジ
+ja: まぁ、ヒントが出てきてよかったよ
+es: Bueno, menos mal que apareció una pista.
+
+@2002 シンジ
+ja: ３人がボウリング場の中にいたとすると、一体どこにいるんだろう？　僕らがあそこにいた時間を考えるとなさそうだし……
+es: Si los tres están dentro de la bolera, ¿dónde estarán? Con todo el tiempo que pasamos allí, no parece posible...
+
+@2099 レイ
+ja: 私たちを避ける理由もないわ
+es: Tampoco tienen motivo para evitarnos.
+
+@2154 アスカ
+ja: 面倒かけてくれるわ、まったく！
+es: ¡Cuántas molestias causan, caramba!
+
+@2253 アスカ
+ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
+es: Vamos a la bolera. ¡Si la Primera está en lo cierto, los tres no han salido de ahí!
+
+@2406 アスカ
+ja: ったく、何よこんな時に！
+es: ¡Rayos! ¡Justo en este momento!
+
+@2460 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+es: Qué se le va a hacer. A los Ángeles no les importa si nos viene bien o mal.
+
+@2532 アスカ
+ja: わかってるわよ、んなこと！
+es: ¡Eso ya lo sé!
+
+@2629 アスカ
+ja: こっちよ！
+es: ¡Por aquí!
+
+@2676 シンジ
+ja: アスカに任せよう
+es: Dejémoselo a Asuka.
+
+@2796 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+es: ¡¿Qué están haciendo Misato y Ritsuko en un momento así?!
+
+@2860 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+es: Me preocupa que Misato no esté, pero lo que me sorprende es que no esté Ritsuko.
+
+@2939 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+es: La doctora suele estar en el cuartel general hasta en sus días libres.
+
+@2999 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+es: ¡Ya casi son unas señoras, y se andan perdiendo como niñas!
+
+@3074 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+es: Si lo dijeras delante de ellas, te matarían, Asuka.
+
+@3177 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+es: Misato y Ritsuko pueden esperar. Primero, avisemos a Aoba y los demás que vuelvan al cuartel general.
+
+@3255 レイ
+ja: 場所はボウリング場よ
+es: Están en la bolera.
+
+@3332
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@3383
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@3415
+ja: 会話
+es: Hablar
+
+@3578 シンジ
+ja: （ん？　あの人どこかで見たような）
+es: (¿Mmm? A esa persona la he visto en algún lado...)
+
+@3693 シンジ
+ja: （みんなあの巨大なピンを見上げてる……まぁ見ない方がおかしいか……）
+es: (Todos miran hacia arriba, a esos bolos gigantes... Bueno, lo raro sería no mirar...)
+
+@3813 シンジ
+ja: （さて、通行人に話を聞いてみよう）
+es: (Bien, voy a preguntarle a la gente que pasa.)
+
+@3848 シンジ
+ja: （なるべく、たくさんの場所に回って聞きたいけど……）
+es: (Quisiera preguntar en la mayor cantidad de lugares posible...)
+
+@3913 シンジ
+ja: （そういえば、ボウリング場があるんだっけ？　そこにも行ってみよう）
+es: (Ahora que recuerdo, hay una bolera, ¿no? Vayamos también allí.)
+
+@4019
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4098 シンジ
+ja: （あそこにいるのは……名前なんていったけな）
+es: (El que está allí es... ¿Cómo se llamaba?)
+
+@4209 シンジ
+ja: （巨大ボウリングピンは今も佇んでいる。死徒なのか、とも思ったけれど、ネルフシーバーの反応はない）
+es: (Los bolos gigantes siguen ahí plantados. Pensé que podían ser un Ángel, pero el transceptor de NERV no reacciona.)
+
+@4346 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+es: (Hay mucha gente en la calle. Si un Ángel ataca en un lugar así, será una catástrofe...)
+
+@4475 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+es: (La gente de la calle no sabe que apareció un Ángel. Ojalá podamos acabar con él antes de que cunda el pánico...)
+
+@4577
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4628
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4660
+ja: 調べる
+es: Examinar
+
+@4818 徳さん
+ja: おや、あなたはいつかの……
+es: Vaya, usted es el de aquella vez...
+
+@4869 シンジ
+ja: えっと……あなたは確か……
+es: Eh... Usted era, si no me equivoco...
+
+@4899 徳さん
+ja: その女の子が何処に行ったか聞かれた者だよ
+es: Al que le preguntó adónde había ido esa chica.
+
+@4956 レイ
+ja: ……私？
+es: ...¿Yo?
+
+@4998 シンジ
+ja: ああ、あの時の
+es: Ah, el de aquel día.
+
+@5043 アスカ
+ja: 何よ、この黒いオッサン。シンジの知り合い？
+es: ¿Quién es este viejo bronceado? ¿Lo conoces, Shinji?
+
+@5102 シンジ
+ja: うん、まぁ、そんな感じかな
+es: Sí, bueno, algo así.
+
+@5132 徳さん
+ja: 今日も何かお探しのようですが、どうかされたんですか？
+es: Parece que hoy también busca algo. ¿Le pasó algo?
+
+@5196 シンジ
+ja: えっと……あの塔について調べてるんですよ
+es: Eh... Estamos investigando esas torres.
+
+@5233 徳さん
+ja: ああ、突然現れたやつね。あれ見てるとボウリングやりたくなるんだよね
+es: Ah, las que aparecieron de repente. Con solo verlas me dan ganas de jugar a los bolos.
+
+@5304 シンジ
+ja: ええ、僕たちもボウリング場に行ってみようかと思ってます
+es: Sí, nosotros también pensamos ir a la bolera.
+
+@5348 徳さん
+ja: そうなのかい？　ボウリング場は、藤急の近くにあるよ
+es: ¿Ah, sí? La bolera está cerca del Tohkyu.
+
+@5411 シンジ
+ja: わかりました。ありがとうございます
+es: Entendido. Muchas gracias.

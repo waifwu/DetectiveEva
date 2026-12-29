@@ -2,7 +2,7 @@
 // the screen is still black, draws it, and lets go of everything afterwards.
 
 import { Assets, filesOfCutscene } from '../engine/assets.mjs';
-import { englishPicture } from '../engine/translation.mjs';
+import { translatedPicture } from '../engine/translation.mjs';
 import { PATIENCE, readDisc, readPicture } from './disc.mjs';
 import { SceneView } from './three/scene-view.mjs';
 
@@ -66,7 +66,7 @@ export class Scenery {
       if (this.#ahead.get(name) !== assets) return; // it is on, or no longer near
       await pause(LOOKS);
     }
-    const signs = files.handles.flatMap(({ data }) => data?.textures ?? []).map(({ name }) => englishPicture(`3d/${name}`));
+    const signs = files.handles.flatMap(({ data }) => data?.textures ?? []).map(({ name }) => translatedPicture(`3d/${name}`));
     const pictures = [...files.pictures, ...signs.filter(Boolean)]; // `SceneView` asks for them one model after the other
     await Promise.all(pictures.map((path) => readPicture(path, { priority: 'low' })));
   }

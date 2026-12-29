@@ -1,0 +1,355 @@
+@627 通行人
+ja: おいおい、何だよあれ？　ボウリング場の広告？
+es: Oye, ¿qué es eso? ¿Un anuncio de la bolera?
+
+@667 通行人
+ja: 気合入ってるなぁ……
+es: Qué empeño le pusieron...
+
+@719 通行人
+ja: あれは何のイベントですか？
+es: ¿Para qué evento es eso?
+
+@774 通行人
+ja: あのピンにサイズ合わせたボールも見てみたいね……
+es: También me gustaría ver una bola del tamaño de esos bolos...
+
+@840 通行人
+ja: 新吉祥寺ボウルの宣伝？　あそこって人気あったっけ？
+es: ¿Publicidad de la Bolera Nuevo Kichijoji? ¿Ese lugar era popular?
+
+@907 通行人
+ja: なんだ、あの無性に倒したくなる造形は！
+es: ¡Pero qué forma tienen! ¡Dan unas ganas locas de derribarlos!
+
+@975
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1163 アスカ
+ja: 街中探すなんて気が遠くなるわ……ったく、あの３人は何考えてんのかしら！？
+es: Buscar por toda la ciudad... Me mareo de solo pensarlo. ¡¿En qué estarán pensando esos tres?!
+
+@1241 シンジ
+ja: トウジとケンスケは何も考えてないかも……
+es: Puede que Toji y Kensuke no estén pensando en nada...
+
+@1302 レイ
+ja: 委員長はそんなことないと思う
+es: No creo que la delegada sea así.
+
+@1358 シンジ
+ja: うん、それは僕も思うよ
+es: Sí, yo tampoco lo creo.
+
+@1411 アスカ
+ja: ま、いいわ。街を歩いてテキトーに探してみましょう
+es: Bah, da igual. Caminemos por la ciudad y busquemos un poco por donde sea.
+
+@1519 アスカ
+ja: 街を歩いてテキトーに探してみましょう
+es: Caminemos por la ciudad y busquemos un poco por donde sea.
+
+@1578 レイ
+ja: 今はそれしかないと思うわ
+es: Por ahora, creo que no queda otra opción.
+
+@1794 アスカ
+ja: そうよ、そうよ！　中学生３人が見つからずに店外へ出るなんて不可能に等しいわ！
+es: ¡Eso, eso! ¡Es casi imposible que tres de secundaria salgan del local sin que nadie los vea!
+
+@1874 アスカ
+ja: ってことは、まだ店内にいるってことじゃない！　ファースト、あんたは気づかなかったの？
+es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
+
+@1957 レイ
+ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
+es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+
+@2036 アスカ
+ja: 言ってくれるじゃない……
+es: Mira nada más lo que dice...
+
+@2090 シンジ
+ja: まぁ、ヒントが出てきてよかったよ
+es: Bueno, menos mal que apareció una pista.
+
+@2202 シンジ
+ja: ３人がボウリング場の中にいたとすると、一体どこにいるんだろう？　僕らがあそこにいた時間を考えるとなさそうだし……
+es: Si los tres están dentro de la bolera, ¿dónde estarán? Con todo el tiempo que pasamos allí, no parece posible...
+
+@2299 レイ
+ja: 私たちを避ける理由もないわ
+es: Tampoco tienen motivo para evitarnos.
+
+@2354 アスカ
+ja: 面倒かけてくれるわ、まったく！
+es: ¡Cuántas molestias causan, caramba!
+
+@2453 アスカ
+ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
+es: Vamos a la bolera. ¡Si la Primera está en lo cierto, los tres no han salido de ahí!
+
+@2606 アスカ
+ja: ったく、何よこんな時に！
+es: ¡Rayos! ¡Justo en este momento!
+
+@2660 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+es: Qué se le va a hacer. A los Ángeles no les importa si nos viene bien o mal.
+
+@2732 アスカ
+ja: わかってるわよ、んなこと！
+es: ¡Eso ya lo sé!
+
+@2829 アスカ
+ja: こっちよ！
+es: ¡Por aquí!
+
+@2876 シンジ
+ja: アスカに任せよう
+es: Dejémoselo a Asuka.
+
+@2996 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+es: ¡¿Qué están haciendo Misato y Ritsuko en un momento así?!
+
+@3060 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+es: Me preocupa que Misato no esté, pero lo que me sorprende es que no esté Ritsuko.
+
+@3139 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+es: La doctora suele estar en el cuartel general hasta en sus días libres.
+
+@3199 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+es: ¡Ya casi son unas señoras, y se andan perdiendo como niñas!
+
+@3274 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+es: Si lo dijeras delante de ellas, te matarían, Asuka.
+
+@3377 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+es: Misato y Ritsuko pueden esperar. Primero, avisemos a Aoba y los demás que vuelvan al cuartel general.
+
+@3455 レイ
+ja: 場所はボウリング場よ
+es: Están en la bolera.
+
+@3532
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@3583
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@3615
+ja: 会話
+es: Hablar
+
+@3758 シンジ
+ja: （ん？　……あれは）
+es: (¿Mmm? ...Ese es...)
+
+@3848 シンジ
+ja: （みんなあの巨大なピンを見上げてる……まぁ見ない方がおかしいか……）
+es: (Todos miran hacia arriba, a esos bolos gigantes... Bueno, lo raro sería no mirar...)
+
+@3968 シンジ
+ja: （さて、通行人に話を聞いてみよう）
+es: (Bien, voy a preguntarle a la gente que pasa.)
+
+@4003 シンジ
+ja: （なるべく、たくさんの場所に回って聞きたいけど……）
+es: (Quisiera preguntar en la mayor cantidad de lugares posible...)
+
+@4068 シンジ
+ja: （そういえば、ボウリング場があるんだっけ？　そこにも行ってみよう）
+es: (Ahora que recuerdo, hay una bolera, ¿no? Vayamos también allí.)
+
+@4174
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4266 シンジ
+ja: （ん？　……あれは）
+es: (¿Mmm? ...Ese es...)
+
+@4335 シンジ
+ja: （巨大ボウリングピンが見える……いったい、あれは何なんだろう？）
+es: (Desde aquí se ven los bolos gigantes... ¿Qué serán?)
+
+@4469 シンジ
+ja: （あそこにいるのは……）
+es: (El que está allí es...)
+
+@4540 シンジ
+ja: （巨大ボウリングピンは今も佇んでいる。死徒なのか、とも思ったけれど、ネルフシーバーの反応はない）
+es: (Los bolos gigantes siguen ahí plantados. Pensé que podían ser un Ángel, pero el transceptor de NERV no reacciona.)
+
+@4677 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+es: (Hay mucha gente en la calle. Si un Ángel ataca en un lugar así, será una catástrofe...)
+
+@4806 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+es: (La gente de la calle no sabe que apareció un Ángel. Ojalá podamos acabar con él antes de que cunda el pánico...)
+
+@4908
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4959
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4991
+ja: 調べる
+es: Examinar
+
+@5196 シンジ
+ja: あれ、どうして……
+es: ¿Eh? ¿Qué hace usted por aquí...?
+
+@5221 冬月
+ja: うむ、私用で人と会う約束があるんだが……
+es: Mmm. Quedé en verme con alguien por un asunto personal, pero...
+
+@5279 シンジ
+ja: 何か困ったことでもあるんですか？
+es: ¿Tiene algún problema?
+
+@5332 冬月
+ja: …………
+es: ...
+
+@5352 冬月
+ja: サイフを忘れて電車に乗れんのだ
+es: Olvidé la billetera y no puedo tomar el tren.
+
+@5405 シンジ
+ja: え？
+es: ¿Eh?
+
+@5444 冬月
+ja: すまんが、２００円ほど貸してくれないか？
+es: Perdona, ¿me prestarías unos 200 yenes?
+
+@5502 シンジ
+ja: い、いいですけど
+es: S-sí, claro.
+
+@5547 冬月
+ja: 悪いな
+es: Te lo agradezco.
+
+@5645 冬月
+ja: すまん、帰りの電車代も貸してもらえないか？
+es: Disculpa, ¿me prestarías también para el tren de vuelta?
+
+@5682 冬月
+ja: ついでに新聞代ももらえるとありがたい
+es: Y si de paso me das para el periódico, te lo agradecería.
+
+@5738 シンジ
+ja: は、はい……
+es: S-sí...
+
+@5781 冬月
+ja: それから、このことは碇には黙っていてくれ……面倒だからな
+es: Ah, y no le digas nada de esto a Ikari... Sería un fastidio.
+
+@5847 シンジ
+ja: わかりました……
+es: Entendido...
+
+@5995 シンジ
+ja: どうしたんですか？　こんなところで
+es: ¿Qué hace por aquí?
+
+@6049 冬月
+ja: 用事を済ませて、今から本部に帰るところだ……しかし、暑いな
+es: Terminé mi asunto y vuelvo ahora al cuartel general... Qué calor hace.
+
+@6116 アスカ
+ja: 確かに、今日は日差しが強いわね
+es: Es verdad, hoy el sol pega fuerte.
+
+@6168 冬月
+ja: そうだ。飲み物でもおごろう。捜査で歩き続けて、疲れているだろう？
+es: Ya sé: los invito a beber algo. Estarán cansados de tanto caminar con la investigación, ¿no?
+
+@6237 レイ
+ja: でも……
+es: Pero...
+
+@6257 冬月
+ja: かまわんさ。時には休憩も必要だ
+es: No hay problema. De vez en cuando también hace falta un descanso.
+
+@6310 アスカ
+ja: やったー！
+es: ¡Genial!
+
+@6352 冬月
+ja: そこの自動販売機でいいかな？
+es: ¿Les parece bien esa máquina expendedora?
+
+@6404 シンジ
+ja: はい、ありがとうございます
+es: Sí, muchas gracias.
+
+@6485 アスカ
+ja: わたし、コーラね
+es: Para mí, un refresco de cola.
+
+@6539 レイ
+ja: お茶
+es: Té.
+
+@6577 シンジ
+ja: ボクはオレンジジュースで
+es: Para mí, un jugo de naranja.
+
+@6641 冬月
+ja: ああ、わかった。私はコーヒーでも……
+es: Muy bien. Yo tomaré un café...
+
+@6696 冬月
+ja: …………
+es: ...
+
+@6759 冬月
+ja: なんだと！！
+es: ¡No puede ser!
+
+@6850 シンジ
+ja: ど、どうしたんですか！？
+es: ¡¿Q-qué pasa?!
+
+@6899 冬月
+ja: 小銭がない
+es: No tengo monedas.
+
+@6960 アスカ
+ja: え～！
+es: ¡Ay, no!
+
+@7000 冬月
+ja: 期待させておいてすまないが、また次の機会ということにしてくれないか？
+es: Perdonen que les diera esperanzas. ¿Lo dejamos para la próxima?
+
+@7079 レイ
+ja: 残念
+es: Qué lástima.
+
+@7119 シンジ
+ja: うん、そうだね
+es: Sí, es verdad.
+
+@7163 冬月
+ja: すまない
+es: Lo siento.

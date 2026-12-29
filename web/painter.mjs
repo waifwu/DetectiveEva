@@ -2,7 +2,7 @@
 // middle, x growing left and y growing up; `Painter` turns that into pixels.
 
 import { LATIN_FONT } from '../engine/latin.mjs';
-import { isEnglish, pictureAddress } from '../engine/translation.mjs';
+import { isTranslated, pictureAddress } from '../engine/translation.mjs';
 
 const WIDTH = 640;
 const HEIGHT = 480;
@@ -87,7 +87,7 @@ export class Painter {
     c.textBaseline = 'top';
     for (const { text, size, color, x, y, align, alpha } of lastLine ? [...lines, lastLine] : lines) {
       c.globalAlpha = Math.max(0, alpha);
-      c.font = isEnglish() ? `${size}px ${LATIN_FONT}` : `600 ${size}px ${this.lettering}`;
+      c.font = isTranslated() ? `${size}px ${LATIN_FONT}` : `600 ${size}px ${this.lettering}`;
       c.textAlign = align;
       c.fillStyle = color;
       c.fillText(text, x, y);

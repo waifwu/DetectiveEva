@@ -1,0 +1,147 @@
+@394 アナウンス
+ja: こちらは、第３新東京市警察です。現在、この付近で、武器を持った不審な人物が目撃されています。市民の皆さんは、戸締りに気をつけて、できるだけ外出をお控えください。通行中の方は、お近くの避難所にお入りください。こちらは、第３新東京市警察です……
+es: Les habla la policía de Tokio-3. Se ha visto a un sospechoso armado en la zona. Les pedimos que cierren bien las puertas y, en lo posible, se queden en casa. Si están en la calle, diríjanse al refugio más cercano. Les habla la policía de Tokio-3...
+
+@651 ミサト
+ja: よりによって、こんな時に……まいったわね
+es: Tenía que ser justo ahora... Qué problema.
+
+@1014 シンジ
+ja: ……通じないや……やっぱり、来るんじゃなかった
+es: ...No hay línea... Sabía que no debía venir.
+
+@1255 シンジ
+ja: はぁ……
+es: Uff...
+
+@1339 シンジ
+ja: 避難って、どこに行けばいいんだよ……？
+es: ¿Que me refugie? ¿Y adónde se supone que debo ir...?
+
+@1413 シンジ
+ja: ん？
+es: ¿Eh?
+
+@1582 シンジ
+ja: …………
+es: ...
+
+@1643 警官Ａの声
+ja: 止まれ、止まらんと撃つぞ！
+es: ¡Alto! ¡Alto o disparo!
+
+@1788 死徒Ａの声
+ja: グァァァァ！？
+es: ¡¿Graaaah?!
+
+@1862 シンジ
+ja: ……近くだ！？
+es: ...¡Fue aquí cerca!
+
+@2118 シンジ
+ja: これは……！
+es: ¡¿Qué es esto...?!
+
+@2202 シンジ
+ja: ！？
+es: ¡¿?!
+
+@2421 青葉
+ja: 犯人追跡中の警官隊全滅！
+es: ¡Aniquilaron a todos los policías que perseguían al sospechoso!
+
+@2487 伊吹
+ja: 現場の映像、出ます！
+es: ¡Imágenes del lugar en pantalla!
+
+@2695 リツコ
+ja: ……なんてこと……
+es: ...No puede ser...
+
+@2900 日向
+ja: マギが謎の信号を補足！
+es: ¡Los MAGI captaron una señal desconocida!
+
+@3041 リツコ
+ja: 謎の信号？
+es: ¿Una señal desconocida?
+
+@3077 日向
+ja: 初めて見る波形です……分析パターン青！！
+es: Nunca había visto una onda así... El análisis indica... ¡Patrón azul!
+
+@3206 死徒Ａ
+ja: グゥゥゥゥゥ……
+es: Grrrrrr...
+
+@3246 リツコ
+ja: まさか……！？
+es: ¡¿Acaso es...?!
+
+@3443 冬月
+ja: ……１５年ぶりだね
+es: ...Han pasado quince años.
+
+@3505 碇
+ja: ああ、間違いない。死徒だ
+es: Sí, no hay duda. Es un Ángel.
+
+@4204 レイ
+ja: ……
+es: ...
+
+@4559 レイレイ
+ja: キャアッ！！
+es: ¡¡Aaah!!
+
+@4597 死徒Ａ
+ja: グゥゥゥゥ……グワァァァ！！
+es: Grrrrr... ¡¡Graaaah!!
+
+@4946 レイ
+ja: ！
+es: ¡!
+
+@5060 レイ
+ja: ……くっ！
+es: ...¡Ngh!
+
+@5239 シンジ
+ja: ！？……血を……吸ってる？
+es: ¡¿Eh?! ...¿Le está... chupando la sangre?
+
+@5507 レイ
+ja: 逃げて……
+es: Huye...
+
+@5642 シンジ
+ja: ……え？　……で、でも……！
+es: ...¿Eh? ...¡P-pero...!
+
+@5882 リツコ
+ja: この子！
+es: ¡Ese chico...!
+
+@6037 碇
+ja: …………
+es: ...
+
+@6211 リツコ
+ja: 葛城一尉に連絡を取って！
+es: ¡Comuníquenme con la capitana Katsuragi!
+
+@6277 伊吹
+ja: つながりません！
+es: ¡No hay conexión!
+
+@6335 リツコ
+ja: 何やってるのよ、ミサト……
+es: ¿Qué estás haciendo, Misato...?
+
+@6410 シンジ
+ja: や、やめ……やめろよっ！
+es: ¡B-basta...! ¡Ya basta!
+
+@6671 死徒Ａ
+ja: グゥゥゥゥゥゥ……
+es: Grrrrrrr...

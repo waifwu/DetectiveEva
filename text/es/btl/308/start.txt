@@ -1,0 +1,43 @@
+@1748 [subtitle]
+ja: これ……ネルフのマークだ。でもエビだよ……
+es: Esto... tiene la marca de NERV. Pero es un camarón...
+
+@2113 [subtitle]
+ja: それは偽装形態だ。表面をはがしてみろ
+es: Es su camuflaje. Quítale la superficie.
+
+@2237 [subtitle]
+ja: はい
+es: Sí.
+
+@2778 [subtitle]
+ja: これか！？
+es: ¡¿Es esto?!
+
+@2843 [subtitle]
+ja: いいぞシンジ君！　ストライクだ
+es: ¡Muy bien, Shinji! ¡Strike!
+
+@2968 [subtitle]
+ja: よくやったわ、シンジ！
+es: ¡Bien hecho, Shinji!
+
+@3059 [subtitle]
+ja: あとは私と弐号機にまっかせなさい！
+es: ¡El resto déjanoslo a mí y a la Unidad 02!
+
+@3106 [subtitle]
+ja: アスカ！？　どこにいるの？
+es: ¡¿Asuka?! ¿Dónde estás?
+
+@3445 [subtitle]
+ja: 弐号機に乗り込んだのよ！
+es: ¡Dentro de la Unidad 02!
+
+@3603 [subtitle]
+ja: 早く地面から引っこ抜きなさい！
+es: ¡Rápido, sácame de la tierra!
+
+@3846 [subtitle]
+ja: わ、わかったよ……
+es: Y-ya voy...

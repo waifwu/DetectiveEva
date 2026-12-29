@@ -18,8 +18,8 @@ export const LIMITS = { files: 20000, bytes: 25 * 1024 * 1024 };
 const MARK = '# Made by tools/cloudflare.mjs. Pages reads this file and does not give it out.';
 const MONTH = 30 * 24 * 60 * 60;
 const DAY = 24 * 60 * 60;
-/** How long a browser keeps a file, in seconds. The game's own never change, those with English words sometimes do. */
-const KEEP = { audio: MONTH, tex: MONTH, win: MONTH, '3d': MONTH, en: DAY };
+/** How long a browser keeps a file, in seconds. The game's own never change, those with translated words sometimes do. */
+const KEEP = { audio: MONTH, tex: MONTH, win: MONTH, '3d': MONTH, en: DAY, es: DAY };
 
 /**
  * All that the copy holds, by the name in it: `file` to copy, or `data` to write.

@@ -32,9 +32,10 @@ ul { list-style: none; }
 a { color: inherit; text-decoration: none; }
 [hidden] { display: none !important; }
 
-/* Each text stands here twice. The switch is always in the other language. */
-:root:lang(en) .front [lang="ja"]:not(.switch),
-:root:lang(ja) .front [lang="en"]:not(.switch) { display: none; }
+/* Each text stands here in every language. The switches are always in the others. */
+:root:lang(en) .front [lang]:not([lang="en"], .switches a),
+:root:lang(es) .front [lang]:not([lang="es"], .switches a),
+:root:lang(ja) .front [lang]:not([lang="ja"], .switches a) { display: none; }
 
 body {
   min-height: 100dvh;
@@ -85,7 +86,7 @@ body {
 
 .play:hover,
 .suspects a:is(:hover, :focus-visible),
-.front:not(:has(.suspects a:is(:hover, :focus-visible), .switch:focus-visible)) .play {
+.front:not(:has(.suspects a:is(:hover, :focus-visible), .switches a:focus-visible)) .play {
   text-shadow: 0 0 0.12em #fff, 0 0 0.3em var(--ice), 0 0 0.55em var(--glow), 0 0 0.9em var(--glow);
 }
 
@@ -169,7 +170,7 @@ body {
     font-size: max(0.75rem, 1.5cqw);
   }
 
-  .foot a { position: fixed; top: 1rem; right: 1.25rem; font-size: 1rem; }
+  .switches { position: fixed; top: 1rem; right: 1.25rem; font-size: 1rem; }
 }
 
 .foot {
@@ -179,7 +180,9 @@ body {
   text-shadow: 0 1px 2px #000;
 }
 
-.foot a {
+.switches { display: flex; gap: 0.75rem; }
+
+.switches a {
   padding: 0.35rem 0.5rem;
   color: var(--ink);
   font-weight: 700;
@@ -253,7 +256,7 @@ body {
     }
 
     .foot { position: static; padding: 1rem; font-size: 0.8125rem; }
-    .foot a { position: absolute; top: 0.5rem; right: 0.75rem; }
+    .switches { position: absolute; top: 0.5rem; right: 0.75rem; }
   }
 
   /* On a long phone there is room for more of them */
@@ -305,7 +308,7 @@ body {
   .play { grid-area: play; justify-self: start; padding: 0.1em 0.3em; font-size: 2.5rem; line-height: 1.2; }
   .back { grid-area: back; }
   .foot { grid-area: foot; padding: 1rem 0.5rem 1.25rem; font-size: 0.875rem; align-items: center; }
-  .foot a { margin-left: auto; font-size: 1rem; }
+  .switches { margin-left: auto; font-size: 1rem; }
 
   /* The four are the tabs of the file now */
   .suspects {

@@ -1,0 +1,167 @@
+@198 シンジ
+ja: ……アオイさん、どこですか？　いたら返事をしてください！
+es: ...Aoi, ¿dónde está? ¡Si está aquí, conteste, por favor!
+
+@402 シンジ
+ja: アオイさん、いないみたいだな……どこ行ったんだろ？　また後で来てみるか……
+es: Parece que Aoi no está... ¿Adónde habrá ido? Volveré más tarde...
+
+@604 シンジ
+ja: 準備室かな……
+es: ¿Estará en la sala de preparación...?
+
+@1185 シンジ
+ja: （静かだ……誰もいない）
+es: (Qué silencio... No hay nadie.)
+
+@1293 ミサト
+ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
+es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+
+@1336 シンジ
+ja: わかりました
+es: Entendido.
+
+@1412 シンジ
+ja: （アオイさんを発見した現場に行こうか）
+es: (¿Y si voy al lugar donde encontré a Aoi?)
+
+@1501 シンジ
+ja: 誰かいませんか！
+es: ¡¿Hay alguien ahí?!
+
+@1547 シンジ
+ja: （……反応なしっと）
+es: (...Nadie contesta.)
+
+@1627 シンジ
+ja: （静かだ……人の気配もない）
+es: (Qué silencio... No se siente ni un alma.)
+
+@1712 シンジ
+ja: （どこだ……、アオイさんはどこだ……）
+es: (¿Dónde...? ¿Dónde está Aoi...?)
+
+@1801 シンジ
+ja: （そうしたいけど、アオイさんがいないんじゃあ……）
+es: (Eso quisiera, pero si Aoi no está...)
+
+@1896 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@1997 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@2117 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@2217 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科準備室に行ってみよう）
+es: (Ah, es cierto. Todavía no he visto a Aoi. Voy a ir a la sala de preparación de ciencias.)
+
+@2320 シンジ
+ja: （理科準備室に行ってみよう）
+es: (Voy a ir a la sala de preparación de ciencias.)
+
+@2409 シンジ
+ja: （早く死徒の情報を集めないと……もう裁判は始まってるんだ）
+es: (Tengo que reunir información sobre el Ángel, y rápido... El juicio ya empezó.)
+
+@2508 シンジ
+ja: （早く死徒の情報を集めないと……もう裁判は始まってるんだ）
+es: (Tengo que reunir información sobre el Ángel, y rápido... El juicio ya empezó.)
+
+@2606 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@2658
+ja: 会話
+es: Hablar
+
+@2802 シンジ
+ja: （特に目に付くものはないなぁ）
+es: (No hay nada que llame la atención.)
+
+@2906 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+es: (...Aquí no parece haber nadie. Tengo que encontrarlos pronto, o el Ángel...)
+
+@3002 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@3104 シンジ
+ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
+es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+
+@3201 シンジ
+ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
+es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más eficaz preguntarle a alguien.)
+
+@3322 シンジ
+ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
+es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+
+@3431 シンジ
+ja: （どこだ……、アオイさんはどこだ……）
+es: (¿Dónde...? ¿Dónde está Aoi...?)
+
+@3520 シンジ
+ja: （作業をしていた形跡はないな。まだ体調が悪いのかな？）
+es: (No hay señales de que haya estado trabajando. ¿Seguirá sintiéndose mal?)
+
+@3617 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@3719 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@3791 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@3860 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@3951 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@4029 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@4140 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@4240 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科準備室かな？）
+es: (Ah, es cierto. Todavía no he visto a Aoi. ¿Estará en la sala de preparación de ciencias?)
+
+@4339 シンジ
+ja: （理科準備室に行ってみよう）
+es: (Voy a ir a la sala de preparación de ciencias.)
+
+@4428 シンジ
+ja: （気になるものはない。別の場所を探してみよう）
+es: (No hay nada que me llame la atención. Voy a buscar en otro lugar.)
+
+@4521 シンジ
+ja: （気になるものはない。別の場所を探してみよう）
+es: (No hay nada que me llame la atención. Voy a buscar en otro lugar.)
+
+@4614 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@4666
+ja: 調べる
+es: Examinar

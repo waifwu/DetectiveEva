@@ -1,6 +1,7 @@
 // The English of the fights: what the controls do, what has to be done, and what the Japanese texts say. In all of it
 // `{punch}` and the like stand for the control that does it, by what the player has in hand (names.mjs).
 
+import { language } from '../../../engine/translation.mjs';
 import { DEVICES, buttonName, fill, forDevice, nameOf } from './names.mjs';
 
 // What the controls do
@@ -59,12 +60,57 @@ const WORTH_SAYING = new Set(['move', 'guard', 'grab', 'lock', 'special', 'aim',
 /** Which controls a fight has, by their names in names.mjs. */
 export const controlNames = (id) => (CONTROLS[id] ?? ALL).map(([name]) => name);
 
+/** The list of the pause is seen by everybody, so it has its Spanish, by the English. */
+const SPANISH = {
+  [DOES.move]: 'Correr ({walk}: caminar)',
+  [DOES.punch]: 'Puñetazo o lanzar',
+  [DOES.kick]: 'Patada',
+  [DOES.guard]: 'Defender o esquivar',
+  [DOES.jump]: 'Saltar',
+  [DOES.grab]: 'Agarrar y sostener',
+  [DOES.lock]: 'Fijar blanco o soltarlo',
+  [DOES.next]: 'Cambiar de blanco',
+  [DOES.special]: 'Golpe especial',
+  [DOES.pause]: 'Pausa',
+  [LOCK_HELD]: 'Mantener para fijar blanco',
+  'Punch, throw, bowl': 'Puñetazo, lanzar, bolos',
+  'Aim the hammer': 'Apuntar el martillo',
+  'Fork on a building, finds it': 'Diapasón al edificio: lo localiza',
+  'Fork on the knee, makes it solid': 'Diapasón a la rodilla: lo materializa',
+  'Duck and cover': 'Agacharse y cubrirse',
+  'Jump, or stamp on the piano': 'Saltar o pisar el piano',
+  'Green arrows to the left': 'Flechas verdes a la izquierda',
+  'Green arrows to the right': 'Flechas verdes a la derecha',
+  'Orange arrows to the left': 'Flechas naranjas a la izquierda',
+  'Orange arrows to the right': 'Flechas naranjas a la derecha',
+  'Get out of the way': 'Apartarse',
+  'Shake it off, fast': 'Zafarse, rápido',
+  'Stamp, as shown': 'Pisar, según se indique',
+  'Swim ({walk} to go slowly)': 'Nadar ({walk}: despacio)',
+  Punch: 'Puñetazo',
+  Guard: 'Defender',
+  'Up, and down again': 'Subir y volver a bajar',
+  'Lean the bow: a little for green arrows, far for orange ones': 'Mover el arco: poco para verdes, a fondo para naranjas',
+};
+/** The names of the controls. What stands on the buttons for fingers is English in every language. */
+const SPANISH_NAMES = [
+  [/\bSpace\b/, 'Espacio'], [/^WASD and /, 'WASD e '], [/^half way$/, 'a medias'], [/ or /, ' o '],
+  [/^Left stick\b/, 'Stick izq.'], [/^Right stick\b/, 'Stick der.'], [/^Both sticks$/, 'Ambos sticks'], [/ up \+/, ' arriba +'],
+  [/^Stick and buttons$/, 'Stick y botones'], [/^All eight buttons$/, 'Los ocho botones'], [/^Buttons$/, 'Botones'],
+];
+const inSpanish = (name) => SPANISH_NAMES.reduce((text, [english, spanish]) => text.replace(english, spanish), name);
+
+/** The same list as from `controlsOf`, as it is shown. In Japanese it is English. */
+export const controlsShown = (id, device) => controlsOf(id, device, language() === 'es');
+
 /** What the controls do in a fight, for a list: `{ control, does }`. */
-export function controlsOf(id, device = 'keys') {
+export function controlsOf(id, device = 'keys', isSpanish = false) {
+  const say = (name) => (isSpanish ? inSpanish(name) : name);
+  const tell = (does) => (isSpanish ? SPANISH[does] : does).replace(/\{(\w+)\}/g, (_, name) => say(nameOf(name, device)));
   const isPad = !['keys', 'touch'].includes(device);
-  const rows = id === 4 && device !== 'keys' ? forDevice(BOW_WITHOUT_KEYS, device).map(([name, does]) => [fill(name, device), does])
+  const rows = id === 4 && device !== 'keys' ? forDevice(BOW_WITHOUT_KEYS, device).map(([name, does]) => [say(fill(name, device)), tell(does)])
     : (CONTROLS[id] ?? ALL).filter(([name]) => device !== 'touch' || WORTH_SAYING.has(name)).map(([name, does]) => [
-      nameOf(name, device), name === 'lock' && isPad ? LOCK_HELD : fill(does, device),
+      say(nameOf(name, device)), tell(name === 'lock' && isPad ? LOCK_HELD : does),
     ]);
   return rows.map(([control, does]) => ({ control, does }));
 }

@@ -5,7 +5,7 @@ import test from 'node:test';
 import { Assets } from '../engine/assets.mjs';
 import { Cursor } from '../engine/cursor.mjs';
 import { textWidth } from '../engine/letters.mjs';
-import { useEnglish } from '../engine/translation.mjs';
+import { useTexts } from '../engine/translation.mjs';
 import { CHOSEN, Window, WindowSet } from '../engine/windows.mjs';
 import { countFrames } from '../formats/animation.mjs';
 import { growBox } from '../web/windows/hotspots.mjs';
@@ -284,7 +284,7 @@ test('the talk window shows whom it is told to', () => {
 });
 
 test('a list stays in the picture, however long its lines are in English', async () => {
-  useEnglish({ messages: {}, words: {}, pictures: [] });
+  useTexts({ messages: {}, words: {}, pictures: [] });
   try {
     for (const [n, first] of [[39, 100], [40, 100], [42, 100], [59, 201]]) {
       const window = new Window(n, createAssets(), { instant: true }).open();
@@ -298,7 +298,7 @@ test('a list stays in the picture, however long its lines are in English', async
       assert.ok(start > left && start + room < right, `the text of window ${n}: ${start} to ${start + room}`);
     }
   } finally {
-    useEnglish(null);
+    useTexts(null);
   }
 });
 

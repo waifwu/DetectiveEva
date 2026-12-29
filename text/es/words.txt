@@ -1,0 +1,2287 @@
+# Who speaks
+
+ja: シンジ
+es: Shinji
+
+ja: レイ
+es: Rei
+
+ja: アスカ
+es: Asuka
+
+ja: カヲル
+es: Kaworu
+
+ja: ミサト
+es: Misato
+
+ja: リツコ
+es: Ritsuko
+
+ja: 加持
+es: Kaji
+
+ja: 碇
+es: Gendo
+
+ja: ゲンドウ
+es: Gendo
+
+ja: 冬月
+es: Fuyutsuki
+
+ja: 日向
+es: Hyuga
+
+ja: 青葉
+es: Aoba
+
+ja: マヤ
+es: Maya
+
+ja: 伊吹
+es: Maya
+
+ja: ケンスケ
+es: Kensuke
+
+ja: ヒカリ
+es: Hikari
+
+ja: トウジ
+es: Toji
+
+ja: サツキ
+es: Satsuki
+
+ja: マミコ
+es: Mamiko
+
+ja: アオイ
+es: Aoi
+
+ja: カエデ
+es: Kaede
+
+ja: ペンペン
+es: Penpen
+
+ja: キール
+es: Keel
+
+ja: オオイズミ市長徳さん
+es: Toku
+
+ja: 徳さん
+es: Toku
+
+ja: 白瀬市長
+es: Alcalde Shirase
+
+ja: 通行人
+es: Transeúnte
+
+ja: 通行人Ａ
+es: Transeúnte A
+
+ja: 通行人Ｂ
+es: Transeúnte B
+
+ja: 葛城博士
+es: Dr. Katsuragi
+
+ja: 国分寺
+es: Kokubunji
+
+ja: 店員
+es: Vendedor
+
+ja: 本屋の店員
+es: Empleada de librería
+
+ja: 客Ａ
+es: Cliente A
+
+ja: 一同
+es: Todos
+
+ja: ３人
+es: Los tres
+
+ja: ２人
+es: Los dos
+
+ja: ネルフ隊員
+es: Agente de NERV
+
+ja: ネルフ警備
+es: Guardia de NERV
+
+ja: 隊員たちの声
+es: Voces de la expedición
+
+ja: 捜査員Ａ
+es: Investigador A
+
+ja: ゼーレ特殊部隊
+es: Comando de SEELE
+
+ja: 警官Ａの声
+es: Voz del policía A
+
+ja: 加持の声
+es: Voz de Kaji
+
+ja: 加持の声１
+es: Voz de Kaji (1)
+
+ja: 加持の声２
+es: Voz de Kaji (2)
+
+ja: 加持の声３
+es: Voz de Kaji (3)
+
+ja: 加持の声４
+es: Voz de Kaji (4)
+
+ja: 加持の声５
+es: Voz de Kaji (5)
+
+ja: ミサトの声
+es: Voz de Misato
+
+ja: リツコの声
+es: Voz de Ritsuko
+
+ja: 碇の声
+es: Voz de Gendo
+
+ja: 冬月の声
+es: Voz de Fuyutsuki
+
+ja: カヲルの声
+es: Voz de Kaworu
+
+ja: 音声
+es: Voz
+
+ja: 留守電の音声
+es: Buzón de voz
+
+ja: 電話の声
+es: Voz del teléfono
+
+ja: アナウンス
+es: Altavoz
+
+ja: アナウンス男
+es: Locutor
+
+ja: アナウンス女
+es: Locutora
+
+ja: レポーター
+es: Reportera
+
+ja: ナガラ
+es: Nagara
+
+ja: マリモ
+es: Marimo
+
+ja: 岸田
+es: Kishida
+
+ja: 先生
+es: Profesor
+
+ja: 看護士
+es: Enfermera
+
+ja: 死徒Ａ
+es: Ángel A
+
+ja: 死徒Ａの声
+es: Voz del Ángel A
+
+ja: エヴァ乙型
+es: Eva Tipo B
+
+ja: モノリス
+es: Monolito
+
+ja: 委員１
+es: Miembro del Comité 1
+
+ja: 委員２
+es: Miembro del Comité 2
+
+ja: 委員３
+es: Miembro del Comité 3
+
+ja: 委員４
+es: Miembro del Comité 4
+
+ja: 委員Ａ
+es: Miembro del Comité A
+
+ja: 委員Ｂ
+es: Miembro del Comité B
+
+ja: 委員Ｃ
+es: Miembro del Comité C
+
+ja: 委員Ｄ
+es: Miembro del Comité D
+
+ja: レイレイ
+es: Rei
+
+ja: キールキール
+es: Keel
+
+ja: コマンドシンジ
+es: Shinji
+
+ja: シンジ、おもむろに通信を入れる
+es: Shinji
+
+ja: シンジ・アスカ
+es: Shinji y Asuka
+
+ja: レイ・アスカ
+es: Rei y Asuka
+
+ja: アスカ・レイ
+es: Asuka y Rei
+
+ja: カヲル・キール
+es: Kaworu y Keel
+
+ja: サツキ・カエデ
+es: Satsuki y Kaede
+
+ja: 青葉・マヤ
+es: Aoba y Maya
+
+ja: 青葉・伊吹
+es: Aoba y Maya
+
+ja: 碇・冬月
+es: Gendo y Fuyutsuki
+
+ja: 葛城親子
+es: Los Katsuragi
+
+ja: トウジ証言１
+es: Toji: testimonio 1
+
+ja: トウジ証言２
+es: Toji: testimonio 2
+
+ja: トウジ証言３
+es: Toji: testimonio 3
+
+ja: トウジ証言４
+es: Toji: testimonio 4
+
+ja: ヒカリ証言１
+es: Hikari: testimonio 1
+
+ja: ヒカリ証言２
+es: Hikari: testimonio 2
+
+ja: ヒカリ証言３
+es: Hikari: testimonio 3
+
+ja: ヒカリ証言４
+es: Hikari: testimonio 4
+
+ja: ヒカリ証言５
+es: Hikari: testimonio 5
+
+ja: ミサト証言１
+es: Misato: testimonio 1
+
+ja: ミサト証言２
+es: Misato: testimonio 2
+
+ja: リツコ証言１
+es: Ritsuko: testimonio 1
+
+ja: リツコ証言２
+es: Ritsuko: testimonio 2
+
+ja: レイ証言１
+es: Rei: testimonio 1
+
+ja: レイ証言２
+es: Rei: testimonio 2
+
+ja: レイ証言３
+es: Rei: testimonio 3
+
+ja: レイ証言４
+es: Rei: testimonio 4
+
+ja: 冬月証言１
+es: Fuyutsuki: testimonio 1
+
+ja: 冬月証言２
+es: Fuyutsuki: testimonio 2
+
+ja: 冬月証言３
+es: Fuyutsuki: testimonio 3
+
+ja: 冬月証言４
+es: Fuyutsuki: testimonio 4
+
+ja: 冬月証言５
+es: Fuyutsuki: testimonio 5
+
+ja: 碇証言１
+es: Gendo: testimonio 1
+
+ja: 碇証言２
+es: Gendo: testimonio 2
+
+ja: 碇証言３
+es: Gendo: testimonio 3
+
+ja: 碇証言４
+es: Gendo: testimonio 4
+
+ja: 碇証言５
+es: Gendo: testimonio 5
+
+ja: ？？？
+es: ???
+
+ja: エヴァ参号機
+es: Unidad 03
+
+ja: トウジの声
+es: Voz de Toji
+
+# Places, and where to go
+
+ja: 第壱章『死徒、襲来』
+es: Capítulo 1: El ataque del Ángel
+
+ja: 第弐章『音を奏でしもの』
+es: Capítulo 2: Una obra musical
+
+ja: 第参章『明日か、来日』
+es: Capítulo 3: Asuka llega... ¿mañana?
+
+ja: 第四章『静止した山の中で』
+es: Capítulo 4: En la montaña inmóvil
+
+ja: 第伍章『法廷の中心でアイを叫んだけもの』
+es: Capítulo 5: La bestia que gritó "Yo" en el corazón del tribunal
+
+ja: 最終章『渚』
+es: Capítulo final: Nagisa
+
+ja: 第３新東京市
+es: Tokio-3
+
+ja: パリコ／八百屋
+es: PARICO / Verdulería
+
+ja: 元町通り
+es: Calle Motomachi
+
+ja: 公園前交差点
+es: Cruce del parque
+
+ja: 藤急前
+es: Frente a Tohkyu
+
+ja: あの子を追う
+es: Seguir a la chica
+
+ja: 新吉祥寺ボウル前
+es: Frente a la Bolera Nuevo Kichijoji
+
+ja: レフト前
+es: Frente a la tienda LEFT
+
+ja: アーケードの見えるほう
+es: Hacia la galería comercial
+
+ja: アーケード街
+es: Galería comercial
+
+ja: 本屋
+es: Librería
+
+ja: ＳＡＹＹＯＵ前通り
+es: Calle frente a SAYYOU
+
+ja: 神社前交差点
+es: Cruce del santuario
+
+ja: 第壱中学校・正門前
+es: Primera Escuela Secundaria, portón principal
+
+ja: 前方へ
+es: Seguir adelante
+
+ja: 右手の店へ
+es: A la tienda de la derecha
+
+ja: ネルフ本部・発令所
+es: Cuartel General de NERV, centro de mando
+
+ja: 第四武州病院
+es: Cuarto Hospital Bushu
+
+ja: 職員室
+es: Sala de profesores
+
+ja: ネルフ本部・発令室
+es: Cuartel General de NERV, centro de mando
+
+ja: 西校舎・１階廊下
+es: Edificio oeste, pasillo del primer piso
+
+ja: 西校舎・２階廊下
+es: Edificio oeste, pasillo del segundo piso
+
+ja: 玄関・下駄箱
+es: Entrada de alumnos
+
+ja: 視聴覚室
+es: Sala audiovisual
+
+ja: 東校舎・１階廊下
+es: Edificio este, pasillo del primer piso
+
+ja: 家庭科室
+es: Aula de economía doméstica
+
+ja: 理科室前
+es: Frente al laboratorio de ciencias
+
+ja: 保健室前
+es: Frente a la enfermería
+
+ja: 東校舎・２階廊下
+es: Edificio este, pasillo del segundo piso
+
+ja: 理科室
+es: Laboratorio de ciencias
+
+ja: 保健室
+es: Enfermería
+
+ja: ２－Ｂ教室前
+es: Frente al aula 2-B
+
+ja: ２－Ａ教室前
+es: Frente al aula 2-A
+
+ja: ２－Ａ教室
+es: Aula 2-A
+
+ja: 音楽室前
+es: Frente al aula de música
+
+ja: 美術室
+es: Aula de arte
+
+ja: 音楽室
+es: Aula de música
+
+ja: 理科準備室
+es: Sala de preparación de ciencias
+
+ja: 西棟２階廊下
+es: Edificio oeste, pasillo del segundo piso
+
+ja: ２－Ｂ教室
+es: Aula 2-B
+
+ja: ネルフ本部・司令執務室
+es: Cuartel General de NERV, despacho del comandante
+
+ja: 西校舎Ｆ２・廊下
+es: Edificio oeste, pasillo del segundo piso
+
+ja: 第壱中学校・校門
+es: Primera Escuela Secundaria, portón
+
+ja: 監視カメラ
+es: Cámara de seguridad
+
+ja: 映像装置
+es: Equipo de video
+
+ja: 西校舎１階廊下
+es: Edificio oeste, pasillo del primer piso
+
+ja: 生徒玄関
+es: Entrada de alumnos
+
+ja: 教室
+es: Aula
+
+ja: 音楽室前・廊下
+es: Frente al aula de música
+
+ja: ネルフ本部・廊下
+es: Cuartel General de NERV, pasillo
+
+ja: 第壱中学・校門
+es: Primera Escuela Secundaria, portón
+
+ja: ２－Ａ廊下前
+es: Frente al aula 2-A
+
+ja: 第壱中学校・校庭
+es: Primera Escuela Secundaria, patio
+
+ja: 新吉祥寺・市街地
+es: Centro de Nuevo Kichijoji
+
+ja: 第四武州病院・３０４号室
+es: Cuarto Hospital Bushu, habitación 304
+
+ja: 第壱中学校
+es: Primera Escuela Secundaria
+
+ja: ネルフ本部・ケイジ
+es: Cuartel General de NERV, Jaula
+
+ja: 御前崎秘密基地
+es: Base secreta de Omaezaki
+
+ja: 新吉祥寺駅前
+es: Frente a la estación de Nuevo Kichijoji
+
+ja: 新吉祥寺ボウル・カウンター
+es: Bolera Nuevo Kichijoji, recepción
+
+ja: フロア内
+es: Zona de pistas
+
+ja: 新吉祥寺ボウル・第１０レーン
+es: Bolera Nuevo Kichijoji, pista 10
+
+ja: 新吉祥寺・第１０レーン
+es: Bolera Nuevo Kichijoji, pista 10
+
+ja: バッグの中を調べる
+es: Mirar dentro de los bolsos
+
+ja: 新吉祥寺ボウル・フロア内
+es: Bolera Nuevo Kichijoji, zona de pistas
+
+ja: 第１０レーン
+es: Pista 10
+
+ja: カウンター
+es: Recepción
+
+ja: アーケード街入口
+es: Entrada de la galería comercial
+
+ja: 新吉祥寺駅北口
+es: Estación de Nuevo Kichijoji, salida norte
+
+ja: ボウリング場内へ
+es: Entrar a la bolera
+
+ja: エレベーター
+es: Ascensor
+
+ja: 新高尾基地・ケイジ
+es: Base de Nuevo Takao, Jaula
+
+ja: 新高尾基地・会議室
+es: Base de Nuevo Takao, sala de reuniones
+
+ja: 新高尾基地・宿舎
+es: Base de Nuevo Takao, dormitorios
+
+ja: 参号機を調べる
+es: Examinar la Unidad 03
+
+ja: 足跡
+es: Pisadas
+
+ja: 加持の銃
+es: Pistola de Kaji
+
+ja: 薬莢
+es: Casquillo
+
+ja: 銃弾
+es: Bala
+
+ja: ネルフ本部・作戦管制室
+es: Cuartel General de NERV, centro de mando
+
+ja: 加持の菜園
+es: Huerto de Kaji
+
+ja: 廊下
+es: Pasillo
+
+ja: 監視モニター
+es: Monitores
+
+ja: 発令所
+es: Centro de mando
+
+ja: 司令執務室
+es: Despacho del comandante
+
+ja: ケイジ
+es: Jaula
+
+ja: 第四武州病院・廊下
+es: Cuarto Hospital Bushu, pasillo
+
+ja: 霊安室
+es: Morgue
+
+ja: ネルフ本部
+es: Cuartel General de NERV
+
+ja: １２：００
+es: 12:00
+
+ja: １８：００
+es: 18:00
+
+ja: ００：００
+es: 00:00
+
+ja: ０６：００
+es: 06:00
+
+ja: ゼーレ第九法廷
+es: SEELE, Noveno Tribunal
+
+ja: ゼーレ・第九法廷
+es: SEELE, Noveno Tribunal
+
+ja: アスカに話しかける
+es: Hablar con Asuka
+
+ja: レイに話しかける
+es: Hablar con Rei
+
+# Evidence and choices
+
+ja: 綾波レイ
+es: Rei Ayanami
+
+ja: 綾波レイの写真
+es: Foto de Rei Ayanami
+
+ja: 血まみれの制服
+es: Uniforme ensangrentado
+
+ja: ネルフ手帳
+es: Identificación de NERV
+
+ja: 捜査ファイル
+es: Expediente
+
+ja: ネルフシーバー
+es: Transceptor de NERV
+
+ja: ロンギヌスガン
+es: Pistola de Longinus
+
+ja: 大井サツキ
+es: Satsuki Ooi
+
+ja: 阿賀野カエデ
+es: Kaede Agano
+
+ja: 加古ナツコ
+es: Natsuko Kako
+
+ja: 工具
+es: Herramientas
+
+ja: 死徒の情報
+es: Información sobre el Ángel
+
+ja: 加古ナツコの幽霊
+es: El fantasma de Natsuko Kako
+
+ja: 綾波レイの現場写真
+es: Foto de Rei Ayanami en la escena del crimen
+
+ja: 最上アオイ
+es: Aoi Mogami
+
+ja: アオイの写真Ａ
+es: Foto A de Aoi
+
+ja: アオイの写真Ｂ
+es: Foto B de Aoi
+
+ja: 綾波レイの持ち物一式
+es: Pertenencias de Rei Ayanami
+
+ja: 第１の被害者　香椎ユキ
+es: Primera víctima: Yuki Kashii
+
+ja: 那智キョウコ殺害事件
+es: Asesinato de Kyoko Nachi
+
+ja: 那智キョウコ殺人事件
+es: Asesinato de Kyoko Nachi
+
+ja: キョウコ事件：現場の状況
+es: Caso Kyoko: escena del crimen
+
+ja: 香椎エリカ殺害事件
+es: Asesinato de Erika Kashii
+
+ja: 香椎エリカ殺人事件
+es: Asesinato de Erika Kashii
+
+ja: エリカ事件：現場の状況
+es: Caso Erika: escena del crimen
+
+ja: 薩摩ミミ殺害事件
+es: Asesinato de Mimi Satsuma
+
+ja: 薩摩ミミ殺人事件
+es: Asesinato de Mimi Satsuma
+
+ja: ミミ事件：現場の状況
+es: Caso Mimi: escena del crimen
+
+ja: 楽譜
+es: Partitura
+
+ja: データディスク
+es: Disco de datos
+
+ja: キーボード
+es: Teclado
+
+ja: 楽譜のコピー
+es: Copia de la partitura
+
+ja: ピアノ　再チェック
+es: Piano (segunda revisión)
+
+ja: 市街地の『塔』
+es: Las "torres" del centro
+
+ja: 国分寺ノリオ
+es: Norio Kokubunji
+
+ja: トウジたちの使ったベンチ
+es: Grupo de Toji: banco
+
+ja: トウジたちの名前
+es: Grupo de Toji: nombres
+
+ja: 青葉たちの使ったベンチ
+es: Grupo de Aoba: banco
+
+ja: 青葉たちのバッグ
+es: Grupo de Aoba: bolsos
+
+ja: 青葉たちの名前
+es: Grupo de Aoba: nombres
+
+ja: 受付ノートの情報
+es: Datos del registro de recepción
+
+ja: 第１０レーンでのボウリング
+es: Jugar a los bolos en la pista 10
+
+ja: エヴァ殺人事件：参号機
+es: Asesinatos de Evas: Unidad 03
+
+ja: エヴァ殺人事件：参号機のボディ
+es: Asesinatos de Evas: cuerpo de la Unidad 03
+
+ja: エヴァ殺人事件：四号機
+es: Asesinatos de Evas: Unidad 04
+
+ja: エヴァ殺人事件：四号機の死体
+es: Asesinatos de Evas: cadáver de la Unidad 04
+
+ja: エヴァ殺人事件：参号機のナイフ
+es: Asesinatos de Evas: cuchillo de la Unidad 03
+
+ja: エヴァ殺人事件：伍号機の死体
+es: Asesinatos de Evas: cadáver de la Unidad 05
+
+ja: トウジの夢
+es: El sueño de Toji
+
+ja: 第２の事件：六号機の死体
+es: Segundo caso: cadáver de la Unidad 06
+
+ja: 第２の事件：六号機の剣
+es: Segundo caso: espada de la Unidad 06
+
+ja: 第２の事件：伍号機の剣
+es: Segundo caso: espada de la Unidad 05
+
+ja: 第２の事件：七号機の死体
+es: Segundo caso: cadáver de la Unidad 07
+
+ja: 第２の事件：七号機の剣
+es: Segundo caso: espada de la Unidad 07
+
+ja: 第２の事件：八号機の死体
+es: Segundo caso: cadáver de la Unidad 08
+
+ja: 第２の事件：八号機の剣
+es: Segundo caso: espada de la Unidad 08
+
+ja: 第２の事件：伍号機の死体
+es: Segundo caso: cadáver de la Unidad 05
+
+ja: 参号機調査：口周りの拘束具
+es: Examen de la Unidad 03: placas de la boca
+
+ja: 参号機調査：ボディ
+es: Examen de la Unidad 03: cuerpo
+
+ja: 第３の事件：九号機の死体
+es: Tercer caso: cadáver de la Unidad 09
+
+ja: 第３の事件：十号機の死体
+es: Tercer caso: cadáver de la Unidad 10
+
+ja: 第３の事件：十号機の剣
+es: Tercer caso: espada de la Unidad 10
+
+ja: 第３の事件：十号機殺害の凶器
+es: Tercer caso: arma que mató a la Unidad 10
+
+ja: 第３の事件：参号機の傷
+es: Tercer caso: heridas de la Unidad 03
+
+ja: 参号機の右頬
+es: Mejilla derecha de la Unidad 03
+
+ja: スイカの種
+es: Semilla de sandía
+
+ja: 加持の遺品
+es: Pertenencias de Kaji
+
+ja: ケンスケが撮影した綾波レイ
+es: Foto de Rei Ayanami tomada por Kensuke
+
+ja: ケンスケの目撃証言
+es: Testimonio ocular de Kensuke
+
+ja: ピアノ
+es: Piano
+
+ja: はい
+es: Sí
+
+ja: いいえ
+es: No
+
+ja: ある
+es: Sí, algo más
+
+ja: ない
+es: No, eso es todo
+
+ja: 制服
+es: Uniforme
+
+ja: 下着
+es: Ropa interior
+
+ja: 右手
+es: Mano derecha
+
+ja: 左手
+es: Mano izquierda
+
+ja: ＃６
+es: #6
+
+ja: ＃７
+es: #7
+
+ja: ＃１３
+es: #13
+
+ja: ＃１４
+es: #14
+
+ja: ＃１５
+es: #15
+
+ja: ＃１６
+es: #16
+
+ja: ＃１７
+es: #17
+
+ja: ＃１（１章）
+es: #1 (cap. 1)
+
+ja: ＃２（１章）
+es: #2 (cap. 1)
+
+ja: ＃３（１章）
+es: #3 (cap. 1)
+
+ja: ＃４（１章）
+es: #4 (cap. 1)
+
+ja: ＃５（２章）
+es: #5 (cap. 2)
+
+ja: メガネ
+es: Gafas
+
+ja: バトル
+es: Batalla
+
+ja: その他
+es: Otra cosa
+
+ja: スイカ
+es: Sandía
+
+ja: 質問終了
+es: No tengo más preguntas
+
+ja: 次ページ
+es: Página siguiente
+
+ja: 前ページ
+es: Página anterior
+
+ja: バトル１
+es: Batalla 1
+
+ja: バトル２
+es: Batalla 2
+
+ja: バトル３
+es: Batalla 3
+
+ja: バトル４
+es: Batalla 4
+
+ja: バトル５
+es: Batalla 5
+
+ja: バトル６
+es: Batalla 6
+
+ja: バトル１０
+es: Batalla 10
+
+ja: バトル１１
+es: Batalla 11
+
+ja: バトル１２
+es: Batalla 12
+
+ja: バトル１５
+es: Batalla 15
+
+ja: 遺体周辺
+es: Alrededor del cuerpo
+
+ja: 加持の噂
+es: Rumores sobre Kaji
+
+ja: 壊れた壁
+es: Pared rota
+
+ja: もう十分
+es: Ya es suficiente
+
+ja: それ以外
+es: Otra cosa
+
+ja: 思わない
+es: No lo creo
+
+ja: 死徒だと思う
+es: Creo que es un Ángel
+
+ja: 周囲の地面
+es: El suelo de alrededor
+
+ja: 死徒の残骸
+es: Restos del Ángel
+
+ja: 店長が死徒
+es: El gerente es el Ángel
+
+ja: 意見を聞く
+es: Pedir opinión
+
+ja: 遺体の状況
+es: Estado del cuerpo
+
+ja: 室内の様子
+es: Estado de la sala
+
+ja: 日向マコト
+es: Makoto Hyuga
+
+ja: 葛城ミサト
+es: Misato Katsuragi
+
+ja: 赤木リツコ
+es: Ritsuko Akagi
+
+ja: 冬月コウゾウ
+es: Kozo Fuyutsuki
+
+ja: キール・ロレンツ
+es: Keel Lorenz
+
+ja: 留守番電話
+es: El buzón de voz
+
+ja: 室内を調べる
+es: Examinar la sala
+
+ja: それでも楽譜
+es: Sigo creyendo que es la partitura
+
+ja: それでもピアノ
+es: Sigo creyendo que es el piano
+
+ja: やっぱり別のもの
+es: No, es otra cosa
+
+ja: 楽譜を調べる
+es: Examinar la partitura
+
+ja: ピアノを調べる
+es: Examinar el piano
+
+ja: 楽譜が気になる
+es: Me intriga la partitura
+
+ja: ピアノが気になる
+es: Me intriga el piano
+
+ja: ミサトのこと
+es: Sobre Misato
+
+ja: 伍号機の死体
+es: Cadáver de la Unidad 05
+
+ja: その他の死体
+es: Los demás cadáveres
+
+ja: 加持の上半身
+es: Torso de Kaji
+
+ja: 加持の下半身
+es: Parte inferior del cuerpo de Kaji
+
+ja: アリバイ検証
+es: Verificar las coartadas
+
+ja: ボールが死徒
+es: La bola es el Ángel
+
+ja: ベンチを調べる
+es: Examinar el banco
+
+ja: 参号機は死徒だ
+es: La Unidad 03 es el Ángel
+
+ja: 死徒は参号機ではない
+es: El Ángel no es la Unidad 03
+
+ja: アドベンチャー
+es: Aventura
+
+ja: レーンを調べる
+es: Examinar la pista
+
+ja: レイに話を聞く
+es: Preguntarle a Rei
+
+ja: アスカに話を聞く
+es: Preguntarle a Asuka
+
+ja: ゲンドウの死体
+es: Cadáver de Gendo
+
+ja: 冬月のアリバイ
+es: La coartada de Fuyutsuki
+
+ja: 日向のアリバイ
+es: La coartada de Hyuga
+
+ja: リツコのアリバイ
+es: La coartada de Ritsuko
+
+ja: ゲンドウのアリバイ
+es: La coartada de Gendo
+
+ja: みんなのアリバイ
+es: Las coartadas de todos
+
+ja: 初号機のおしり
+es: El trasero de la Unidad 01
+
+ja: ＡＤＶはじめから
+es: Aventura desde el inicio
+
+ja: 最上アオイの情報
+es: Información sobre Aoi Mogami
+
+ja: 最上アオイの写真
+es: Fotos de Aoi Mogami
+
+ja: 加持が会った人物
+es: Las personas que Kaji vio
+
+ja: あいまいな３人の話
+es: Tres testimonios imprecisos
+
+ja: ピアノを破壊する
+es: Destruir el piano
+
+ja: もう少し話を聞く
+es: Escuchar un poco más
+
+ja: ボール棚を調べる
+es: Examinar el estante de bolas
+
+ja: 量産機の到着を待つ
+es: Esperar a las unidades de producción en serie
+
+ja: 受付ノートを調べる
+es: Examinar el registro de recepción
+
+ja: このスコアラーだよ
+es: Es este marcador
+
+ja: 第１０レーン全体だよ
+es: Es toda la pista 10
+
+ja: ファイルを確認する
+es: Consultar los archivos
+
+ja: バトル（対死徒戦）
+es: Batalla (contra un Ángel)
+
+ja: 死徒の死体を調べる
+es: Examinar el cadáver del Ángel
+
+ja: もう少し考えてみる
+es: Pensarlo un poco más
+
+ja: スコアラーを調べる
+es: Examinar el marcador
+
+ja: スコアラーを破壊する！
+es: ¡Destruir el marcador!
+
+ja: スコアラーに名前を入れてみる
+es: Escribir un nombre en el marcador
+
+ja: エヴァ零号機を調べる
+es: Examinar la Unidad 00
+
+ja: エヴァ初号機を調べる
+es: Examinar la Unidad 01
+
+ja: エヴァ弐号機を調べる
+es: Examinar la Unidad 02
+
+ja: レーンの内側を調べる
+es: Examinar el interior de la pista
+
+ja: 事件発生時の状況が知りたい
+es: ¿Cómo ocurrió el crimen?
+
+ja: アドベンチャー（第壱章序盤）
+es: Aventura (inicio del capítulo 1)
+
+ja: 参号機パイロットの話を聞きたい
+es: Quiero hablar con el piloto de la Unidad 03
+
+# What fighters say
+
+ja: ダメだ効いてない！
+es: ¡No sirve! ¡No le hace nada!
+
+ja: 殴ってもダメだ、別の方法でなんとかしないと！
+es: ¡A golpes no funciona! ¡Tengo que probar otra cosa!
+
+ja: レイ　実体化状態のデータをできるだけ採取して
+es: Rei, se materializó. Reúne todos los datos que puedas.
+
+ja: レイ　何か弱点のようなものは無い？
+es: Rei, ¿no tiene algún punto débil?
+
+ja: 逃げて
+es: Huye.
+
+ja: 危ないっ
+es: ¡Cuidado!
+
+ja: あっ・・・
+es: Ah...
+
+ja: えっ・・・
+es: ¿Eh...?
+
+ja: よし、効いてる！
+es: ¡Bien, funciona!
+
+ja: 今だ！　弐号機をつかまえて動きを封じないと！
+es: ¡Ahora! ¡Tengo que agarrar a la Unidad 02 e inmovilizarla!
+
+ja: まず弐号機の動きを何とかしないと・・・
+es: Primero tengo que frenar a la Unidad 02...
+
+ja: 零号機から離れすぎてる、一緒に行動しなきゃ
+es: Estoy muy lejos de la Unidad 00. ¡Tenemos que ir juntos!
+
+ja: バラバラに探すのは危険だ、すぐに合流しなきゃ
+es: Buscar por separado es peligroso. ¡Hay que reunirse ya!
+
+ja: 一人では死徒を倒せない、綾波と合流しないと
+es: Solo no puedo vencer al Ángel. ¡Tengo que ir con Ayanami!
+
+ja: うおぉぉぉぉぉぉッ！！
+es: ¡¡Uoooooooh!!
+
+ja: 行っけぇぇぇぇぇッ！！
+es: ¡¡Allá vaaaaaa!!
+
+ja: 食らえぇぇぇぇぇッ！！
+es: ¡¡Toma estoooooo!!
+
+ja: 当たれぇぇぇぇぇッ！！
+es: ¡¡Aciertaaaaaa!!
+
+ja: 必殺！　ポジトロンハンマー！！
+es: ¡Golpe final! ¡¡Martillo de Positrones!!
+
+ja: Ｌ２ボタン・Ｒ２ボタンで「触手をつかむ」ことができます
+es: Presiona L2 o R2 para agarrar los tentáculos.
+
+ja: メロディにのって流れてくる矢印に従い/「右スティック」でチェロを演奏します//演奏は方向さえあっていれば成功となり/グリーンの矢印は浅くオレンジの矢印は/深く倒すことで、より高評価となります
+es: Toca el chelo con el stick derecho, siguiendo/las flechas al ritmo de la melodía.//Basta con acertar la dirección. Para una mejor/nota, inclínalo poco en las flechas verdes/y a fondo en las naranjas.
+
+ja: やめて
+es: Basta.
+
+ja: 遊んでいる場合じゃないわ
+es: No es momento de jugar.
+
+ja: シンジ・・・
+es: Shinji...
+
+ja: ちょっとシンジ！
+es: ¡Oye, Shinji!
+
+ja: 碇くん！
+es: ¡Ikari!
+
+ja: シンジ！
+es: ¡Shinji!
+
+ja: シンジくん！
+es: ¡Shinji!
+
+ja: シンジくん！！！
+es: ¡¡Shinji!!
+
+ja: ビルに当てた音波では、障害物で干渉波が乱れて
+es: En un edificio, los obstáculos distorsionan las ondas
+
+ja: ちゃんと実体化させられない、位置を確認したら
+es: y el Ángel no se materializa bien. Cuando lo ubique,
+
+ja: 接近して、至近距離で音波を当てないとダメだ
+es: tengo que acercarme y darle con las ondas de cerca.
+
+# The program: menus, chapters, tunes, questions
+
+ja: はじめから
+es: Desde el inicio
+
+ja: 第零章
+es: Prólogo
+
+ja: 第壱章　『死徒、襲来』
+es: Capítulo 1: El ataque del Ángel
+
+ja: 第弐章　『音を奏でしもの』
+es: Capítulo 2: Una obra musical
+
+ja: 第参章　『明日か、来日』
+es: Capítulo 3: Asuka llega... ¿mañana?
+
+ja: 第四章　『静止した山の中で』
+es: Capítulo 4: En la montaña inmóvil
+
+ja: 第伍章　『法廷の中心でアイを叫んだけもの』
+es: Capítulo 5: La bestia que gritó "Yo" en el corazón del tribunal
+
+ja: 最終章　『渚』
+es: Capítulo final: Nagisa
+
+ja: サブタイトル
+es: Títulos de episodios
+
+ja: 残酷な天使のテーゼ
+es: La tesis de un ángel cruel
+
+ja: ａ Ｒａｙ Ｏｆ Ｌｉｇｈｔ
+es: A Ray of Light
+
+ja: 雨足、遠退いて
+es: La lluvia se aleja
+
+ja: ＤＥＣＩＳＩＶＥ　ＢＡＴＴＬＥ
+es: Decisive Battle
+
+ja: 予感
+es: Premonición
+
+ja: 予感　Ｖｅｒ２
+es: Premonición, ver. 2
+
+ja: Ｑｕｅｓｔｉｏｎｓ
+es: Questions
+
+ja: Ｄａｙ Ｂｙ Ｄａｙ
+es: Day by Day
+
+ja: Ｇｒｏｓｓ　Ｄａｒｋｎｅｓｓ
+es: Gross Darkness
+
+ja: 次回予告
+es: Avance del próximo episodio
+
+ja: Ｖｉｎｅｙａｒｄ
+es: Vineyard
+
+ja: オルゴール　残酷な天使のテーゼ
+es: Caja de música: La tesis de un ángel cruel
+
+ja: オルゴール　第九
+es: Caja de música: Himno a la alegría
+
+ja: オルゴール　Ｇ線上のアリア
+es: Caja de música: Aria en la cuerda de sol
+
+ja: Ｅｖｉｌ　Ａｔｔａｃｋ
+es: Evil Attack
+
+ja: ＧＯ ＡＨＥＡＤ！！
+es: Go Ahead!!
+
+ja: ＮＥＲＶ　ＷＡＲＫＳ
+es: NERV Works
+
+ja: 命潰えて
+es: Una vida se apaga
+
+ja: Ｌａｕｇｈｓ　ｔｈｅ　Ｆａｔｅ
+es: Laughs the Fate
+
+ja: ファンファーレ
+es: Fanfarria
+
+ja: 折れる意思
+es: Una voluntad que se quiebra
+
+ja: 湖面に映る青い月
+es: Luna azul sobre el lago
+
+ja: ＮＯ　ＦＩＬＥ
+es: SIN DATOS
+
+ja: ＢＲＯＫＥＮ　ＦＩＬＥ
+es: ARCHIVO DAÑADO
+
+ja: 更新日時
+es: Guardado
+
+ja: CGギャラリー
+es: Galería
+
+ja: 音楽鑑賞
+es: Música
+
+ja: 次の絵
+es: Siguiente imagen
+
+ja: 続き
+es: Más
+
+ja: 閉じる
+es: Cerrar
+
+ja: 戻る
+es: Volver
+
+ja: 移動
+es: Ir
+
+ja: 話す
+es: Hablar
+
+ja: 調べる
+es: Examinar
+
+ja: 会話
+es: Hablar
+
+ja: ファイル
+es: Archivos
+
+ja: 使う
+es: Usar
+
+ja: 最初から
+es: Al principio
+
+ja: 前へ
+es: Anterior
+
+ja: 次へ
+es: Siguiente
+
+ja: データ
+es: Datos
+
+ja: セーブ
+es: Guardar
+
+ja: ロード
+es: Cargar
+
+ja: データ削除
+es: Borrar
+
+ja: 戦闘
+es: Combate
+
+ja: 物語
+es: Historia
+
+ja: イベントをスキップしますか？
+es: ¿Omitir esta escena?
+
+ja: 戦闘をスキップしますか？
+es: ¿Omitir este combate?
+
+ja: コンティニューしますか？
+es: ¿Continuar?
+
+ja: タイトルに戻りますか？
+es: ¿Volver a la pantalla de título?
+
+ja: ここまでのデータをセーブしますか？
+es: ¿Guardar la partida hasta aquí?
+
+ja: セーブを行わずこのままゲームを続けますか？
+es: ¿Continuar sin guardar?
+
+ja: セーブ処理を終了します。\nよろしいですか？
+es: ¿Salir de la pantalla de guardado?
+
+ja: ＊にはすでにデータがあります。\n上書きしてもよろしいですか？
+es: ＊ ya contiene datos.\n¿Sobrescribirlos?
+
+ja: ＊のデータをロードします。\nよろしいですか？
+es: ¿Cargar ＊?
+
+ja: ＊のデータを削除します。\nよろしいですか？
+es: Se borrará ＊.\n¿Continuar?
+
+ja: データの書き込みと更新が\n完了しました。
+es: La partida se ha guardado.
+
+ja: データ＊の書き込みに失敗しました。
+es: No se pudo guardar ＊.
+
+ja: データ＊の読み込みに失敗しました。\nデータが壊れている可能性があります。
+es: No se pudo cargar ＊.\nLos datos podrían estar dañados.
+
+ja: データ＊の削除が完了しました。
+es: Se ha borrado ＊.
+
+ja: データ＊の削除に失敗しました。
+es: No se pudo borrar ＊.
+
+ja: ブラウザの保存容量が不足しています。
+es: El navegador se quedó sin espacio para guardar.
+
+ja: ブラウザの保存機能が使えません。
+es: El navegador no permite guardar partidas.
+
+ja: 戦闘に戻る
+es: Continuar
+
+ja: ゲームに戻る
+es: Volver al juego
+
+ja: オプション
+es: Opciones
+
+ja: ボタン確認
+es: Controles
+
+ja: タイトルに戻る
+es: Volver al título
+
+ja: 最後の選択肢に戻る
+es: Volver a la última elección
+
+ja: 戦闘をスキップ
+es: Omitir combate
+
+ja: スタッフロールをスキップ
+es: Omitir créditos
+
+ja: イベントをスキップ
+es: Omitir escena
+
+ja: 次の選択肢までスキップ
+es: Ir a la próxima elección
+
+ja: オートテキスト
+es: Texto auto
+
+ja: オートテキスト解除
+es: Quitar texto auto
+
+ja: 読み返しモード
+es: Historial de texto
+
+ja: 決定／テキストを進める
+es: Confirmar / Avanzar texto
+
+ja: キャンセル
+es: Cancelar
+
+ja: メニューを開く
+es: Abrir el menú
+
+ja: 表示中の台詞の音声を再生
+es: Volver a oír la frase
+
+ja: ウインドウを消す
+es: Ocultar la ventana
+
+ja: テキストスキップ
+es: Omitir texto
+
+ja: サブメニュー
+es: Menú de pausa
+
+ja: ボタン確認を開く／閉じる
+es: Ver / ocultar controles
+
+ja: アイテムを確認する
+es: Consultar un objeto
+
+ja: アイテム・コマンドの説明
+es: Ayuda de objetos y comandos
+
+ja: 移動（Shiftで歩く）
+es: Moverse (Shift: caminar)
+
+ja: パンチ／投げる
+es: Puñetazo / Lanzar
+
+ja: キック
+es: Patada
+
+ja: 防御／回避
+es: Defenderse / Esquivar
+
+ja: ジャンプ
+es: Saltar
+
+ja: つかむ
+es: Agarrar
+
+ja: ロックオン
+es: Fijar blanco
+
+ja: 目標の切り替え
+es: Cambiar de blanco
+
+ja: 必殺技
+es: Golpe especial
+
+ja: ポーズ
+es: Pausa
+
+ja: ボタン機能
+es: Controles
+
+ja: ボタン機能（戦闘）
+es: Controles (combate)
+
+ja: 効果音
+es: Efectos
+
+ja: BGM
+es: Música
+
+ja: アドベンチャーパート
+es: Aventura
+
+ja: アクションパート
+es: Acción
+
+ja: このアイテムを使用しますか？
+es: ¿Usar este objeto?
+
+ja: = 再生
+es: = Oír
+
+ja: = 停止
+es: = Parar
+
+ja: (C) GAINAX・カラー
+es: (C) GAINAX·khara
+
+ja: 書き出し
+es: Exportar
+
+ja: 読み込み
+es: Importar
+
+ja: 書き出すデータがありません。
+es: Aún no hay nada que exportar.
+
+ja: データをファイルに\n書き出しました。
+es: Las partidas se exportaron\na un archivo.
+
+ja: このファイルは読み込めません。\nデータが壊れている可能性があります。
+es: Este archivo no se puede importar.\nPodría estar dañado.
+
+ja: ファイルのデータを読み込みます。\n今のデータに上書きしてもよろしいですか？
+es: ¿Importar las partidas del archivo?\nSe sobrescribirán algunas partidas.
+
+ja: データの読み込みが\n完了しました。
+es: La importación ha terminado.
+
+ja: データを読み込めませんでした。
+es: No se pudieron importar las partidas.
+
+ja: 音量調節
+es: Volumen
+
+ja: 音量テスト
+es: Probar
+
+ja: 遅い
+es: Lenta
+
+ja: やや遅い
+es: Algo lenta
+
+ja: 普通
+es: Media
+
+ja: やや速い
+es: Algo rápida
+
+ja: 速い
+es: Rápida
+
+ja: 瞬時
+es: Máxima
+
+ja: なし
+es: No
+
+ja: 既読スキップ
+es: Leído
+
+ja: 全文スキップ
+es: Todo
+
+ja: フルスクリーン
+es: Pant. completa
+
+ja: ON
+es: Sí
+
+ja: OFF
+es: No
+
+ja: 言語
+es: Idioma
+
+ja: 英語のテキストを読み込めませんでした。\nサーバーを確認してください。
+es: No se pudo cargar el texto en inglés.\nComprueba que el servidor esté activo.
+
+ja: スペイン語のテキストを読み込めませんでした。\nサーバーを確認してください。
+es: No se pudo cargar el texto en español.\nComprueba que el servidor esté activo.
+
+ja: 文字表示速度
+es: Vel. del texto
+
+ja: メッセージスキップ
+es: Omitir texto
+
+ja: 振動/表示
+es: Pantalla
+
+ja: 初めて見る波形です……\n分析パターン青！！
+es: Nunca había visto una onda así...\nEl análisis indica... ¡Patrón azul!
+
+ja: で投球フォーム
+es: Tomar posición
+
+ja: で投球
+es: Lanzar
+
+ja: 左右で方向調整
+es: Apuntar izq. / der.
+
+ja: (C) GAINAX・カラー (C) BROCCOLI
+es: (C) GAINAX / khara (C) BROCCOLI
+
+ja: スタッフロール
+es: Créditos
+
+# Quick save, hints and the flowchart
+
+ja: クイックセーブ
+es: Guardado rápido
+
+ja: クイックロード
+es: Carga rápida
+
+ja: クイックセーブしました
+es: Guardado rápido completado
+
+ja: クイックセーブがありません
+es: Aún no hay guardado rápido
+
+ja: クイックセーブを読み込めません
+es: No se puede cargar el guardado rápido
+
+ja: クイックセーブをロードしますか？
+es: ¿Cargar el guardado rápido?
+
+ja: ここではセーブできません
+es: Aquí no se puede guardar
+
+ja: セーブできませんでした
+es: No se pudo guardar
+
+ja: ヒント
+es: Pista
+
+ja: 考えています……
+es: Pensando...
+
+ja: ヒントは見つかりませんでした
+es: No se encontró ninguna pista
+
+ja: このまま読み進めてください
+es: Solo sigue leyendo
+
+ja: この先はゲームオーバーです
+es: Este camino lleva al GAME OVER
+
+ja: 前の場面に戻ってください
+es: Vuelve a una escena anterior
+
+ja: 左上
+es: arriba a la izquierda
+
+ja: 上
+es: arriba
+
+ja: 右上
+es: arriba a la derecha
+
+ja: 左
+es: a la izquierda
+
+ja: 中央
+es: en el centro
+
+ja: 右
+es: a la derecha
+
+ja: 左下
+es: abajo a la izquierda
+
+ja: 下
+es: abajo
+
+ja: 右下
+es: abajo a la derecha
+
+ja: フローチャート
+es: Diagrama
+
+ja: ここからやり直しますか？
+es: ¿Volver a este punto?
+
+ja: この場面には戻れません
+es: No se puede volver a este punto
+
+ja: （ゲームオーバー）
+es: (GAME OVER)
+
+ja: ボタン機能（その他）
+es: Controles (más)
+
+ja: セーブの書き出し／読み込み
+es: Exportar / importar partidas
+
+ja: ほか
+es: Más
+
+ja: 証言
+es: Testimonio
+
+ja: Space
+es: Espacio
+
+ja: 右クリック
+es: Clic derecho
+
+ja: キャンセル／ポーズ
+es: Cancelar / Pausa
+
+ja: ホイール↑
+es: Rueda arriba
+
+ja: 下スワイプ
+es: Deslizar abajo
+
+ja: 長押し
+es: Mantener
+
+ja: 早送り／戻る
+es: Avance rápido / Volver
+
+ja: 章のはじめ
+es: Inicio del capítulo
+
+ja: 捜査
+es: Investigación
+
+ja: 綾波レイを救え
+es: Salva a Rei Ayanami
+
+ja: 初号機の初陣
+es: Primer combate de la Unidad 01
+
+ja: チェロと音の死徒
+es: El chelo y el Ángel del sonido
+
+ja: 見えない死徒　１
+es: El Ángel invisible (1)
+
+ja: 見えない死徒　２
+es: El Ángel invisible (2)
+
+ja: 市街地のボウリング
+es: Bolos en la ciudad
+
+ja: 弐号機のもとへ
+es: Llega a la Unidad 02
+
+ja: 最後の投球
+es: El último lanzamiento
+
+ja: 弐号機を止めろ
+es: Detén a la Unidad 02
+
+ja: ボールの死徒
+es: El Ángel de la bola
+
+ja: ペンペンを捕まえろ
+es: Atrapa a Penpen
+
+ja: ＬＣＬの中のカヲル
+es: Kaworu en el LCL
+
+ja: 葛城博士との戦い
+es: Contra el doctor Katsuragi
+
+ja: 乙号機　１
+es: El Tipo B (1)
+
+ja: 乙号機　２
+es: El Tipo B (2)
+
+ja: 審議　証拠１
+es: Juicio: prueba 1
+
+ja: 審議　証拠２
+es: Juicio: prueba 2
+
+ja: 審議　証拠３
+es: Juicio: prueba 3
+
+ja: 審議　証拠４
+es: Juicio: prueba 4
+
+ja: 審議　証拠５
+es: Juicio: prueba 5
+
+ja: 審議　証拠６
+es: Juicio: prueba 6
+
+ja: 彼女は死徒か
+es: ¿Es ella un Ángel?
+
+ja: 気になるもの
+es: ¿Qué te intriga?
+
+ja: 本当に楽譜か
+es: ¿De verdad la partitura?
+
+ja: 楽譜の証拠１
+es: La partitura: prueba 1
+
+ja: 楽譜の証拠２
+es: La partitura: prueba 2
+
+ja: 本当にピアノか
+es: ¿De verdad el piano?
+
+ja: ピアノの証拠１
+es: El piano: prueba 1
+
+ja: ピアノの証拠２
+es: El piano: prueba 2
+
+ja: ピアノをどうする
+es: ¿Qué hacer con el piano?
+
+ja: ピアノではない証拠
+es: ¿Por qué no el piano?
+
+ja: 楽譜ではない証拠
+es: ¿Por qué no la partitura?
+
+ja: 死徒の正体
+es: ¿Qué es el Ángel?
+
+ja: 死徒はどこに
+es: ¿Dónde está el Ángel?
+
+ja: ボールではない証拠１
+es: Descartar las bolas: prueba 1
+
+ja: ボールではない証拠２
+es: Descartar las bolas: prueba 2
+
+ja: スコアラーの証拠
+es: ¿Por qué el marcador?
+
+ja: 証明する方法
+es: Cómo demostrarlo
+
+ja: 真犯人の手がかり
+es: Pista sobre el culpable
+
+ja: もう一つの手がかり
+es: Una pista más
+
+ja: 残る疑問
+es: Lo que no encaja
+
+ja: 事件のあと
+es: Después del caso
+
+ja: 参号機は死徒か
+es: ¿Es la Unidad 03 el Ángel?
+
+ja: 決定的な証拠
+es: La prueba decisiva
+
+ja: 無実の根拠
+es: Pruebas de inocencia
+
+ja: 証人は誰か
+es: ¿Quién es el testigo?
+
+ja: 死徒は誰か
+es: ¿Quién es el Ángel?
+
+ja: 真犯人は誰か
+es: ¿Quién es el verdadero culpable?
+
+ja: コントローラー
+es: Control
+
+ja: コントローラー（戦闘）
+es: Control (combate)
+
+ja: コントローラー（その他）
+es: Control (más)
+
+ja: パッド
+es: Control
+
+ja: 初期設定
+es: Restablecer
+
+ja: 行を選んでから、新しいボタンを押してください
+es: Elige una acción y presiona el nuevo botón
+
+ja: コントローラーのボタンを押してください
+es: Presiona un botón del control
+
+ja: そのボタンは必要です。他のボタンを押してください
+es: Ese botón es necesario. Elige otro
+
+# What was cut, in EXTRA
+
+ja: 没コンテンツ
+es: Contenido eliminado
+
+ja: 試作の戦闘
+es: Prototipos de combate
+
+ja: 体験版のエンディング
+es: Final de la demo
+
+ja: ゲームショウ体験版の最後の会話です。\n音声は収録されていません。
+es: Así terminaba la demo de la feria de juegos.\nNo tiene voces grabadas.
+
+ja: 巨大なピンの前で
+es: Ante los bolos gigantes
+
+ja: 巨大なピンを見上げるシンジ、アスカ、レイ。\n本編でもギャラリーでも表示されないＣＧです。
+es: Shinji, Asuka y Rei miran los bolos gigantes.\nEsta imagen no aparece en la historia ni en la galería.
+
+ja: 発令所のモニター
+es: El monitor del centro de mando
+
+ja: 発令所のモニターに映った場面が３枚。\n本編でもギャラリーでも表示されないＣＧです。
+es: Tres escenas en el monitor del centro de mando.\nNo aparecen en la historia ni en la galería.
+
+ja: シンジのボウリング
+es: Shinji juega a los bolos
+
+ja: 初号機の代わりにシンジが立っています。ボールは持てますが、\n投げる動作がディスクにないので、勝てません。\nポーズメニューから戻ってください。
+es: Shinji sustituye a la Unidad 01. Puede tomar la bola,\npero falta la animación del lanzamiento y es imposible\nganar. Sal desde el menú de pausa.
+
+ja: ピンを破壊せよ
+es: Destruye los bolos
+
+ja: 初号機と弐号機が巨大なピンに立ち向かいます。\nピンに一撃を当てれば、それで終わりです。\nスクリプトには「９／１８カット」とメモがあります。
+es: Las Unidades 01 y 02 contra los bolos gigantes.\nEl combate termina en cuanto golpeas uno.\nUna nota en el guion dice "eliminado el 18/9".
+
+ja: セントラルドグマへ
+es: Hacia el Dogma Central
+
+ja: ドグマへ降りる場面になるはずでした。\n今は仮の相手として、動かない初号機がいるだけです。
+es: Iba a ser la escena del descenso al Dogma.\nPor ahora solo hay un rival provisional:\nuna Unidad 01 que no se mueve.
+
+ja: 弐号機と零号機
+es: Las Unidades 02 y 00
+
+ja: 相手は二体とも、まだ仮の初号機のままです。\n体力は三体で一つなので、攻撃すると自分の体力も減ります。
+es: Los dos rivales todavía son copias de la Unidad 01.\nLos tres comparten una sola barra de vida,\nasí que al atacar también pierdes vida.
+
+ja: ＥＸＴＲＡに戻る
+es: Volver a EXTRA
+
+ja: ＥＸＴＲＡに戻りますか？
+es: ¿Volver a EXTRA?
+
+ja: 参号機の抜歯
+es: La muela de la Unidad 03
+
+ja: 削除された会話
+es: Diálogos eliminados
+
+ja: 見られない場面
+es: Escenas inaccesibles
+
+ja: 使われなかった場所
+es: Lugares sin usar
+
+ja: 使われなかった絵
+es: Imágenes sin usar
+
+ja: 手に入らない証拠
+es: Pruebas inaccesibles
+
+ja: 使われなかった音声
+es: Voces sin usar
+
+ja: 綾波さん、ありがとう
+es: Gracias, Ayanami
+
+ja: 病院でシンジがレイに謝り、礼を言う会話です。\nスクリプトに「削除しました」とあります。音声つき。
+es: En el hospital, Shinji le pide perdón a Rei y le da\nlas gracias. Una nota en el guion dice "eliminado".\nCon voces.
+
+ja: ミサトがシンジに渡すはずだった、身を守るための銃。\n「使ってないのでカット」とメモがあります。音声つき。
+es: Misato iba a darle a Shinji una pistola para defenderse.\nUna nota dice "no se usa, así que se corta". Con voces.
+
+ja: 街の地図
+es: Un mapa de la ciudad
+
+ja: ケンスケにすすめられて、シンジは地図を買いに行きます。\nでも、本屋では売り切れでした。音声つき。
+es: Por consejo de Kensuke, Shinji va a comprar un mapa,\npero en la librería está agotado. Con voces.
+
+ja: 本編の３Ｄイベントの初期版です。歯を抜くくだりの\n音声つきの会話６つは、本編にありません。\nディスクにないＣＧがあり、その間は画面が黒くなります。
+es: Escena 3D preliminar con seis frases sobre la extracción\nde la muela que se grabaron y luego se eliminaron.\nLa pantalla queda negra cuando falta una imagen.
+
+ja: エヴァの中の二人
+es: Dos dentro del Eva
+
+ja: トウジとケンスケが初号機に乗る場面の初期版です。\n本編にない音声つきのセリフがあります。\nＣＧはディスクになく、画面はほとんど黒いままです。
+es: Primera versión de la escena en que Toji y Kensuke suben\na la Unidad 01. Tiene líneas con voz que no están en el\njuego. Sin sus imágenes, casi todo se ve en negro.
+
+ja: 削除されたセリフ集
+es: Líneas eliminadas
+
+ja: 収録後に削除されたセリフ１２個を、章の順に流します。\nもとの場面の絵がないものは、黒い画面で流れます。
+es: Doce líneas que se grabaron y luego se eliminaron, en el\norden de los capítulos. Las que no tienen imagen\nse oyen con la pantalla en negro.
+
+ja: 副司令と話す
+es: Hablar con el subcomandante
+
+ja: 冬月がシンジに、ゲンドウに敵が多かった理由を語ります。\nこの時点で発令所へ行く道がなく、本編では見られません。\n音声は収録されていません。
+es: Fuyutsuki le cuenta a Shinji por qué Gendo tenía tantos\nenemigos. En ese punto no hay modo de ir al centro de\nmando, así que no se ve en el juego. Sin voces.
+
+ja: 病院の廊下で
+es: En el pasillo del hospital
+
+ja: 「父さんを殺したのは、僕かもしれない」\nこの時点で病院へ戻る道がなく、本編では見られません。\n音声は収録されていません。
+es: "Tal vez fui yo quien mató a mi padre".\nEn ese punto no hay modo de volver al hospital,\nasí que no se ve en el juego. Sin voces.
+
+ja: ボウリング失敗
+es: Falla el último lanzamiento
+
+ja: 巨大なピンを倒せなかったときの会話です。音声つき、絵なし。\n本編では失敗するとゲームオーバーになるので、\nここへは来られません。
+es: Lo que dicen si no caen los bolos gigantes. Con voces,\nsin imagen. En el juego, fallar lleva al GAME OVER,\nasí que nunca se llega aquí.
+
+ja: カメラのリハーサル
+es: Ensayo de cámara
+
+ja: オープニングのカメラワークを、３Ｄの街で試したものです。\nセリフも音もありません。
+es: Prueba de los movimientos de cámara de la introducción\nen la ciudad 3D. No tiene diálogos ni sonido.
+
+ja: 屋上（第１話）
+es: Azotea de la escuela (cap. 1)
+
+ja: 第１話の校舎の屋上。背景の絵はディスクにありません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で１２段階。音声は収録されていません。
+es: Su fondo no está en el disco. Cada vez que sales con\n"Ir", vuelve a empezar en la siguiente etapa de la\nhistoria. Son 12 en total. Sin voces.
+
+ja: 第２話の職員室。背景の絵は指定されていません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
+es: Capítulo 2. No tiene fondo asignado. Cada vez que sales\ncon "Ir", vuelve a empezar en la siguiente etapa de la\nhistoria. Son 6 en total. Sin voces.
+
+ja: 屋上（第２話）
+es: Azotea de la escuela (cap. 2)
+
+ja: 第２話の校舎の屋上。背景の絵はディスクにありません。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
+es: Su fondo no está en el disco. Cada vez que sales con\n"Ir", vuelve a empezar en la siguiente etapa de la\nhistoria. Son 6 en total. Sin voces.
+
+ja: 第２話の美術室。この場所には背景の絵があります。\n「移動」で出るたびに、話の次の段階でもう一度始まります。\n全部で６段階。音声は収録されていません。
+es: Capítulo 2. Este lugar sí tiene fondo. Cada vez que sales\ncon "Ir", vuelve a empezar en la siguiente etapa de la\nhistoria. Son 6 en total. Sin voces.
+
+ja: 街の通り
+es: Calle de la ciudad
+
+ja: 第３話の通り。「セリフ追加待ち」のままの所があり、\n背景の絵もありません。「移動」で次の段階に進みます。\n全部で５段階。音声は収録されていません。
+es: Capítulo 3. En partes aún dice "faltan diálogos" y no\ntiene fondo. Con "Ir" se pasa a la siguiente etapa.\nSon 5 en total. Sin voces.
+
+ja: 駅の南口
+es: Salida sur de la estación
+
+ja: 第３話の駅の南口。「セリフ追加待ち」のままの所があり、\n背景の絵もありません。「移動」で次の段階に進みます。\n全部で５段階。音声は収録されていません。
+es: Capítulo 3. En partes aún dice "faltan diálogos" y no\ntiene fondo. Con "Ir" se pasa a la siguiente etapa.\nSon 5 en total. Sin voces.
+
+ja: 背景
+es: Fondos
+
+ja: どの場面でも使われない背景が１４枚。\n夜の街、夜の学校、碇司令の部屋、ボウリング場など。
+es: Catorce fondos que no usa ninguna escena: la ciudad y la\nescuela de noche, el despacho de Gendo, una bolera...
+
+ja: 立ち絵
+es: Retratos
+
+ja: どの場面でも使われない立ち絵が１８枚。\nシンジ、レイ、アスカ、カヲルなどの別の表情やポーズです。
+es: Dieciocho retratos que no usa ninguna escena: otros gestos\ny poses de Shinji, Rei, Asuka, Kaworu y más.
+
+ja: 時刻と字幕のカード
+es: Carteles de hora y título
+
+ja: どの場面でも表示されない字幕のカードが６枚。
+es: Seis carteles con horas o títulos que no se usaron.
+
+ja: 失われたカード
+es: Carteles perdidos
+
+ja: 小さな見本だけが残っているカードが１５枚。\n元の大きさの絵は、もうディスクにありません。
+es: Quince carteles de los que solo quedan miniaturas.\nLas imágenes completas ya no están en el disco.
+
+ja: 初期のタイトルロゴ
+es: Primer logo del título
+
+ja: 使われなかったタイトルロゴです。
+es: Un logo del título que no se usó.
+
+ja: 証拠の絵
+es: Imágenes de pruebas
+
+ja: どの証拠にも使われない絵が２枚。\n「ＤＡＴＡ」と書かれた端末と、血の中の白い体です。
+es: Dos imágenes sin usar. En una se ve un dispositivo\nportátil que dice "DATA" y en la otra, un cuerpo\nblanco en un charco de sangre.
+
+ja: 証拠：キール
+es: Prueba: Keel
+
+ja: 証拠：リツコ
+es: Prueba: Ritsuko
+
+ja: 名前も説明も絵も完成していますが、\n本編では手に入りません。
+es: Tiene nombre, descripción e imagen terminados,\npero no se obtiene en el juego.
+
+ja: どこからも呼ばれない音声です。\n選ぶたびに、次の一つが流れます。
+es: Grabaciones que no se usaron en el juego.\nCada vez que eliges esta opción, suena la siguiente.
+
+ja: どこからも呼ばれない音声です。誰の声かは、\nディスクのどこにも書かれていません。
+es: Grabaciones que no se usaron en el juego.\nEl disco no indica de quién es la voz.
+
+ja: ？？？（onb）
+es: ??? (onb)
+
+ja: ？？？（ona）
+es: ??? (ona)
+
+ja: ？？？（tam）
+es: ??? (tam)
+
+ja: ？？？（tei）
+es: ??? (tei)
+
+ja: どこからも呼ばれない、ほかの音声です。\nガヤ、ネルフの職員、ナレーションなど。
+es: Otras grabaciones sin usar, como el ruido de la\nmultitud, las voces del personal de NERV y la narración.
+
+ja: ほかの声
+es: Otras voces

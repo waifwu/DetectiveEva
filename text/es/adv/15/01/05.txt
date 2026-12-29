@@ -1,0 +1,79 @@
+@153 アスカ
+ja: 聞いた？　ミサトのパパが犯人だって！
+es: ¿Te enteraste? ¡Dicen que el culpable es el papá de Misato!
+
+@227 シンジ
+ja: うん、知ってるよ。父さんは？
+es: Sí, lo sé. ¿Y mi padre?
+
+@296 レイ
+ja: 霊安室よ
+es: En la morgue.
+
+@351 シンジ
+ja: 会ってくるよ……
+es: Voy a verlo...
+
+@392 レイ
+ja: 碇君、大丈夫？
+es: Ikari, ¿estás bien?
+
+@433 アスカ
+ja: ……一緒に行ってあげてもいいわよ？
+es: ...Si quieres, puedo acompañarte.
+
+@484 シンジ
+ja: ううん……２人にして欲しいんだ……
+es: No... Quiero que nos dejen a solas...
+
+@914 コマンドシンジ
+ja: （何かを話せる雰囲気じゃない）
+es: (No hay ambiente para hablar de nada.)
+
+@947 シンジ
+ja: （それ以上に、僕が口を開きたくない）
+es: (Y sobre todo, yo no quiero abrir la boca.)
+
+@1074 シンジ
+ja: …………
+es: ...
+
+@1121 アスカ
+ja: な、何よ……何か言いなさいよ
+es: ¿Q-qué...? Di algo, ¿quieres?
+
+@1178 シンジ
+ja: 父さんを殺したのは、僕かもしれない
+es: Quizá fui yo quien mató a mi padre.
+
+@1237 レイ
+ja: えっ？
+es: ¿Qué?
+
+@1308 アスカ
+ja: あっ、ちょっ、待ちなさいよ！
+es: ¡Ah! ¡O-oye, espera!
+
+@1407 シンジ
+ja: 確かめるんだ。エヴァに乗って……
+es: Voy a comprobarlo. Subiré al Eva...
+
+@1483
+ja: 会話
+es: Hablar
+
+@1612 シンジ
+ja: （調べる……？）
+es: (¿Examinar...?)
+
+@1638 シンジ
+ja: （何をしようって言うんだ、僕は……）
+es: (¿Qué se supone que estoy haciendo...?)
+
+@1744 シンジ
+ja: （院内は、耳が痛くなりそうなくらい静かだ）
+es: (El hospital está tan silencioso que casi me duelen los oídos.)
+
+@1807
+ja: 調べる
+es: Examinar

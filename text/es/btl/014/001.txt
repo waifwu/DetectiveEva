@@ -1,0 +1,11 @@
+@68 [radio]
+ja: 警戒心が強いなぁ・・・
+es: Es muy desconfiado...
+
+@99 [radio]
+ja: 油断してるときに背後からそっと近づいて
+es: Cuando se descuide, me acercaré sin ruido por detrás
+
+@138 [radio]
+ja: 飛びかかってみよう
+es: e intentaré saltarle encima.

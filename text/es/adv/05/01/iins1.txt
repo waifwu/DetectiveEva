@@ -1,0 +1,7 @@
+@136 日向
+ja: 死徒の反応、消失しました
+es: La señal del Ángel desapareció.
+
+@198 ミサト
+ja: 消えた……？　まさか、また人間に化けたっていうの？
+es: ¿Desapareció...? ¿No me digas que otra vez tomó forma humana?

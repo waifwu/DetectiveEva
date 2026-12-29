@@ -1,0 +1,39 @@
+@1077 [subtitle]
+ja: うわぁぁぁぁぁぁッ！！
+es: ¡¡Uaaaaaaah!!
+
+@1312 [subtitle]
+ja: シンジ君！！
+es: ¡¡Shinji!!
+
+@1455 [subtitle]
+ja: エントリープラグ射出！！
+es: ¡Eyecten el Entry Plug!
+
+@1531 [subtitle]
+ja: 初号機、応答ありません！
+es: ¡La Unidad 01 no responde!
+
+@1956 [subtitle]
+ja: あれは……！？
+es: ¡¿Qué es eso...?!
+
+@2485 [subtitle]
+ja: 死の遣いよ、汝には冥府が相応しい
+es: Mensajero de la muerte, tu lugar está en el inframundo.
+
+@3989 [subtitle]
+ja: ハァハァハァハァハァ……
+es: Ah... ah... ah... ah...
+
+@4119 [subtitle]
+ja: どうして……
+es: ¿Por qué...?
+
+@4304 [subtitle]
+ja: どうしてこんな奴らと戦わなくちゃいけないんだよ
+es: ¿Por qué tengo que luchar contra cosas así?
+
+@4355 [subtitle]
+ja: 誰かを……犠牲にしてまで……
+es: Hasta el punto... de sacrificar a alguien...

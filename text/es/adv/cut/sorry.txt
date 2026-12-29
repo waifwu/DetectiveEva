@@ -1,0 +1,43 @@
+@128 レイ
+ja: 碇君……どうしたの？
+es: Ikari... ¿Qué te pasa?
+
+@185 シンジ
+ja: あ、あの……さっきはごめん
+es: E-este... Perdón por lo de antes.
+
+@229 レイ
+ja: 何が？
+es: ¿Por qué?
+
+@264 シンジ
+ja: 僕が作戦を無視したから、綾波さんは……
+es: Yo ignoré el plan, y por eso tú...
+
+@330 レイ
+ja: 大したことなかったから
+es: No fue nada grave.
+
+@389 シンジ
+ja: よかった……それと……ありがとう
+es: Qué bueno... Y además... gracias.
+
+@452 レイ
+ja: えっ？
+es: ¿Qué?
+
+@502 シンジ
+ja: 綾波さんがかばってくれなかったら、僕もあいつらも……
+es: Si no nos hubieras protegido, ellos y yo...
+
+@559 レイ
+ja: ……初号機がいないと、音叉攻撃ができなくなるから
+es: ...Sin la Unidad 01 no se puede hacer el ataque con diapasones.
+
+@630 シンジ
+ja: そ、そうだよね……ごめん
+es: S-sí, claro... Perdón.
+
+@673 レイ
+ja: 話はそれだけ？
+es: ¿Eso es todo?

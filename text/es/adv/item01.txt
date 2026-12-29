@@ -1,0 +1,311 @@
+@236 [evidence]
+ja: 死徒に襲われたシンジを助けた女の子。/死徒との戦いで負傷し、病院へ搬送された。/しかし、その後に新吉祥寺の街で目撃。/クラスメイトからも確認が取れている。
+es: La chica que salvó a Shinji del ataque de un/Ángel. Herida en el combate, la llevaron al/hospital, pero después la vieron por las calles/de Nuevo Kichijoji. Sus compañeros de clase/también lo confirman.
+
+@377 [evidence]
+ja: 相田ケンスケからもらった綾波レイの写真。/聞きこみ捜査に使えそうだ。
+es: Foto de Rei Ayanami que nos dio Kensuke Aida./Puede servir para preguntar por ella.
+
+@475 [evidence]
+ja: 第壱中学校指定の制服。/血まみれでボロボロになってしまっている。
+es: Uniforme de la Primera Escuela Secundaria./Está cubierto de sangre y hecho jirones.
+
+@569 [evidence]
+ja: ネルフの捜査官であることを証明する手帳。/ネルフのマークが大きく描かれている。
+es: Demuestra que su portador es investigador de/NERV. Lleva el emblema de NERV en grande.
+
+@672 [evidence]
+ja: 情報を記録しておける電子ファイル。/捜査でつかんだ情報は、全てここに記録/されていく。
+es: Archivo electrónico para guardar información./Todo lo que se descubra en la investigación/queda registrado aquí.
+
+@781 [evidence]
+ja: 時計型の高性能トランシーバー。/ネルフ本部と連絡を取り合うことができる。/死徒を探知するレーダーも搭載する優れもの。
+es: Transceptor de alto rendimiento en forma de/reloj. Permite comunicarse con el cuartel/general de NERV. Una joya: hasta lleva un/radar que detecta Ángeles.
+
+@900 [evidence]
+ja: ロンギヌスガンについての詳細説明
+es: Descripción detallada de la Pistola de Longinus.
+
+@958 [evidence]
+ja: 大井サツキ（２３）Ｂ型　外国語担当教員。/ネルフでは、ＭＡＧＩシステム/カスパーの担当オペレーター。/音楽室前に隠れているところを発見。/
+es: Satsuki Ooi (23), grupo sanguíneo B./Profesora de lenguas extranjeras./En NERV opera Casper, del sistema MAGI./La hallaron escondida frente al aula de música.
+
+@1070 [evidence]
+ja: 阿賀野カエデ（２２）Ａ型。家庭科担当教員。/ネルフでは、ＭＡＧＩシステム/バルタザールの担当オペレーター。/生徒玄関に隠れているところを発見。
+es: Kaede Agano (22), grupo sanguíneo A./Profesora de economía doméstica./En NERV opera Balthasar, del sistema MAGI./La hallaron escondida en la entrada de alumnos.
+
+@1183 [evidence]
+ja: 被害者：加古ナツコ（１４）。２年Ｂ組/心臓をひと突きされ即死。
+es: Víctima: Natsuko Kako (14), clase 2-B./Murió al instante de una estocada al corazón.
+
+@1231 [evidence]
+ja: /血液は死徒に吸い尽くされている。
+es: /El Ángel le chupó toda la sangre.
+
+@1266 [evidence]
+ja: /体から綾波レイの指紋が検出された。
+es: /Se hallaron huellas de Rei Ayanami en el cuerpo.
+
+@1302 [evidence]
+ja: /被害者は日焼けした肌の持ち主だった。
+es: /La víctima tenía la piel bronceada.
+
+@1339 [evidence]
+ja: /死体の左手に腕時計着用の日焼け跡がある。
+es: /En la muñeca izquierda se distingue la marca/del reloj en la piel bronceada.
+
+@1423 [evidence]
+ja: 職員室から勝手に借りた工具一式。/ドライバーやレンチが入っている。/これを駆使すれば鍵くらい開けられそうだ。
+es: Herramientas tomadas sin permiso de la sala de/profesores: destornilladores, llaves inglesas.../Con esto se podría abrir hasta una cerradura.
+
+@1516 [evidence]
+ja: 死徒は人間のＤＮＡをコピーし、/体内で再生することで、/完璧なクローンとなることが可能。
+es: Los Ángeles copian el ADN humano y lo/reproducen dentro de su cuerpo. Así pueden/convertirse en clones perfectos.
+
+@1634 [evidence]
+ja: 北斗マリモ、３時２５分頃/ナツコの幽霊を目撃。/
+es: Marimo Hokuto vio al fantasma de Natsuko/hacia las 15:25./
+
+@1677 [evidence]
+ja: 大垣ナガラ、３時３３分/ナツコの幽霊を目撃。
+es: Nagara Ogaki vio al fantasma de Natsuko/a las 15:33.
+
+@1753 [evidence]
+ja: 綾波レイが犯行を犯した現場を捉えた写真。/服には血液が付着しているが、破けている/部分は見られない。
+es: Foto de Rei Ayanami en la escena del crimen./Su ropa está manchada de sangre, pero no/se ven desgarros.
+
+@1848 [evidence]
+ja: メルキオール担当のオペレーター。/死徒に襲われ負傷してしまう。/
+es: Operadora a cargo de Melchior./El Ángel la atacó y la hirió./
+
+@1896 [evidence]
+ja: 昔、失明寸前の大事故に遭い、/それが原因で視力が低下してしまった。/コンタクトも着用できない。
+es: Hace años sufrió un grave accidente que casi la/deja ciega, y desde entonces ve mal./Tampoco puede usar lentes de contacto.
+
+@1991 [evidence]
+ja: メガネ着用のアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ３：３７。/理科室から外をうかがっている/様子を激写した、とのこと。/片隅に小さく、肌の白い加古ナツコが/写っている。これは確実な証拠となるだろう。
+es: Foto de Aoi con las gafas puestas./Fecha y hora: 3 de abril, 15:37./Al parecer, la fotografiaron mientras miraba/hacia fuera del laboratorio de ciencias./En una esquina se distingue a Natsuko Kako,/con la piel pálida. Debería servir de prueba.
+
+@2145 [evidence]
+ja: メガネをかけてないアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ５：０２。/話によれば、眼鏡をかけずに/本を読んでいたらしい……。
+es: Foto de Aoi sin las gafas./Fecha y hora: 3 de abril, 17:02./Al parecer, estaba leyendo un libro/sin ellas...
+
+@2261 [evidence]
+ja: カバンの中には学用品の他/血で汚れてしまった制服や/下着などが入っている/色々な意味で、精神的に不衛生だ……。
+es: Además de útiles escolares, hay un uniforme/y ropa interior manchados de sangre en el/bolso. Esto no puede ser bueno para mi salud/mental...
+
+@2349 [evidence]
+ja: １年Ａ組　香椎ユキ（１３）。/死徒が最初に擬態した人物。/綾波レイが死徒に襲われた彼女を/確認している。ネルフの隊員である姉がいる。
+es: Yuki Kashii (13), clase 1-A./La primera persona cuya forma adoptó el Ángel./Rei Ayanami vio cómo el Ángel la atacaba./Su hermana mayor es agente de NERV.
+
+@2466 [evidence]
+ja: 事件の概要：/理科の教師、那智キョウコ（２９）が、/音楽室にて何者かによって殺害された。/推定犯行時刻は本日１７時～１７時３０分。/首の骨を折られている。/目撃者は洞木ヒカリ。凶器不明。
+es: Resumen del caso:/Víctima: Kyoko Nachi (29), profesora de/ciencias. Asesinada en el aula de música./Autor desconocido. Hora estimada: hoy, entre/las 17:00 y las 17:30. Cuello roto./Testigo: Hikari Horaki./Arma homicida: desconocida.
+
+@2602 [evidence]
+ja: 被害者はピアノを演奏中に襲われたものと/見られる。/現場に争った跡はなく、/室内は殺人現場にしては整然としすぎている。/ピアノには洞木ヒカリ所有の楽譜が/置かれている。
+es: Al parecer, la atacaron mientras tocaba el/piano. No hay señales de lucha y la sala está/demasiado ordenada para ser la escena de un/asesinato. Sobre el piano está la partitura/de Hikari Horaki.
+
+@2729 [evidence]
+ja: 事件の概要：/ネルフ鑑識課職員、香椎エリカ（２７）が、/視聴覚室にて何者かによって殺害された。/１９時３０分から２０時５０分。/首の骨を折られている。/目撃者は葛城ミサト・赤木リツコ。凶器不明。
+es: Resumen del caso:/Víctima: Erika Kashii (27), de Criminalística/de NERV. Asesinada en la sala audiovisual./Autor desconocido. Entre las 19:30 y las 20:50./Cuello roto./Testigos: Misato Katsuragi y Ritsuko Akagi./Arma homicida: desconocida.
+
+@2871 [evidence]
+ja: 被害者は第１の事件・音楽室の映像を/解析中に殺された。/殺害後、犯人は証拠隠滅のために/映像装置・各種データを破壊。/現場の監視カメラも/同様に破壊されている。
+es: La mataron mientras analizaba la grabación/del aula de música del primer caso./El culpable destruyó el equipo de video/y varios archivos para borrar las pruebas./También destruyó la cámara de seguridad.
+
+@2993 [evidence]
+ja: 事件の概要：/第壱中学音楽教師・薩摩ミミ（２３）が、/教室にて何者かによって殺害された。/推定犯行時刻は/本日１６時１０分から１６時３０分。/首の骨を折られている。目撃者は洞木ヒカリ。/凶器不明。
+es: Resumen del caso:/Víctima: Mimi Satsuma (23), profesora de/música de la Primera Escuela Secundaria./Asesinada en un aula. Autor desconocido./Hora estimada: hoy, entre las 16:10 y las 16:30./Cuello roto. Testigo: Hikari Horaki./Arma homicida: desconocida.
+
+@3135 [evidence]
+ja: 被害者は目撃者である洞木ヒカリと/ピアノの練習の約束をしており、/殺される直前までピアノを弾いていた。/その際弾いていた曲は、洞木ヒカリが所有/していた楽譜によるものである。
+es: La víctima había quedado en practicar piano con/la testigo, Hikari Horaki, y estuvo tocando/hasta justo antes de que la mataran./La pieza que tocaba era la de la partitura/de Hikari Horaki.
+
+@3264 [evidence]
+ja: 洞木ヒカリが所有している古い楽譜。/タイトルも作曲者名もわからない。/譜面にはヒカリのものと思われる/書き込みが多数ある。
+es: Vieja partitura de Hikari Horaki./No se conocen el título ni el compositor./Tiene muchas anotaciones, al parecer de Hikari.
+
+@3372 [evidence]
+ja: 音楽室の監視カメラの映像が記録されていた。/第２の事件後、犯人によって破壊されており、/中身は確認できない。
+es: Contenía las imágenes de la cámara de/seguridad del aula de música./El culpable lo destruyó tras el segundo caso y/no se puede comprobar su contenido.
+
+@3471 [evidence]
+ja: 被害者・薩摩ミミの私物。/ヒカリとの練習のために/教室に持ち込んだもの。/ちなみに運んだのは相田ケンスケらしい。
+es: Teclado personal de la víctima, Mimi Satsuma./Lo llevó al aula para practicar con Hikari./Al parecer, quien lo cargó fue Kensuke Aida.
+
+@3573 [evidence]
+ja: 洞木ヒカリの楽譜のコピー。/被害者・薩摩ミミが、/自分でも弾いてみたいと思い、/コピーを頼んだらしい。
+es: Copia de la partitura de Hikari Horaki./Al parecer, la víctima, Mimi Satsuma, quería/tocar la pieza ella también y pidió una copia.
+
+@3673 [evidence]
+ja: 何の変哲もないグランドピアノ。/許可があれば誰でも弾かせてもらえる。/洞木ヒカリや第１の被害者・那智キョウコも/放課後たまに弾いていたらしい。
+es: Un piano de cola de lo más normal./Con permiso, cualquiera puede tocarlo./Parece que Hikari Horaki y la primera víctima,/Kyoko Nachi, lo tocaban a veces después/de clases.
+
+@3801 [evidence]
+ja: 新吉祥寺区の繁華街に突然現れた巨大建造物。/全長５０ｍ。/３本が一定の間隔を置いてならんでいる。/なめらかな感触をもつ/硬質の素材で作られており、/色は白。形はボウリングのピンに酷似。
+es: Estructuras gigantes que aparecieron de repente/en el centro de Nuevo Kichijoji. Miden 50 m./Son tres, separadas a la misma distancia./Son de un material duro y liso al tacto./De color blanco y forma muy parecida a la de/los bolos.
+
+@3940 [evidence]
+ja: 新吉祥寺ボウルの店長/気弱そうな中年男性だ。/年齢は４０代だと予想される。
+es: Gerente de la Bolera Nuevo Kichijoji./Un hombre de mediana edad y aspecto tímido./Se le calculan cuarenta y tantos años.
+
+@4030 [evidence]
+ja: トウジたちが入ったレーンのベンチ付近には、/ボールすら置かれていない。
+es: Junto al banco de la pista de Toji y los demás/no hay nada, ni siquiera una bola.
+
+@4107 [evidence]
+ja: スコアラーにはトウジ、ケンスケ、ヒカリの/名前が残っている。ここに来たのは間違いない。
+es: En el marcador siguen los nombres de Toji,/Kensuke y Hikari. No hay duda de que/estuvieron aquí.
+
+@4201 [evidence]
+ja: 青葉、日向、マヤの荷物は/そのまま残されている。
+es: Las cosas de Aoba, Hyuga y Maya siguen aquí,/tal como las dejaron.
+
+@4273 [evidence]
+ja: 青葉たちの荷物は、ベンチに残されていた。/ごく普通の通勤用バッグなどで/大してめぼしいものはない。
+es: El grupo de Aoba dejó sus cosas en el banco./Son bolsos de trabajo de lo más corrientes./No hay nada que llame la atención.
+
+@4363 [evidence]
+ja: 青葉たちがスコアラーに入れた名前は/『ロンゲアオバ』、/『ヒュウガミサト』と『アカギマヤ』。/ミサト、リツコが消えたという/情報との関連は？
+es: Nombres que el grupo de Aoba puso en el/marcador: "Aoba Melenudo", "Misato Hyuga"/y "Maya Akagi"./¿Tendrá relación con la noticia de que Misato/y Ritsuko desaparecieron?
+
+@4475 [evidence]
+ja: 受付ノートにはトウジと青葉の名前が/書かれている。
+es: En el registro de recepción están escritos/los nombres de Toji y Aoba.
+
+@4544 [evidence]
+ja: 第１０レーンでボウリングをしてみても、/特に反応はなし。
+es: Se probó a jugar a los bolos en la pista 10,/pero no hubo ninguna reacción especial.
+
+@4633 [evidence]
+ja: エヴァ参号機　/口周りの拘束具が破壊されている。/口周りには血が付着。/右手で顔を押さえるような/姿勢をとっているのはなぜだろうか？
+es: Eva Unidad 03./Las placas de contención de la boca están/rotas y hay sangre alrededor./¿Por qué tendrá esa postura, como si se/sujetara la cara con la mano derecha?
+
+@4754 [evidence]
+ja: ボディのあちこちに、/刃物による切り傷がある。/使用された凶器はエヴァ用の/両刃剣と思われる。
+es: Tiene cortes de arma blanca por todo el cuerpo./El arma usada parece ser una espada de doble/filo para Evas.
+
+@4855 [evidence]
+ja: 四号機。/胸のＳ２機関を破壊されると同時に、/大量の出血により絶命。/起動前に不意打ちを受けたものと思われる。
+es: Unidad 04./Le destruyeron el Motor S2 del pecho y murió/a causa de una gran hemorragia./Parece que la atacaron por sorpresa antes/de que se activara.
+
+@4965 [evidence]
+ja: 参号機のプログレッシブナイフ。/大量の血液が付着していることから、/使用したものと考えられる。
+es: Cuchillo progresivo de la Unidad 03./Tiene mucha sangre, así que se supone/que fue usado.
+
+@5060 [evidence]
+ja: エヴァ伍号機。/首を切断され、死亡していた。/その断面は荒く、刃物で切られたのではなく/強い力によって引きちぎられた/といった感じだ。
+es: Eva Unidad 05./La hallaron muerta, decapitada./El corte es irregular: más que con un arma/de filo, parece que le arrancaron la cabeza/con una fuerza enorme.
+
+@5163 [evidence]
+ja: エヴァの中で眠ってしまったトウジは、/「どこかが痛いのだが、/どこが痛いのかわからない」/という悪夢を見ていた。
+es: Toji se quedó dormido dentro del Eva y tuvo/una pesadilla. Sentía dolor, pero no sabía/en qué parte del cuerpo.
+
+@5268 [evidence]
+ja: 六号機。/胸のＳ２機関を両刃剣で一突きされ、死亡。
+es: Unidad 06./Murió de una sola estocada de espada de doble/filo en el Motor S2 del pecho.
+
+@5344 [evidence]
+ja: 現場の状況などから六号機は、/剣を構えて抵抗しようとしたことが伺える。/しかし、剣に血液が付着していないため、/敵へダメージは与えられなかったようだ。
+es: Por el estado del lugar, la Unidad 06 empuñó/la espada e intentó resistirse./Pero la espada no tiene sangre, así que parece/que no logró herir al enemigo.
+
+@5470 [evidence]
+ja: 七号機のボディに刺さっているのは、/伍号機の剣だと考えられる。/材質は他の両刃剣と同じだ。
+es: Se cree que la espada clavada en el cuerpo de/la Unidad 07 es la de la Unidad 05./Es del mismo material que las demás espadas/de doble filo.
+
+@5567 [evidence]
+ja: 七号機。/伍号機の剣が胸部を貫通し、/Ｓ２機関を破壊。殺害されている。/七号機の死体のそばには、/伍号機の死体が転がっている。/
+es: Unidad 07./Asesinada: la espada de la Unidad 05 le/atravesó el pecho y destruyó el Motor S2./Junto a su cadáver yace el de la Unidad 05.
+
+@5682 [evidence]
+ja: 七号機は、両刃剣で身を守ろうとしたが、/犯人の凶器が七号機の剣を貫通。/そのボディに突き刺さった。/剣の半分は格納庫の隅で発見されている。
+es: La Unidad 07 intentó protegerse con su espada/de doble filo. El arma del culpable atravesó/la espada y se clavó en la Unidad 07./Hallaron la mitad de la espada en un rincón/del hangar.
+
+@5803 [evidence]
+ja: 八号機。/頭頂部から腹部まで切り裂かれている。/即死であっただろうと予測されている。/切り口から、両刃剣が凶器であることも/推測できる。
+es: Unidad 08./La abrieron de un tajo desde la coronilla hasta/el vientre. Debió de morir al instante./Por el corte, se deduce además que el arma/fue una espada de doble filo.
+
+@5922 [evidence]
+ja: 八号機の剣には使った形跡はない。/起動する前に殺されてしまったのだろう。/事実なら、八号機は最初に殺されたと/推測できる。
+es: La espada de la Unidad 08 no muestra señales/de uso. Debieron de matarla antes de que se/activara. De ser así, la Unidad 08 habría sido/la primera en morir.
+
+@6035 [evidence]
+ja: 伍号機の死体が、七号機のそばに移動している。/誰も動かしていないはずだが。
+es: El cadáver de la Unidad 05 está ahora junto a/la Unidad 07./Y eso que, en teoría, nadie lo movió.
+
+@6125 [evidence]
+ja: 参号機は歯を食いしばりすぎて/口周りの拘束具を破壊してしまったらしい。/その原因は？
+es: Al parecer, la Unidad 03 apretó tanto los/dientes que rompió las placas de contención/de la boca. ¿Cuál será la causa?
+
+@6216 [evidence]
+ja: ボディには、特に傷が増えていたり、/容態が悪化しているところはない。
+es: El cuerpo no tiene más heridas que antes/ni ha empeorado en nada.
+
+@6302 [evidence]
+ja: 九号機。/手足を引きちぎられ、出血多量で死亡。/胴体の噛み傷は、現在鑑識で歯形を鑑定中。
+es: Unidad 09./Le arrancaron brazos y piernas, y murió/desangrada. Criminalística está analizando/las marcas de mordida del torso.
+
+@6398 [evidence]
+ja: 十号機。/両刃剣で胴体を切断され、死亡。
+es: Unidad 10./Murió con el torso partido en dos por una/espada de doble filo.
+
+@6469 [evidence]
+ja: 十号機の剣には、/犯人のものと見られる血液が付着。/襲われた際に抵抗して争ったものと見られる。
+es: La espada de la Unidad 10 tiene sangre que/parece ser del culpable. Se cree que se/resistió y peleó cuando la atacaron.
+
+@6570 [evidence]
+ja: 十号機殺害の凶器は、/死体の足元に落ちていた両刃剣。/現場の状況から、九号機のものと推定される。
+es: El arma que mató a la Unidad 10 es la espada/de doble filo que estaba a sus pies./Por el estado del lugar, se supone que/es la de la Unidad 09.
+
+@6669 [evidence]
+ja: 参号機の新しい傷は、/両刃剣でつけられたもの。/おそらくは十号機の剣によるものと思われる。
+es: Las nuevas heridas de la Unidad 03 las hizo/una espada de doble filo./Probablemente, la de la Unidad 10.
+
+@6760 [evidence]
+ja: 右頬が腫れているように見える。/殴られて腫れた、とも見えるが/このポーズ、マンガとかでは……
+es: La mejilla derecha se ve hinchada./Podría ser por un golpe, pero.../en los mangas, esta pose suele ser...
+
+@6862 [evidence]
+ja: 初号機の掌に付着していたスイカの種。/加持のスイカのものである可能性は高い。
+es: Semilla de sandía pegada a la palma de la/Unidad 01. Es muy probable que sea de una/sandía de Kaji.
+
+@6946 [evidence]
+ja: 南極調査隊が乗船した船の船員であった。/昔の新聞から確認が取れた。
+es: Fue marinero del barco que llevó a la/expedición a la Antártida./Lo confirma un periódico antiguo.
+
+@7026 [evidence]
+ja: ネルフの前身である組織、ゲルヒンの/清掃員をしていた経歴を持つ。
+es: Trabajó en la limpieza de Gehirn,/la organización que precedió a NERV.
+
+@7103 [evidence]
+ja: シンジたちの担任の先生。/１５年前ミサトの担任もしていた。
+es: Profesor a cargo de la clase de Shinji./Hace 15 años también lo fue de la de Misato.
+
+@7186 [evidence]
+ja: エヴァンゲリオン開発の第一人者で/現在もエヴァの維持などに関わる。/ネルフにとって最も重要な科学者と言える。/碇ゲンドウの愛人である。
+es: Máxima autoridad en el desarrollo de los/Evangelion. Aún hoy participa en su/mantenimiento. Se puede decir que es la/científica más importante para NERV./Es amante de Gendo Ikari.
+
+@7298 [evidence]
+ja: 拳銃、銃弾、書類など。/残念ながら、証拠になりそうなものはない。
+es: Una pistola, una bala, documentos, etc./Por desgracia, nada parece servir de prueba.
+
+@7390 [evidence]
+ja: ゼーレの中でも大きな権力を持つ人物/法廷では、裁判長とも言える立場にある。/みょうちくりんなゴーグルが死徒の証か……！？
+es: Tiene un gran poder incluso dentro de SEELE./En el tribunal viene a ser el juez presidente./¡¿Será ese visor tan estrafalario la prueba/de que es un Ángel...?!
+
+@7484 [evidence]
+ja: エヴァンゲリオン開発の第一人者で/現在もエヴァの維持などに関わる。/ネルフにとって最も重要な科学者と言える。/碇ゲンドウの愛人でもあった。/動機、技術の面からも犯行は可能だと思われる。
+es: Máxima autoridad en el desarrollo de los/Evangelion. Aún hoy participa en su/mantenimiento. Se puede decir que es la/científica más importante para NERV./También era amante de Gendo Ikari./Por motivo y por conocimientos técnicos,/pudo haber cometido el crimen.
+
+@7677 [evidence]
+ja: ケンスケが撮影した綾波レイの写真。/妙に胸部を意識して撮っているようだ……
+es: Foto de Rei Ayanami tomada por Kensuke./Parece fijarse demasiado en el pecho...
+
+@7762 [evidence]
+ja: いつもよりバストが小さかった。/証拠になる証言か不安。
+es: Tenía el busto más pequeño que de costumbre./No es seguro que sirva como prueba.
+
+@7847 [evidence]
+ja: 被害者は殺される直前まで/ピアノを弾いていたと思われる。/譜面台に洞木ヒカリの楽譜が置かれていた。
+es: Se cree que la víctima tocó el piano hasta/justo antes de que la mataran. En el atril/estaba la partitura de Hikari Horaki.

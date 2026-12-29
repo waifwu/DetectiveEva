@@ -1,0 +1,119 @@
+@134 シンジ
+ja: …………
+es: ...
+
+@181 カヲル
+ja: 美しい景色だね
+es: Qué paisaje tan hermoso, ¿verdad?
+
+@268 シンジ
+ja: カヲル君……
+es: Kaworu...
+
+@306 カヲル
+ja: あの工事現場は、この世界の縮図だよ
+es: Ese sitio en obras es una miniatura de este mundo.
+
+@373 シンジ
+ja: ……僕が壊したんだ……
+es: ...Lo destruí yo...
+
+@416 カヲル
+ja: そこに再生へのエネルギーが生まれる
+es: Y ahí nace la energía para la regeneración.
+
+@483 シンジ
+ja: えっ……
+es: ¿Eh...?
+
+@519 カヲル
+ja: ヒトも、街も、あの夕日も、決して停滞することを許されない。ゆえに破壊と再生を繰り返す
+es: Ni a las personas, ni a la ciudad, ni a ese sol poniente se les permite estancarse jamás. Por eso repiten la destrucción y la regeneración.
+
+@610 シンジ
+ja: …………
+es: ...
+
+@646 カヲル
+ja: キミは守ったんだよ。この街を
+es: Tú la protegiste. A esta ciudad.
+
+@710 シンジ
+ja: わからないよ……ねえ、どうしてカヲル君は死徒と戦ってるの？　どうしてエヴァに乗るの？
+es: No lo entiendo... Oye, Kaworu, ¿por qué luchas tú contra los Ángeles? ¿Por qué subes al Eva?
+
+@801 カヲル
+ja: ……それは、自分自身への質問だよね？
+es: ...Esa pregunta te la haces a ti mismo, ¿verdad?
+
+@851 シンジ
+ja: カヲル君……
+es: Kaworu...
+
+@906 カヲル
+ja: 何かをするときに、“どうして”は必要なのかな？
+es: ¿De verdad hace falta un "por qué" para hacer algo?
+
+@961 シンジ
+ja: ……わからないよ……わからないけど……
+es: ...No lo sé... No lo sé, pero...
+
+@1012 カヲル
+ja: 必要なんだね。シンジ君、キミは今日の戦いで、命令違反をしたよね。鈴原と相田、あの２人は、キミの“どうして”には、ならないのかな？
+es: Así que hace falta. Shinji, en el combate de hoy desobedeciste las órdenes. Suzuhara y Aida... ¿esos dos no podrían ser tu "por qué"?
+
+@1123 シンジ
+ja: …………
+es: ...
+
+@1176 カヲル
+ja: あるいは……
+es: O tal vez...
+
+@1232 シンジ
+ja: あるいは……？
+es: ¿O tal vez...?
+
+@1288 カヲル
+ja: こんなふうに、夕日をながめるため。そんな“どうして”があっても、悪くはないよね
+es: Para contemplar así la puesta de sol. Un "por qué" como ese tampoco estaría mal.
+
+@1376 シンジ
+ja: カヲル君……
+es: Kaworu...
+
+@1431 カヲル
+ja: …………
+es: ...
+
+@1631 委員１
+ja: 碇君、ネルフとエヴァ、もう少し上手く使えんのかね
+es: Ikari, ¿no podría usar NERV y los Evas con un poco más de tino?
+
+@1687 委員２
+ja: 零号機と初号機の修理代、ならびに兵装ビルの補修……国が１つ傾くよ
+es: El costo de reparar la Unidad 00 y la Unidad 01, más los edificios de armamento... Bastaría para arruinar un país.
+
+@1751 委員３
+ja: オモチャに金をつぎ込むのもいいが、肝心なことを忘れちゃ困る。君の仕事はそれだけではないだろう？
+es: Está bien que gaste dinero en sus juguetes, pero no olvide lo esencial. Ese no es su único trabajo, ¿verdad?
+
+@1830 委員４
+ja: アメリカやドイツでも、死徒の襲撃が報告されているとはいえ、それは理由にならんよ
+es: Es cierto que también se informan ataques de Ángeles en Estados Unidos y Alemania, pero eso no sirve de excusa.
+
+@1919 キール
+ja: 左様。人類補完計画。我々にとって、この計画こそが、この絶望的状況下における唯一の希望なのだ
+es: En efecto. El Proyecto de Complementación Humana. Para nosotros, ese proyecto es la única esperanza en esta situación desesperada.
+
+@2011 碇
+ja: 承知しております
+es: Soy consciente de ello.
+
+@2069 キール
+ja: いずれにせよ、死徒再来によるスケジュールの遅延は認められない。予算については一考しよう
+es: En cualquier caso, no se admitirá retraso alguno en el calendario por el regreso de los Ángeles. En cuanto al presupuesto, lo consideraremos.
+
+@2159 碇
+ja: ご安心を。計画は順調です
+es: Descuiden. El proyecto avanza según lo previsto.

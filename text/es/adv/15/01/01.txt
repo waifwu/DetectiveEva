@@ -1,0 +1,319 @@
+@462 日向
+ja: 司令……お父さんのこと、残念に思うよ
+es: Siento mucho lo del comandante... lo de tu padre.
+
+@522 日向
+ja: 厳しい人だったけど、すごく優秀な人でもあった……
+es: Era un hombre severo, pero también muy brillante...
+
+@588 日向
+ja: シンジ君、犯人を必ず捕まえてくれよ
+es: Shinji, atrapa al culpable, por favor.
+
+@624 シンジ
+ja: ええ、大丈夫です。わかっていますよ
+es: Sí, no se preocupe. Lo sé.
+
+@750 青葉
+ja: 現場に行くのか？
+es: ¿Vas a la escena del crimen?
+
+@777 シンジ
+ja: はい
+es: Sí.
+
+@821 青葉
+ja: ２日間くらい休ませてもいいだろうに……何考えてるんだ、博士は
+es: Podría darte por lo menos dos días libres... ¿En qué está pensando la doctora?
+
+@870 シンジ
+ja: いえ、仕事ですから
+es: No importa, es mi trabajo.
+
+@921 青葉
+ja: でもな！
+es: ¡Pero aun así!
+
+@944 シンジ
+ja: 僕は大丈夫ですから、気にしないでください
+es: Yo estoy bien. No se preocupe por mí, por favor.
+
+@1006 青葉
+ja: シンジ君……
+es: Shinji...
+
+@1168 日向
+ja: 現場、行ったのかい？
+es: ¿Ya fuiste a la escena del crimen?
+
+@1197 シンジ
+ja: はい。だいたい凶器の目星が付きましたよ
+es: Sí. Ya tengo una idea bastante clara del arma homicida.
+
+@1258 日向
+ja: ……ごめん
+es: ...Perdón.
+
+@1281 日向
+ja: 本当は、君に担当させるべきじゃないんだけど……
+es: La verdad es que no deberíamos encargarte este caso...
+
+@1323 シンジ
+ja: 気にしないでください。日向さんが謝ることじゃありませんよ
+es: No se preocupe. Usted no tiene por qué disculparse, Hyuga.
+
+@1369 日向
+ja: 僕らがもっとしっかりしていれば、こんなことにはならなかったのかもしれない
+es: Si nosotros hubiéramos hecho mejor las cosas, quizá no habría pasado esto.
+
+@1424 シンジ
+ja: それも違います
+es: Eso tampoco es así.
+
+@1450 シンジ
+ja: 死徒の反応もなかった。ＭＡＧＩも正常だった
+es: No hubo señal de ningún Ángel. Los MAGI también funcionaban con normalidad.
+
+@1490 シンジ
+ja: セキュリティは完璧だったんです
+es: La seguridad era perfecta.
+
+@1524 シンジ
+ja: その中で殺されてしまったのだから、仕方ないんですよ、きっと……
+es: Lo mataron a pesar de todo eso, así que no se podía hacer nada. Seguramente...
+
+@1664 青葉
+ja: シンジ君、大丈夫か？　顔色が悪いぞ
+es: Shinji, ¿estás bien? Te ves pálido.
+
+@1700 シンジ
+ja: 大丈夫ですよ。問題ありません
+es: Estoy bien. No hay problema.
+
+@1756 青葉
+ja: 無理するなよ
+es: No te esfuerces demasiado.
+
+@1781 シンジ
+ja: 無理なんてしてませんよ。ただ、普通に仕事をしているだけです
+es: No me estoy esforzando. Solo hago mi trabajo, como siempre.
+
+@1852 青葉
+ja: 普通にって……お前、この事件は……
+es: ¿Como siempre...? Oye, este caso es...
+
+@1888 シンジ
+ja: すみません、急いでいるんです。ケイジに行かなくちゃ
+es: Perdón, tengo prisa. Debo ir a la Jaula.
+
+@1955 青葉
+ja: あ、ああ……
+es: Ah, s-sí...
+
+@2092 シンジ
+ja: （病院へ行って父さんと会おう……）
+es: (Iré al hospital a ver a mi padre...)
+
+@2229 日向
+ja: ゼーレが本格的に動き始めたようだけど、大丈夫なのかい、シンジ君
+es: Parece que SEELE empezó a moverse en serio. ¿Estarás bien, Shinji?
+
+@2280 シンジ
+ja: ミサトさんのお父さんが犯人……
+es: El padre de Misato, el culpable...
+
+@2315 シンジ
+ja: まだ、何とも言えませんよ。情報が少なすぎます
+es: Todavía no puedo decir nada. Hay muy poca información.
+
+@2357 シンジ
+ja: 碇ゲンドウを殺す理由を持っている人間は、多方面に多く存在するみたいですから……
+es: Al parecer, hay mucha gente, en muchos ámbitos, con razones para matar a Gendo Ikari...
+
+@2441 冬月
+ja: それは君の父が優秀すぎたからだよ
+es: Eso es porque tu padre era demasiado brillante.
+
+@2526 日向
+ja: 副司令！
+es: ¡Subcomandante!
+
+@2549 冬月
+ja: 任務以外で話すのは始めてだったか、碇シンジ君？
+es: ¿Es la primera vez que hablamos de algo que no sea el trabajo, Shinji Ikari?
+
+@2617 シンジ
+ja: そうかもしれません
+es: Puede que sí.
+
+@2670 冬月
+ja: 天才は敵を作る。碇はその言葉に当てはまる男だった
+es: Los genios se hacen enemigos. Ikari era el vivo ejemplo de eso.
+
+@2713 冬月
+ja: それだけに組織の内、もちろん外にも敵は多かった
+es: Por eso tenía muchos enemigos, dentro de la organización y, desde luego, también fuera.
+
+@2780 冬月
+ja: 今までこうならなかったのが不思議なくらいだ
+es: Lo extraño es que esto no haya pasado antes.
+
+@2821 シンジ
+ja: 大勢から恨みを買っていた、と言うことですか
+es: ¿Quiere decir que mucha gente le guardaba rencor?
+
+@2886 冬月
+ja: 恨みではない
+es: Rencor, no.
+
+@2911 冬月
+ja: 近いもので言えば、妬みや羨み。そこから派生する敵視
+es: Se parecía más a la envidia y a los celos. Y a la hostilidad que nace de ellos.
+
+@2980 冬月
+ja: 人間、何か攻撃対象があった方が生きやすいからな
+es: Al ser humano le resulta más fácil vivir cuando tiene a quién atacar.
+
+@3047 冬月
+ja: 碇は、その恰好の的だったわけだ
+es: E Ikari era el blanco ideal.
+
+@3082 シンジ
+ja: 損な役回りですね
+es: Le tocó un papel muy ingrato.
+
+@3134 冬月
+ja: どう考えてもな
+es: Se mire como se mire.
+
+@3160 冬月
+ja: だが、それがあいつの仕事だった。日本……いや、世界の憎まれ役だな
+es: Pero ese era su trabajo. Ser el hombre más odiado de Japón... no, del mundo entero.
+
+@3236 冬月
+ja: 君は、碇のことが嫌いだったかね？
+es: Y tú, ¿odiabas a Ikari?
+
+@3297 シンジ
+ja: ……わかりません
+es: ...No lo sé.
+
+@3349 冬月
+ja: 眠ったあいつと会えば、何か分かるかもしれん
+es: Quizá entiendas algo cuando lo veas, ahora que descansa.
+
+@3414 冬月
+ja: 碇に、会ってやってくれ。あいつも、それを望んでいるだろう
+es: Ve a ver a Ikari. Estoy seguro de que él también lo desea.
+
+@3462 シンジ
+ja: ……はい
+es: ...Sí.
+
+@3596 青葉
+ja: ん、なんだ、綾波から連絡は行かなかったのか？
+es: ¿Eh? ¿No te llamó Ayanami?
+
+@3638 シンジ
+ja: きました。父さんの検視が終わったって
+es: Sí, me llamó. Dijo que terminó la autopsia de mi padre.
+
+@3700 青葉
+ja: まさか、行かないつもりじゃないだろうな
+es: No me digas que no piensas ir.
+
+@3764 シンジ
+ja: いえ……
+es: No es eso...
+
+@3812 青葉
+ja: なら早く行ってこい。きっと、待ってるだろうさ
+es: Entonces ve de una vez. Seguro que te está esperando.
+
+@3854 シンジ
+ja: はい
+es: Sí.
+
+@3993 日向
+ja: エヴァに乗りたいだって？
+es: ¿Que quieres subir al Eva?
+
+@4048 シンジ
+ja: はい
+es: Sí.
+
+@4092 日向
+ja: いやぁ、それは僕の一存じゃ決められないよ
+es: Uf, eso no puedo decidirlo yo solo.
+
+@4130 日向
+ja: 赤木博士が許可してくれれば大丈夫だけど
+es: Si la doctora Akagi te da permiso, no habrá problema.
+
+@4192 シンジ
+ja: リツコさんは、今どこにいますか？
+es: ¿Dónde está Ritsuko ahora?
+
+@4250 日向
+ja: さっき、上層の偉い人と電話をしていたけど、その後はわからないなぁ……
+es: Hace un rato hablaba por teléfono con alguien de los altos mandos, pero después de eso no sé...
+
+@4302 日向
+ja: 青葉に聞いてみたらどうかな？
+es: ¿Por qué no le preguntas a Aoba?
+
+@4403 シンジ
+ja: 青葉さん、リツコさんって今どこにいますか？
+es: Aoba, ¿sabe dónde está Ritsuko ahora?
+
+@4466 青葉
+ja: え？　たぶんケイジじゃないかな？　初号機がどうとかって言ってたから
+es: ¿Eh? En la Jaula, supongo. Dijo algo sobre la Unidad 01.
+
+@4518 シンジ
+ja: ありがとうございます
+es: Muchas gracias.
+
+@4576
+ja: 会話
+es: Hablar
+
+@4724 シンジ
+ja: （発令所の空気が軽い……）
+es: (El aire del centro de mando se siente ligero...)
+
+@4756 シンジ
+ja: （何かが足りない……）
+es: (Falta algo...)
+
+@4852 シンジ
+ja: （何かが……足りない）
+es: (Algo... falta aquí.)
+
+@4957 シンジ
+ja: （調べるべきは、ここじゃない。ケイジのエヴァだ……）
+es: (No es aquí donde tengo que investigar. Es el Eva de la Jaula...)
+
+@5071 シンジ
+ja: （巨大モニターに病院の廊下が映ってる）
+es: (En el monitor gigante se ve el pasillo del hospital.)
+
+@5108 シンジ
+ja: （その中には、うろうろするアスカと静かに佇んでいる綾波さんがいる）
+es: (Ahí están Asuka, que va de un lado a otro, y Ayanami, quieta y en silencio.)
+
+@5159 シンジ
+ja: （はやく行かなくちゃ……）
+es: (Tengo que ir rápido...)
+
+@5260 シンジ
+ja: （リツコさんとマヤさんがいない）
+es: (No están ni Ritsuko ni Maya.)
+
+@5294 シンジ
+ja: （どこへ行ったんだろう？）
+es: (¿Adónde habrán ido?)
+
+@5349
+ja: 調べる
+es: Examinar

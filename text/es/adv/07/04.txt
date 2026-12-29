@@ -1,0 +1,159 @@
+@128 カヲル
+ja: ボクとしたことが、対応の遅れから新たな事件を招いてしまったようだ。こんなことならば、無理をしてでも夕べのうちに参号機を連行するべきだった
+es: Qué descuido el mío. Mi tardanza en actuar provocó un nuevo incidente. Debí llevarme a la Unidad 03 anoche mismo, aunque fuera a la fuerza.
+
+@267 アスカ
+ja: また出て来たわね！　何度私たちのジャマをすれば気が済むのよ！
+es: ¡Otra vez tú! ¡¿Cuántas veces más nos vas a estorbar?!
+
+@346 カヲル
+ja: あいかわらずだね、セカンドチルドレン。そんなに邪険にしなくても、すぐに出て行くよ。参号機と鈴原トウジを連れてね。これ以上の被害を出すわけにはいかない
+es: Tú siempre igual, Segunda Elegida. No hace falta que me trates tan mal, me iré enseguida. Con la Unidad 03 y Toji Suzuhara. No podemos permitir más daños.
+
+@472 シンジ
+ja: カヲル君。キミは、この事件の犯人が参号機だと思ってるの？
+es: Kaworu, ¿tú crees que el culpable de este caso es la Unidad 03?
+
+@549 カヲル
+ja: 参号機と鈴原トウジさ。他に考えられるかい？
+es: La Unidad 03 y Toji Suzuhara. ¿Quién más podría ser?
+
+@602 シンジ
+ja: 参号機は十字架に拘束されてるし、トウジも軟禁されてたんだよ？　どうやってこんなに派手な事件を起こせるの？
+es: La Unidad 03 está sujeta a la cruz, y Toji también estaba encerrado. ¿Cómo pudieron provocar un incidente tan grande?
+
+@703 カヲル
+ja: そこが死徒の死徒たるゆえんさ。死徒ならば、どんな非常識なことでも平気でやってのける
+es: Justamente por eso un Ángel es un Ángel. Hacen como si nada las cosas más disparatadas.
+
+@796 シンジ
+ja: でも、今回の事件に限って言えば、参号機が犯人だって言うのは無理がありすぎるよ。それよりも、もっと怪しいヤツがいる
+es: Pero, al menos en este incidente, es muy forzado decir que la culpable es la Unidad 03. Hay alguien mucho más sospechoso.
+
+@902 カヲル
+ja: へえ……それは誰なんだい？　シンジ君
+es: Oh... ¿Y quién es, Shinji?
+
+@972 シンジ
+ja: その手がかりをにぎるのは、これさ
+es: La clave está en esto.
+
+@1405 カヲル
+ja: それがどうかしたのかい？
+es: ¿Y qué pasa con eso?
+
+@1492 シンジ
+ja: えっと……これが死徒なんだよ
+es: Eh... Que este es el Ángel.
+
+@1561 カヲル
+ja: どうして？
+es: ¿Por qué?
+
+@1622 シンジ
+ja: いや、なんとなく……そんな気がする
+es: No sé... Es una corazonada.
+
+@1695 カヲル
+ja: シンジ君。すまないが、それだけでは根拠にも何もならないよ
+es: Shinji, lo siento, pero con eso solo no se fundamenta nada.
+
+@1792 シンジ
+ja: （……その場しのぎの答じゃダメだ。根拠のある証拠を突き出さないと）
+es: (...No basta con una respuesta para salir del paso. Tengo que presentar una prueba con fundamento.)
+
+@2090 カヲル
+ja: これは？
+es: ¿Y esto?
+
+@2126 シンジ
+ja: 伍号機の両刃剣だよ。今回の事件で殺されたエヴァ３体は、どういうわけか全員これで殺されてるんだ
+es: Es la espada de doble filo de la Unidad 05. Por alguna razón, a los 3 Evas que murieron en este incidente los mataron con ella.
+
+@2225 シンジ
+ja: おそらく、犯人は他の剣を使うチャンスは充分あったに違いないんだ。それなのに、３体とも、この剣で殺されている
+es: Seguro que el culpable tuvo oportunidades de sobra para usar otra espada. Y aun así, mató a los tres con esta.
+
+@2310 カヲル
+ja: 何故わかるんだい？
+es: ¿Cómo lo sabes?
+
+@2351 シンジ
+ja: 現場の状況からさ。他の剣には血が全然ついていなかった
+es: Por el estado de la escena. Las otras espadas no tenían nada de sangre.
+
+@2429 シンジ
+ja: つまり、殺人には使われてないんだ。それに……
+es: O sea, que no se usaron para matar. Además...
+
+@2483 カヲル
+ja: それに？
+es: ¿Además?
+
+@2908 カヲル
+ja: それがどうかしたのかい？
+es: ¿Y qué pasa con eso?
+
+@2976 シンジ
+ja: えっと……これ、死徒っぽくない？
+es: Eh... ¿No tiene pinta de Ángel?
+
+@3047 カヲル
+ja: シンジ君。それだけでは根拠が非常に薄弱だと言わざるを得ないね
+es: Shinji, me veo obligado a decirte que con eso solo tu fundamento es muy débil.
+
+@3118 シンジ
+ja: （……その場しのぎの答じゃダメだ。根拠のある証拠を突き出さないと）
+es: (...No basta con una respuesta para salir del paso. Tengo que presentar una prueba con fundamento.)
+
+@3361 シンジ
+ja: 伍号機の死体の位置が、すごく気になるんだ
+es: Me intriga muchísimo la posición del cadáver de la Unidad 05.
+
+@3448 レイ
+ja: 死体が動いたことは、確かに気になるわね
+es: Que el cadáver se haya movido sí llama la atención.
+
+@3517 シンジ
+ja: それだけじゃない。位置が絶妙なんだよ
+es: Y no solo eso. Es que está en el lugar perfecto.
+
+@3609 アスカ
+ja: 絶妙？
+es: ¿Perfecto?
+
+@3662 シンジ
+ja: 全ての殺人の凶器に使われた伍号機の剣。これが、突き刺さったままになっているということは、七号機が最後に殺されてるはずなんだ
+es: La espada de la Unidad 05, el arma de todos estos asesinatos. Si la dejaron ahí clavada, es que la Unidad 07 tuvo que ser la última en morir.
+
+@3794 レイ
+ja: そうね
+es: Cierto.
+
+@3829 シンジ
+ja: そして、その最後に殺された七号機の横に、凶器となった剣を持っている伍号機の死体が転がっていた……これって、偶然かな？
+es: Y justo al lado de la Unidad 07, la última en morir, estaba tirado el cadáver de la Unidad 05, la dueña del arma... ¿Será casualidad?
+
+@3961 アスカ
+ja: そして、伍号機は最初の事件の現場にもいた……
+es: Y la Unidad 05 también estaba en la escena del primer incidente...
+
+@4059 シンジ
+ja: どう思う？　カヲル君
+es: ¿Qué opinas, Kaworu?
+
+@4118 カヲル
+ja: 憶測にすぎないね。何ら物的証拠があるわけではないんだからね
+es: Es una simple conjetura. No tienes ni una sola prueba material.
+
+@6062 カヲル
+ja: どうやら、立証はできなかったようだね。無理もない。参号機と鈴原トウジ以外に、死徒がいるはずもないんだからね
+es: Parece que no pudiste demostrarlo. Es natural. No puede haber otro Ángel que la Unidad 03 y Toji Suzuhara.
+
+@6167 アスカ
+ja: ちょっと！　バカシンジ！　どうすんのよ！
+es: ¡Oye! ¡Shinji idiota! ¡¿Y ahora qué hacemos?!
+
+@6292 シンジ
+ja: どうしようも……ない
+es: No hay... nada que hacer.

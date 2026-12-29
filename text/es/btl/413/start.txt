@@ -1,0 +1,175 @@
+@1756 [subtitle]
+ja: ちょ、ちょっと待ってや、センセ
+es: E-espérate un poco, maestro.
+
+@1872 [subtitle]
+ja: 参号機が虫歯なんはわかった
+es: Ya entendí que la Unidad 03 tiene una muela picada.
+
+@1913 [subtitle]
+ja: でも、なんでワシが乗らなならんのや？
+es: ¿Pero por qué tengo que subirme yo?
+
+@2082 [subtitle]
+ja: 口を開いていてもらわないと、検診できないからよ
+es: Porque sin alguien que le abra la boca no hay revisión.
+
+@2441 [subtitle]
+ja: いつまでもギャーギャーうるさいのよ！
+es: ¡Deja de quejarte de una vez!
+
+@2648 [subtitle]
+ja: 男だったら、覚悟決めなさい！
+es: ¡Si eres hombre, ármate de valor!
+
+@2877 [subtitle]
+ja: ううう……
+es: Aaay...
+
+@2967 [subtitle]
+ja: わ、わかった！　ワシも男や！
+es: ¡E-está bien! ¡Yo también soy un hombre!
+
+@3009 [subtitle]
+ja: 早いとこ診察してんか！
+es: ¡Revísenme rápido!
+
+@3050 [subtitle]
+ja: わかったわ。それじゃ、口を開けて
+es: De acuerdo. A ver, abre la boca.
+
+@3403 [subtitle]
+ja: あ、あの、お願いですから……
+es: E-este... Se lo pido por favor...
+
+@3572 [subtitle]
+ja: 痛くせんといて……
+es: Que no me duela...
+
+@3770 [subtitle]
+ja: シンジ君。カメラを参号機の口の中に
+es: Shinji, mete la cámara en la boca de la Unidad 03.
+
+@4118 [subtitle]
+ja: はい
+es: Sí.
+
+@4511 [subtitle]
+ja: でかいな
+es: Es grande.
+
+@4600 [subtitle]
+ja: ああ
+es: Sí.
+
+@4787 [subtitle]
+ja: 想像以上に、虫歯が進んでるわね
+es: La caries está más avanzada de lo que imaginaba.
+
+@5009 [subtitle]
+ja: 虫歯から、パターン青を検出！
+es: ¡Patrón azul detectado en la caries!
+
+@5100 [subtitle]
+ja: かなり強い波長です！
+es: ¡La longitud de onda es muy fuerte!
+
+@5140 [subtitle]
+ja: 早く処理しなければ、歯の神経から
+es: Si no la tratamos pronto, pasará por el nervio
+
+@5260 [subtitle]
+ja: やがては参号機の体全体が
+es: y al final todo el cuerpo de la Unidad 03
+
+@5300 [subtitle]
+ja: 死徒のコントロール下に置かれることになるわね
+es: quedará bajo el control del Ángel.
+
+@5437 [subtitle]
+ja: どうするの？
+es: ¿Qué hacemos?
+
+@5548 [subtitle]
+ja: 決まってるじゃない
+es: Está claro.
+
+@5629 [subtitle]
+ja: 虫歯は……
+es: Una muela picada...
+
+@5662 [subtitle]
+ja: 抜くのよ
+es: se saca.
+
+@5713 [subtitle]
+ja: なんやてえぇ！？
+es: ¡¿Cómo diceee?!
+
+@6445 [subtitle]
+ja: レイ、アスカ、２人で参号機の口を開いて固定して！
+es: ¡Rei, Asuka, ábranle la boca entre las dos y sujétenla!
+
+@6568 [subtitle]
+ja: シンジ君！　虫歯を調べて、引っこ抜くのよ！
+es: ¡Shinji! ¡Busca la muela picada y arráncala!
+
+@6619 [subtitle]
+ja: ほんはへっひょうひゃぁ！
+es: ¡Eho eh huy hrueeel!
+
+@6698 [subtitle]
+ja: 痛そう……それに、出血しそうね
+es: Eso debe de doler... Y seguro que sangrará.
+
+@6782 [subtitle]
+ja: 死ぬのに比べたら
+es: Comparado con morirse,
+
+@6889 [subtitle]
+ja: そのくらいの痛み、どうってことないわよ！
+es: ¡ese dolorcito no es nada!
+
+@6937 [subtitle]
+ja: シンジ！　ちゃっちゃと抜きましょう
+es: ¡Shinji! ¡Saquémosla de una vez!
+
+@8233 [subtitle]
+ja: トウジ！　ごめんっ！
+es: ¡Toji! ¡Perdóname!
+
+@8342 [subtitle]
+ja: うあああああああああ！
+es: ¡Uaaaaaaaaah!
+
+@9069 [subtitle]
+ja: ビンゴっ！
+es: ¡Bingo!
+
+@9154 [subtitle]
+ja: 虫歯からパターン青検出！
+es: ¡Patrón azul detectado en la caries!
+
+@9332 [subtitle]
+ja: これが……死徒
+es: Este es... el Ángel.
+
+@9459 [subtitle]
+ja: これは！？
+es: ¡¿Y esto?!
+
+@9572 [subtitle]
+ja: こいつだ！　こいつが死徒の正体なんだ！
+es: ¡Es este! ¡Esta es la verdadera forma del Ángel!
+
+@9724 [subtitle]
+ja: 逃がすか！
+es: ¡No te escaparás!
+
+@9806 [subtitle]
+ja: シンジ、おまえが倒すんだ
+es: Shinji, derrótalo tú.
+
+@9883 [subtitle]
+ja: そんなこと、父さんに言われなくても！
+es: ¡No hace falta que me lo digas, padre!

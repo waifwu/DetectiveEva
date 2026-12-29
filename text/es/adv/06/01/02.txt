@@ -1,0 +1,127 @@
+@221 アスカ
+ja: ナニこれ～！　ざっと５０ｍはあるじゃない。こんなのがいきなり現れたってのに、死徒以外の可能性なんてあるわけ？
+es: ¡¿Qué es esto?! ¡Deben de medir unos 50 m! Aparecen de la nada, ¿y todavía hay alguna posibilidad de que no sean un Ángel?
+
+@340 シンジ
+ja: 死徒の反応がないんだから、調べるしかないよ
+es: No hay señal de Ángel, así que solo queda investigar.
+
+@416 アスカ
+ja: そんな悠長なこと言ってる間に、パワーを蓄えてたらどうすんの？　ぶっ壊しちゃえばいいのよ！
+es: ¿Y si están acumulando energía mientras nosotros nos lo tomamos con calma? ¡Las hacemos pedazos y ya!
+
+@524 レイ
+ja: そう思うなら、あなたがゼーレの審議会の承認を取ったら？
+es: Si eso crees, consigue tú la aprobación del consejo de SEELE.
+
+@585 アスカ
+ja: ファースト、あんたケンカ売ってんの？
+es: Primera, ¿estás buscando pelea?
+
+@636 レイ
+ja: 手順を説明しただけ
+es: Solo expliqué el procedimiento.
+
+@679 シンジ
+ja: アスカ、綾波さんはいつもこうだから
+es: Asuka, Ayanami siempre es así.
+
+@751 アスカ
+ja: へぇ、ファーストをかばうんだ。あんたたち、そういう関係なわけ？
+es: Vaya, así que defiendes a la Primera. ¿Esa clase de relación tienen ustedes dos?
+
+@837 シンジ
+ja: ち、違うよ！　何もないよ！
+es: ¡N-no! ¡No hay nada entre nosotros!
+
+@883 レイ
+ja: もしこれが死徒なら、早いうちに手を打たないと。調査しましょう
+es: Si esto es un Ángel, hay que actuar pronto. Investiguemos.
+
+@947 アスカ
+ja: あ、あんた、わかってるじゃないの。さあ、調査開始よ！
+es: A-ah, veo que sí entiendes. ¡Vamos, empieza la investigación!
+
+@1483 アスカ
+ja: ……わかったわ
+es: ...¡Ya lo tengo!
+
+@1572 シンジ
+ja: 何が？
+es: ¿Qué cosa?
+
+@1611 アスカ
+ja: ボウリング場よ！　事件のヒントは、きっとボウリング場にある！
+es: ¡La bolera! ¡Seguro que la clave de este caso está en la bolera!
+
+@1699 レイ
+ja: ……ボウリングのピンみたいだから？
+es: ...¿Porque parecen bolos?
+
+@1770 シンジ
+ja: まあ、ボウリングのピンだからねえ……
+es: Bueno, es que son bolos...
+
+@1841 アスカ
+ja: 何！　あんたたち、文句でもあんの！？
+es: ¡¿Qué?! ¡¿Ustedes dos tienen algún problema?!
+
+@1912 シンジ
+ja: い、いや、別にそういうわけじゃ……
+es: N-no, no es eso...
+
+@1964 レイ
+ja: 行くわ。他に手がかりもないし
+es: Vamos. No tenemos otra pista.
+
+@2031 アスカ
+ja: なんか引っかかる言い方だけど、まあいいわ。行くわよ！　ついて来なさい！
+es: No me gusta cómo lo dices, pero en fin. ¡Andando! ¡Síganme!
+
+@2139 シンジ
+ja: アスカ、ボウリング場はこっちだよ
+es: Asuka, la bolera es por aquí.
+
+@2233 アスカ
+ja: うっさい！
+es: ¡Cállate!
+
+@2514 アスカ
+ja: 結局、何もわからずじまいか……つまんないの！
+es: Al final no averiguamos nada... ¡Qué aburrido!
+
+@2669 シンジ
+ja: ねえ、死徒って何なのかな？
+es: Oye, ¿qué serán los Ángeles?
+
+@2718 アスカ
+ja: 何よ、それ？
+es: ¿A qué viene eso?
+
+@2760 シンジ
+ja: 死徒、死神の使い。ヒトを次々に殺す、ボクたちの敵……なんで戦うんだろ？
+es: Los Ángeles, mensajeros de la muerte. Matan a una persona tras otra, son nuestros enemigos... ¿Por qué luchamos contra ellos?
+
+@2831 アスカ
+ja: はぁ？
+es: ¿Eh?
+
+@2870 シンジ
+ja: ねえ、アスカはなんでエヴァに乗ってるの？
+es: Oye, Asuka, ¿tú por qué pilotas el Eva?
+
+@2926 アスカ
+ja: あんたバカぁ？　ワケわかんない連中が攻めて来てんのよ。降りかかる火の粉は取り除くのが、あったりまえじゃない
+es: ¿Eres idiota o qué? Nos atacan unos tipos que no hay quien entienda. Si te caen chispas encima, te las sacudes. ¡Es obvio!
+
+@3015 シンジ
+ja: …………
+es: ...
+
+@3086 レイ
+ja: まだ調査を続けるの？
+es: ¿Seguimos investigando?
+
+@3132 アスカ
+ja: ちょっと、仕切らないでくれる？　一旦、本部へ戻って報告よ！
+es: Oye, ¿quién te puso al mando? ¡Por ahora volvemos al cuartel general a informar!

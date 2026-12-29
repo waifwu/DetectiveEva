@@ -92,4 +92,4 @@ en: Do go and see Ikari. I'm sure he would want that, too.
 
 @1312 シンジ
 ja: ……はい
-en: ...I won't.
+en: ...I will.

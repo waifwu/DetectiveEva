@@ -2,7 +2,7 @@
 // the name of the place, the subtitle, and the radio picture of a cutscene.
 
 import { wrapEvenly } from '../../engine/letters.mjs';
-import { isEnglish, t } from '../../engine/translation.mjs';
+import { isTranslated, t } from '../../engine/translation.mjs';
 import { Window } from '../../engine/windows.mjs';
 import { RADIO, Radio } from './radio.mjs';
 import { Screen } from './screen.mjs';
@@ -170,7 +170,7 @@ export class MessageScreen extends Screen {
   }
 
   #showSubtitle(text) {
-    const lines = isEnglish() && text ? wrapEvenly(t(text), LONG_SUBTITLE.room, SUBTITLE.size) : text;
+    const lines = isTranslated() && text ? wrapEvenly(t(text), LONG_SUBTITLE.room, SUBTITLE.size) : text;
     this.#say(this.#subtitle, text, lines);
     const isLong = Array.isArray(lines) && lines.length > 1;
     Object.assign(this.#subtitle.areas.get(TEXT), { line: LONG_SUBTITLE.line, y: SUBTITLE.y - (isLong ? LONG_SUBTITLE.rise : 0) });

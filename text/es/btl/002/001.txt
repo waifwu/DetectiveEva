@@ -1,0 +1,27 @@
+@56 [radio]
+ja: シンジくん！
+es: ¡Shinji!
+
+@138 [radio]
+ja: シンジくん大丈夫？
+es: Shinji, ¿estás bien?
+
+@196 [radio]
+ja: あ、はい
+es: Eh, sí.
+
+@249 [radio]
+ja: シンジくんとりあえず歩くのよ
+es: Shinji, por ahora concéntrate en caminar.
+
+@297 [radio]
+ja: 左スティックを倒せば歩くはずよ
+es: Si inclinas el stick izquierdo, debería caminar.
+
+@366 [radio]
+ja: 大きく倒すと走り出すわ
+es: Si lo inclinas del todo, corre.
+
+@424 [radio]
+ja: 左スティックで『移動』ができます
+es: Usa el stick izquierdo para moverte.

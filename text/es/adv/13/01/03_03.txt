@@ -1,0 +1,203 @@
+@111 シンジ
+ja: メッセージは、書き出すと、全部で５つに分けられる
+es: Si lo ponemos por escrito, el mensaje se divide en 5 partes.
+
+@366 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+es: Katsuragi, soy yo. Supongo que, cuando oigas esto, ya te habré causado un montón de problemas. Perdóname. Y además...
+
+@468 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+es: Me llevó muchos años, pero por fin lo entendí. Ya sé quién fue el que te hirió.
+
+@548 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@622 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@695 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@767 シンジ
+ja: これを、ひとつひとつ検証しよう
+es: Analicémoslas una por una.
+
+@926 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+es: Katsuragi, soy yo. Supongo que, cuando oigas esto, ya te habré causado un montón de problemas. Perdóname. Y además...
+
+@1035 シンジ
+ja: ……改めてこの部分を聞くと、加持さんは自分が殺されるのが分かってたみたいだな……
+es: ...Al volver a oír esta parte, parece que Kaji sabía que lo iban a matar...
+
+@1145 アスカ
+ja: それって、やっぱり加持さんがスパイだったってこと？
+es: O sea, ¿que Kaji sí era un espía?
+
+@1204 シンジ
+ja: そうとは言い切れないけど、加持さんの行動を良く思わない“敵”がいたのは間違いないと思う……
+es: Eso no se puede asegurar, pero no hay duda de que había algún "enemigo" al que no le gustaba lo que hacía...
+
+@1304 レイ
+ja: 加持さんの行動を洗い直す必要がありそうね
+es: Habrá que reconstruir los movimientos de Kaji.
+
+@1374 アスカ
+ja: わかった。それは私がやるわ
+es: Entendido. De eso me encargo yo.
+
+@1461 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+es: Me llevó muchos años, pero por fin lo entendí. Ya sé quién fue el que te hirió.
+
+@1548 シンジ
+ja: ……イロイロ解釈できそうな部分だな……
+es: ...Esta parte se puede interpretar de muchas maneras...
+
+@1636 レイ
+ja: これをマヤさんに聞かせてみたの。そしたら……
+es: Se la hice escuchar a Maya. Y entonces...
+
+@1743 マヤ
+ja: なんだか、フラれた男が自分をフッた女に謝ってるみたいね
+es: Parece un hombre al que dejaron, pidiéndole perdón a la mujer que lo dejó.
+
+@1859 アスカ
+ja: ……こう言ってたわ。加持さんとミサトはイロイロあったみたいだし……
+es: ...Eso dijo. Y es que entre Kaji y Misato hubo de todo...
+
+@1944 シンジ
+ja: 普通はそう聞こえるだろうね。でも、加持さんがスパイのようなことをしてたのなら……この部分は別の意味を持ってくる
+es: Normalmente uno lo entendería así. Pero si Kaji andaba en algo parecido al espionaje... esta parte adquiere otro sentido.
+
+@2068 レイ
+ja: 加持さんが調べていたのは、ミサトに関する何か……
+es: Lo que Kaji investigaba era algo relacionado con Misato...
+
+@2148 アスカ
+ja: “傷”よ！
+es: ¡La "herida"!
+
+@2231 シンジ
+ja: 傷？
+es: ¿La herida?
+
+@2267 アスカ
+ja: 以前、ミサトと一緒にお風呂に入ったときに見たの。ミサトの胸には、大きな傷があったわ……昔の傷だって言ってたけど……
+es: Lo vi una vez que me bañé con Misato. Tiene una cicatriz enorme en el pecho... Me dijo que era una herida antigua...
+
+@2374 シンジ
+ja: その傷は、きっと、死徒につけられたものだよ
+es: Esa herida seguramente se la hizo un Ángel.
+
+@2445 アスカ
+ja: ええっ、死徒？
+es: ¡¿Qué?! ¿Un Ángel?
+
+@2486 シンジ
+ja: ミサトさんは言ってた。１５年前、ミサトさんのお父さんを殺し、自分を襲った死徒を見つけて倒すために、ネルフに入ったんだって……
+es: Me lo contó ella. Que entró en NERV para encontrar y derrotar al Ángel que hace 15 años mató a su padre y la atacó a ella...
+
+@2598 アスカ
+ja: ミサトのパパを殺した死徒ですって！？
+es: ¡¿El Ángel que mató al papá de Misato?!
+
+@2671 レイ
+ja: 最初の死徒、そして加持さんを殺した犯人でもある……
+es: El primer Ángel. Y también el asesino de Kaji...
+
+@2747 シンジ
+ja: おそらく……
+es: Probablemente...
+
+@2803 アスカ
+ja: 一体、誰だって言うのよ？
+es: Pero ¿quién diablos es?
+
+@2849 シンジ
+ja: まだわからない……でも、ミサトさんが『犯人が分かった』と言ったなら、きっとこの留守電メッセージの中に、手がかりがあるはずだよ
+es: Todavía no lo sé... Pero si Misato dijo que sabía quién es el culpable, seguro que hay una pista en este mensaje.
+
+@3019 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@3103 シンジ
+ja: ……これだけじゃ、意味を解読するのは難しいな。先に、他を検証してからにしよう
+es: ...Solo con esto es difícil descifrar lo que significa. Mejor analicemos primero las demás partes.
+
+@3263 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@3347 シンジ
+ja: 加持さんが調べてたのが、ミサトさんのお父さんを殺した死徒のことなら、この部分の意味はひとつしかない
+es: Si lo que Kaji investigaba era el Ángel que mató al padre de Misato, esta parte solo puede significar una cosa.
+
+@3449 シンジ
+ja: 死徒は、ミサトさんの身近にいる……ってことだ
+es: Que el Ángel... está muy cerca de Misato.
+
+@3545 アスカ
+ja: 身近って……まさか、ネルフの中に死徒が？
+es: ¿Muy cerca...? ¡¿No me digas que hay un Ángel dentro de NERV?!
+
+@3601 シンジ
+ja: そこまで言い切れないけど……ボクたちが知ってる人物という可能性はある……
+es: No puedo asegurar tanto... Pero es posible que sea alguien que conocemos...
+
+@3750 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@3833 シンジ
+ja: これだけじゃなんとも言えないけど、ミサトさんのすぐ近くに、大事な何かがあるってコトか……
+es: Solo con esto no se puede decir mucho, pero significa que hay algo importante muy cerca de Misato...
+
+@3950 レイ
+ja: 他の部分を検証してから、もう１度、この部分を考えましょう
+es: Analicemos las otras partes y después volvamos a pensar en esta.
+
+@4100 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@4183 アスカ
+ja: これまでの検証から考えると、この部分も、ミサトの身近に死徒が潜んでるのを意味してるってコトになるわよね？
+es: Por lo que analizamos hasta ahora, esta parte también significaría que hay un Ángel oculto muy cerca de Misato, ¿no?
+
+@4294 シンジ
+ja: うん……でも、よく聞くと、これってヘンだな
+es: Sí... Pero si uno escucha bien, suena raro.
+
+@4351 アスカ
+ja: えっ、ナニが？
+es: ¿Eh? ¿Qué cosa?
+
+@4394 シンジ
+ja: 正しい日本語なら、真実は『そばにいる』じゃなくて『そばにある』だと思うんだけど？
+es: Lo correcto sería decir que la verdad "está a tu lado", no que "vive a tu lado", ¿no crees?
+
+@4492 レイ
+ja: あえて間違えたとしたら？
+es: ¿Y si se equivocó a propósito?
+
+@4577 シンジ
+ja: ……そうか！　ここに違和感を残すことで、メッセージに２つの意味があることを伝えたかったわけか……きっと、それだよ！
+es: ...¡Claro! Al dejar algo que suena raro, quería indicar que el mensaje tiene dos sentidos... ¡Seguro que es eso!
+
+@4713 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@4788 シンジ
+ja: ペンペンによろしく、か……加持さんらしいと言えば、加持さんらしいね……そういえば、ペンペンはどうしてるんだろ？
+es: "Saluda a Penpen de mi parte", ¿eh...? Muy propio de Kaji, desde luego... Por cierto, ¿cómo estará Penpen?
+
+@4913 アスカ
+ja: 日向あたりが面倒見てるんじゃないの？
+es: ¿No lo estará cuidando Hyuga o alguno de esos?

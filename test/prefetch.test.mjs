@@ -191,5 +191,5 @@ test('the page names all its program files and its first data in its head', () =
   assert.deepEqual(links(page, 'modulepreload'), modules);
   assert.deepEqual(links(page, 'preload'), ['/scripts.json', '/extras.json', '/3d.json']);
   assert.ok(page.indexOf('modulepreload') < page.indexOf('</head>'));
-  assert.match(page, /search\)\) document\.head\.append\(.*'\/english\.json'/); // not in Japanese
+  assert.match(page, /search\)\) document\.head\.append\(.*'\/spanish\.json' : '\/english\.json'/); // not in Japanese
 });

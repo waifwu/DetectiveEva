@@ -1,0 +1,19 @@
+@76 シンジ
+ja: （使えるようなものは持ってないよ）
+es: (No tengo nada que pueda usar.)
+
+@232 シンジ
+ja: あの、この子、見ませんでしたか？
+es: Disculpe, ¿no ha visto a esta chica?
+
+@325 通行人
+ja: さあ、見なかったね……
+es: Pues no, no la vi...
+
+@405 通行人
+ja: なかなかカワイイ子だね。見たら覚えてると思うけどなぁ……
+es: Qué linda chica. Si la hubiera visto, creo que me acordaría...
+
+@502 通行人
+ja: 第壱中学の制服だね。学校にいるんじゃないの？
+es: Es el uniforme de la Primera Escuela Secundaria. ¿No estará en la escuela?

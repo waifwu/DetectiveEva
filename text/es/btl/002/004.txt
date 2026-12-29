@@ -1,0 +1,35 @@
+@83 [radio]
+ja: あとは…
+es: ¿Qué más...?
+
+@163 [radio]
+ja: そうそう　Ｌ１ボタンとＲ１ボタンでターゲットを
+es: ¡Ah, sí! Con L1 y R1
+
+@239 [radio]
+ja: ロックすることができるから試してみて
+es: puedes fijar un blanco. Haz la prueba.
+
+@277 [radio]
+ja: そんなところかな
+es: Creo que eso es todo.
+
+@319 [radio]
+ja: あなたの活躍に人類の未来がかかってるんだから
+es: El futuro de la humanidad depende de ti,
+
+@394 [radio]
+ja: 気楽にやりなさい
+es: así que tómatelo con calma.
+
+@422 [radio]
+ja: わかった？
+es: ¿Entendido?
+
+@475 [radio]
+ja: は……はい
+es: S-sí...
+
+@542 [radio]
+ja: 死徒を倒せ！
+es: ¡Derrota al Ángel!

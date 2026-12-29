@@ -1,0 +1,211 @@
+@221 ヒカリ
+ja: あら碇君、まだ帰ってなかったの？
+es: Ah, Ikari, ¿todavía no te has ido a casa?
+
+@291 シンジ
+ja: 委員長こそ、ずっとピアノの練習を？
+es: ¿Y tú, delegada? ¿Has estado practicando piano todo este tiempo?
+
+@362 ヒカリ
+ja: うん、夢中になっちゃって
+es: Sí, se me fue el tiempo volando.
+
+@410 シンジ
+ja: でも、ここ、理科準備室だけど？
+es: Pero esta es la sala de preparación de ciencias, ¿no?
+
+@461 ヒカリ
+ja: 明日の授業でやる実験の準備を手伝うように先生に言われてたんだけど……もう帰っちゃったみたい。怒られちゃうかな
+es: La profesora me había pedido que la ayudara a preparar el experimento de la clase de mañana... pero parece que ya se fue. ¿Se enojará conmigo?
+
+@568 シンジ
+ja: 大丈夫だよ。委員長はいつもちゃんとしてるから。ところで、怪しい人を見たり、妙な物音を聞いたりしなかった？
+es: No te preocupes. Tú siempre eres muy responsable. Por cierto, ¿no viste a alguien sospechoso ni oíste algún ruido raro?
+
+@674 ヒカリ
+ja: えっ……特に何もなかったけど、まさか……また事件？
+es: Eh... No, nada en especial. No me digas que... ¿hay otro caso?
+
+@752 シンジ
+ja: 死徒が学校に潜入したみたいなんだ。だから、気をつけて
+es: Parece que un Ángel se infiltró en la escuela. Así que ten cuidado.
+
+@832 ヒカリ
+ja: う、うん……
+es: S-sí...
+
+@1427 シンジ
+ja: あれ……委員長。こんなとこで何してるの？
+es: ¿Eh...? Delegada, ¿qué haces aquí?
+
+@1503 ヒカリ
+ja: あ、碇君。あの……お花をね、ちょっと……
+es: Ah, Ikari. Es que... traje unas flores...
+
+@1559 シンジ
+ja: 花？
+es: ¿Flores?
+
+@1615 レイ
+ja: 那智先生のためね
+es: Para la profesora Nachi.
+
+@1659 ヒカリ
+ja: ……ええ。キョウコ先生、担任は持ってなかったし、音楽室にはまだ近寄れないでしょ？　だから……
+es: ...Sí. La profesora Kyoko no tenía un grupo a su cargo, y todavía no podemos acercarnos al aula de música, ¿no? Por eso...
+
+@1760 シンジ
+ja: 委員長……大丈夫？
+es: Delegada... ¿estás bien?
+
+@1805 ヒカリ
+ja: うん……
+es: Sí...
+
+@2532 シンジ
+ja: もし不審な人とか物とか見つけたら絶対に近づかないようにね
+es: Si ves a alguien o algo sospechoso, no se te ocurra acercarte.
+
+@2600 ヒカリ
+ja: うん、わかったわ
+es: Sí, entendido.
+
+@2697 ヒカリ
+ja: 私、事件解決の役に立つならなんでも協力する……それが先生のためになると思うの
+es: Si sirve para resolver el caso, ayudaré en lo que sea... Creo que así podré hacer algo por ella.
+
+@2775 シンジ
+ja: ありがとう
+es: Gracias.
+
+@2886 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@2945 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@3000 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@3074 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@3137 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@3187 シンジ
+ja: ………………
+es: ...
+
+@3277 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@3326 レイ
+ja: うん
+es: Sí.
+
+@3422 レイ
+ja: 現場検証に行きましょう
+es: Vamos a examinar la escena.
+
+@3473 シンジ
+ja: ２－Ａの教室だったね
+es: Era el aula 2-A, ¿no?
+
+@3572 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+es: Ayanami, perdona, pero ¿puedo ir a ver cómo está la delegada?
+
+@3640 レイ
+ja: 構わないわ
+es: Está bien.
+
+@3685 シンジ
+ja: ありがとう
+es: Gracias.
+
+@3778 レイ
+ja: 時間がないわ。早く現場を見て回りましょう
+es: No hay tiempo. Recorramos rápido las escenas.
+
+@3838 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@3889
+ja: 会話
+es: Hablar
+
+@4038 シンジ
+ja: （……部屋に怪しい所はない。委員長もいつもどおり。問題なさそうだ……）
+es: (...No hay nada sospechoso en la sala. La delegada está como siempre. Todo parece estar bien...)
+
+@4159 シンジ
+ja: （特に問題なさそうだな）
+es: (Parece que aquí no hay ningún problema.)
+
+@4285 シンジ
+ja: （名前はわからないけど、綺麗な花が花瓶に活けられ、亡き先生の机を飾っている）
+es: (No sé cómo se llaman, pero en el florero hay unas flores muy bonitas que adornan el escritorio de la profesora fallecida.)
+
+@4364 レイ
+ja: あれはカンガルーアイビーという花よ
+es: Esa flor se llama hiedra canguro.
+
+@4423 シンジ
+ja: カンガルー？
+es: ¿Canguro?
+
+@4470 レイ
+ja: 信頼、永遠の愛、友情が花言葉
+es: En el lenguaje de las flores significa confianza, amor eterno y amistad.
+
+@4526 シンジ
+ja: ……委員長、顔には出さないけど本当は泣きたいくらい辛いんだろうな
+es: ...La delegada no lo demuestra, pero por dentro debe de tener muchas ganas de llorar.
+
+@4599 レイ
+ja: …………
+es: ...
+
+@4689 シンジ
+ja: 早く死徒を見つけないと
+es: Hay que encontrar pronto al Ángel.
+
+@4741 レイ
+ja: 行きましょう
+es: Vamos.
+
+@4844 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@4915 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@4961 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@5095 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+es: (Lo que debo investigar ahora es a la nueva víctima.)
+
+@5206 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+es: (Aquí ya no queda nada que revisar. Ya examinamos la escena...)
+
+@5325 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう１度全部見てみよう）
+es: (No tengo tiempo para revisar un lugar así. Volveré a ver todas las escenas del crimen.)
+
+@5403
+ja: 調べる
+es: Examinar

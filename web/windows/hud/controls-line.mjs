@@ -4,7 +4,7 @@
 // Reads of the fight: `id`, `paused`, `frozen`, `result`, `phase`, `bowling`, `hud`, and `thinks` and `held` of the player.
 
 import { textWidth } from '../../../engine/letters.mjs';
-import { isEnglish } from '../../../engine/translation.mjs';
+import { language } from '../../../engine/translation.mjs';
 import { CHOSEN } from '../../../engine/windows.mjs';
 import { modeOf } from '../../pad-keys.mjs';
 import { controlNames } from './glosses.mjs';
@@ -20,59 +20,77 @@ const LINE = { y: 461, z: -210, room: 616, size: 15 };
 /** In parts of the size of the letters. */
 const GAP = { inside: 0.35, between: 1.1 };
 
-/** What a control does, in English and Japanese. */
+/** What a control does, in each language. */
 const DOES = {
-  move: ['run', '移動'],
-  punch: ['punch', 'パンチ'],
-  kick: ['kick', 'キック'],
-  guard: ['guard', '防御'],
-  jump: ['jump', 'ジャンプ'],
-  grab: ['grab', 'つかむ'],
-  lock: ['lock on', 'ロックオン'],
-  pause: ['pause', 'ポーズ'],
+  move: { en: 'run', es: 'correr', ja: '移動' },
+  punch: { en: 'punch', es: 'puño', ja: 'パンチ' },
+  kick: { en: 'kick', es: 'patada', ja: 'キック' },
+  guard: { en: 'guard', es: 'defensa', ja: '防御' },
+  jump: { en: 'jump', es: 'salto', ja: 'ジャンプ' },
+  grab: { en: 'grab', es: 'agarrar', ja: 'つかむ' },
+  lock: { en: 'lock on', es: 'fijar blanco', ja: 'ロックオン' },
+  pause: { en: 'pause', es: 'pausa', ja: 'ポーズ' },
 };
 /** Where it does something else, by fight. */
+const FORK_ON = {
+  building: { en: 'fork on building', es: 'diapasón al edificio', ja: 'ビルに音叉' },
+  knee: { en: 'fork on knee', es: 'diapasón a la rodilla', ja: 'ひざに音叉' },
+};
 const DOES_HERE = {
-  1: { jump: ['duck', 'しゃがむ'] },
-  3: { jump: ['jump, stamp', '踏む'] },
-  5: { punch: ['fork on building', 'ビルに音叉'], kick: ['fork on knee', 'ひざに音叉'] },
-  6: { punch: ['fork on building', 'ビルに音叉'], kick: ['fork on knee', 'ひざに音叉'] },
-  15: { move: ['swim', '泳ぐ'], jump: ['up, down', '上下'] },
+  1: { jump: { en: 'duck', es: 'agacharse', ja: 'しゃがむ' } },
+  3: { jump: { en: 'jump, stamp', es: 'saltar, pisar', ja: '踏む' } },
+  5: { punch: FORK_ON.building, kick: FORK_ON.knee },
+  6: { punch: FORK_ON.building, kick: FORK_ON.knee },
+  15: { move: { en: 'swim', es: 'nadar', ja: '泳ぐ' }, jump: { en: 'up, down', es: 'subir, bajar', ja: '上下' } },
 };
 const ORDER = Object.keys(DOES);
 
-/** Short names, where the usual one is long or English. */
+/** Short names, where the usual one is long or English. What a language lacks is as in English. */
+const LEFT_STICK = { en: 'Left stick', es: 'Stick izq.', ja: '左スティック' };
 const SHORT = {
-  keys: { aim: ['A  D'], shake: ['WASD + IJKL'], stamp: ['Q E U O I J K L'], near: ['S  K'], far: ['A  L'], walkAside: ['← ↑ ↓ →'] },
+  keys: {
+    grab: { en: 'Space', es: 'Espacio' }, aim: { en: 'A  D' }, shake: { en: 'WASD + IJKL' }, stamp: { en: 'Q E U O I J K L' }, near: { en: 'S  K' },
+    far: { en: 'A  L' }, walkAside: { en: '← ↑ ↓ →' },
+  },
   gamepad: {
-    move: ['Left stick', '左スティック'], aim: ['Left stick', '左スティック'], shake: ['Both sticks', '両スティック'],
-    stamp: ['All eight buttons', '８つのボタン'], bow: ['Right stick', '右スティック'], walkAside: ['Left stick', '左スティック'],
+    move: LEFT_STICK, aim: LEFT_STICK, walkAside: LEFT_STICK, shake: { en: 'Both sticks', es: 'Ambos sticks', ja: '両スティック' },
+    stamp: { en: 'All eight buttons', es: 'Los ocho botones', ja: '８つのボタン' }, bow: { en: 'Right stick', es: 'Stick der.', ja: '右スティック' },
   },
 };
 SHORT.xbox = SHORT.gamepad;
 
-const inLanguage = ([english, japanese = english]) => (isEnglish() ? english : japanese);
+const inLanguage = (words) => words[language()] ?? words.en;
 const nameHere = (control, device) => {
   if (SHORT[device][control]) return inLanguage(SHORT[device][control]);
   return control === 'grab' && isGamepad(device) ? ['l2', 'r2'].map((button) => buttonName(button, device)).join(' / ') : nameOf(control, device);
 };
 
 const PAUSE = ['pause', DOES.pause];
-const HOLD = ['grab', ['keep holding', '持ち続ける']];
+const HOLD = ['grab', { en: 'keep holding', es: 'no soltar', ja: '持ち続ける' }];
 const BOW = {
-  keys: [['near', ['green ← →', '緑 ← →']], ['far', ['orange ← →', 'オレンジ ← →']]],
-  pad: [['bow', ['a little for green, far for orange', '緑は浅く、オレンジは深く']]],
+  keys: [['near', { en: 'green ← →', es: 'verde ← →', ja: '緑 ← →' }], ['far', { en: 'orange ← →', es: 'naranja ← →', ja: 'オレンジ ← →' }]],
+  pad: [['bow', { en: 'a little for green, far for orange', es: 'poco para verde, a fondo para naranja', ja: '緑は浅く、オレンジは深く' }]],
+};
+const NOW = {
+  goOn: { en: 'continue', es: 'continuar', ja: '進む' },
+  walk: { en: 'walk', es: 'caminar', ja: '移動' },
+  shake: { en: 'shake it off, fast', es: 'zafarse, rápido', ja: '素早く振りほどく' },
+  wait: { en: 'press the one that is shown', es: 'presionar el que se indique', ja: '表示されたら押す' },
+  stamp: { en: 'stamp now', es: 'pisar ahora', ja: '踏みつける' },
+  aim: { en: 'aim', es: 'apuntar', ja: '方向調整' },
+  bowl: { en: 'bowl', es: 'lanzar', ja: '投球' },
+  stance: { en: 'get ready to bowl', es: 'prepararse para lanzar', ja: '投球フォーム' },
 };
 
 /** What stands in the line now: `[control, words]` each. */
 function controlsNow(fight, device) {
-  if (fight.frozen) return [['confirm', ['continue', '進む']]];
+  if (fight.frozen) return [['confirm', NOW.goOn]];
   const mode = modeOf(fight);
-  if (mode === 'bow') return [...(device === 'keys' ? BOW.keys : BOW.pad), ['walkAside', ['walk', '移動']], PAUSE];
-  if (mode === 'shake') return [['shake', ['shake it off, fast', '素早く振りほどく']], PAUSE];
-  if (mode === 'stamp') return [['stamp', ['press the one that is shown', '表示されたら押す']], PAUSE];
-  if (fight.bowling?.isAiming) return [HOLD, ['aim', ['aim', '方向調整']], ['punch', ['bowl', '投球']], PAUSE];
-  if (fight.arena.player.held?.n === HAMMER) return [HOLD, ['punch', ['get ready to bowl', '投球フォーム']], ['move', DOES.move], PAUSE];
+  if (mode === 'bow') return [...(device === 'keys' ? BOW.keys : BOW.pad), ['walkAside', NOW.walk], PAUSE];
+  if (mode === 'shake') return [['shake', NOW.shake], PAUSE];
+  if (mode === 'stamp') return [['stamp', NOW.wait], PAUSE];
+  if (fight.bowling?.isAiming) return [HOLD, ['aim', NOW.aim], ['punch', NOW.bowl], PAUSE];
+  if (fight.arena.player.held?.n === HAMMER) return [HOLD, ['punch', NOW.stance], ['move', DOES.move], PAUSE];
   const has = controlNames(fight.id);
   return ORDER.filter((name) => has.includes(name)).map((name) => [name, DOES_HERE[fight.id]?.[name] ?? DOES[name]]);
 }
@@ -84,7 +102,7 @@ export function lineOf(fight, device) {
   const pressed = hud.find(({ kind, button }) => kind === 'Continuation' && button)?.button;
   return controlsNow(fight, device).map(([control, does]) => ({
     control: control === 'stamp' && pressed ? buttonName(pressed, device) : nameHere(control, device),
-    does: inLanguage(control === 'stamp' && pressed ? ['stamp now', '踏みつける'] : does),
+    does: inLanguage(control === 'stamp' && pressed ? NOW.stamp : does),
   }));
 }
 

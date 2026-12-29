@@ -1,0 +1,211 @@
+@204 アスカ
+ja: どうなってんのよ？　キールが私たちに助け舟を出すなんて……
+es: ¿Qué está pasando? Que Keel nos eche una mano...
+
+@285 レイ
+ja: 事情は良く分からないけど、碇司令の尋問中にも、不自然に中断させることがあったわ
+es: No sé bien por qué, pero durante el interrogatorio del comandante Ikari también lo interrumpió varias veces de forma poco natural.
+
+@377 シンジ
+ja: おそらく、キール委員長は、加持さんがミサトさんに託した『真実』が何なのかを知りたがってる。そして、それは、キール委員長にとって、公にされては困る秘密に違いない
+es: Creo que el presidente Keel quiere saber cuál es "la verdad" que Kaji le confió a Misato. Y seguro que es un secreto que lo pondría en apuros si se hiciera público.
+
+@521 アスカ
+ja: それが見つかれば、一発逆転もあるってこと？
+es: ¿O sea que, si lo encontramos, podríamos darle la vuelta a todo de un solo golpe?
+
+@574 シンジ
+ja: ……賭けてみる価値はあるね
+es: ...Vale la pena apostar por eso.
+
+@618 レイ
+ja: 加持さんの遺品を調べましょう
+es: Revisemos las pertenencias que dejó Kaji.
+
+@985 シンジ
+ja: …………
+es: ...
+
+@1114 シンジ
+ja: ……ダメだ。遺品は１度ゼーレにも調べられてるし、こんな分かりやすいところに、大事なものを隠すハズがない
+es: ...No sirve. SEELE ya las revisó una vez, y no iba a esconder algo importante en un lugar tan obvio.
+
+@1247 アスカ
+ja: でも、加持さんはソレをミサトに渡したかったんでしょ？　どうやって伝えるつもりだったのかしら？
+es: Pero Kaji quería entregárselo a Misato, ¿no? ¿Cómo pensaba hacérselo saber?
+
+@1345 レイ
+ja: 留守電だと思う
+es: Creo que por el buzón de voz.
+
+@1399 シンジ
+ja: ……あのメッセージか。調べるだけ調べてみよう！
+es: ...Ese mensaje, ¿eh? ¡No perdemos nada con analizarlo!
+
+@1573 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+es: Katsuragi, soy yo. Supongo que, cuando oigas esto, ya te habré causado un montón de problemas. Perdóname. Y además...
+
+@1675 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+es: Me llevó muchos años, pero por fin lo entendí. Ya sé quién fue el que te hirió.
+
+@1755 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@1829 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@1902 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@2012 加持の声１
+ja: 葛城、オレだ。たぶん、この話を聞いてるときには、キミに多大な迷惑をかけた後だと思う。すまない。それから……
+es: Katsuragi, soy yo. Supongo que, cuando oigas esto, ya te habré causado un montón de problemas. Perdóname. Y además...
+
+@2135 加持の声２
+ja: 長年かかって、ようやくわかったよ。キミを傷つけたのが、誰なのか
+es: Me llevó muchos años, pero por fin lo entendí. Ya sé quién fue el que te hirió.
+
+@2236 加持の声３
+ja: すまない、こんなに近くにいたのに、気づけなくて……
+es: Perdóname. Con lo cerca que estaba, y no me di cuenta...
+
+@2331 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@2411 シンジ
+ja: やっぱり、コレが気になるよ……『真実はキミのそばにいる』って部分。『ある』じゃなくて『いる』なのはなぜなのか……
+es: Lo que me intriga es esto... La parte de "la verdad vive a tu lado". ¿Por qué dijo "vive" y no "está"...?
+
+@2522 レイ
+ja: モノに隠したのではなく、誰かにその真実を託したってことだと思う……
+es: Creo que no la escondió en una cosa, sino que se la confió a alguien...
+
+@2611 アスカ
+ja: でも誰よ？　私たちが知る限り、そんな人はいないわよ？
+es: Pero ¿a quién? Que nosotros sepamos, no hay nadie así.
+
+@2688 シンジ
+ja: ……ん？　もしそれが『人』じゃないとしたら……
+es: ...¿Mm? ¿Y si no fuera una "persona"...?
+
+@2761 アスカ
+ja: ええっ？
+es: ¿Quéee?
+
+@2815 シンジ
+ja: メッセージの最後、加持さんっぽいから聞き流しちゃったけど……
+es: El final del mensaje... Lo pasamos por alto porque era muy propio de Kaji, pero...
+
+@2897 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@2972 アスカ
+ja: ああっ！
+es: ¡Aaah!
+
+@3031 レイ
+ja: それなら『いる』って言うのも間違ってないわ
+es: En ese caso, "vive" está bien dicho.
+
+@3108 シンジ
+ja: 急いで探すんだ……ペンペンを！
+es: ¡Hay que encontrarlo rápido...! ¡A Penpen!
+
+@3237 シンジ
+ja: メッセージの最後、いかにも加持さんが言いそうなセリフだから聞き流しちゃったけど……
+es: El final del mensaje... Lo pasamos por alto porque es justo la clase de frase que diría Kaji, pero...
+
+@3330 加持の声５
+ja: それから、ペンペンによろしく。じゃっ！
+es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
+
+@3405 シンジ
+ja: やっぱり、死を覚悟した人にしては、ヘンな感じがする……
+es: Sí, para alguien que ya se daba por muerto, suena raro...
+
+@3488 アスカ
+ja: じゃあどうしてそんなことを言ったの？
+es: ¿Entonces por qué lo dijo?
+
+@3540 シンジ
+ja: ……それは……ん？　あっ、もしかしてコレ……！
+es: ...Pues... ¿Mm? ¡Ah, a lo mejor es esto...!
+
+@3615 加持の声４
+ja: 葛城、真実はキミのそばにいる。迷わずに進んでくれ
+es: Katsuragi, la verdad vive a tu lado. Sigue adelante sin dudar.
+
+@3713 アスカ
+ja: これがどうしたの？
+es: ¿Qué pasa con esto?
+
+@3756 シンジ
+ja: コレだよ！　『真実はキミのそばにいる』って部分
+es: ¡Es esto! La parte de "la verdad vive a tu lado".
+
+@3829 アスカ
+ja: この部分は、真犯人が身近な人物にいるって解釈したはずよ
+es: Esa parte la interpretamos como que el verdadero culpable es alguien cercano.
+
+@3890 シンジ
+ja: それが『真犯人』ではなく、『真実を知る誰か』だとしたら？
+es: ¿Y si no fuera "el verdadero culpable", sino "alguien que sabe la verdad"?
+
+@3968 アスカ
+ja: 誰かってまさか……？
+es: ¿Alguien...? No me digas que...
+
+@4012 シンジ
+ja: そのまさかだよ！
+es: ¡Eso mismo!
+
+@4054 シンジ
+ja: 急いで探すんだ……ペンペンを！
+es: ¡Hay que encontrarlo rápido...! ¡A Penpen!
+
+@4138 アスカ
+ja: ちょっと本部！　ペンペンがどこにいるか探して！
+es: ¡Oigan, cuartel general! ¡Busquen dónde está Penpen!
+
+@4218 青葉
+ja: ……ペンペン……ですか？
+es: ...¿A Penpen...?
+
+@4263 青葉
+ja: 今公判中でしょ？　なんで
+es: ¿No están en pleno juicio? ¿Para qué...?
+
+@4309 アスカ
+ja: 何でもいいから、さっさと探してったら！
+es: ¡Para lo que sea! ¡Que lo busques de una vez!
+
+@4361 青葉
+ja: はいはい、少々お待ちください
+es: Sí, sí, un momentito, por favor.
+
+@4408 青葉
+ja: あ、いた！　都合よく……
+es: ¡Ah, aquí está! Qué oportuno...
+
+@4470 アスカ
+ja: どこ！
+es: ¡¿Dónde?!
+
+@4506 青葉
+ja: 第壱中学西校舎！
+es: ¡En el edificio oeste de la Primera Escuela Secundaria!
+
+@4564 アスカ
+ja: シンジ、いくわよ！
+es: ¡Vamos, Shinji!
+
+@4644 シンジ
+ja: うん！
+es: ¡Sí!

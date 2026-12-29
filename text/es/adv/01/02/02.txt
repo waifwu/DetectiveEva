@@ -1,0 +1,315 @@
+@227 シンジ
+ja: し、失礼します！　工具をお借りします！　工具……工具……あった！
+es: ¡C-con permiso! ¡Voy a llevarme unas herramientas! Herramientas... Herramientas... ¡Aquí están!
+
+@417 シンジ
+ja: 理科室に急がなきゃ！
+es: ¡Tengo que ir rápido al laboratorio de ciencias!
+
+@703 シンジ
+ja: （あそこにいるのは……先生かな。ちょっと話を聞いてみよう）
+es: (Esa persona de ahí... ¿será un profesor? Voy a hablar con él.)
+
+@1353 シンジ
+ja: （誰もいない……先生たちも避難したんだ）
+es: (No hay nadie... Los profesores también se habrán refugiado.)
+
+@1438 シンジ
+ja: （誰もいないよ……）
+es: (No hay nadie...)
+
+@1609 シンジ
+ja: ミサトさん。死徒はその後移動していますか？
+es: Misato, ¿el Ángel se ha movido desde entonces?
+
+@1678 ミサト
+ja: 反応が弱くてトレースが難しいの。だから死徒の捜索より、今は生存者を探す方を優先して
+es: La señal es débil y cuesta rastrearlo. Así que, por ahora, buscar supervivientes va antes que buscar al Ángel.
+
+@1735 シンジ
+ja: わかりました
+es: Entendido.
+
+@1814 シンジ
+ja: （今はリツコさんがいる現場に急ごう）
+es: (Ahora debo ir rápido a la escena, donde está Ritsuko.)
+
+@2140 シンジ
+ja: カエデさんにサツキさん……ここにいたんですね
+es: Kaede, Satsuki... Así que estaban aquí.
+
+@2181 カエデ
+ja: うん。隊員の人に連れてこられて
+es: Sí. Nos trajo uno de los guardias.
+
+@2282 サツキ
+ja: 事件の方はどうなっているの？
+es: ¿Cómo va el caso?
+
+@2341 シンジ
+ja: ……まだ死徒は見つかっていないです。それに綾波さんも病院からいなくなったらしいし……状況は良くないと思います
+es: ...Todavía no encontramos al Ángel. Y además parece que Ayanami desapareció del hospital... La situación no es buena.
+
+@2481 カエデ
+ja: レイが……？
+es: ¿Rei...?
+
+@2573 サツキ
+ja: でも、大怪我してるはずじゃ？
+es: Pero ¿no estaba gravemente herida?
+
+@2606 シンジ
+ja: 僕も自分で確かめたわけじゃないから断言は出来ないけど、ミサトさんからの情報だから、たぶん
+es: No lo comprobé yo mismo, así que no puedo asegurarlo, pero la información viene de Misato, así que quizá...
+
+@2695 サツキ
+ja: 事実なのね？
+es: ¿Es cierto, entonces?
+
+@2720 シンジ
+ja: はい、たぶん……いや、間違いなく
+es: Sí, quizá... No, sin duda.
+
+@2754 一同
+ja: ………………
+es: ...
+
+@2779 サツキ
+ja: 私たちに出来ることがあったら何でも言って……私もネルフだもの
+es: Si hay algo que podamos hacer, tú solo dilo... Yo también soy de NERV.
+
+@2891 カエデ
+ja: わ、私も……オペレーターだから何ができるかわからなけど……
+es: Y-yo también... Soy operadora, así que no sé de qué pueda servir, pero...
+
+@3007 シンジ
+ja: はい、ありがとうございます
+es: Sí, muchas gracias.
+
+@3202 シンジ
+ja: 事件のことで何か知っていることはありますか？
+es: ¿Saben algo sobre el caso?
+
+@3243 サツキ
+ja: ううん……私は何も……避難命令が出て、シャッターが閉まって……
+es: No... Yo, nada... Llegó la orden de evacuación, se cerraron las compuertas...
+
+@3293 サツキ
+ja: あとはもう、何がなんだか
+es: Y después, ya no entendí nada de lo que pasaba.
+
+@3391 カエデ
+ja: 私も……
+es: Yo tampoco...
+
+@3414 シンジ
+ja: いや、仕方ないです。この状況だもの……
+es: No, es normal. En una situación así...
+
+@3619 カエデ
+ja: あ、そういえば……
+es: Ah, ahora que lo pienso...
+
+@3673 シンジ
+ja: 何か思い出したんですか！？
+es: ¡¿Recordó algo?!
+
+@3705 カエデ
+ja: 事件とは関係ないかもしれないけど
+es: Quizá no tenga nada que ver con el caso...
+
+@3740 カエデ
+ja: 事件発生後に相田君を見かけたわ
+es: Pero, después de los hechos, vi a Aida.
+
+@3800 シンジ
+ja: 相田……って、ケンスケって名前の？
+es: ¿Aida...? ¿Uno que se llama Kensuke?
+
+@3836 カエデ
+ja: 知ってるの？
+es: ¿Lo conoces?
+
+@3887 シンジ
+ja: う～ん、知ってるって言うか……
+es: Mmm... Conocerlo, lo que se dice conocerlo...
+
+@3982 サツキ
+ja: 相田君なら、私も見たわ……
+es: Si hablan de Aida, yo también lo vi...
+
+@4040 シンジ
+ja: （結構歩き回ってるみたいだな）
+es: (Parece que anda por todas partes.)
+
+@4100 シンジ
+ja: わかりました。ありがとうございます
+es: Entendido. Muchas gracias.
+
+@4283 カエデ
+ja: 相田君、いつもみたいにカメラを持っていたわ。何か証拠を撮っているかも
+es: Aida llevaba su cámara, como siempre. Quizá haya fotografiado alguna prueba.
+
+@4397 サツキ
+ja: 碇君、頑張ってね
+es: Ánimo, Ikari.
+
+@4450 シンジ
+ja: はい、ありがとうございます
+es: Sí, muchas gracias.
+
+@4663 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@4745 シンジ
+ja: （サツキさんとカエデさんがいる……ショックもあるだろうし今はそっとしておこう）
+es: (Ahí están Satsuki y Kaede... Deben de seguir conmocionadas, mejor las dejo tranquilas por ahora.)
+
+@4872 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@5113 岸田
+ja: 実は私、今度、この中学で特別授業をすることになってましてね。今日も打ち合わせに来たんですよ
+es: La verdad es que voy a dar una clase especial en esta escuela. Hoy también vine para una reunión.
+
+@5200 シンジ
+ja: この写真をみてください
+es: Mire esta foto, por favor.
+
+@5369 岸田
+ja: うーんその子なら、見た……気がしますね。たしか２階のトイレから出てきたところを……時間は……３時２０分ぐらいだったかな
+es: Mmm... A esa chica... creo que la vi, sí. Me parece que salía del baño del segundo piso... Serían... como las 3:20.
+
+@5465 シンジ
+ja: ありがとうございます
+es: Muchas gracias.
+
+@5556 岸田
+ja: あの子なら見ました。３時２０分くらいで、２階のトイレに入っていくところでした
+es: A esa chica la vi. Eran como las 3:20, y estaba entrando en el baño del segundo piso.
+
+@5621 シンジ
+ja: ありがとうございます
+es: Muchas gracias.
+
+@5718 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@5818 シンジ
+ja: （大体の人には話を聞いた。後は、その証言を裏付けていくだけだ）
+es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
+
+@5937 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@6036 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@6136 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@6222 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@6318 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@6369
+ja: 会話
+es: Hablar
+
+@6521 シンジ
+ja: （生徒たちは学校の地下に基地があるって知ってるのかな？）
+es: (¿Sabrán los alumnos que hay una base debajo de la escuela?)
+
+@6646 シンジ
+ja: （……ここにはいないみたいだ。早く見つけないと、死徒に……）
+es: (...Aquí no parece haber nadie. Tengo que encontrarlos pronto, o el Ángel...)
+
+@6750 シンジ
+ja: （また人が死ぬ…………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@6847 シンジ
+ja: （特に何もない。今はリツコさんがいる現場に急ごう）
+es: (No hay nada en especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
+
+@6918 シンジ
+ja: （サツキさんとカエデさん……それに護衛の隊員が何名かいる。これなら２人が危険な目にあうことはないな……）
+es: (Satsuki, Kaede... y varios guardias de escolta. Así ninguna de las dos correrá peligro...)
+
+@7031 シンジ
+ja: （サツキさんとカエデさん……それに護衛の隊員が何名かいる。これなら２人が危険な目にあうことはないな……）
+es: (Satsuki, Kaede... y varios guardias de escolta. Así ninguna de las dos correrá peligro...)
+
+@7222 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@7326 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@7453 シンジ
+ja: （見ない顔だけど、先生かな……話を聞いてみよう）
+es: (No conozco esa cara. ¿Será un profesor? Voy a hablar con él.)
+
+@7530 シンジ
+ja: （……えっと加古ナツコは殺された子だよな……おかしい、よな？）
+es: (...A ver, Natsuko Kako es la chica a la que mataron... Qué raro, ¿no?)
+
+@7654 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@7772 シンジ
+ja: （……この学校にはあちこちに監視カメラが設置されているみたいだ）
+es: (...Parece que en esta escuela hay cámaras de seguridad por todas partes.)
+
+@7843 シンジ
+ja: （ここにも赤い光を鋭く放つ黒い目玉がぶら下がっている……）
+es: (Aquí también cuelga un ojo negro que lanza una penetrante luz roja...)
+
+@7911 シンジ
+ja: （……そうか、カメラに加古ナツコが映っていれば！）
+es: (...¡Claro! ¡Si Natsuko Kako quedó grabada en alguna cámara...!)
+
+@8019 シンジ
+ja: （映像はどこに保存されているんだろう？　視聴覚室ってことはないだろうし……）
+es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual...)
+
+@8096 シンジ
+ja: （やっぱり、あそこになるのかな？）
+es: (¿Será en ese lugar, después de todo?)
+
+@8224 シンジ
+ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+
+@8323 シンジ
+ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
+es: (Ah, cierto. Todavía no he visto a Aoi. Voy al laboratorio de ciencias.)
+
+@8441 シンジ
+ja: （理科室に行ってみよう）
+es: (Voy al laboratorio de ciencias.)
+
+@8545 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@8658 シンジ
+ja: （ネルフの病院に行こう。本部から行けたはずだけど……）
+es: (Iré al hospital de NERV. Se podía llegar desde el cuartel general, si no me equivoco...)
+
+@8726
+ja: 調べる
+es: Examinar

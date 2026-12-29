@@ -1,0 +1,179 @@
+@140 シンジ
+ja: やった！
+es: ¡Lo tenemos!
+
+@197 アスカ
+ja: シンジ！ペンペンの身体を調べて！
+es: ¡Shinji! ¡Revísale el cuerpo a Penpen!
+
+@260 シンジ
+ja: うん！
+es: ¡Sí!
+
+@440 シンジ
+ja: あった、これだ！
+es: ¡Aquí hay algo! ¡Es esto!
+
+@582 シンジ
+ja: なんだろ、コレ……
+es: ¿Qué será esto...?
+
+@664 レイ
+ja: マイクロチップね……ネルフシーバーで再生できるわ
+es: Un microchip... Se puede reproducir en el transceptor de NERV.
+
+@741 アスカ
+ja: 貸して！
+es: ¡Dame!
+
+@828 アスカ
+ja: 再生するわよ……
+es: Lo reproduzco...
+
+@1156 音声
+ja: ガフの扉が開くと同時に熱滅却処理を開始
+es: En cuanto se abra la Puerta de Guf, inicien la eliminación térmica.
+
+@1206 音声
+ja: 表面の発光を止めろ！予定限界値を超えている！
+es: ¡Detengan la luminiscencia de la superficie! ¡Supera el límite previsto!
+
+@1260 音声
+ja: 槍だ、槍を引き戻せ！
+es: ¡La Lanza! ¡Retiren la Lanza!
+
+@1301 音声
+ja: ＡＴフィールドが、全て解放されていきます
+es: ¡Se están liberando todos los Campos AT!
+
+@1352 音声
+ja: コンマ１秒でいい！　やつ自身にアンチＡＴフィールドに干渉可能な、エネルギーを絞り出させるんだ！
+es: ¡Basta una décima de segundo! ¡Oblíguenlo a generar la energía necesaria para interferir con el Anti-Campo AT!
+
+@1430 音声
+ja: ダメだ……セカンドインパクトはもう止められない……そうか、これはすべて……人類補完計画は……始まっていたのか！
+es: Es inútil... Ya no se puede detener el Segundo Impacto... Claro, todo esto era... ¡El Proyecto de Complementación Humana... ya había comenzado!
+
+@1557 レイ
+ja: これって……
+es: Esto es...
+
+@1616 アスカ
+ja: ええっ……どういうこと、コレ……
+es: ¿Eh...? ¿Qué significa esto...?
+
+@1703 シンジ
+ja: アレは……セカンドインパクトは、人為的に起こされたものだったんだ！　それが、人類補完計画の始まりだったんだよ！
+es: Aquello... ¡El Segundo Impacto fue provocado por el hombre! ¡Y ese fue el comienzo del Proyecto de Complementación Humana!
+
+@1805 アスカ
+ja: ウソでしょ……？　どうして、誰がそんなことを？
+es: Es mentira, ¿no...? ¿Por qué? ¿Quién haría algo así?
+
+@1860 シンジ
+ja: そんなのボクにもわからないよ！
+es: ¡Yo tampoco lo sé!
+
+@1927 レイ
+ja: キール委員長は、人類補完委員会のメンバーよ
+es: El presidente Keel es miembro del Comité de Complementación Humana.
+
+@2019 シンジ・アスカ
+ja: えっ……？
+es: ¿Qué...?
+
+@2055 レイ
+ja: 碇司令に聞いたことがある
+es: Se lo oí decir al comandante Ikari.
+
+@2135 アスカ
+ja: それが本当なら、このことが明るみに出れば、キールはおしまいね……って、ちょっと待ってよ！　それって、まさか……
+es: Si eso es cierto y esto sale a la luz, Keel está acabado... ¡Oye, un momento! Eso significa que...
+
+@2243 シンジ
+ja: そう……加持さんを殺した犯人……おそらく、死徒を裏で操ってるのは、人類補完委員会だってことになる……！
+es: Sí... El asesino de Kaji... Quien maneja a los Ángeles desde las sombras es, probablemente... ¡el Comité de Complementación Humana...!
+
+@2358 レイ
+ja: この死徒審判は仕組まれたもの。昨日、碇君が審判の申し立てをした時、渚カヲルが即座に、審判の時間を口にしたのがその証拠
+es: Este Juicio de Ángel está amañado. La prueba es que ayer, cuando Ikari presentó la protesta, Kaworu Nagisa dijo de inmediato la hora del juicio.
+
+@2463 アスカ
+ja: ……じゃあ、このマイクロチップはどうすればいいの？
+es: ...¿Entonces qué hacemos con este microchip?
+
+@2535 シンジ
+ja: キール議長に渡せば、真実は闇に葬られる……
+es: Si se lo entregamos al presidente Keel, la verdad quedará enterrada para siempre...
+
+@2603 アスカ
+ja: でも、手ぶらで戻ったら、その場で審判は終わって、碇司令は……
+es: Pero si volvemos con las manos vacías, el juicio se acaba ahí mismo, y el comandante Ikari...
+
+@2686 シンジ
+ja: そうだ……カヲル君……！　アスカ！　綾波さん！　カヲル君と取引しよう！
+es: Claro... ¡Kaworu...! ¡Asuka! ¡Ayanami! ¡Hagamos un trato con Kaworu!
+
+@2811 レイ・アスカ
+ja: えっ……！？
+es: ¡¿Qué...?!
+
+@2865 シンジ
+ja: この審判のカラクリをカヲル君に話して、父さんの死徒審判そのものを取り下げてもらうんだ
+es: Le contamos a Kaworu lo que hay detrás de este juicio y le pedimos que retire el Juicio de Ángel de mi padre.
+
+@2981 アスカ
+ja: 渚カヲルはキールと同じ、ゼーレのメンバーよ！？
+es: ¡¿Kaworu Nagisa?! ¡Si es miembro de SEELE, igual que Keel!
+
+@3036 シンジ
+ja: でも、人類補完委員会のメンバーじゃない
+es: Pero no es miembro del Comité de Complementación Humana.
+
+@3102 アスカ
+ja: 裏でつながってるに決まってるわよ！
+es: ¡Seguro que están conectados en secreto!
+
+@3151 シンジ
+ja: でも、それならわざわざボクたちの行動を盗聴してまで、父さんの容疑を固める必要なんてなかったはずだ
+es: Pero entonces no le habría hecho falta espiarnos con micrófonos para reforzar las sospechas contra mi padre.
+
+@3247 アスカ
+ja: それは、そうだけど……信用できるの？
+es: Eso es verdad, pero... ¿se puede confiar en él?
+
+@3312 シンジ
+ja: カヲル君とは審判では敵同士だけど、死徒を倒したいという気持ちは一緒のはずだよ……だから、ボクはカヲル君を信じたい
+es: En los juicios Kaworu y yo somos rivales, pero los dos queremos derrotar a los Ángeles... Por eso quiero confiar en él.
+
+@3415 アスカ
+ja: シンジ……
+es: Shinji...
+
+@3466 レイ
+ja: 碇君が信じるなら、私も信じる。今はそれ以外に、碇司令を救う方法は考え付かないもの
+es: Si Ikari confía en él, yo también. Ahora mismo no se me ocurre otra forma de salvar al comandante Ikari.
+
+@3553 アスカ
+ja: ……これまで、あんたに賭けて失敗したことってなかったわよね？　いいわ、私も渚カヲルとの取引に賛成するわ
+es: ...Hasta ahora nunca me fue mal por apostar por ti, ¿verdad? Está bien, yo también estoy a favor del trato con Kaworu Nagisa.
+
+@3653 シンジ
+ja: ありがとう、アスカ、綾波さん……
+es: Gracias, Asuka, Ayanami...
+
+@3729 シンジ
+ja: よし、カヲル君のところへ行こう！
+es: ¡Bien, vamos a buscar a Kaworu!
+
+@3898 シンジ
+ja: カヲル君……
+es: Kaworu...
+
+@3936 カヲル
+ja: ……ボクをお探しかな？
+es: ...¿Me buscaban?
+
+@3979 シンジ
+ja: …………
+es: ...

@@ -1,0 +1,27 @@
+@140 シンジ
+ja: そしてボクは、エヴァでピアノを破壊した
+es: Y entonces destruí el piano con el Eva.
+
+@220 シンジ
+ja: ……けど、ピアノは、エヴァの前で虚しく崩れ落ちただけで、死徒たる証など何も示さなかった
+es: ...Pero el piano no hizo más que derrumbarse en vano ante el Eva, sin dar ninguna prueba de que fuera un Ángel.
+
+@295 シンジ
+ja: ボクの推理は……外れたんだ
+es: Mi deducción... estaba equivocada.
+
+@387 シンジ
+ja: 役立たずのボクを見限ったゼーレは、強引に委員長を連れ去ってしまった。ボクは、ただ見送ることしかできなかった
+es: SEELE me dio por inútil y se llevó a la delegada a la fuerza. Yo no pude hacer más que verla partir.
+
+@533 シンジ
+ja: それを知ったトウジは、泣きながらボクを殴った。何度も、何度も。……とても、痛かった
+es: Cuando Toji se enteró, me pegó llorando. Una y otra vez. ...Me dolió mucho.
+
+@625 シンジ
+ja: クラスメイトを助けることもできないボクに、捜査官なんて務まるはずがない。ボクはすっかり自信を失い、辞職を願い出た。……もちろん、受理された
+es: Si no puedo salvar ni a una compañera de clase, ¿cómo voy a ser investigador? Perdí toda la confianza y presenté mi renuncia. ...Por supuesto, la aceptaron.
+
+@726 シンジ
+ja: そして今日……ボクは、この学校……この街から、すべてから、逃げ出すことを選んだ。きっともう、戻ることはないと思う
+es: Y hoy... elegí huir de esta escuela... de esta ciudad, de todo. Seguro que ya no volveré nunca.

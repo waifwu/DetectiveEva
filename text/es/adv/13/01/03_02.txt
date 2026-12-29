@@ -1,0 +1,63 @@
+@97 アスカ
+ja: どう、シンジ？　何か気になることはあった？
+es: ¿Y, Shinji? ¿Hay algo que te llame la atención?
+
+@171 シンジ
+ja: あった、っていうか、気になることだらけだけど……特に気になるのは……
+es: Algo no, muchísimas cosas... Pero lo que más me llama la atención es...
+
+@423
+ja: （せっかく２人が調査してきてくれたんだ。話を聞かなくちゃ）
+es: (Se tomaron la molestia de investigar por mí. Tengo que escucharlas.)
+
+@723 アスカ
+ja: ちょっとちょっと、せっかく情報持ってきてあげたんだから、私たちの話を聞いてよ
+es: Oye, oye, que te trajimos información. Escucha lo que tenemos que decirte.
+
+@821 シンジ
+ja: あ、ごめん。ちゃんと聞くよ
+es: Ah, perdón. Las escucho.
+
+@914 レイ
+ja: 碇君、何をしているの？
+es: Ikari, ¿qué haces?
+
+@984 シンジ
+ja: う、うん……ちょっと緊張しちゃって。話はちゃんと聞くよ
+es: S-sí... Es que me puse un poco nervioso. Ahora sí las escucho.
+
+@1654 シンジ
+ja: 加持さんがスパイだって話……これについて、もう少し詳しく聞きたいところだな……
+es: Eso de que Kaji era un espía... Me gustaría saber un poco más sobre eso...
+
+@1749 アスカ
+ja: 今、わかってるのはここまでよ。あの短時間でこれだけの情報を集めるのは、大変だったんだからね！
+es: Por ahora no se sabe más. ¡Reunir toda esta información en tan poco tiempo me costó muchísimo!
+
+@1959 シンジ
+ja: ミサトさんのことが気になる……態度が急に変わったのは、留守電のどの部分を聞いたときだったか、わかるかな？
+es: Me intriga lo de Misato... ¿Sabes en qué parte del mensaje cambió de actitud tan de repente?
+
+@2066 レイ
+ja: ……あの人、ああ見えて、なかなか顔に本心を出さないから。加持さんの留守番メッセージがあるって伝えたときには驚いた顔をしたけど、聞き始めてからは無表情だった
+es: ...Aunque no lo parezca, ella no suele mostrar en la cara lo que piensa. Cuando le dije que había un mensaje de Kaji, se sorprendió. Pero desde que empezó a oírlo, no mostró ninguna expresión.
+
+@2310 シンジ
+ja: やっぱり、加持さんの残した留守電かな……これがカギになってるような気がする
+es: Será el mensaje que dejó Kaji, entonces... Tengo la sensación de que ahí está la clave.
+
+@2403 アスカ
+ja: でも、聞いた限りじゃ、特別な何かがあるとは思えなかったけど？
+es: Pero por lo que oímos, no me pareció que tuviera nada especial.
+
+@2467 シンジ
+ja: 確かにそうだけど……でも、何もないのが逆に気になるって言うか……０時２分ってことは、事件直前だよ。わざわざ、こんなメッセージを残すために、電話するかな？
+es: Es cierto... Pero eso es justo lo que me llama la atención. Eran las 0:02, justo antes del crimen. ¿Se habría tomado la molestia de llamar solo para dejar un mensaje así?
+
+@2593 アスカ
+ja: そういわれれば……
+es: Ahora que lo dices...
+
+@2657 レイ
+ja: もう１度、このメッセージを聞いて、考えてみましょう
+es: Escuchemos otra vez el mensaje y pensemos.

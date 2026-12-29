@@ -1,0 +1,39 @@
+@2885 [subtitle]
+ja: 量産型エヴァ？
+es: ¿Evas de producción en serie?
+
+@3683 [subtitle]
+ja: 何！？　一体何なの？
+es: ¡¿Qué?! ¡¿Qué es esto?!
+
+@4755 [subtitle]
+ja: ゼーレの連中が首を突っ込んできたな
+es: Los de SEELE ya vinieron a meter las narices.
+
+@4960 [subtitle]
+ja: いつものことだ。問題ない
+es: Como siempre. No hay problema.
+
+@7056 [subtitle]
+ja: あーもう！またあの査察官がジャマしにきた～っ！
+es: ¡Ah, ya basta! ¡Otra vez viene a estorbar ese inspector!
+
+@7440 [subtitle]
+ja: 仕方ないわ。仕事だもの
+es: No hay remedio. Es su trabajo.
+
+@8490 [subtitle]
+ja: ゼーレ査察官の権限において
+es: Con la autoridad de inspector de SEELE,
+
+@8602 [subtitle]
+ja: エヴァ参号機とそのパイロット
+es: detengo a la Unidad 03 y a su piloto,
+
+@8758 [subtitle]
+ja: 鈴原トウジを死徒の疑いで拘束する
+es: Toji Suzuhara, como sospechosos de ser el Ángel.
+
+@8830 [subtitle]
+ja: 何だって！？
+es: ¡¿Qué?!

@@ -1,0 +1,63 @@
+@781 徳さん
+ja: ああ、学校のほうへ駆けて行ったよ
+es: Ah, sí, se fue corriendo hacia la escuela.
+
+@914 徳さん
+ja: なにか用ですか？
+es: ¿Se le ofrece algo?
+
+@989 シンジ
+ja: （写真を見てもらおう。あの子がここに来ていれば、なにかわかるはずだ）
+es: (Le mostraré la foto. Si esa chica pasó por aquí, algo sabrá.)
+
+@1117 シンジ
+ja: （話しかけられそうな人は……いないな）
+es: (Alguien con quien hablar... No, no hay nadie.)
+
+@1228 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+es: (No hay nadie con quien hablar... El chico de hace un rato debe de ir a la misma escuela que yo.)
+
+@1334 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+es: (Le mostraré la foto a la gente que pase.)
+
+@1385
+ja: 会話
+es: Hablar
+
+@1533 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+es: (No puede haber ido muy lejos... Qué raro.)
+
+@1647 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+es: (Si pregunto por ahí con la foto que me dieron, quizá consiga alguna pista.)
+
+@1750 シンジ
+ja: （今は聞き込みの方が優先だ）
+es: (Ahora lo primero es preguntarle a la gente.)
+
+@1840 シンジ
+ja: （この人……どこかで……気のせいかな？）
+es: (Este hombre... ¿no lo he visto antes en alguna parte? ¿Serán ideas mías?)
+
+@1897
+ja: 調べる
+es: Examinar
+
+@2121 徳さん
+ja: ああ、学校のほうへ駆けて行ったよ
+es: Ah, sí, se fue corriendo hacia la escuela.
+
+@2219 シンジ
+ja: すみません、この子、見かけませんでしたか？
+es: Disculpe, ¿no ha visto a esta chica?
+
+@2454 徳さん
+ja: ああ、学校のほうへ駆けてったよ
+es: Ah, sí, se fue corriendo hacia la escuela.
+
+@2525 シンジ
+ja: 学校？　急がないと大変なことになる……！
+es: ¿La escuela? ¡Si no me doy prisa, va a pasar algo terrible...!

@@ -2,9 +2,11 @@
 // what is loaded, and the windows themselves over a fight that a test moves.
 // Run with: node --test test/
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import test, { afterEach } from 'node:test';
 
 import { textWidth } from '../engine/letters.mjs';
+import { useTexts } from '../engine/translation.mjs';
+import { readTexts } from '../text/texts.mjs';
 import { clipsIn, textOfFight } from '../web/fight-files.mjs';
 import { hearFrom } from '../web/hearing.mjs';
 import { Keys, Latch, atRest, merge, modeOf, readGamepad } from '../web/pad-keys.mjs';
@@ -13,7 +15,7 @@ import { tiltOf } from '../web/touch-pad.mjs';
 import { Frame, Page } from '../web/windows/frame.mjs';
 import { FightHud } from '../web/windows/hud/fight-hud.mjs';
 import { ContinueQuestion } from '../web/windows/hud/continue.mjs';
-import { aimOf, captionOf, controlsOf, glossOf } from '../web/windows/hud/glosses.mjs';
+import { aimOf, captionOf, controlsOf, controlsShown, glossOf } from '../web/windows/hud/glosses.mjs';
 import { DEVICES } from '../web/windows/hud/names.mjs';
 import {
   HealthBar, SyncBlade, arrowTurn, markedPoint, onRadar, pinPlace, projectPoint, syncDigits,
@@ -21,6 +23,9 @@ import {
 import { FightPause, SkipFightQuestion } from '../web/windows/hud/pause.mjs';
 import { makeDesk } from './bare-desk.mjs';
 import { fakeFight } from './fake-fight.mjs';
+
+const spanish = readTexts('es');
+afterEach(() => useTexts(null));
 
 const near = (value, wanted, by = 1e-6) => assert.ok(Math.abs(value - wanted) <= by, `${value} is not ${wanted}`);
 const allNear = (values, wanted, by) => wanted.forEach((one, i) => near(values[i], one, by));
@@ -483,7 +488,8 @@ test('the pause has a row of its own: on with the fight, give up, options, title
   assert.equal(pause.isOpen, false);
 });
 
-test('on a phone the controls in the pause keep clear of the buttons over the picture', async () => {
+for (const language of ['Japanese', 'Spanish']) test(`${language}: on a phone the controls in the pause keep clear of the buttons over the picture`, async () => {
+  if (language === 'Spanish') useTexts(spanish);
   const GO_ON = { left: 426, bottom: 76 }; // measured in a window of 390 x 844, where it takes the most of the picture
   for (let id = 1; id <= 21; id += 1) {
     const page = await openDesk();
@@ -498,12 +504,13 @@ test('on a phone the controls in the pause keep clear of the buttons over the pi
         assert.ok(y + row * line >= GO_ON.bottom || x + textWidth(text, size) <= GO_ON.left, `fight ${id}: ${text}`);
       });
     }
-    const wanted = controlsOf(id, 'touch').flatMap(({ control, does }) => [control, does]);
+    const wanted = controlsShown(id, 'touch').flatMap(({ control, does }) => [control, does]);
     assert.deepEqual(seen.sort(), wanted.sort());
   }
 });
 
-test('the list of the controls fits into the picture, and its columns stand apart', async () => {
+for (const language of ['Japanese', 'Spanish']) test(`${language}: the list of the controls fits into the picture, and its columns stand apart`, async () => {
+  if (language === 'Spanish') useTexts(spanish);
   for (const device of DEVICES) {
     for (const id of [1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15, 16, 19, 20, 21]) {
       const page = await openDesk();
@@ -519,6 +526,20 @@ test('the list of the controls fits into the picture, and its columns stand apar
           assert.ok(!isBeside || other.x > one.end, `fight ${id}, ${device}: ${one.text} runs into ${other.text}`);
         }
       }
+    }
+  }
+});
+
+test('in Spanish no line of that list is still English', () => {
+  useTexts(spanish);
+  for (const device of DEVICES) {
+    for (let id = 1; id <= 21; id += 1) {
+      const [shown, usual] = [controlsShown(id, device), controlsOf(id, device)];
+      assert.equal(shown.length, usual.length);
+      shown.forEach(({ control, does }, i) => {
+        assert.notEqual(does, usual[i].does);
+        assert.doesNotMatch(`${control} ${does}`, /undefined|\b(?:or|and|the|to|up|half|way|Space|Both|All|Buttons)\b/);
+      });
     }
   }
 });

@@ -1,0 +1,259 @@
+@175 シンジ
+ja: 死徒の反応が消えた？
+es: ¿Desapareció la señal del Ángel?
+
+@217 ミサト
+ja: ええ……そっちは、何か見つかった？
+es: Sí... ¿Encontraste algo por ahí?
+
+@281 シンジ
+ja: いえ、特に何も。死体も……今のところ見つかってません
+es: No, nada en particular. Cadáveres... por ahora, tampoco.
+
+@339 ミサト
+ja: そう……一旦、本部に戻って
+es: Ya veo... Vuelve al cuartel general por el momento.
+
+@399 シンジ
+ja: 了解
+es: Entendido.
+
+@572 シンジ
+ja: ……姿もない、反応もない、事件もない……本当に死徒なんですか？
+es: ...Nadie lo ha visto, no hay señal, no hay crimen... ¿De verdad es un Ángel?
+
+@652 リツコ
+ja: ＭＡＧＩに異常は見られないわ
+es: Los MAGI no presentan ninguna anomalía.
+
+@715 ミサト
+ja: とにかく、第二種警戒態勢を維持のまま、死徒の襲撃に備えるしかないわね……
+es: En todo caso, no nos queda más que mantener la alerta de nivel 2 y prepararnos para un ataque del Ángel...
+
+@800 シンジ
+ja: はい
+es: Sí.
+
+@834 ミサト
+ja: シンジ君、悪いけど今晩は自宅待機ってことで……
+es: Shinji, perdona, pero esta noche tendrás que esperar en casa por si...
+
+@1010 ヒカリ
+ja: キャーッ！！
+es: ¡¡Aaaah!!
+
+@1103 シンジ
+ja: 悲鳴！？
+es: ¡¿Un grito?!
+
+@1176 ミサト
+ja: どうしたの、シンジ君？
+es: ¿Qué pasa, Shinji?
+
+@1234 シンジ
+ja: 今、誰かの悲鳴が……ボク、行ってみます！
+es: Alguien acaba de gritar... ¡Voy a ver!
+
+@1301 ミサト
+ja: わかった。レイ、あなたもお願い
+es: De acuerdo. Rei, ve tú también.
+
+@1364 レイ
+ja: 了解
+es: Entendido.
+
+@1662 シンジ
+ja: これは……！！
+es: ¡Esto es...!
+
+@1760 ヒカリ
+ja: 碇君、あたし、あたし……！
+es: ¡Ikari, yo... yo...!
+
+@1898 シンジ
+ja: 委員長、しっかりして！
+es: ¡Delegada, reacciona!
+
+@1982 レイ
+ja: 大丈夫、気を失っただけ。委員長は私が保健室へ連れて行くわ。あなたは本部に連絡を
+es: Está bien, solo se desmayó. Yo llevo a la delegada a la enfermería. Tú avisa al cuartel general.
+
+@2068 シンジ
+ja: あ、うん
+es: Ah, sí.
+
+@2229 シンジ
+ja: ミサトさん、死体です。今、映像をそちらに転送します
+es: Misato, hay un cadáver. Le transfiero las imágenes ahora mismo.
+
+@2353 ミサト
+ja: 理科の那智先生……！　とにかく、すぐに現場を封鎖しなきゃ。他の捜査官が着くまで、シンジ君はその場で待機よ
+es: ¡La profesora Nachi, la de ciencias...! Hay que sellar la escena de inmediato. Shinji, espera ahí hasta que lleguen los demás investigadores.
+
+@2437 シンジ
+ja: はい
+es: Sí.
+
+@2508 シンジ
+ja: 第１発見者は、委員長……被害者は、理科の那智キョウコ先生……室内は、特に荒らされた形跡はなし。先生の遺体がなかったら、いつもの音楽室と変わらない……不自然なくらいに
+es: Quien descubrió el cuerpo: la delegada... La víctima: la profesora de ciencias, Kyoko Nachi... En el aula no hay señales de desorden. Si no fuera por el cuerpo, sería el aula de música de siempre... Tanto que resulta antinatural.
+
+@2662 シンジ
+ja: 遺体は、検死待ちだ。たぶん、首の骨を折られてる……苦しまずに逝けたのかな
+es: El cuerpo está a la espera de la autopsia. Parece que le rompieron el cuello... ¿Habrá podido irse sin sufrir?
+
+@2780 シンジ
+ja: そうだ！　監視カメラの映像を調べれば、犯行現場が映ってるはず……
+es: ¡Claro! Si revisamos las imágenes de la cámara de seguridad, tiene que verse el crimen...
+
+@2867 ミサト
+ja: シンジ君、今着いたわ。現場は彼らに任せて、あなたは保健室に来て
+es: Shinji, acabo de llegar. Déjales la escena a ellos y ven a la enfermería.
+
+@2930 シンジ
+ja: あ、はい。あの、ミサトさん。監視カメラの映像を……
+es: Ah, sí. Oiga, Misato. Las imágenes de la cámara de seguridad...
+
+@2987 ミサト
+ja: 既に視聴覚室で解析作業に入ってるわ
+es: Ya las están analizando en la sala audiovisual.
+
+@3088 ミサト
+ja: 来たみたいね……シンジ君
+es: Parece que ya llegaron... ¿Shinji?
+
+@3132 シンジ
+ja: はい。すぐにそっちに行きます
+es: Sí. Voy para allá enseguida.
+
+@3346 トウジ
+ja: あ……
+es: Ah...
+
+@3398 シンジ
+ja: どうして……！？
+es: ¡¿Qué haces tú...?!
+
+@3454 トウジ
+ja: こっちのセリフじゃ。まあええ、どけ。ジャマじゃ
+es: Eso te lo pregunto yo. Bah, da igual. Quítate, que estorbas.
+
+@3524 シンジ
+ja: あ、待って！　そっちには入れないよ
+es: ¡Ah, espera! No puedes entrar ahí.
+
+@3573 トウジ
+ja: 知るか、おまえの指図は受けん！
+es: ¡Y a mí qué! ¡Tú no me das órdenes!
+
+@3620 シンジ
+ja: そうじゃなくて……人が、死んでるから
+es: No es eso... Es que hay una persona muerta.
+
+@3686 トウジ
+ja: はぁ！？　なんやそれ、どーいうこっちゃ！
+es: ¡¿Qué?! ¡¿Cómo que muerta?! ¡¿Qué está pasando?!
+
+@3753 シンジ
+ja: ごめん、急いでるんだ。とにかくもう帰った方がいい。もしかしたら死徒がウロついてるかもしれないから……じゃ
+es: Perdón, tengo prisa. Será mejor que te vayas a casa. Puede que haya un Ángel rondando por aquí... Adiós.
+
+@3904 トウジ
+ja: お、おいっ、コラ！
+es: ¡O-Oye, tú! ¡Espera!
+
+@4210 シンジ
+ja: すいません、遅れました
+es: Perdón por la tardanza.
+
+@4271 トウジ
+ja: いいんちょ！　無事なんか！？
+es: ¡Delegada! ¡¿Estás bien?!
+
+@4364 ミサト
+ja: ……シンジ君？
+es: ...¿Shinji?
+
+@4421 シンジ
+ja: すいません……帰れって言ったんですけど……
+es: Lo siento... Le dije que se fuera a casa, pero...
+
+@4567 トウジ
+ja: おい！　どうなんや、いいんちょ、無事なんやろ！？
+es: ¡Oye! ¡¿Cómo está la delegada?! ¡Está bien, ¿verdad?!
+
+@4639 レイ
+ja: ……大丈夫。外傷はないし、すぐに目を覚ますわ
+es: ...Está bien. No tiene heridas. Despertará pronto.
+
+@4711 トウジ
+ja: ホンマか？　ホンマやろな、フカシこいたらしばくでワレ！
+es: ¿De verdad? ¿Segura, segura? ¡Si me estás mintiendo, te doy una paliza!
+
+@4788 シンジ
+ja: ちょ、ちょっと……寝てる人の耳元で騒いだりしたら……
+es: O-Oye... No grites al oído de alguien que está durmiendo...
+
+@4965 トウジ
+ja: やかましわ！　これが落ち着いてられるかっちゅーねんッ！
+es: ¡Cállate! ¡¿Cómo quieres que me calme?!
+
+@5042 シンジ
+ja: わ、わかったから……
+es: E-Está bien, ya entendí...
+
+@5122 ヒカリ
+ja: ん……
+es: Mmm...
+
+@5254 ミサト
+ja: 気がついた？
+es: ¿Ya despertaste?
+
+@5311 ヒカリ
+ja: ……あたし……？
+es: ...¿Yo...?
+
+@5350 レイ
+ja: 音楽室で倒れたの……ショックだったのね
+es: Te desmayaste en el aula de música... Fue la impresión.
+
+@5483 ヒカリ
+ja: あ……私……先生……！
+es: Ah... Yo... ¡La profesora...!
+
+@5549 トウジ
+ja: いいんちょ！　気ィしっかり持て、オレがついとる！
+es: ¡Delegada! ¡Aguanta, que aquí estoy yo!
+
+@5605 ヒカリ
+ja: 鈴原……？
+es: ¿Suzuhara...?
+
+@5669 トウジ
+ja: 心配すな、大丈夫や。どっか痛いトコないか、ケガは……
+es: No te preocupes, estás bien. ¿Te duele algo? ¿Estás heri...?
+
+@5796 トウジ
+ja: っっっ！！
+es: ¡¡Ay!!
+
+@5901 ミサト
+ja: これ以上騒いだら、張っ倒すわよ
+es: Un escándalo más y te tumbo de un golpe.
+
+@5970 シンジ
+ja: もう殴ってるじゃないですか……
+es: Pero si ya le pegó...
+
+@6056 ミサト
+ja: ごめんなさいね。怖かったとは思うけど……話してほしいの。那智先生を殺したヤツを捕まえるためなのよ
+es: Lo siento. Sé que debiste de asustarte mucho, pero... necesito que me lo cuentes. Es para atrapar a quien mató a la profesora Nachi.
+
+@6159 ヒカリ
+ja: …………
+es: ...
+
+@6215 ヒカリ
+ja: はい……
+es: Sí...

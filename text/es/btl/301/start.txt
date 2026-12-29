@@ -1,0 +1,203 @@
+@1965 [subtitle]
+ja: 間もなく第壱中学校上空
+es: En breve, sobre la Primera Escuela Secundaria.
+
+@2055 [subtitle]
+ja: 予定より、４２分の遅れ
+es: Llevamos 42 minutos de retraso.
+
+@2096 [subtitle]
+ja: 大遅刻じゃないの！
+es: ¡Llego tardísimo!
+
+@2201 [subtitle]
+ja: いちいち御前崎まで行ってらんない！
+es: ¡No pienso ir hasta Omaezaki solo para eso!
+
+@2246 [subtitle]
+ja: ここで降りるわ！　パージして！
+es: ¡Me bajo aquí! ¡Suéltame!
+
+@2291 [subtitle]
+ja: しかし……
+es: Pero...
+
+@2363 [subtitle]
+ja: うっさいわね！
+es: ¡Qué pesado!
+
+@2719 [subtitle]
+ja: あんたはあたしを運ぶのがお仕事！
+es: ¡Tu trabajo es transportarme!
+
+@2763 [subtitle]
+ja: あたしは、ここで死徒と戦うのがお仕事！
+es: ¡Y el mío es pelear aquí contra el Ángel!
+
+@2810 [subtitle]
+ja: 黙って自分の仕事をやってりゃいいのよ！
+es: ¡Así que cállate y haz tu trabajo!
+
+@2857 [subtitle]
+ja: さっさとパージしなさい！
+es: ¡Que me sueltes de una vez!
+
+@3089 [subtitle]
+ja: りょ、了解！
+es: ¡E-entendido!
+
+@3178 [subtitle]
+ja: エヴァ弐号機、パージ３秒前、２、１……
+es: Unidad 02, desacople en 3 segundos, 2, 1...
+
+@3378 [subtitle]
+ja: Ａｂｆａｈｒｔ！！
+es: ¡Abfahrt!
+
+@4806 [subtitle]
+ja: な、な、な、な、な、な！　なんや！　あれぇ！！
+es: ¡¿Q-q-q-q-qué?! ¡¿Qué es eso?!
+
+@4907 [subtitle]
+ja: エヴァ弐号機……
+es: La Unidad 02...
+
+@4977 [subtitle]
+ja: おおおお！？
+es: ¡¿Ooooh?!
+
+@5069 [subtitle]
+ja: あ、あれが
+es: E-ese es...
+
+@5101 [subtitle]
+ja: エヴァンゲリオン・プロダクトタイプっ！？
+es: ¡¿El Evangelion tipo producción?!
+
+@6162 [subtitle]
+ja: …………
+es: ...
+
+@6274 [subtitle]
+ja: …………ゴクっ
+es: ...Glup.
+
+@6452 [subtitle]
+ja: 第３新東京市のみなさぁ～～～ん！
+es: ¡Ciudadanos de Tokio-3!
+
+@6652 [subtitle]
+ja: グ～テンタぁ～～～～～ク！？
+es: ¡¿Guten Taaaag?!
+
+@6789 [subtitle]
+ja: うおおおおおおお～っ！！
+es: ¡Uoooooh!
+
+@6966 [subtitle]
+ja: おおおおおおお！　すっげぇ～！！
+es: ¡Uoooooh! ¡Qué increíble!
+
+@7144 [subtitle]
+ja: 何だよ碇ぃ！　こんな仕掛けがあるんなら
+es: ¡Oye, Ikari! Si tenían preparado algo así,
+
+@7191 [subtitle]
+ja: 先に教えといてくれよぉ～っ！！
+es: ¡podrías habernos avisado!
+
+@7236 [subtitle]
+ja: いや……ボクも知らなかったんだけど……
+es: No... Si yo tampoco lo sabía...
+
+@7413 [subtitle]
+ja: うおおおおおおっ！
+es: ¡Uoooooh!
+
+@7549 [subtitle]
+ja: 謎のベールに包まれたエヴァンゲリオン弐号機！
+es: ¡La Unidad 02, envuelta en un velo de misterio!
+
+@7599 [subtitle]
+ja: それが今、俺たちの学校にっ！！
+es: ¡Y ahora está en nuestra escuela!
+
+@7670 [subtitle]
+ja: おっと、こうしちゃいられない！　カメラカメラっ！
+es: ¡Uy, no hay tiempo que perder! ¡La cámara, la cámara!
+
+@7788 [subtitle]
+ja: ……なあ、碇
+es: ...Oye, Ikari.
+
+@7855 [subtitle]
+ja: なに？
+es: ¿Qué?
+
+@7944 [subtitle]
+ja: 『ぐーてんたーく』って、なんや？
+es: ¿Qué es eso de "guten tag"?
+
+@8075 [subtitle]
+ja: えーと……なんだっけ
+es: Eh... ¿Qué era?
+
+@8235 [subtitle]
+ja: ドイツ語で『こんにちは』
+es: Es "hola" en alemán.
+
+@8341 [subtitle]
+ja: そっか……
+es: Ah, claro...
+
+@8444 [subtitle]
+ja: なんか、派手なヤツがきたなあ……
+es: Vaya, qué llamativa es la nueva...
+
+@8800 [subtitle]
+ja: 大人気じゃないか、アスカ
+es: ¡Qué popular eres, Asuka!
+
+@8908 [subtitle]
+ja: 加持さん？　一緒にネルフ本部に行くのね？
+es: ¡Kaji! ¿Vienes conmigo al cuartel general de NERV?
+
+@9048 [subtitle]
+ja: あー……俺は、ちょっとお仕事があるんだ
+es: Eh... Es que yo tengo un trabajito.
+
+@9165 [subtitle]
+ja: もうしばらく
+es: Quédate un rato más
+
+@9198 [subtitle]
+ja: 学校のみんなにサービスしてあげててくれ
+es: y hazles un show a los de la escuela.
+
+@9334 [subtitle]
+ja: ええ～！？　一緒に行ってくれないの
+es: ¿Quéééé? ¿No vienes conmigo?
+
+@9424 [subtitle]
+ja: すんませ～ん！　目線こっちにくださ～い！
+es: ¡Disculpa! ¡Mira para acá, por favor!
+
+@9546 [subtitle]
+ja: ほら、ファンの子が呼んでるよ
+es: Anda, te llama un fan.
+
+@9660 [subtitle]
+ja: また後で会おう
+es: Nos vemos después.
+
+@9730 [subtitle]
+ja: ああ～ん！　加持さ～ん！！
+es: ¡Aaay! ¡Kajiii!
+
+@9911 [subtitle]
+ja: おおおおおおお～っ！
+es: ¡Uoooooh!
+
+@10158 [subtitle]
+ja: なんだかなぁ……
+es: En fin... Qué cosas...

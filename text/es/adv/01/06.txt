@@ -1,0 +1,531 @@
+@168 シンジ
+ja: アオイさん！
+es: ¡Aoi!
+
+@280 アオイ
+ja: …………
+es: ...
+
+@331 シンジ
+ja: よかった……無事だったんですね……
+es: Qué alivio... Está a salvo...
+
+@568 シンジ
+ja: あ　あの……何があったんですか？
+es: E-eh... ¿Qué pasó?
+
+@615 アオイ
+ja: …………
+es: ...
+
+@694 シンジ
+ja: あの穴から死徒は出て行ったんですか？
+es: ¿El Ángel salió por ese agujero?
+
+@743 アオイ
+ja: …………
+es: ...
+
+@786 シンジ
+ja: そうですか……
+es: Ya veo...
+
+@993 マヤ
+ja: こちら本部。シンジ君、状況は？
+es: Aquí el cuartel general. Shinji, ¿cuál es la situación?
+
+@1063 シンジ
+ja: アオイさんは無事保護しました。死徒は、理科室の外壁を破壊。外に逃亡したようです。アオイさんが目撃しているので間違いありません
+es: Encontré a Aoi sana y salva. El Ángel destrozó la pared exterior del laboratorio de ciencias y parece que huyó. Aoi lo vio, así que no hay duda.
+
+@1179 マヤ
+ja: 了解です
+es: Entendido.
+
+@1238 シンジ
+ja: 綾波さんは、見つかりましたか？
+es: ¿Encontraron a Ayanami?
+
+@1307 日向
+ja: 依然、所在は不明です
+es: Sigue en paradero desconocido.
+
+@1372 ミサト
+ja: レイにとって最悪の状況になったわね
+es: Para Rei, la situación no podría ser peor.
+
+@1444 シンジ
+ja: そうですか……
+es: Ya veo...
+
+@1731 シンジ
+ja: 綾波さん！！
+es: ¡Ayanami!
+
+@1887
+ja: レイ！　レイ！
+es: ¡Rei! ¡Rei!
+
+@2081 ミサト
+ja: よかった、意識が戻ったわ
+es: Qué alivio, recuperó el conocimiento.
+
+@2388 カヲル
+ja: 失礼します
+es: Con permiso.
+
+@2469 シンジ
+ja: 誰……？
+es: ¿Quién es...?
+
+@2543 カヲル
+ja: はじめまして、碇シンジ君
+es: Mucho gusto, Shinji Ikari.
+
+@2607 シンジ
+ja: えっ？
+es: ¿Eh?
+
+@2807 カヲル
+ja: 美しい瞳に、血と悪意を映さなくてはならないなんて、運命は時に哀しすぎる
+es: Que unos ojos tan hermosos deban reflejar sangre y maldad... A veces el destino es demasiado triste.
+
+@2873 シンジ
+ja: えっ……
+es: ¿Eh...?
+
+@2908 カヲル
+ja: いや、キミがサードチルドレンであることは、ボクにとっては喜ぶべきことなのかもしれない
+es: No, que tú seas el Tercer Elegido tal vez sea para mí un motivo de alegría.
+
+@2981 シンジ
+ja: ……キ、キミは一体……！？
+es: ...¡¿Q-quién eres tú?!
+
+@3025 カヲル
+ja: ボクはカヲル。渚カヲル。キミのクラスメイトさ
+es: Soy Kaworu. Kaworu Nagisa. Tu compañero de clase.
+
+@3078 シンジ
+ja: 渚君……
+es: Nagisa...
+
+@3113 カヲル
+ja: カヲルでいいよ
+es: Llámame Kaworu.
+
+@3178 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@3216 カヲル
+ja: ふふ困惑しているようだね。ボクは、ネルフの上位機関にあたる、対死徒対策組織ゼーレの査察官なんだ
+es: Je, pareces desconcertado. Soy inspector de SEELE, la organización anti-Ángel que está por encima de NERV.
+
+@3294 シンジ
+ja: ゼーレ……？　査察官……？
+es: ¿SEELE...? ¿Inspector...?
+
+@3417 ミサト
+ja: ネルフが対死徒の捜査を目的とした組織なら、ゼーレは死徒の目的並びに謎の解明を行い、裁く組織なの。つまり、警察と検察の関係というわけ
+es: NERV se encarga de investigar a los Ángeles. SEELE aclara sus propósitos, resuelve sus misterios y los juzga. Es decir, es como la relación entre la policía y la fiscalía.
+
+@3560 カヲル
+ja: そして、今、キミたちネルフの捜査によって得られた情報を元に、ボクは死徒を確保しに来たというわけさ
+es: Y ahora, gracias a la información que ustedes, los de NERV, han reunido, he venido a capturar al Ángel.
+
+@3699 シンジ
+ja: 死徒って……まさか……
+es: ¿El Ángel...? No será...
+
+@3782 カヲル
+ja: そう、そのまさかさ
+es: Sí, sí que lo es.
+
+@3913 シンジ
+ja: ちょっと待ってよ、どうして綾波さんを？
+es: ¡Espera un momento! ¿Por qué Ayanami?
+
+@3978 カヲル
+ja: どうして？　その疑問に対して、全く同じ言葉をキミに返すよ
+es: ¿Por qué? Esa misma pregunta te la devuelvo a ti.
+
+@4052 シンジ
+ja: …………
+es: ...
+
+@4102 カヲル
+ja: 綾波レイは警察官惨殺現場に居合わせた。その後、吉祥寺区内を徘徊。第壱中学に着くや、美術室前で女生徒を殺害。ネルフの隊員３名が犯人は綾波レイだと証言。並びにその様子は監視カメラの映像にも収められている。そして、その現場に残された指紋ならびにＤＮＡは、綾波レイ本人のものと完全に合致した。そして、それらを調べたのは他でもない、碇シンジ君、キミじゃないか
+es: Rei Ayanami estaba allí cuando mataron a los policías. Recorrió Kichijoji y, al llegar a la Primera Escuela Secundaria, mató a una alumna frente al aula de arte. Tres agentes de NERV la identificaron como la asesina y una cámara de seguridad lo grabó todo. Las huellas y el ADN del lugar coinciden con los de Rei. ¿Y quién lo investigó? Tú, Shinji Ikari.
+
+@4322 シンジ
+ja: で、でも……彼女は……
+es: P-pero... ella...
+
+@4364 カヲル
+ja: 彼女の身柄を拘束します
+es: Voy a proceder a su detención.
+
+@4427 ミサト
+ja: なっ！？　ちょっと待ちなさいよ！
+es: ¡¿Qué?! ¡Oye, espera un momento!
+
+@4489 カヲル
+ja: 何を待つのですか？
+es: ¿Qué es lo que debo esperar?
+
+@4544 ミサト
+ja: なんでレイが拘束されなければ……
+es: ¿Por qué tienen que detener a Rei...?
+
+@4622 カヲル
+ja: 先程も申しましたとおり、死徒としてです。問題はないはずです。そうだろう？
+es: Como acabo de decirle, porque es un Ángel. No debería haber ningún inconveniente. ¿No crees?
+
+@4705 シンジ
+ja: カ、カヲル君。少しだけ綾波さんと話をさせてもらえないかな
+es: K-Kaworu, ¿me dejarías hablar un momento con Ayanami?
+
+@4779 カヲル
+ja: 時間の無駄だと思うんだけど？
+es: Me parece una pérdida de tiempo.
+
+@4839 シンジ
+ja: 少しだけでいいんだ
+es: Solo un momento.
+
+@4894 ミサト
+ja: そうね、それがいいわね。それくらいの時間はあるわよね、渚君？
+es: Sí, será lo mejor. Para eso sí hay tiempo, ¿verdad, Nagisa?
+
+@4970 カヲル
+ja: ……了解しました。それで碇君が納得してくれるのなら
+es: ...De acuerdo. Si con eso Ikari queda conforme.
+
+@5063 シンジ
+ja: ありがとう……カヲル君
+es: Gracias... Kaworu.
+
+@5126 ミサト
+ja: そうと決まれば、一刻も無駄にできないわ。シンジ君！　レイと話をしてちょうだい
+es: Entonces, no podemos perder ni un segundo. ¡Shinji! Habla con Rei.
+
+@5195 シンジ
+ja: はい
+es: Sí.
+
+@5383 レイ
+ja: あなたは？
+es: ¿Quién eres?
+
+@5443 シンジ
+ja: ボクは碇シンジ……君と同じ、対死徒特殊捜査官だよ
+es: Soy Shinji Ikari... Investigador Especial Anti-Ángel, igual que tú.
+
+@5497 レイ
+ja: そう。何を話せばいいの？
+es: Ya veo. ¿Qué tengo que contarte?
+
+@5540 シンジ
+ja: 死徒について覚えてることと、その、学校で起こった事件の犯行時刻にキミがどこで何をしていたか……
+es: Lo que recuerdes del Ángel y... bueno, dónde estabas y qué hacías a la hora del crimen de la escuela...
+
+@5617 レイ
+ja: 死徒の話と、私のアリバイね
+es: El Ángel y mi coartada.
+
+@5661 シンジ
+ja: アリバイって……キミを疑ってるわけじゃ……
+es: ¿Tu coartada...? No es que sospeche de ti...
+
+@5712 レイ
+ja: 気にする必要はないわ。仕事だもの
+es: No tienes que preocuparte. Es tu trabajo.
+
+@5759 シンジ
+ja: …………
+es: ...
+
+@5844 レイ証言１
+ja: 私に、アリバイがないのはわかっているわ。病室を抜け出したのは、死徒の捜査をするためよ
+es: Sé que no tengo coartada. Me escapé de la habitación para investigar al Ángel.
+
+@5917 シンジ
+ja: どうして、そんな身体で外に出たりしたの？
+es: ¿Por qué saliste del hospital en ese estado?
+
+@5985 レイ証言２
+ja: 私は、死徒が最初に擬態していた生徒が殺されるのを見た。死徒は人間から血を吸った後、その人間の姿に変化した……
+es: Vi cómo mataban a la alumna cuya forma adoptó primero el Ángel. Después de absorber la sangre de una persona, el Ángel tomó su apariencia...
+
+@6070 シンジ
+ja: やっぱり、死徒は人間をコピーしてるのか
+es: Lo sabía. El Ángel copia a las personas.
+
+@6137 レイ証言３
+ja: もし、死徒が私に化けているなら、私以外に死徒を見つけることはできない。だから、私は捜査に戻ろうとした
+es: Si el Ángel se hace pasar por mí, nadie más que yo puede encontrarlo. Por eso quise volver a la investigación.
+
+@6235 レイ証言４
+ja: 私が話せるのはこれだけ。あとはあなたのほうが詳しいと思う
+es: Es todo lo que puedo decirte. Creo que del resto sabes más tú.
+
+@6421 レイ証言１
+ja: 私に、アリバイがないのはわかっているわ。病室を抜け出したのは、死徒の捜査をするためよ
+es: Sé que no tengo coartada. Me escapé de la habitación para investigar al Ángel.
+
+@6496 シンジ
+ja: 病室を抜け出した後、具体的には何を？
+es: Después de escaparte de la habitación, ¿qué hiciste exactamente?
+
+@6546 レイ
+ja: あまり覚えてないわ
+es: No me acuerdo muy bien.
+
+@6588 シンジ
+ja: その格好のままで外に？
+es: ¿Saliste a la calle así como estás?
+
+@6631 レイ
+ja: ええ、私が着ていたものは、ここにはないみたいだから……
+es: Sí. La ropa que llevaba no parece estar aquí...
+
+@6793 レイ証言２
+ja: 私は、死徒が最初に擬態していた生徒が殺されるのを見た。死徒は人間から血を吸った後、その人間の姿に変化した……
+es: Vi cómo mataban a la alumna cuya forma adoptó primero el Ángel. Después de absorber la sangre de una persona, el Ángel tomó su apariencia...
+
+@6880 シンジ
+ja: キミは、最初の殺人を見たんだね？
+es: Tú viste el primer asesinato, ¿verdad?
+
+@7091 シンジ
+ja: 人間に変化する前の死徒はどんな姿なの？
+es: ¿Cómo es el Ángel antes de transformarse en una persona?
+
+@7142 レイ
+ja: 死徒は物陰に隠れてて、血を吸う触手だけが見えたの……物陰から出て来たときには、彼女の姿に変化していたわ……
+es: El Ángel estaba escondido en las sombras. Solo vi el tentáculo que absorbía la sangre... Cuando salió, ya había tomado la apariencia de ella...
+
+@7228 シンジ
+ja: 血を吸った相手に変化するなら、今はキミに変化していてもおかしくないよね？
+es: Si se transforma en la persona a la que le absorbe la sangre, no sería raro que ahora tuviera tu apariencia, ¿verdad?
+
+@7372 カヲル
+ja: 待った。容疑者を誘導するような尋問は認められないな
+es: Alto. No puedo permitir que induzcas las respuestas de la sospechosa.
+
+@7430 シンジ
+ja: でも、彼女は現場を見たって……
+es: Pero ella dice que lo vio...
+
+@7478 カヲル
+ja: 綾波レイが死徒ならば、現場を見たのは当然だよね
+es: Si Rei Ayanami es el Ángel, es natural que lo haya visto.
+
+@7534 シンジ
+ja: それは……
+es: Eso...
+
+@7572 カヲル
+ja: この話はここまでにしてほしいな
+es: Prefiero que dejemos este tema aquí.
+
+@7620 シンジ
+ja: …………
+es: ...
+
+@7782 レイ証言３
+ja: もし、死徒が私に化けているなら、私以外に死徒を見つけることはできない。だから、私は捜査に戻ろうとした
+es: Si el Ángel se hace pasar por mí, nadie más que yo puede encontrarlo. Por eso quise volver a la investigación.
+
+@7865 シンジ
+ja: ……キミにしか死徒を見つけられないって、どういうこと？
+es: ...¿Cómo que solo tú puedes encontrar al Ángel?
+
+@7924 レイ
+ja: 死徒が私をコピーしたなら、私以外に、それが本物かどうか証明できないもの……
+es: Si el Ángel me copió, nadie más que yo puede demostrar cuál es la verdadera...
+
+@8096 レイ証言４
+ja: 私が話せるのはこれだけ。あとはあなたのほうが詳しいと思う
+es: Es todo lo que puedo decirte. Creo que del resto sabes más tú.
+
+@8157 シンジ
+ja: ボクのほうが詳しい……それはそうだな……
+es: Que yo sé más... Bueno, supongo que sí...
+
+@8419 カヲル
+ja: 碇シンジ君、まだ何か聞きたいことがあるのかい？　ないなら、そろそろ……
+es: Shinji Ikari, ¿hay algo más que quieras preguntar? Si no, ya va siendo hora...
+
+@8561 シンジ
+ja: も、もう少しだけ話を聞きたいんだけど……
+es: Q-quisiera hablar con ella un poco más...
+
+@8614 カヲル
+ja: わかった。手短に頼むよ
+es: Está bien. Sé breve, por favor.
+
+@8783 シンジ
+ja: ……今、聞けるのはこのくらいかな。ところでカヲル君、なぜ綾波さんを連れて行くの？
+es: ...Creo que por ahora no puedo preguntarle más. Por cierto, Kaworu, ¿por qué te llevas a Ayanami?
+
+@8880 カヲル
+ja: 確保された死徒は、ゼーレによって調査及び研究が行われる
+es: SEELE examina y estudia a los Ángeles capturados.
+
+@8963 シンジ
+ja: その後は？
+es: ¿Y después?
+
+@8999 カヲル
+ja: もちろん処分される
+es: Se los elimina, por supuesto.
+
+@9063 シンジ
+ja: 処分って……
+es: ¿Cómo que se los elimina...?
+
+@9124 カヲル
+ja: そう。殺されるんだよ
+es: Sí. Los matan.
+
+@9193 シンジ
+ja: そんな！　もし、彼女が死徒じゃなかったらどうするんだよ？
+es: ¡No puede ser! ¿Y si ella no es un Ángel?
+
+@9252 カヲル
+ja: やはり、死だ
+es: La muerte, de todos modos.
+
+@9317 シンジ
+ja: どうして？　調べたら分かるんじゃないの！？
+es: ¡¿Por qué?! ¡¿No lo sabrán cuando la examinen?!
+
+@9393 カヲル
+ja: 死徒は未知の生命体だ。ヒトが死徒を完全に見破れるという保証はない
+es: Los Ángeles son una forma de vida desconocida. Nada garantiza que un ser humano pueda desenmascararlos con total certeza.
+
+@9484 シンジ
+ja: 状況証拠だけで、殺すって言うの！？
+es: ¡¿La van a matar solo por pruebas circunstanciales?!
+
+@9532 カヲル
+ja: 碇君だってわかっているだろう。死徒は人類の未来を左右する恐るべき存在なんだ。疑わしきは罰せず、では済まない。ヒトの社会に、不安要素を送り返すようなことはできない。ならば、ヒト１人の犠牲は……
+es: Tú también lo sabes, Ikari. Los Ángeles son seres temibles, capaces de decidir el futuro de la humanidad. Aquí no basta con decir "en la duda, inocente". No podemos devolver una amenaza a la sociedad humana. Así pues, el sacrificio de una sola persona...
+
+@9683 シンジ
+ja: ひどい……ひどいよ、そんなの……
+es: Es horrible... Eso es horrible...
+
+@9730 カヲル
+ja: 勘違いしないでほしいな。これはすべてゼーレの方針なんだよ。ボクがそれを望んでいるわけではないんだ
+es: No me malinterpretes. Todo esto es la política de SEELE. No es algo que yo desee.
+
+@9809 シンジ
+ja: ……でも
+es: ...Pero...
+
+@9893 レイ
+ja: 碇君、私は死徒じゃない。私は私。でも証明のしようがない
+es: Ikari, no soy un Ángel. Yo soy yo. Pero no hay forma de demostrarlo.
+
+@9981 カヲル
+ja: その通り。碇シンジ君の捜査によれば、死徒は人間をＤＮＡレベルで完全にコピーすることができるんだからね
+es: Exacto. Al fin y al cabo, según la investigación de Shinji Ikari, un Ángel puede copiar a una persona a la perfección, hasta el ADN.
+
+@10086 レイ
+ja: でも、私は死徒じゃない
+es: Pero no soy un Ángel.
+
+@10158 シンジ
+ja: ……綾波さん、言ったよね？　自分が死徒を追わないと『また人が死ぬ』って
+es: ...Ayanami, tú lo dijiste, ¿no? Que si no perseguías al Ángel, "morirá más gente".
+
+@10223 レイ
+ja: ……言ったわ
+es: ...Lo dije.
+
+@10260 シンジ
+ja: 信じるよ
+es: Te creo.
+
+@10319 レイ
+ja: え？
+es: ¿Qué?
+
+@10352 シンジ
+ja: ボクはあの言葉を……キミを信じる。だから、絶対にキミが死徒じゃないってことを証明してみせる
+es: Creo en esas palabras... Creo en ti. Por eso voy a demostrar, cueste lo que cueste, que no eres un Ángel.
+
+@10494 カヲル
+ja: ……信ずる心は、怖れさえも越える、か。ならば、その先にチャンスがあってしかるべきだ
+es: ...Un corazón que cree vence incluso al miedo... Entonces, es justo que más allá del miedo haya una oportunidad.
+
+@10584 シンジ
+ja: チャンス？
+es: ¿Una oportunidad?
+
+@10643 カヲル
+ja: ……ゼーレといえどもお偉い方々はヒトの子。無実のヒトを殺したとあっては寝覚めが悪い。それに、ネルフの捜査にミスがないとは言えない。ゆえに、ネルフからの申し立てがあれば、逮捕した死徒についての審判が開かれる
+es: ...Hasta los altos mandos de SEELE son humanos. Matar a un inocente les quitaría el sueño. Además, no puede decirse que la investigación de NERV esté libre de errores. Por eso, si NERV lo solicita, se abre un juicio sobre el Ángel arrestado.
+
+@10791 シンジ
+ja: ゼーレの審判……
+es: Un juicio de SEELE...
+
+@10830 カヲル
+ja: そう、ゼーレの審判だ。その場で、君が彼女の無実を証明できれば、彼女を助けることができる
+es: Sí, un juicio de SEELE. Si allí logras demostrar su inocencia, podrás salvarla.
+
+@10904 シンジ
+ja: もし、証明できなかったら……
+es: ¿Y si no lo logro...?
+
+@10949 カヲル
+ja: チャンスは一度きりだよ
+es: Solo hay una oportunidad.
+
+@11006 シンジ
+ja: …………
+es: ...
+
+@11041 カヲル
+ja: ヒトとシト、似て非なる生命の形、裁かれるは汝か罪か
+es: El hombre y el Ángel, formas de vida tan parecidas y, sin embargo, distintas. ¿Quién será juzgado, tú o el pecado?
+
+@11112 シンジ
+ja: カヲル君……申し立てるよ、ボクは綾波さんの逮捕に異論を唱える。そして、審判を開いてもらう！
+es: Kaworu... Presento esa solicitud. Me opongo al arresto de Ayanami. ¡Y pido que se abra un juicio!
+
+@11188 カヲル
+ja: ……時間だ。彼女はゼーレが拘束する。行こう、綾波
+es: ...Es la hora. Ella queda detenida por SEELE. Vamos, Ayanami.
+
+@11281 レイ
+ja: …………
+es: ...
+
+@11537 シンジ
+ja: ……綾波さん……
+es: ...Ayanami...
+
+@11769 碇
+ja: ……はい。ネルフは死徒審判を申し立てます……ええ、では、朗報をお待ちしています
+es: ...Sí. NERV solicita un Juicio de Ángel... Sí. Entonces, quedo a la espera de buenas noticias.
+
+@11894 冬月
+ja: ゼーレの死徒審判か……申し立てが認められると思うかね？
+es: El Juicio de Ángel de SEELE... ¿Crees que acepten la solicitud?
+
+@11950 碇
+ja: 連中は認めざるを得んよ。自分たちが見つけた数少ない適応者を殺して、あとで間違いでした、では済まんからな
+es: No tienen más remedio. No pueden matar a uno de los pocos sujetos aptos que han encontrado y decir después que fue un error.
+
+@12046 冬月
+ja: なんにせよ、キミの息子にとっては、いきなりの試練だな
+es: Sea como sea, para tu hijo es una prueba de fuego desde el primer momento.
+
+@12116 碇
+ja: ……すべては、予定通りだよ
+es: ...Todo marcha según lo previsto.

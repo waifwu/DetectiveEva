@@ -1,6 +1,6 @@
 @394 アナウンス
 ja: こちらは、第３新東京市警察です。現在、この付近で、武器を持った不審な人物が目撃されています。市民の皆さんは、戸締りに気をつけて、できるだけ外出をお控えください。通行中の方は、お近くの避難所にお入りください。こちらは、第３新東京市警察です……
-en: This is the Tokyo-3 police. A suspicious person carrying a weapon has been sighted in this area. Residents, please lock your doors and stay inside as much as possible. If you are outdoors, please proceed to the nearest shelter. This is the Tokyo-3 police...
+en: This is the Tokyo-3 Police Department. An armed suspect has been spotted in the area. Residents, please lock your doors and stay indoors if possible. If you are outside, please go to the nearest shelter. This is the Tokyo-3 Police Department...
 
 @651 ミサト
 ja: よりによって、こんな時に……まいったわね
@@ -52,7 +52,7 @@ en: The police squad chasing the suspect has been wiped out!
 
 @2487 伊吹
 ja: 現場の映像、出ます！
-en: Visual from the scene, on screen now!
+en: Bringing up footage from the scene now!
 
 @2695 リツコ
 ja: ……なんてこと……
@@ -68,7 +68,7 @@ en: An unknown signal?
 
 @3077 日向
 ja: 初めて見る波形です……分析パターン青！！
-en: I've never seen a waveform like it... Analysis says... Pattern Blue!!
+en: I've never seen a waveform like this... The analysis shows... Pattern Blue!!
 
 @3206 死徒Ａ
 ja: グゥゥゥゥゥ……

@@ -1,0 +1,451 @@
+@193 シンジ
+ja: やっと見えて来た……先生、徳さん、白瀬市長……加持さんが死ぬ前に会った人たちには共通点があった。３人と加持さんを結ぶキーワード、それは……セカンドインパクト！
+es: Ya se empieza a aclarar... El profesor, Toku, el alcalde Shirase... Las personas que Kaji vio antes de morir tenían algo en común. La palabra clave que une a los tres con Kaji es... ¡el Segundo Impacto!
+
+@324 日向
+ja: セカンドインパクトで検索をかけよう！
+es: ¡Busquemos "Segundo Impacto"!
+
+@423 青葉・マヤ
+ja: 了解！
+es: ¡Entendido!
+
+@610 日向
+ja: 何！？　セカンドインパクトのデータが無い！？
+es: ¡¿Qué?! ¡¿No hay datos del Segundo Impacto?!
+
+@684 青葉
+ja: 何かの間違いだろう？　サードインパクトの対策のために作られたネルフに、セカンドインパクトのデータが無いはずがない！
+es: Tiene que ser un error, ¿no? ¡NERV se creó para prevenir el Tercer Impacto! ¡Es imposible que no tenga datos del Segundo!
+
+@793 マヤ
+ja: メルキオール、バルタザール、カスパー、全システム及びバックアップにも、関連情報はありません
+es: Melchior, Balthasar, Casper... No hay información relacionada en ninguno de los sistemas, ni en las copias de seguridad.
+
+@885 青葉
+ja: 誰かに消されたのか！？
+es: ¡¿Alguien los borró?!
+
+@927 マヤ
+ja: データへのアクセスログさえ見つかりません
+es: Ni siquiera encuentro un registro de acceso a los datos.
+
+@994 青葉
+ja: そんなバカな……
+es: No puede ser...
+
+@1055 シンジ
+ja: 他のキーワードで出ませんか？　例えば、葛城博士、葛城ミサト、最初の死徒……
+es: ¿Y con otras palabras clave? Por ejemplo, doctor Katsuragi, Misato Katsuragi, primer Ángel...
+
+@1141 マヤ
+ja: やってみます！
+es: ¡Voy a probar!
+
+@1336 日向
+ja: えっ……？　葛城博士のデータが、ない？　そんなバカな……
+es: ¿Eh...? ¿No hay datos del doctor Katsuragi? No puede ser...
+
+@1438 アスカ
+ja: 葛城博士は死徒に殺されたんでしょ？　何のデータもないなんてありえないわ！
+es: ¿Al doctor Katsuragi no lo mató un Ángel? ¡Es imposible que no haya ningún dato!
+
+@1521 日向
+ja: メルキオール、バルタザール、カスパー、全システム及びバックアップにも、関連情報はありません
+es: Melchior, Balthasar, Casper... No hay información relacionada en ninguno de los sistemas, ni en las copias de seguridad.
+
+@1854 マヤ
+ja: こっちは、出ました
+es: Aquí sí salió algo.
+
+@1916 シンジ
+ja: １５年前、ミサトさんも死徒に襲われたんですよね？　そのときの診察記録などはありませんか？
+es: Hace 15 años, a Misato también la atacó un Ángel, ¿verdad? ¿No hay algún informe médico de entonces?
+
+@2040 マヤ
+ja: ……ありません……
+es: ...No hay...
+
+@2101 日向
+ja: 変だな。前にリツコさんが閲覧していたような気がするんだが……
+es: Qué raro. Me parece que Ritsuko los estuvo consultando hace un tiempo...
+
+@2178 日向
+ja: そんな……なぜだ……なぜなんだ！？
+es: No... ¿Por qué...? ¡¿Por qué?!
+
+@2242 シンジ
+ja: えっ、何が……？
+es: ¿Eh? ¿Qué pasa...?
+
+@2297 日向
+ja: なぜ、ミサトさんの体重も３サイズも不明なんだ……！？
+es: ¡¿Por qué no se conocen ni el peso ni las medidas de Misato...?!
+
+@2376 アスカ
+ja: それ知ってどうすんのよ、このヘンタイ！
+es: ¡¿Y para qué quieres saber eso, pervertido?!
+
+@2447 レイ
+ja: 最低……
+es: Despreciable...
+
+@2498 日向
+ja: ごめん、つい……
+es: Perdón, se me escapó...
+
+@2694 青葉
+ja: こっちも出ました
+es: Aquí también salió algo.
+
+@2755 シンジ
+ja: ……これ以外は？
+es: ...¿Y aparte de esto?
+
+@2794 青葉
+ja: これ以外というと？
+es: ¿Cómo que aparte de esto?
+
+@2835 シンジ
+ja: ここに出てるのは、ボクたちが戦った死徒だけですよね？　ミサトさんのお父さんを殺した死徒のデータは……？
+es: Aquí solo aparecen los Ángeles contra los que luchamos nosotros, ¿no? ¿Y los datos del Ángel que mató al padre de Misato...?
+
+@2917 青葉
+ja: 確かに……どこかにあると思うけど……
+es: Es verdad... Deberían estar en alguna parte...
+
+@3109 青葉
+ja: 無い……？
+es: ¿No están...?
+
+@3176 マヤ
+ja: 変ですね……正体は不明でも、この死徒には死徒０号という正式ナンバーまで振られているはずなのに……
+es: Qué extraño... Aunque se desconozca su identidad, a ese Ángel hasta se le asignó un número oficial: Ángel número 0...
+
+@3295 レイ
+ja: 葛城博士、セカンドインパクト……あるべきはずのデータが、どこにもないなんて……
+es: El doctor Katsuragi, el Segundo Impacto... Datos que tendrían que estar y no aparecen por ningún lado...
+
+@3387 シンジ
+ja: やられた……！　全部、消されたんだ！　犯人に！
+es: ¡Se nos adelantó...! ¡Los borró todos! ¡El culpable!
+
+@3501 日向
+ja: しかし……犯人が死徒だとしても、足跡も残さずにＭＡＧＩからデータを消し去るなんて、理論上、不可能に近い……
+es: Pero... aunque el culpable sea un Ángel, borrar datos de los MAGI sin dejar huella es casi imposible en teoría...
+
+@3632 青葉
+ja: あくまでも可能性の話だけど、アクセスログを任意にいじることができれば……
+es: Es solo una posibilidad, pero si alguien pudiera manipular a su antojo el registro de accesos...
+
+@3721 アスカ
+ja: それをできるのって、もしかして？
+es: ¿Y quién podría hacer eso? No me digan que...
+
+@3768 マヤ
+ja: ちょっと待ってください！　リツコ先輩がそんなことするはずありませんよ！　だいいち、セカンドインパクトが起きた時、リツコ先輩はまだ１５歳の学生だったのよ。事件のあった南極にどうやって行ったっていうの？
+es: ¡Esperen un momento! ¡Ritsuko nunca haría algo así! Además, cuando ocurrió el Segundo Impacto, ella todavía era una estudiante de 15 años. ¿Cómo iba a llegar hasta la Antártida?
+
+@3934 日向
+ja: ……あるいは、リツコさんにやらせた人物がいる、と考えるなら……
+es: ...O bien, si pensamos que alguien le ordenó a Ritsuko que lo hiciera...
+
+@4014 シンジ
+ja: 一体、誰が……！？
+es: ¡¿Pero quién...?!
+
+@4072 アスカ
+ja: セカンドインパクトに関わっていて、しかも、リツコを動かせるような人物って言ったら……
+es: Alguien que tuvo que ver con el Segundo Impacto y que además puede darle órdenes a Ritsuko...
+
+@4171 一同
+ja: …………
+es: ...
+
+@4228 シンジ
+ja: そんな……まさか……！
+es: No... ¡No puede ser...!
+
+@4313 アスカ
+ja: あんたもそう思うの……？
+es: ¿Tú también lo piensas...?
+
+@4357 シンジ
+ja: ……そんな！
+es: ¡...No!
+
+@4395 アスカ
+ja: ファースト、あんたは？
+es: ¿Y tú, Primera?
+
+@4458 レイ
+ja: 可能性は否定できないわ。でも、その人物には……
+es: No se puede negar la posibilidad. Pero esa persona...
+
+@4527 レイ
+ja: 碇司令にはアリバイがある
+es: El comandante Ikari tiene coartada.
+
+@4586 シンジ
+ja: アリバイ……
+es: La coartada...
+
+@4623
+ja: ゲンドウ：執務室で仕事。外出の記録ナシ
+es: Gendo: trabajando en su despacho. Sin registro de salidas.
+
+@4654
+ja: 冬月：ゼーレにてキール、渚カヲルの事情聴取を受けていた
+es: Fuyutsuki: en SEELE, interrogado por Keel y Kaworu Nagisa.
+
+@4693
+ja: リツコ：ラボにてダミーシステムの検証。監視映像あり
+es: Ritsuko: en el laboratorio, verificando el Sistema Dummy. Hay video de seguridad.
+
+@4730
+ja: 日向：青葉、マヤらと発令所にて待機
+es: Hyuga: de guardia en el centro de mando con Aoba y Maya.
+
+@4795 シンジ
+ja: …………ダメだ
+es: ...No sirve.
+
+@4848 レイ
+ja: 碇君？
+es: ¿Ikari?
+
+@4899 シンジ
+ja: 父さんのアリバイは……完全じゃない……
+es: La coartada de mi padre... no es perfecta...
+
+@4965 アスカ
+ja: どういうコトよ？
+es: ¿Qué quieres decir?
+
+@5020 シンジ
+ja: 父さんは、昨日の犯行時刻、部屋で仕事をしていた。そして、執務室の出入りの記録もない
+es: A la hora del crimen, mi padre estaba trabajando en su despacho. Y no hay registro de que nadie entrara ni saliera.
+
+@5108 アスカ
+ja: だったら問題ないじゃないの
+es: Entonces no hay ningún problema, ¿no?
+
+@5173 日向
+ja: いや、碇司令は誰にも目撃されていないし、執務室には監視カメラもない
+es: Sí lo hay. Nadie vio al comandante Ikari, y en su despacho no hay cámaras de seguridad.
+
+@5258 青葉
+ja: 司令がリツコさんに頼んでＭＡＧＩのログを改ざんしたのなら、執務室のドアの記録なんて簡単に……変えられる
+es: Si el comandante le pidió a Ritsuko que alterara el registro de los MAGI, cambiar los datos de la puerta del despacho... sería facilísimo.
+
+@5357 シンジ
+ja: ウソだ……ボクは信じない！
+es: Mentira... ¡Yo no me lo creo!
+
+@5417 アスカ
+ja: シンジ……
+es: Shinji...
+
+@5499 アスカ
+ja: どこに行くのよ！？
+es: ¡¿Adónde vas?!
+
+@5558 シンジ
+ja: 父さんに会って、直接確かめる！
+es: ¡A ver a mi padre y preguntárselo cara a cara!
+
+@5667 アスカ
+ja: シンジ！
+es: ¡Shinji!
+
+@5735 レイ
+ja: 碇君！
+es: ¡Ikari!
+
+@6008 シンジ
+ja: 父さん……！
+es: ¡Padre...!
+
+@6099 シンジ
+ja: カヲル君……ここで一体何を？
+es: Kaworu... ¿Qué estás haciendo aquí?
+
+@6183 カヲル
+ja: たった今、加持リョウジ殺害犯人、そして最初の死徒……碇ゲンドウを逮捕した
+es: Acabo de arrestar al asesino de Ryoji Kaji y primer Ángel... Gendo Ikari.
+
+@6266 シンジ
+ja: えっ……
+es: ¿Qué...?
+
+@6346 碇
+ja: シンジ……
+es: Shinji...
+
+@6399 シンジ
+ja: ちょ、ちょっと待って、カヲル君？　どうして父さんを？
+es: E-espera un momento, Kaworu. ¿Por qué a mi padre?
+
+@6472 カヲル
+ja: キミたちが教えてくれたんじゃないか
+es: Pero si fueron ustedes quienes me lo dijeron.
+
+@6541 レイ
+ja: 私たちが？　まさか、碇君の部屋を盗聴していたの？
+es: ¿Nosotros? ¿Acaso pusiste micrófonos en la habitación de Ikari?
+
+@6597 カヲル
+ja: すべては、彼女の立案さ……
+es: Todo fue idea de ella...
+
+@6750 アスカ
+ja: ミサト！　ホントにミサトが盗聴しろって言ったの？
+es: ¡Misato! ¿De verdad fuiste tú la que mandó poner los micrófonos?
+
+@6806 ミサト
+ja: ええ、そうよ
+es: Sí, fui yo.
+
+@6859 アスカ
+ja: あんた、正気なの？
+es: ¿Te volviste loca?
+
+@6900 ミサト
+ja: 言ったでしょう？　あたしはあなたたちの敵になるって……
+es: Se los dije, ¿no? Que iba a ser su enemiga...
+
+@6974 アスカ
+ja: あんたって、とことんサイテーね！
+es: ¡Eres de lo peor que hay!
+
+@7022 ミサト
+ja: なんとでも言いなさい
+es: Di lo que quieras.
+
+@7130 シンジ
+ja: 父さん……
+es: Padre...
+
+@7165 碇
+ja: おまえが私を犯人だと考えたのか？
+es: ¿Fuiste tú quien pensó que yo era el culpable?
+
+@7229 シンジ
+ja: 信じたくないけど……信じたくないけど、現時点で最も疑わしい人物、それは……父さんだよ……
+es: No quiero creerlo... No quiero creerlo, pero ahora mismo la persona más sospechosa eres... tú, padre...
+
+@7350 碇
+ja: そうか
+es: Ya veo.
+
+@7385 シンジ
+ja: 証拠は、証拠は何もないんだよ。ただ、状況は父さんを指してる。だから……間違ってるかもしれないし……ボクは、間違ってて欲しいと思う。だから、父さんに聞きたいんだ。父さんは加持さんを……殺したの？
+es: Pruebas, no hay ninguna prueba. Es solo que todo apunta a ti. Así que... puedo estar equivocado... y yo quiero estar equivocado. Por eso quiero preguntártelo, padre. ¿Tú... mataste a Kaji?
+
+@7511 碇
+ja: お前はどう思う？
+es: ¿Tú qué crees?
+
+@7567 シンジ
+ja: 質問に質問で返さないでよ！　そんなのわかんないよ
+es: ¡No me contestes con otra pregunta! ¿Cómo voy a saberlo?
+
+@7636 碇
+ja: レイ、アスカ、おまえたちも同じ考えなのか？
+es: Rei, Asuka, ¿ustedes piensan lo mismo?
+
+@7704 アスカ
+ja: シンジには悪いけど……
+es: Lo siento por Shinji, pero...
+
+@7761 レイ
+ja: 否定できる材料がありません
+es: No tengo nada con qué negarlo.
+
+@7821 シンジ
+ja: どうなの、父さん？
+es: ¿Qué dices, padre?
+
+@7860 碇
+ja: やっていない
+es: No lo hice.
+
+@7914 シンジ
+ja: 父さん……
+es: Padre...
+
+@7968 カヲル
+ja: 申し訳ないが、話はここまでです。後はゼーレ本部で……
+es: Lo lamento, pero la conversación termina aquí. El resto, en la sede de SEELE...
+
+@8045 碇
+ja: ゼーレも思い切ったな
+es: Qué decisión tan audaz la de SEELE.
+
+@8102 カヲル
+ja: ご同行、願えますか？
+es: ¿Tendría la bondad de acompañarme?
+
+@8142 碇
+ja: いいだろう
+es: De acuerdo.
+
+@8214 シンジ
+ja: カヲル君！　異議を申し立てる！
+es: ¡Kaworu! ¡Presento una protesta!
+
+@8261 カヲル
+ja: ……だろうね。シンジ君、審問会は明日の正午、ゼーレ第九法廷で行われる。また明日……じゃあ
+es: ...Me lo imaginaba. Shinji, la audiencia será mañana al mediodía, en el Noveno Tribunal de SEELE. Hasta mañana, entonces...
+
+@8403 シンジ
+ja: 父さん……
+es: Padre...
+
+@8533 碇
+ja: 問題ない。シンジ
+es: No hay problema. Shinji.
+
+@8603 シンジ
+ja: な、何？
+es: ¿Q-qué?
+
+@8649 碇
+ja: おまえを信じている
+es: Confío en ti.
+
+@8690 シンジ
+ja: 父さん……！
+es: ¡Padre...!
+
+@8726 碇
+ja: …………
+es: ...
+
+@8862 アスカ
+ja: 捜査の結果は、碇司令が犯人だってことになったけど……ホントウに司令が犯人なの？
+es: Según la investigación, el culpable es el comandante Ikari... Pero ¿de verdad fue él?
+
+@8954 シンジ
+ja: ……やる
+es: ...Lo haré.
+
+@8990 アスカ
+ja: えっ？
+es: ¿Eh?
+
+@9041 シンジ
+ja: ……ボクはやる。父さんの無実を絶対に証明してみせる！
+es: ...Yo lo haré. ¡Voy a demostrar que mi padre es inocente, cueste lo que cueste!
+
+@9119 レイ
+ja: 碇君……
+es: Ikari...
+
+@9155 シンジ
+ja: 父さんがボクを信じてるって言ったんだ……父さんが初めてボクを認めてくれたんだ……！　だからボクはやる……
+es: Mi padre dijo que confía en mí... ¡Es la primera vez que me reconoce...! Por eso voy a hacerlo...
+
+@9255 シンジ
+ja: やるしかないんだ！
+es: ¡No hay otra opción!

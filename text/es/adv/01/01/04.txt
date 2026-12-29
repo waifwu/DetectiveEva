@@ -1,0 +1,107 @@
+@137 シンジ
+ja: ……いない……どこに行ったんだ……
+es: ...No está... ¿Adónde habrá ido...?
+
+@283 シンジ
+ja: ……いない……どこに行ったんだ……
+es: ...No está... ¿Adónde habrá ido...?
+
+@1319 シンジ
+ja: あの……今、こっちにキミと同じ制服を着た女の子が来なかったかな？
+es: Disculpa... ¿No pasó por aquí hace un momento una chica con el mismo uniforme que tú?
+
+@1413 ヒカリ
+ja: え、制服？　ああウチの学校の生徒なら、綾波さんが向うへ行ったけど……
+es: ¿Eh, uniforme? Ah, si hablas de alguien de mi escuela, Ayanami se fue por allá...
+
+@1499 シンジ
+ja: アヤナミ……
+es: Ayanami...
+
+@1558 ヒカリ
+ja: ところであなた、誰？
+es: Por cierto, ¿tú quién eres?
+
+@1621 シンジ
+ja: あっ……ボクは、碇シンジ……
+es: Ah... Yo soy Shinji Ikari...
+
+@1688 ヒカリ
+ja: 碇シンジ？　ああ、先生から聞いてるわ。明日からウチのクラスに来る転校生さんね？　あたしは洞木ヒカリよ。よろしくね
+es: ¿Shinji Ikari? Ah, el profesor me habló de ti. Eres el nuevo que entra mañana a nuestra clase, ¿verdad? Yo soy Hikari Horaki. Mucho gusto.
+
+@1796 シンジ
+ja: よ、よろしく……！
+es: ¡M-mucho gusto...!
+
+@1858 ヒカリ
+ja: それより、放送聞いたでしょう？　一緒に避難しましょう！
+es: Pero oíste el aviso, ¿no? ¡Vamos juntos al refugio!
+
+@1938 シンジ
+ja: あ……ボ、ボクはちょっと用事が……キミは早く逃げてください！　じゃあ……それじゃ！
+es: Ah... Y-yo tengo algo que hacer... ¡Tú ponte a salvo cuanto antes, por favor! Bueno... ¡adiós!
+
+@2095 ヒカリ
+ja: ちょ、ちょっと！　キミ！？
+es: ¡E-espera! ¡¿Oye?!
+
+@2280 シンジ
+ja: （あの子を見かけた人がいないかこの辺を調べてみよう）
+es: (Buscaré por aquí a alguien que haya visto a esa chica.)
+
+@2377 シンジ
+ja: （話しかけられそうな人は……いないな）
+es: (Alguien con quien hablar... No, no hay nadie.)
+
+@2486 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+es: (No hay nadie con quien hablar... El chico de hace un rato debe de ir a la misma escuela que yo.)
+
+@2590 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+es: (Le mostraré la foto a la gente que pase.)
+
+@2685 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+es: (Ayanami... ¿Será que...? No, antes de pensar tengo que seguirla. Creo que se fue más allá del SAYYOU.)
+
+@2762
+ja: 会話
+es: Hablar
+
+@2948 シンジ
+ja: （あの子、さっきの子と制服が同じだ。話を聞けば、なにかわかるかも……）
+es: (Esa chica lleva el mismo uniforme que la de antes. Si hablo con ella, quizá averigüe algo...)
+
+@3076 シンジ
+ja: （話を聞けば、なにかわかるかも……）
+es: (Si hablo con ella, quizá averigüe algo...)
+
+@3184 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+es: (No puede haber ido muy lejos... Qué raro.)
+
+@3300 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+es: (Si pregunto por ahí con la foto que me dieron, quizá consiga alguna pista.)
+
+@3405 シンジ
+ja: （今は聞き込みの方が優先だ）
+es: (Ahora lo primero es preguntarle a la gente.)
+
+@3495 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+es: (Ya no hace falta examinar esta zona. Ahora debo seguir a esa chica, Ayanami.)
+
+@3555
+ja: 調べる
+es: Examinar
+
+@3733 シンジ
+ja: （使えるものなんて持ってないよ）
+es: (No tengo nada que sirva.)
+
+@3802 シンジ
+ja: （使えるものなんて持ってないよ）
+es: (No tengo nada que sirva.)

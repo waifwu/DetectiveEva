@@ -1,0 +1,123 @@
+@1381 [subtitle]
+ja: 初号機・零号機、配置完了
+es: Unidad 01 y Unidad 00, en posición.
+
+@1479 [subtitle]
+ja: 音響設備、問題なし
+es: Equipo de sonido, sin problemas.
+
+@1584 [subtitle]
+ja: いつでも放送開始できます
+es: Podemos empezar la transmisión en cualquier momento.
+
+@1645 [subtitle]
+ja: 了解
+es: Entendido.
+
+@1736 [subtitle]
+ja: シンジ君、レイ、始めるわよ
+es: Shinji, Rei, empezamos.
+
+@1806 [subtitle]
+ja: はい
+es: Sí.
+
+@1866 [subtitle]
+ja: 了解
+es: Entendido.
+
+@2625 [subtitle]
+ja: 今度こそ……死徒を倒す！
+es: Esta vez... ¡derrotaré al Ángel!
+
+@4073 [subtitle]
+ja: パターン青！　死徒です！
+es: ¡Patrón azul! ¡Es un Ángel!
+
+@4211 [subtitle]
+ja: 来るわよ！
+es: ¡Ahí viene!
+
+@4320 [subtitle]
+ja: 初号機・零号機、共に抗戦準備を！！
+es: ¡Unidad 01, Unidad 00, prepárense para el combate!
+
+@4369 [subtitle]
+ja: 死徒、出現！
+es: ¡Apareció el Ángel!
+
+@5654 [subtitle]
+ja: なんだ！？
+es: ¡¿Qué pasa?!
+
+@5902 [subtitle]
+ja: 音楽、どうしたの！？
+es: ¡¿Qué pasó con la música?!
+
+@6051 [subtitle]
+ja: 放送設備に故障箇所発見！
+es: ¡Falla detectada en el equipo de transmisión!
+
+@6157 [subtitle]
+ja: なんとかならない！？
+es: ¡¿No pueden hacer nada?!
+
+@6339 [subtitle]
+ja: スピーカーケーブルに損傷有り！
+es: ¡El cable de los altavoces está dañado!
+
+@6467 [subtitle]
+ja: ダメです、音楽、消失しました！
+es: ¡Es inútil, perdimos la música!
+
+@6514 [subtitle]
+ja: こんなときに……早く修理して！
+es: Justo ahora... ¡Repárenlo rápido!
+
+@6626 [subtitle]
+ja: ケーブルの交換に５分を要します
+es: Cambiar el cable tomará 5 minutos.
+
+@6738 [subtitle]
+ja: 待てないわ！！
+es: ¡No podemos esperar tanto!
+
+@7041 [subtitle]
+ja: 待て！！
+es: ¡Espera!
+
+@7357 [subtitle]
+ja: クソッ……！
+es: ¡Maldición...!
+
+@7536 [subtitle]
+ja: 死徒の反応、消失しました
+es: Señal del Ángel perdida.
+
+@7634 [subtitle]
+ja: ただちに非常警報
+es: Activamos la alarma de emergencia...
+
+@7737 [subtitle]
+ja: 及び避難勧告を発令します！
+es: ¡...y el aviso de evacuación!
+
+@8160 [subtitle]
+ja: 市内全域、どこにも死徒の反応は見当たりません
+es: No hay señal del Ángel en ninguna parte de la ciudad.
+
+@8421 [subtitle]
+ja: どうする……市内の警報スピーカーで音楽を流す？
+es: ¿Qué hacemos...? ¿Ponemos la música por los altavoces de alarma?
+
+@8776 [subtitle]
+ja: でも……
+es: Pero...
+
+@8825 [subtitle]
+ja: 問題ないわ。戦闘は継続可能よ
+es: No hay problema. El combate puede continuar.
+
+@9034 [subtitle]
+ja: リツコ！？
+es: ¡¿Ritsuko?!

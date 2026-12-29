@@ -1,0 +1,115 @@
+@426
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@537 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+es: Solo ayer murieron dos personas... Maldición, lo voy a encontrar cueste lo que cueste.
+
+@608 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+es: Ikari, no te precipites. Está bien tener ganas, pero primero hagamos lo que nos toca.
+
+@690 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+es: ...Tienes razón. Bien, vamos primero a las dos escenas del crimen de ayer.
+
+@823 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@882 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@937 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@1011 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@1074 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@1124 シンジ
+ja: ………………
+es: ...
+
+@1214 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@1263 レイ
+ja: うん
+es: Sí.
+
+@1359 レイ
+ja: 現場検証に行きましょう
+es: Vamos a examinar la escena.
+
+@1410 シンジ
+ja: ２－Ａの教室だったね
+es: Era el aula 2-A, ¿no?
+
+@1509 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+es: Ayanami, perdona, pero ¿puedo ir a ver cómo está la delegada?
+
+@1577 レイ
+ja: 構わないわ
+es: Está bien.
+
+@1622 シンジ
+ja: ありがとう
+es: Gracias.
+
+@1715 レイ
+ja: 時間がないわ。早く現場を見て回りましょう
+es: No hay tiempo. Recorramos rápido las escenas.
+
+@1775 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@1826
+ja: 会話
+es: Hablar
+
+@1951
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@2067 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+es: (Esta no es una de las escenas del crimen de ayer. Lo dejaré para después.)
+
+@2188 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@2259 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@2305 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@2439 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+es: (Lo que debo investigar ahora es a la nueva víctima.)
+
+@2550 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+es: (Aquí ya no queda nada que revisar. Ya examinamos la escena...)
+
+@2669 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう１度全部見てみよう）
+es: (No tengo tiempo para revisar un lugar así. Volveré a ver todas las escenas del crimen.)
+
+@2747
+ja: 調べる
+es: Examinar

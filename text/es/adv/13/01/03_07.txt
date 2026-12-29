@@ -1,0 +1,215 @@
+@202 シンジ
+ja: ……やっぱり、加持さんが何を調べてたかが気になるな……
+es: ...Lo que me sigue intrigando es qué investigaba Kaji...
+
+@294 レイ
+ja: あいまいな証言をした３人に何か共通点はない？
+es: ¿Tendrán algo en común los tres que respondieron con vaguedades?
+
+@369 アスカ
+ja: せめて、ＭＡＧＩで調べることができれば……
+es: Si al menos pudiéramos consultar los MAGI...
+
+@496 シンジ
+ja: はい？
+es: ¿Sí?
+
+@621 シンジ
+ja: みなさん……どうしてここに？
+es: Ustedes... ¿Qué hacen aquí?
+
+@700 日向
+ja: ……オレたちも、何か捜査の手伝いができればと思って……
+es: ...Pensamos que nosotros también podríamos ayudar en algo con la investigación...
+
+@792 アスカ
+ja: ちょうど良かったわ！　ＭＡＧＩで調べてほしいことがあるの
+es: ¡Llegan justo a tiempo! Hay algo que quiero que busquen en los MAGI.
+
+@872 マヤ
+ja: ＭＡＧＩで？
+es: ¿En los MAGI?
+
+@930 レイ
+ja: そう
+es: Sí.
+
+@984 マヤ
+ja: でも、勝手にＭＡＧＩのメインフレームにアクセスするわけには……
+es: Pero no podemos entrar en el sistema central de los MAGI sin autorización...
+
+@1064 アスカ
+ja: なに？　その程度のこともできないっての！？　あのねえ！　こっちは命がけで捜査をやってんのよ！　ハンパな気持ちで手伝うなんて言わないでくれる？
+es: ¿Qué? ¡¿Ni eso pueden hacer?! ¡Oigan! ¡Nosotros nos jugamos la vida en esta investigación! ¡Si no se lo van a tomar en serio, no digan que quieren ayudar!
+
+@1181 シンジ
+ja: アスカ、それは言い過ぎだよ……
+es: Asuka, te estás pasando...
+
+@1248 青葉
+ja: いや、アスカの言うとおりだ。シンジ君、何を調べたいか言ってくれ
+es: No, Asuka tiene razón. Shinji, dinos qué quieres buscar.
+
+@1326 シンジ
+ja: 青葉さん……
+es: Aoba...
+
+@1363 青葉
+ja: シンジ君たちもオレたちも死徒と戦うために働いてるんだ。そのための捜査にＭＡＧＩを使って何が悪い？　始末書ならオレが書く
+es: Tanto ustedes como nosotros trabajamos para luchar contra los Ángeles. ¿Qué tiene de malo usar los MAGI en una investigación para eso? Si hay que escribir una disculpa oficial, la escribo yo.
+
+@1469 日向
+ja: オレも手伝うよ。命令無視は上司たるミサトさんの十八番だしね
+es: Yo también ayudo. Al fin y al cabo, ignorar órdenes es la especialidad de Misato, nuestra superiora.
+
+@1545 シンジ
+ja: 青葉さん……日向さん……
+es: Aoba... Hyuga...
+
+@1588 マヤ
+ja: わ、私もやります
+es: Y-yo también.
+
+@1643 シンジ
+ja: ……ありがとうございます
+es: ...Muchas gracias.
+
+@1686 日向
+ja: さあ、シンジ君、何から調べる？
+es: Bueno, Shinji, ¿por dónde empezamos?
+
+@1854 シンジ
+ja: （せっかく日向さんたちが来てくれたんだ。ＭＡＧＩでイロイロ調べてもらおう）
+es: (Ya que vinieron Hyuga y los demás, voy a pedirles que busquen varias cosas en los MAGI.)
+
+@2019 日向
+ja: さぁ、シンジ君、何でも聞いてくれ。スーパーコンピュータＭＡＧＩにかかれば、ほとんどの情報は引き出せるからね
+es: Adelante, Shinji, pregunta lo que quieras. Con las supercomputadoras MAGI se puede sacar casi cualquier información.
+
+@2150 マヤ
+ja: 何を調べればいいの？
+es: ¿Qué quieres que busque?
+
+@2200 青葉
+ja: 情報収集なら、俺たちの専売特許ってなもんだ
+es: Si se trata de reunir información, somos los especialistas.
+
+@2873 シンジ
+ja: ……“セカンドインパクトの前日、南極を離れた貨物船栄光丸号の船員・徳さんは『南極調査団の碇さんと冬月さんの帰国が突然決まり、船は南極を離れた。おかげで俺は命拾いしたけど……』と語り、声を詰まらせた”……
+es: ..."Toku, tripulante del carguero Eiko Maru, que zarpó de la Antártida el día antes del Segundo Impacto, cuenta: 'De repente se decidió que Ikari y Fuyutsuki, de la expedición, volvieran a Japón, y el barco zarpó. Gracias a eso me salvé, pero...', y se le quiebra la voz"...
+
+@3029 シンジ
+ja: 父さんと冬月副司令も、一緒に南極から脱出したんだ……
+es: Mi padre y el subcomandante Fuyutsuki también escaparon juntos de la Antártida...
+
+@3111 アスカ
+ja: しっかし、悪運の強いヒトたちね……
+es: Hay que ver la suerte que tienen esos dos...
+
+@3397 マヤ
+ja: 出ました……でも何かしらコレ……？
+es: Aquí hay algo... Pero ¿qué será esto...?
+
+@3524 レイ
+ja: 新聞記事みたいね
+es: Parece un artículo de periódico.
+
+@3596 シンジ
+ja: ……“セカンドインパクトの前日、南極を離れた貨物船栄光丸号の船員・徳さんは『南極調査団の碇さんと冬月さんの帰国が突然決まり、船は南極を離れた。おかげで俺は命拾いしたけど……』と語り、声を詰まらせた”……
+es: ..."Toku, tripulante del carguero Eiko Maru, que zarpó de la Antártida el día antes del Segundo Impacto, cuenta: 'De repente se decidió que Ikari y Fuyutsuki, de la expedición, volvieran a Japón, y el barco zarpó. Gracias a eso me salvé, pero...', y se le quiebra la voz"...
+
+@3765 アスカ
+ja: ……徳さんって、昔は船員だったの？
+es: ...¿Toku antes era marinero?
+
+@3864 シンジ
+ja: 父さんと冬月副司令も、一緒に南極から脱出したんだ……
+es: Mi padre y el subcomandante Fuyutsuki también escaparon juntos de la Antártida...
+
+@3953 アスカ
+ja: しっかし、悪運の強いヒトたちね……
+es: Hay que ver la suerte que tienen esos dos...
+
+@4218 日向
+ja: ゲルヒンというのは、『Ｅ計画』の推進を目的に、セカンドインパクトの後に作られた組織さ。それが、発展解消してネルフになったんだ
+es: Gehirn es una organización que se creó después del Segundo Impacto para impulsar el "Proyecto E". Luego se disolvió, creció y se convirtió en NERV.
+
+@4335 アスカ
+ja: 市長は、ゲルヒンに出入りしてたってワケね……
+es: O sea que el alcalde entraba y salía de Gehirn...
+
+@4607 日向
+ja: １件のデータにマッチ。スキャン画像のようです。出します
+es: Coincide 1 registro. Parece una imagen escaneada. La muestro.
+
+@4747 アスカ
+ja: 昔の身分証明書みたいね……
+es: Parece una credencial antigua...
+
+@4824 シンジ
+ja: ……清掃係・白瀬タロウ……入館許可書……
+es: ...Personal de limpieza, Taro Shirase... Permiso de acceso...
+
+@4946 シンジ
+ja: ゲルヒン所長、碇ゲンドウ……父さんの名前だ！
+es: Director de Gehirn, Gendo Ikari... ¡Es el nombre de mi padre!
+
+@5036 アスカ
+ja: なに、ゲルヒンって？
+es: ¿Qué es eso de Gehirn?
+
+@5110 日向
+ja: ゲルヒンというのは、『Ｅ計画』の推進を目的に、セカンドインパクトの後に作られた組織さ。それが、発展解消してネルフになったんだ
+es: Gehirn es una organización que se creó después del Segundo Impacto para impulsar el "Proyecto E". Luego se disolvió, creció y se convirtió en NERV.
+
+@5234 アスカ
+ja: 市長は、ゲルヒンに出入りしてたってワケね……
+es: O sea que el alcalde entraba y salía de Gehirn...
+
+@5505 アスカ
+ja: ……“地獄からの生還、奇跡の少女の悲劇……南極調査隊に参加し、セカンドインパクトの瞬間に現場にいながら、奇蹟の生還を遂げた少女・葛城ミサトさん（１５）は、父親の葛城博士を亡くしたショックもあり、完全に心を閉ざしている。ミサトさんの学校の担任教師は……”
+es: ..."Regreso del infierno: la tragedia de la niña milagro... Misato Katsuragi (15), que estaba con la expedición antártica en pleno Segundo Impacto y sobrevivió de milagro, se ha encerrado en sí misma tras perder a su padre, el doctor Katsuragi. El profesor a cargo de su clase..."
+
+@5685 レイ
+ja: これ、私たちのクラスの先生ね
+es: Este es el profesor de nuestra clase.
+
+@5772 シンジ
+ja: 先生が、ミサトさんの昔の担任だったなんて……知らなかったよ
+es: No sabía que nuestro profesor había sido el de Misato...
+
+@6071 青葉
+ja: 新聞記事が１件ヒット……
+es: 1 resultado: un artículo de periódico...
+
+@6151 アスカ
+ja: 新聞記事ねえ……ああっ、コレ！
+es: Un artículo de periódico... ¡Ah, es este!
+
+@6269 アスカ
+ja: ……“地獄からの生還、奇跡の少女の悲劇……南極調査隊に参加し、セカンドインパクトの瞬間に現場にいながら、奇蹟の生還を遂げた少女・葛城ミサトさん（１５）は、父親の葛城博士を亡くしたショックもあり、完全に心を閉ざしている。ミサトさんの学校の担任教師は……”
+es: ..."Regreso del infierno: la tragedia de la niña milagro... Misato Katsuragi (15), que estaba con la expedición antártica en pleno Segundo Impacto y sobrevivió de milagro, se ha encerrado en sí misma tras perder a su padre, el doctor Katsuragi. El profesor a cargo de su clase..."
+
+@6458 レイ
+ja: これ、私たちのクラスの先生ね
+es: Este es el profesor de nuestra clase.
+
+@6554 シンジ
+ja: 先生が、ミサトさんの昔の担任だったなんて……知らなかったよ
+es: No sabía que nuestro profesor había sido el de Misato...
+
+@6801 シンジ
+ja: ……これをお願いします
+es: ...Busque esto, por favor.
+
+@6894 マヤ
+ja: 了解。データベースにアクセスします
+es: Entendido. Accediendo a la base de datos.
+
+@6999 青葉
+ja: 了解。ＭＡＧＩシステムにアクセスします
+es: Entendido. Accediendo al sistema MAGI.
+
+@7106 日向
+ja: 了解。検索及び照合、開始します
+es: Entendido. Inicio la búsqueda y el cotejo.

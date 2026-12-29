@@ -1,0 +1,539 @@
+@293 アスカ
+ja: ……かなり状況は厳しいといわざるを得ないわね。司令が話をすればするほど状況が悪化してる
+es: ...Hay que reconocer que la situación es bastante grave. Cuanto más habla el comandante, peor se pone.
+
+@392 シンジ
+ja: どうして父さんは、自分を追い込むようなことを言うんだ……
+es: ¿Por qué dice cosas que lo acorralan a él mismo...?
+
+@475 レイ
+ja: 碇司令は、普通に答えているだけ。無実だからこそ、何でも答えているのよ
+es: El comandante Ikari solo contesta lo que le preguntan. Contesta a todo precisamente porque es inocente.
+
+@541 アスカ
+ja: でも、このまま決め手がなければ、負けちゃうわよ。誰か、碇司令の無実を証明してくれる人はいないの？　ほら、刑事ドラマには必ず出てくるでしょ、アリバイ証人とか、なんとか……
+es: Pero si seguimos sin nada decisivo, vamos a perder. ¿No hay nadie que pueda probar que es inocente? Ya sabes, en las series policiales siempre aparece alguien, un testigo que confirma la coartada o algo así...
+
+@657 シンジ
+ja: アリバイ……
+es: La coartada...
+
+@730 キール
+ja: ネルフの捜査官、まだ無罪を主張するだけの根拠があるのか？
+es: Investigador de NERV, ¿le queda algún fundamento para sostener que es inocente?
+
+@911 シンジ
+ja: ……ありません
+es: ...No.
+
+@977 アスカ
+ja: ちょっとシンジ……マジで言ってんの？
+es: Oye, Shinji... ¿Hablas en serio?
+
+@1029 シンジ
+ja: 疑わしきは罰せず。それが裁判の掟だよ。それを……信じるしかない
+es: En caso de duda, no se condena. Es la regla de los tribunales. No queda más que... confiar en eso.
+
+@1094 アスカ
+ja: あんた……！
+es: ¡Pero tú...!
+
+@1171 カヲル
+ja: では、審判を！
+es: ¡Entonces, el veredicto!
+
+@1261 キール
+ja: 被告人・碇ゲンドウは有罪……そして死徒とし、ここに処刑する
+es: El acusado, Gendo Ikari, es culpable... Se lo declara Ángel y será ejecutado aquí mismo.
+
+@1336 シンジ
+ja: ええっ……！
+es: ¡¿Quéee...?!
+
+@1412 碇
+ja: シンジ……おまえには失望した
+es: Shinji... Me has decepcionado.
+
+@1460 シンジ
+ja: ちょっと待ってよ父さん……
+es: Espera, padre...
+
+@1790 シンジ
+ja: あります……あります！
+es: Sí tengo... ¡Sí tengo!
+
+@1868 カヲル
+ja: シンジ君、悪あがきはよしたほうがいい
+es: Shinji, no te conviene resistirte en vano.
+
+@1929 シンジ
+ja: 悪あがきなんかじゃないよ……証人が……父さんの無実を証明できる証人がいるんだ！
+es: No es en vano... Hay un testigo... ¡Hay un testigo que puede probar que mi padre es inocente!
+
+@2035 キール
+ja: なに？　では、その証人を召喚したまえ。ただし、これが出鱈目であった場合、尋問は即刻終了し、審判を下す。よいな
+es: ¿Cómo? En ese caso, haga comparecer a ese testigo. Pero si esto resultara ser una patraña, el interrogatorio terminará de inmediato y se dictará el veredicto. ¿Entendido?
+
+@2132 シンジ
+ja: ……わかりました
+es: ...De acuerdo.
+
+@2208 アスカ
+ja: シンジ、証人って……あんたちゃんとアテがあるの？
+es: Shinji, ¿de verdad tienes a alguien en mente?
+
+@2287 レイ
+ja: ここで間違えたら、すべてが終わるわ……
+es: Si nos equivocamos ahora, se acaba todo...
+
+@2362 シンジ
+ja: 分かってるよ。証人は……証人は……
+es: Ya lo sé. El testigo es... El testigo es...
+
+@2741 キール
+ja: ……その人物が何を証明するのだ？
+es: ...¿Y qué va a probar esa persona?
+
+@2770 シンジ
+ja: す、すみません……冗談です
+es: Pe-perdón... Era una broma.
+
+@2796 アスカ
+ja: まったく、何やってんのよ……！
+es: ¡Pero ¿qué estás haciendo...?!
+
+@2824 シンジ
+ja: ご、ごめん
+es: Pe-perdón.
+
+@2982 シンジ
+ja: この人です！
+es: ¡Es esta persona!
+
+@3079 キール
+ja: この人物が、何を証明するというのだ？
+es: ¿Y qué es lo que va a probar esta persona?
+
+@3146 シンジ
+ja: 父さんの無実を……
+es: Que mi padre es inocente...
+
+@3204 キール
+ja: だから、その無実をどうやって証明するのかと聞いている
+es: Le pregunto de qué manera va a probar que es inocente.
+
+@3279 シンジ
+ja: それは……話を聞いてから考えるというのでは……
+es: Pues... pensaba decidirlo después de oír lo que diga...
+
+@3351 キール
+ja: 尋問を終了する
+es: Queda cerrado el interrogatorio.
+
+@3434 アスカ
+ja: ナニやってんのよ、バカシンジ！
+es: ¡¿Qué estás haciendo, Shinji idiota?!
+
+@3511 シンジ
+ja: だって……
+es: Es que...
+
+@3591 カヲル
+ja: では、審判を！
+es: ¡Entonces, el veredicto!
+
+@3660 キール
+ja: 被告人・碇ゲンドウは有罪……そして死徒とし、ここに処刑する
+es: El acusado, Gendo Ikari, es culpable... Se lo declara Ángel y será ejecutado aquí mismo.
+
+@3764 シンジ
+ja: ええっ……！
+es: ¡¿Quéee...?!
+
+@3818 碇
+ja: シンジ……おまえには失望した
+es: Shinji... Me has decepcionado.
+
+@3881 シンジ
+ja: ちょっと待ってよ父さん……
+es: Espera, padre...
+
+@4303 シンジ
+ja: 赤木リツコ博士こそ、被告人の無実を証明できる人物です！
+es: ¡La doctora Ritsuko Akagi es quien puede probar que el acusado es inocente!
+
+@4403 キール
+ja: 根拠はあるのかね
+es: ¿Tiene fundamento para afirmarlo?
+
+@4460 シンジ
+ja: 確信はできませんが、自信はあります……
+es: No tengo certeza, pero sí confianza...
+
+@4528 キール
+ja: よかろう。証人を証言台へ
+es: Muy bien. La testigo, al estrado.
+
+@4766 リツコ
+ja: 私は……
+es: Yo...
+
+@4846 ミサト
+ja: ちょっと待った！
+es: ¡Un momento!
+
+@4906 リツコ
+ja: ミサト……！？
+es: ¡¿Misato...?!
+
+@4963 ミサト
+ja: キール委員長、赤木博士の証言は、証拠になりえません
+es: Presidente Keel, el testimonio de la doctora Akagi no puede servir como prueba.
+
+@5061 キール
+ja: どういうことだ？
+es: ¿Qué quiere decir?
+
+@5119 ミサト
+ja: 赤木博士は被告人と親しくしており、被告に有利な虚偽の証言をする可能性が極めて高いと考えられます！
+es: ¡La doctora Akagi tiene una relación muy cercana con el acusado, y es sumamente probable que dé un falso testimonio que lo favorezca!
+
+@5217 リツコ
+ja: ちょっと、ミサト、あなた自分が何を言ってるかわかってるの？
+es: Oye, Misato, ¿te das cuenta de lo que estás diciendo?
+
+@5296 ミサト
+ja: わかってるわよ……でも、ここまで来て、真犯人を逃すわけにはいかない。なりふりかまってられないのよ
+es: Sí que me doy cuenta... Pero a estas alturas no puedo dejar escapar al verdadero culpable. No estoy para guardar las formas.
+
+@5393 キール
+ja: 分かるように説明したまえ
+es: Explíquese con claridad.
+
+@5455 ミサト
+ja: はい……リツコは、赤木博士は……碇司令の愛人なんです！
+es: Sí... Ritsuko, la doctora Akagi... ¡es la amante del comandante Ikari!
+
+@5620 シンジ
+ja: そんな！　リツコさんが、父さんの……愛人……
+es: ¡No...! Ritsuko es... la amante... de mi padre...
+
+@5796 アスカ
+ja: え、あんたナニ驚いてんの？　そんなのみんな知ってたわよ。ねえ、ファースト
+es: ¿Eh? ¿Y tú de qué te sorprendes? Eso lo sabíamos todos. ¿Verdad, Primera?
+
+@5887 レイ
+ja: あの人は司令に利用されているだけ
+es: El comandante solo la está utilizando.
+
+@5976 キール
+ja: 被告人、今の愛人発言を認めるかね？
+es: Acusado, ¿reconoce lo que se acaba de decir, que ella es su amante?
+
+@6065 碇
+ja: 赤木博士に対し、恋愛感情を抱いたことはない
+es: Nunca he albergado sentimientos amorosos por la doctora Akagi.
+
+@6160 ミサト
+ja: 見え透いたウソはやめて！
+es: ¡No diga mentiras tan evidentes!
+
+@6220 碇
+ja: ウソなど言っていない
+es: No estoy mintiendo.
+
+@6303 シンジ
+ja: キール委員長！　被告本人が愛人関係を否定している以上、赤木博士の証言を聞く必要があります！
+es: ¡Presidente Keel! ¡Si el propio acusado niega que sean amantes, es necesario oír el testimonio de la doctora Akagi!
+
+@6397 キール
+ja: うむ。赤木博士の証言を認める
+es: Bien. Se admite el testimonio de la doctora Akagi.
+
+@6461 ミサト
+ja: くっ……！
+es: ¡Agh...!
+
+@6540 リツコ
+ja: ミサト……あなたが私にしたことがどういうことなのか、教えてあげるわよ……
+es: Misato... Te voy a enseñar lo que significa lo que me acabas de hacer...
+
+@6778 リツコ証言１
+ja: 碇司令にはアリバイがあります。証拠もあります
+es: El comandante Ikari tiene coartada. Y también hay pruebas.
+
+@6850 リツコ証言２
+ja: 時々、野獣のようになりますが、彼は犯人ではありません
+es: A veces se convierte en una bestia salvaje, pero él no es el culpable.
+
+@6908 リツコ
+ja: 以上です
+es: Eso es todo.
+
+@7099 リツコ証言１
+ja: 碇司令にはアリバイがあります。証拠もあります
+es: El comandante Ikari tiene coartada. Y también hay pruebas.
+
+@7173 シンジ
+ja: 証人にお尋ねします。被告にはアリバイとその証拠があるそうですが、詳しく話していただけますか？
+es: Tengo una pregunta para la testigo. Según usted, el acusado tiene coartada y hay pruebas. ¿Podría darnos los detalles?
+
+@7272 リツコ
+ja: ええ……良いですよね、司令？
+es: Sí... No le molesta, ¿verdad, comandante?
+
+@7343 碇
+ja: 私の許可を得る必要はない
+es: No necesita mi permiso.
+
+@7408 リツコ
+ja: ……昨日のその時間、私たちは新吉祥寺区のラブホテルにいました
+es: ...Ayer, a esa hora, estábamos en un hotel por horas del distrito de Nuevo Kichijoji.
+
+@7565 シンジ
+ja: ラブホテルというのは、その……あの……
+es: Un hotel por horas es... Este...
+
+@7637 リツコ
+ja: そう、大人が使うホテルよ。２時間４８００円税込み。なんなら領収書も証拠として提出できるわ
+es: Sí, un hotel para adultos. 2 horas, 4800 yenes, impuestos incluidos. Si hace falta, puedo presentar el recibo como prueba.
+
+@7733 シンジ
+ja: ね、念のためお聞きしますが、あなたと被告は、そこでナニを……
+es: S-solo para confirmarlo... ¿Qué fue lo que... hicieron allí usted y el acusado?
+
+@7833 リツコ
+ja: ふふっ……シンジ君、あなたはまだ子供だから分からないかもしれないけど、口では言えないようなコトよ……
+es: Jeje... Shinji, todavía eres un niño y quizá no lo entiendas, pero son cosas que no se pueden decir en voz alta...
+
+@7960 キール
+ja: 具体的な証言を要求する
+es: Exijo un testimonio concreto.
+
+@8024 リツコ
+ja: 男って……バカな生き物ね。いいわ。教えてあげる。証拠として、この音声データを提出するわ！
+es: Los hombres... qué criaturas tan tontas. Está bien. Se lo voy a enseñar. ¡Presento como prueba esta grabación!
+
+@8287 ミサトの声
+ja: で、人類補完計画、どこまで進んでるの？
+es: Y el Proyecto de Complementación Humana, ¿hasta dónde ha llegado?
+
+@8341 加持の声
+ja: それが知りたくて、オレと逢ってるのか？
+es: ¿Te ves conmigo para averiguar eso?
+
+@8396 ミサトの声
+ja: それもあるわ、正直ね。ネルフ、そして碇司令の本当の目的は何？
+es: En parte sí, para serte sincera. ¿Qué buscan de verdad NERV y el comandante Ikari?
+
+@8461 加持の声
+ja: こっちが知りたいさ……
+es: Eso quisiera saber yo...
+
+@8523 ミサトの声
+ja: んんっ……
+es: Mmmh...
+
+@8564 ミサトの声
+ja: うげっ！！　やだ、ヘンなもの入れないでよ。こんなときにもう。何……
+es: ¡Puaj! ¡No, no me metas cosas raras! Y en un momento así... ¿Qué es...?
+
+@8632 加持の声
+ja: プレゼントさ。８年ぶりの
+es: Un regalo. El primero en 8 años.
+
+@8680 ミサトの声
+ja: えっ……
+es: ¿Eh...?
+
+@8719 加持の声
+ja: 最後かも知れないがな……
+es: Aunque quizá sea el último...
+
+@8809 ミサト
+ja: 何よこれ！　リツコ、どういうつもりよ！
+es: ¡¿Qué es esto?! ¡¿Qué pretendes, Ritsuko?!
+
+@8881 リツコ
+ja: 碇司令のアリバイを証明するためよ
+es: Probar la coartada del comandante Ikari.
+
+@8997 シンジ
+ja: あ、あの……これを、リツコさんは父さんと２人で録音してたってことですか？
+es: E-este... ¿Quiere decir que usted y mi padre estaban grabando esto, los dos juntos?
+
+@9086 リツコ
+ja: ええ。トリプルスパイである加持君の行動を調べていたの。ちょうどこれは、ミサトと加持君がホテルに入ってから１時間４５分後の２３時３０分頃。その後、１５分ほどで２人はホテルを出て行ったわ。私と碇司令はしばらく休憩した後、０時３０分過ぎにホテルを出たの。領収書もあるわ
+es: Sí. Seguíamos los pasos de Kaji, el agente triple. Esto fue hacia las 23:30, 1 hora y 45 minutos después de que él y Misato entraran al hotel. Unos 15 minutos más tarde se fueron. El comandante y yo descansamos un rato y salimos pasadas las 0:30. También tengo el recibo.
+
+@9270 ミサト
+ja: リツコ、あんたって女は……
+es: Ritsuko, eres una...
+
+@9336 リツコ
+ja: 知らなかったの？　私、前からこういう女だったわよ？
+es: ¿No lo sabías? Yo siempre he sido así.
+
+@9413 シンジ
+ja: ミサトさん、今のリツコさんの証言に間違いはありませんか？
+es: Misato, ¿es correcto el testimonio que acaba de dar Ritsuko?
+
+@9494 ミサト
+ja: 間違い……ありません
+es: Es... correcto.
+
+@9556 シンジ
+ja: つまり、これで被告人にアリバイがあることが証明されたわけです
+es: Es decir, ¡con esto queda probado que el acusado tiene coartada!
+
+@9641 ミサト
+ja: くっ……！
+es: ¡Agh...!
+
+@9723 カヲル
+ja: 待った！
+es: ¡Un momento!
+
+@9779 カヲル
+ja: 司令執務室の入室記録、さらには赤木博士がラボで研究をしていたというアリバイの証拠は、どう説明するつもりですか？
+es: ¿Y cómo piensa explicar el registro de entrada del despacho del comandante? ¿Y la prueba de que la doctora Akagi estaba investigando en su laboratorio?
+
+@9886 シンジ
+ja: あっ……そうだった……
+es: Ah... Es cierto...
+
+@9944 リツコ
+ja: さっき司令が言ったとおりよ。『痕跡を残さずに細工した』。それだけのこと
+es: Es lo que dijo hace un momento el comandante. "Se manipuló sin dejar rastro". Nada más.
+
+@10031 カヲル
+ja: …………
+es: ...
+
+@10087 シンジ
+ja: ……これで、すべて納得していただけましたか？
+es: ...¿Están todos conformes con esto?
+
+@10141 碇
+ja: 異議あり
+es: Protesto.
+
+@10197 シンジ
+ja: え！
+es: ¡¿Eh?!
+
+@10271 碇
+ja: 私と赤木リツコの間に愛情などない。昨日もホテルなどには行ってない
+es: Entre Ritsuko Akagi y yo no hay amor alguno. Ayer tampoco fui a ningún hotel.
+
+@10337 リツコ
+ja: 碇司令！？
+es: ¡¿Comandante Ikari?!
+
+@10394 カヲル
+ja: せっかく証明されたアリバイを、あなた自身が否定すると言うのですか？
+es: ¿Va a negar usted mismo la coartada que tanto costó probar?
+
+@10478 碇
+ja: そうだ。しかし、私は加持を殺してはいない
+es: Sí. Pero yo no maté a Kaji.
+
+@10550 シンジ
+ja: 父さん、そんなムリが通るわけないだろ！
+es: ¡Padre, nadie va a aceptar algo tan absurdo!
+
+@10620 碇
+ja: だが、それが真実だ
+es: Sin embargo, es la verdad.
+
+@10762 キール
+ja: 静粛に！
+es: ¡Silencio!
+
+@10811 キール
+ja: 被告人が否定している以上、アリバイは認められない。ネルフの捜査官、まだ何か続ける材料はあるのかね？
+es: Puesto que el propio acusado la niega, la coartada no puede admitirse. Investigador de NERV, ¿le queda algún elemento para continuar?
+
+@10912 シンジ
+ja: ……ううん……
+es: ...Mmm...
+
+@10971 キール
+ja: ないのかね？
+es: ¿No le queda?
+
+@11029 シンジ
+ja: ……ううん……あるようなないような……
+es: ...Mmm... Puede que sí, puede que no...
+
+@11100 カヲル
+ja: シンジ君、時間稼ぎをしても、真実は変わらないよ
+es: Shinji, por más tiempo que ganes, la verdad no va a cambiar.
+
+@11175 シンジ
+ja: ううん……真実はキミと共にいる……
+es: Mmm... La verdad vive contigo...
+
+@11245 ミサト
+ja: えっ……？
+es: ¿Eh...?
+
+@11302 シンジ
+ja: 加持さんはミサトさんに言ったんだ……真実はキミと共にいるって……それが何なのか……ううん……ダメだ、分からないよ……
+es: Kaji se lo dijo a Misato... que la verdad vive con ella... Qué será eso... Mmm... No, no lo entiendo...
+
+@11412 カヲル
+ja: キール委員長、もういいでしょう。審判を……
+es: Presidente Keel, ya es suficiente. El veredicto, por favor...
+
+@11485 キール
+ja: うむ……では……
+es: Bien... Entonces...
+
+@11527 キール
+ja: 一時、休廷とする！
+es: ¡Se declara un receso!
+
+@11581 一同
+ja: ええ～～～ッ！？
+es: ¡¿Quéee?!
+
+@11722 リツコ証言２
+ja: 時々、野獣のようになりますが、彼は犯人ではありません
+es: A veces se convierte en una bestia salvaje, pero él no es el culpable.
+
+@11825 シンジ
+ja: 時々野獣になる、というのは例えばどんな時です？
+es: Dice que a veces se convierte en una bestia salvaje. ¿Cuándo, por ejemplo?
+
+@11901 リツコ
+ja: ……そうね。主に夜……私と２人きりの時……と言えばわかってもらえるかしら？
+es: ...A ver. Sobre todo de noche... cuando estamos los dos solos... ¿Con eso se me entiende?
+
+@11984 シンジ
+ja: それだけではちょっと……
+es: Solo con eso no me queda muy...
+
+@12072 キール
+ja: あー……碇シンジ。この件についてはそれ以上の追求を禁じる
+es: Ejem... Shinji Ikari. Le prohíbo seguir indagando en este asunto.
+
+@12152 シンジ
+ja: そんな！　なぜですか！
+es: ¡Pero...! ¡¿Por qué?!
+
+@12215 キール
+ja: 教育上不適切な表現が続出する恐れがあるからだ
+es: Porque se corre el riesgo de que abunden las expresiones poco aptas para menores.
+
+@12289 シンジ
+ja: え、えと……それはつまり……
+es: E-este... ¿O sea que...?
+
+@12355 キール
+ja: ……察してくれたまえ
+es: ...Compréndalo, por favor.
+
+@12417 シンジ
+ja: わ、わかりました
+es: E-entendido.

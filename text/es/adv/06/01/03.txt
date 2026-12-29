@@ -1,0 +1,283 @@
+@233 国分寺
+ja: えーと、私が店長の国分寺ですけど……え？でっかいボウリングピン？　ああ、今、ニュースで見てましたよ
+es: Eh... Yo soy Kokubunji, el gerente... ¿Cómo? ¿Unos bolos gigantes? Ah, sí, los estaba viendo en las noticias.
+
+@341 アスカ
+ja: そう。だったら話が早いわ。あれは、あんたの店が宣伝用にしかけたことなんでしょ？　白状しなさい！
+es: Bien, eso lo hace más fácil. Los montó su local para hacerse publicidad, ¿verdad? ¡Confiese!
+
+@468 国分寺
+ja: え？　えええええ～！？　ちょっと待ってくださいよ！　そんなこと、できるわけないでしょ！　あんなでっかい看板を作れるほど、ウチは儲かってませんって！
+es: ¿Eh? ¡¿Queeeé?! ¡Espere un momento! ¡¿Cómo vamos a poder hacer algo así?! ¡El negocio no da para fabricar un anuncio de ese tamaño!
+
+@599 レイ
+ja: そうね。ここ数ヶ月間の帳簿を見たわ。この稼ぎでは、とても無理
+es: Es cierto. Vi las cuentas de los últimos meses. Con estas ganancias, es imposible.
+
+@688 シンジ
+ja: そっか。そういえば、ケンスケもここはいつも空いてるって言ってたし
+es: Ah, claro. Ahora que lo pienso, Kensuke dijo que este lugar siempre está vacío.
+
+@756 国分寺
+ja: ……そ、そう！　認めたくはないけど、とても無理です～！
+es: ...¡E-eso! ¡Me cuesta admitirlo, pero es del todo imposible!
+
+@837 シンジ
+ja: それに、あのピンには店の名前なんかどこにも入ってなかったよ？　そんな看板を立てたって、ムダじゃない
+es: Además, esos bolos no llevan el nombre del local por ningún lado. Un anuncio así no serviría de nada.
+
+@945 アスカ
+ja: う……
+es: Ugh...
+
+@1029 レイ
+ja: 結論は出たみたいね。帰りましょう
+es: Parece que está claro. Volvamos.
+
+@1101 シンジ
+ja: そうだよ。アスカ、帰ろう
+es: Sí. Asuka, vámonos.
+
+@1186 アスカ
+ja: こ、この次は、必ず白状させてみせるわよ！覚えときなさい！
+es: ¡L-la próxima vez lo haré confesar! ¡No lo olvide!
+
+@1526 国分寺
+ja: ま、またあんたですか！？　私の疑いは晴れたんでしょ？
+es: ¡¿O-otra vez usted?! ¿No había quedado yo libre de sospecha?
+
+@1646 アスカ
+ja: ずいぶん繁盛してるじゃない。やっぱりあのピン、あんたが作ったんでしょ？
+es: Vaya, qué lleno está esto. Así que los bolos sí los hizo usted, ¿no?
+
+@1717 国分寺
+ja: そ、そんな！　偶然ですって！　そりゃ、あんなでっかいピンをみたら、みんなボウリングしたくなりますって！
+es: ¡N-nada de eso! ¡Es casualidad! ¡Si uno ve unos bolos tan enormes, claro que le dan ganas de jugar!
+
+@1821 アスカ
+ja: ほら！　宣伝効果バツグンじゃない！
+es: ¡Ahí está! ¡La publicidad funciona de maravilla!
+
+@1897 シンジ
+ja: アスカ、その話はもういいよ。あの、すみません。中学生３人のグループが来ませんでしたか？　男が２人に、女の子が１人の……
+es: Asuka, deja ya ese tema. Disculpe, ¿no vino un grupo de tres alumnos de secundaria? Dos chicos y una chica...
+
+@2010 国分寺
+ja: 中学生３人連れ？　ああ、来たよ。来ましたよ！　第１０レーンに入るように言ったんだけど、気づいたらいなかったんだ
+es: ¿Tres de secundaria? Ah, sí, ¡claro que vinieron! Les dije que fueran a la pista 10, pero cuando me di cuenta ya no estaban.
+
+@2119 シンジ
+ja: 消えたんですか？
+es: ¿Desaparecieron?
+
+@2163 国分寺
+ja: ああ、消えたも消えた。金を払わずにトンズラですよ！　あんたたち、知り合いですか？悪いけど、払ってくれないかな？
+es: ¡Y vaya si desaparecieron! ¡Se largaron sin pagar! ¿Ustedes los conocen? Lo siento, pero ¿no podrían pagar por ellos?
+
+@2271 シンジ
+ja: す、すみません……おいくらですか？
+es: L-lo siento... ¿Cuánto es?
+
+@2341 アスカ
+ja: あんたバカァ？　払う必要ないわよ！　こちとら、捜査中なのよ！　調べさせてもらいますからね！　タダで！
+es: ¿Eres idiota o qué? ¡No hay nada que pagar! ¡Estamos investigando! ¡Y vamos a revisar el local! ¡Gratis!
+
+@2445 国分寺
+ja: そ、そんなぁ！
+es: ¡N-no me haga esto!
+
+@2510 青葉
+ja: まあまあ……行方不明者がみつかったら、ちゃんと払いますから
+es: Calma, calma... Cuando aparezcan los desaparecidos, se le pagará todo.
+
+@2593 国分寺
+ja: お願いしますよ、ホント
+es: Se lo ruego, de verdad.
+
+@2803 国分寺
+ja: ……あの、またお客さんが消えたんですけど？　お金を払わずに
+es: ...Oiga, volvieron a desaparecer unos clientes. Y sin pagar.
+
+@2914 シンジ
+ja: えっ？
+es: ¿Eh?
+
+@2953 国分寺
+ja: さっきのロンゲの男の人と、メガネの男の人と、地味な女の子の３人組
+es: Los tres de hace un rato: el hombre de pelo largo, el de gafas y la chica poco llamativa.
+
+@3038 シンジ
+ja: 青葉さんたちだ……！
+es: ¡Aoba y los demás...!
+
+@3084 国分寺
+ja: もうかんべんしてよ……
+es: Por favor, ya basta...
+
+@3148 シンジ
+ja: 失踪者は、これで６人ってこと？
+es: Entonces, ¿con ellos ya son 6 los desaparecidos?
+
+@3221 レイ
+ja: 赤木博士とミサトの件が無関係だとすれば、そういうことね
+es: Si lo de la doctora Akagi y Misato no tiene relación, sí.
+
+@3307 アスカ
+ja: そっちの関係は調べてみないとわからないけど、青葉たちの料金のことは私たちには関係ないわ。お金は払わないからね
+es: Si la tiene o no, habrá que investigarlo, pero la cuenta de Aoba y los otros no es asunto nuestro. No vamos a pagar.
+
+@3420 国分寺
+ja: わかってます……それより、待ち合わせで来たってお客さんが、第１０レーンで待ってますよ
+es: Ya lo sé... Por cierto, en la pista 10 hay un cliente esperando. Dice que tiene una cita aquí.
+
+@3518 シンジ
+ja: 待ち合わせのお客さん？
+es: ¿Un cliente que tiene una cita?
+
+@4072 アスカ
+ja: ちょっと、どこいくつもりよ！
+es: ¡Oye! ¿Adónde crees que vas?
+
+@4198 レイ
+ja: 碇君、どこへ行くの？
+es: Ikari, ¿adónde vas?
+
+@4251 アスカ
+ja: そうよ。まだ調査中よ
+es: Eso. Todavía estamos investigando.
+
+@4479 アスカ
+ja: くぅ、腹立つわね！
+es: ¡Grr, qué rabia!
+
+@4531 シンジ
+ja: 自分がテキトーなこと言うからじゃないか
+es: Eso te pasa por hablar sin pensar.
+
+@4592 レイ
+ja: 自業自得ね
+es: Te lo buscaste.
+
+@4640 アスカ
+ja: ふ、ふんっ！　言っときなさい
+es: ¡H-hum! Digan lo que quieran.
+
+@4697 アスカ
+ja: 犯人は絶対ゼッタイぜ～ったい私が捕まえてやるんだから！
+es: ¡Al culpable lo voy a atrapar yo, seguro, segurísimo, requetesegurísimo!
+
+@4833 アスカ
+ja: とりあえず、ボウリング場に用はないわ
+es: Por ahora, no tenemos nada más que hacer en la bolera.
+
+@4870 アスカ
+ja: もう一度ピンの傍まで行ってみましょう
+es: Vamos otra vez a ver los bolos de cerca.
+
+@5012 国分寺
+ja: 本当にお金払ってくれるんでしょうね？
+es: ¿De verdad me van a pagar?
+
+@5073 シンジ
+ja: あ、はい……本人たちが払うと思います……
+es: Ah, sí... Creo que pagarán ellos mismos...
+
+@5136 国分寺
+ja: ホント、頼みますよ……
+es: Se lo encargo, de verdad...
+
+@5234 シンジ
+ja: まったく、３人ともどこ行っちゃったんだよ……
+es: Ay, ¿adónde se habrán ido los tres...?
+
+@5298 レイ
+ja: 見える範囲にはいないわね
+es: A la vista no están.
+
+@5353 アスカ
+ja: みんなお子様なんだから
+es: Son todos unos niños.
+
+@5431
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5482
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5533
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5613 シンジ
+ja: いったいどうして……青葉さんたちまで？
+es: Pero ¿por qué...? ¿También Aoba y los demás?
+
+@5673 アスカ
+ja: まさか迷子なんて考えられないし、お金がなくて逃げた、なんてこともないでしょうし……
+es: No creo que se hayan perdido, y tampoco que se hayan escapado por no tener dinero...
+
+@5754 レイ
+ja: とにかく調べてみましょう
+es: De todos modos, investiguemos.
+
+@5827
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5905 シンジ
+ja: （とりあえず、店長さんを探して見よう）
+es: (Primero, voy a buscar al gerente.)
+
+@5942 シンジ
+ja: （カウンターにはいないみたいだけど……）
+es: (Parece que no está en el mostrador...)
+
+@6004
+ja: 会話
+es: Hablar
+
+@6132 シンジ
+ja: （平日だからだろうか？　あまりお客さんはいない）
+es: (¿Será porque es día de semana? No hay muchos clientes.)
+
+@6244 シンジ
+ja: （たくさんのお客さんで全レーン使用中だ）
+es: (Está lleno de gente. Todas las pistas están ocupadas.)
+
+@6279
+ja: （巨大ピンがいい宣伝になったらしい）
+es: (Parece que los bolos gigantes fueron buena publicidad.)
+
+@6358
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@6409
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@6460
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@6538 シンジ
+ja: （青葉さんたちまで……いったいどこへ？）
+es: (Hasta Aoba y los demás... ¿Dónde se habrán metido?)
+
+@6619
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@6694 シンジ
+ja: （特に変わったところもないみたいだ）
+es: (No parece haber nada fuera de lo normal.)
+
+@6729 シンジ
+ja: （ん～、店長さんはいないな）
+es: (Mmm... El gerente no está.)
+
+@6785
+ja: 調べる
+es: Examinar

@@ -1,0 +1,227 @@
+@516 店員
+ja: ああ、君か。この前は悪かったね。制服のお代はネルフってとこからもらったよ
+es: Ah, eres tú. Perdona por lo de la otra vez. El uniforme ya me lo pagó un lugar llamado NERV.
+
+@599 シンジ
+ja: そうですか。よかった
+es: ¿Sí? Qué bueno.
+
+@747 店員
+ja: ん？
+es: ¿Mmm?
+
+@795 レイ
+ja: ……何？
+es: ...¿Qué?
+
+@821 店員
+ja: 君は……どこかで……
+es: A ti... te he visto en algún lado...
+
+@878 シンジ
+ja: あ～！　そ、そうだ、何か面白い話ってないですか？
+es: ¡Ah! ¡P-por cierto! ¿No sabe alguna historia interesante?
+
+@956 店員
+ja: んん、よくわからんが、面白い話ね……
+es: Mmm, no entiendo bien, pero una historia interesante, a ver...
+
+@1028 店員
+ja: そういえば、最近入ったバイトがオカルト好きでね。妙なことを言ってたよ
+es: Ahora que lo dices, el empleado que entró hace poco es aficionado al ocultismo. Contaba cosas raras.
+
+@1109 シンジ
+ja: そ、それはどんな？
+es: ¿C-como qué?
+
+@1140 店員
+ja: １５年前に南極で大爆発があった事件。あれをもう一回起こそうとしている宗教団体があるんだ、とか
+es: Lo de la gran explosión en la Antártida de hace 15 años, por ejemplo. Que hay un grupo religioso que quiere provocarla otra vez, o algo así.
+
+@1233 シンジ
+ja: え？
+es: ¿Eh?
+
+@1282 アスカ
+ja: 作り話に驚いてどうすんのよ
+es: ¿Por qué te asustas con un cuento?
+
+@1349 店員
+ja: まったく、本当に人の力で隕石を落とせると思っているのかね？
+es: Por favor, ¿de verdad creerá que el ser humano puede hacer caer un meteorito?
+
+@1499 店員
+ja: 他にも、コックリさんの親戚にモッサリさんがいるとか……
+es: También dice que el espíritu de la ouija tiene un pariente llamado Greñitas...
+
+@1573 シンジ
+ja: モッサリ？
+es: ¿Greñitas?
+
+@1632 店員
+ja: どれも他愛もないものばかりだよ
+es: Puras tonterías sin importancia.
+
+@1714
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@1810 アスカ
+ja: 街中探すなんて気が遠くなるわ……ったく、あの３人は何考えてんのかしら！？
+es: Buscar por toda la ciudad... Me mareo de solo pensarlo. ¡¿En qué estarán pensando esos tres?!
+
+@1888 シンジ
+ja: トウジとケンスケは何も考えてないかも……
+es: Puede que Toji y Kensuke no estén pensando en nada...
+
+@1949 レイ
+ja: 委員長はそんなことないと思う
+es: No creo que la delegada sea así.
+
+@2005 シンジ
+ja: うん、それは僕も思うよ
+es: Sí, yo tampoco lo creo.
+
+@2058 アスカ
+ja: ま、いいわ。街を歩いてテキトーに探してみましょう
+es: Bah, da igual. Caminemos por la ciudad y busquemos un poco por donde sea.
+
+@2166 アスカ
+ja: 街を歩いてテキトーに探してみましょう
+es: Caminemos por la ciudad y busquemos un poco por donde sea.
+
+@2225 レイ
+ja: 今はそれしかないと思うわ
+es: Por ahora, creo que no queda otra opción.
+
+@2386 店員
+ja: まったく、最近の若いやつは仕事中に私語が多すぎる！
+es: ¡Caramba, los jóvenes de hoy hablan demasiado en horas de trabajo!
+
+@2458 シンジ
+ja: は、はぁ……そうなんですか？
+es: ¿A-ah, sí?
+
+@2526 店員
+ja: いや、普通にテレビなんかの話をするくらいならいいんだ。でも、神様がどうだとか、そんなお客が寄ってこなそうな話をされちゃ困るってもんだよ
+es: A ver, si hablaran normalmente de la tele y esas cosas, no me importaría. Pero que hablen de Dios y temas así, que ahuyentan a los clientes, eso sí es un problema.
+
+@2640 アスカ
+ja: 神様？　何それ？
+es: ¿De Dios? ¿Y eso?
+
+@2694 レイ
+ja: たしかに、お客が逃げそうね
+es: Sí, eso ahuyentaría a los clientes.
+
+@2761 店員
+ja: そうだろう？　神様になるにはアダムとイヴがどうとかって、ホント、勘弁してほしいよ
+es: ¿Verdad que sí? Que si para convertirse en dios, que si Adán y Eva... De verdad, ya no lo aguanto.
+
+@2898 店員
+ja: 今日も説教で１日が終わりそうだ……
+es: Creo que hoy también se me irá el día en sermones...
+
+@2962 シンジ
+ja: ご、ごくろうさまです
+es: Q-qué trabajo tiene...
+
+@3084 アスカ
+ja: ったく、何よこんな時に！
+es: ¡Rayos! ¡Justo en este momento!
+
+@3138 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+es: Qué se le va a hacer. A los Ángeles no les importa si nos viene bien o mal.
+
+@3210 アスカ
+ja: わかってるわよ、んなこと！
+es: ¡Eso ya lo sé!
+
+@3307 アスカ
+ja: こっちよ！
+es: ¡Por aquí!
+
+@3354 シンジ
+ja: アスカに任せよう
+es: Dejémoselo a Asuka.
+
+@3474 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+es: ¡¿Qué están haciendo Misato y Ritsuko en un momento así?!
+
+@3538 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+es: Me preocupa que Misato no esté, pero lo que me sorprende es que no esté Ritsuko.
+
+@3617 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+es: La doctora suele estar en el cuartel general hasta en sus días libres.
+
+@3677 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+es: ¡Ya casi son unas señoras, y se andan perdiendo como niñas!
+
+@3752 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+es: Si lo dijeras delante de ellas, te matarían, Asuka.
+
+@3855 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+es: Misato y Ritsuko pueden esperar. Primero, avisemos a Aoba y los demás que vuelvan al cuartel general.
+
+@3933 レイ
+ja: 場所はボウリング場よ
+es: Están en la bolera.
+
+@4010
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4061
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4093
+ja: 会話
+es: Hablar
+
+@4244 シンジ
+ja: （あ！？　あの店員さんは……）
+es: (¡¿Eh?! Ese vendedor es...)
+
+@4343 シンジ
+ja: （やっぱり、あの時の店員さんだったか）
+es: (Lo sabía, era el vendedor de aquella vez.)
+
+@4429
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4508 シンジ
+ja: （巨大ボウリングピンが見える……いったい、あれは何なんだろう？）
+es: (Desde aquí se ven los bolos gigantes... ¿Qué serán?)
+
+@4629 シンジ
+ja: （あの店員さん……ずっと外で立っていて疲れないのかな？）
+es: (Ese vendedor... ¿No se cansa de estar parado afuera todo el tiempo?)
+
+@4746 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+es: (Hay mucha gente en la calle. Si un Ángel ataca en un lugar así, será una catástrofe...)
+
+@4875 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+es: (La gente de la calle no sabe que apareció un Ángel. Ojalá podamos acabar con él antes de que cunda el pánico...)
+
+@4977
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5028
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5060
+ja: 調べる
+es: Examinar

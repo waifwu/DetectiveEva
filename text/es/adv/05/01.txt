@@ -1,0 +1,279 @@
+@564 シンジ
+ja: そういえば……この先、音楽室だっけ。誰が弾いてるんだろ？
+es: Ahora que lo pienso... por aquí está el aula de música, ¿no? ¿Quién estará tocando?
+
+@977 シンジ
+ja: ――――！！？
+es: ¡¿...?!
+
+@1088 シンジ
+ja: いいとこだったのに……
+es: Justo en la mejor parte...
+
+@1132 ケンスケ
+ja: 何が？
+es: ¿De qué?
+
+@1245 シンジ
+ja: えっ？　あの……
+es: ¿Eh? Este...
+
+@1286 ケンスケ
+ja: もしかして捜査中？　だったら協力は惜しまないぜ！
+es: ¿No me digas que estás investigando? ¡Entonces cuenta con toda mi ayuda!
+
+@1358 シンジ
+ja: ち、違うよ！
+es: ¡N-no es eso!
+
+@1414 ケンスケ
+ja: なんだ……
+es: Ah, bueno...
+
+@1486 シンジ
+ja: それより、何か用？　ボク、もう帰ろうと……
+es: Más bien, ¿necesitas algo? Yo ya me iba a casa...
+
+@1556 ケンスケ
+ja: ああ、だったらちょうどいいや。ちょっと付き合ってくれよ
+es: Ah, pues me viene perfecto. Acompáñame un momento.
+
+@1630 シンジ
+ja: 付き合うって……？
+es: ¿Acompañarte...?
+
+@1688 ケンスケ
+ja: いいから、いいから
+es: Tú ven, tú ven.
+
+@1745 シンジ
+ja: わっ……！
+es: ¡Uah...!
+
+@2269 シンジ
+ja: ……くっ！！
+es: ¡...Agh!
+
+@2318 トウジ
+ja: すまんな、転校生。ワシはおまえを殴らないかん。殴っとかな気が済まへんのや！
+es: Perdóname, nuevo. Tengo que pegarte. ¡Si no te pego, no me quedo tranquilo!
+
+@2388 ケンスケ
+ja: 悪いね。この間の騒ぎで、あいつの妹さん、ケガしちゃってさ。ま、そういうワケだから
+es: Lo siento. Su hermana menor salió herida en el lío del otro día. En fin, es por eso.
+
+@2460 シンジ
+ja: ……僕だって、乗りたくて乗ってるわけじゃないのに……
+es: ...Como si yo piloteara el Eva porque quiero...
+
+@2518 トウジ
+ja: …………
+es: ...
+
+@2640 トウジ
+ja: せやったら、おまえは、なんで戦うんや！
+es: Entonces, ¡¿tú por qué peleas?!
+
+@2804 シンジ
+ja: ……どうして、ボクはエヴァに乗ってるんだろ……
+es: ...¿Por qué estaré piloteando el Eva...?
+
+@3195 シンジ
+ja: ……痛い……
+es: ...Me duele...
+
+@3305 カヲル
+ja: ♪♪♪
+es: ♪♪♪
+
+@3376 シンジ
+ja: ……カヲル君……
+es: ...Kaworu...
+
+@3431 カヲル
+ja: 音楽はいいね
+es: La música es maravillosa.
+
+@3484 シンジ
+ja: えっ？
+es: ¿Eh?
+
+@3519 カヲル
+ja: 歌は心を潤してくれる。リリンの生み出した文化の極みだよ
+es: El canto refresca el corazón. Es la cumbre de la cultura que crearon los lilim.
+
+@3593 シンジ
+ja: …………
+es: ...
+
+@3644 カヲル
+ja: ……その頬、どうかしたのかい？
+es: ...¿Qué te pasó en la mejilla?
+
+@3707 シンジ
+ja: え……、あ、いや……
+es: Eh... Ah, no...
+
+@3794 カヲル
+ja: キミが戦う限り、こんなふうに傷ついていくのは避けられないことなのかな……ずいぶんと痛そうだ
+es: Mientras sigas luchando, ¿será inevitable que salgas herido así...? Parece que te duele bastante.
+
+@3926 シンジ
+ja: ……あ、あの……この前は、ごめんなさい……
+es: ...E-este... Perdón por lo de la otra vez...
+
+@3994 カヲル
+ja: 何を謝っているんだい？
+es: ¿Por qué te disculpas?
+
+@4037 シンジ
+ja: 綾波さんの審判のとき、ボクはキミの敵だったっていうか……キミの仕事を邪魔するようなことをしてしまって……
+es: En el juicio de Ayanami yo fui... tu enemigo, por así decirlo... Te estorbé en tu trabajo...
+
+@4136 カヲル
+ja: だったら、ボクも謝らなくてはいけないね。キミの同僚を誤認逮捕した挙句、法廷でもキミを攻め続けたんだから
+es: Entonces yo también debo disculparme. Arresté por error a tu compañera y, encima, no dejé de atacarte en el tribunal.
+
+@4219 シンジ
+ja: ……違うんだ、そんなつもりじゃないんだよ
+es: ...No, no lo dije con esa intención.
+
+@4286 カヲル
+ja: ふふっ……心の壁というやつだね
+es: Je, je... Eso es lo que llaman el muro del corazón.
+
+@4349 シンジ
+ja: 心の壁？
+es: ¿El muro del corazón?
+
+@4385 カヲル
+ja: 法廷は法廷、仕事は仕事、学校は学校さ。キミはキミのやるべきことをやり、ボクはボクのやるべきことをした。それだけじゃないか。法廷で敵対したからといって、日常の中においてまで、ボクたちが対立する理由なんてあるのかな？
+es: El tribunal es el tribunal, el trabajo es el trabajo y la escuela es la escuela. Tú hiciste lo que debías hacer, y yo, lo que debía hacer yo. Nada más. Que fuéramos adversarios en el tribunal, ¿es motivo para enfrentarnos también en la vida diaria?
+
+@4538 シンジ
+ja: カヲル君……
+es: Kaworu...
+
+@4591 カヲル
+ja: 碇シンジ君、君はとても優しいんだね
+es: Shinji Ikari, eres muy bondadoso.
+
+@4655 シンジ
+ja: そんなこと……あの……シンジでいいよ
+es: No es para tanto... Este... Dime Shinji, nada más.
+
+@4720 カヲル
+ja: ありがとう、シンジ君
+es: Gracias, Shinji.
+
+@4779 シンジ
+ja: …………
+es: ...
+
+@4935 カヲル
+ja: ああ、いい曲だね
+es: Ah, qué bella pieza.
+
+@4975 シンジ
+ja: うん……
+es: Sí...
+
+@5235 日向
+ja: パターン青！　死徒出現！
+es: ¡Patrón azul! ¡Apareció un Ángel!
+
+@5311 ミサト
+ja: どこ？
+es: ¿Dónde?
+
+@5393 青葉
+ja: 第壱中学校、敷地内です
+es: En el recinto de la Primera Escuela Secundaria.
+
+@5451 ミサト
+ja: ポイント絞って！
+es: ¡Precisen la ubicación!
+
+@5490 青葉
+ja: ダメです！
+es: ¡Imposible!
+
+@5527 ミサト
+ja: どうして、こんな近くでしょうに！？
+es: ¡¿Cómo que imposible, si está aquí al lado?!
+
+@5593 日向
+ja: ……いや、特定できないんじゃありません！学校全体が、死徒の波長に覆われてるんです！
+es: ...No, ¡no es que no podamos precisarla! ¡La longitud de onda del Ángel cubre toda la escuela!
+
+@5681 ミサト
+ja: 学校全体って……そんなデッカイ死徒が、誰にも気づかれずに現れたっていうの！？
+es: ¿Toda la escuela...? ¡¿Me estás diciendo que apareció un Ángel así de enorme sin que nadie lo notara?!
+
+@5766 ミサト
+ja: 外の映像見せて！
+es: ¡Muéstrenme el exterior!
+
+@5823 マヤ
+ja: 出ます
+es: En pantalla.
+
+@5986 ミサト
+ja: 校舎の中だっていうの！？
+es: ¡¿Está dentro del edificio?!
+
+@6064 日向
+ja: 校庭のカメラ、市街の監視カメラには、目標らしきものは見当たりません
+es: Ni las cámaras del patio ni las de seguridad de la ciudad muestran nada que parezca el objetivo.
+
+@6144 ミサト
+ja: 姿なき暗殺者？
+es: ¿Un asesino invisible?
+
+@6232 冬月
+ja: 今度のは、ずいぶん早く来たね。前回が１５年のブランク。今回はたったの３週間だ
+es: Este sí que llegó pronto. Para el anterior pasaron 15 años en blanco; esta vez, apenas tres semanas.
+
+@6334 ミサト
+ja: ……まったく、死徒ってヤツは、常識外のことをしてくれるわね……
+es: ...Por Dios, estos Ángeles nunca hacen nada con sentido común...
+
+@6412 碇
+ja: サードチルドレンを使え
+es: Use al Tercer Elegido.
+
+@6455 ミサト
+ja: はい。マヤ！　シンジ君につないで！
+es: Sí, señor. ¡Maya, comunícame con Shinji!
+
+@6690 シンジ
+ja: どうしたんですか、ミサトさん？
+es: ¿Qué pasa, Misato?
+
+@6737 ミサト
+ja: 死徒よ
+es: Un Ángel.
+
+@6787 シンジ
+ja: 死徒……！　また事件ですか？
+es: ¡Un Ángel...! ¿Otro caso?
+
+@6833 ミサト
+ja: まだ、何が起きたかはわかってないの。すぐに学校に戻って捜査を始めて
+es: Todavía no sabemos qué ocurrió. Vuelve enseguida a la escuela y empieza a investigar.
+
+@6913 シンジ
+ja: ……了解
+es: ...Entendido.
+
+@6993 カヲル
+ja: 事件だね？
+es: Un caso, ¿verdad?
+
+@7030 シンジ
+ja: うん。ボク、行くよ
+es: Sí. Tengo que irme.
+
+@7071 カヲル
+ja: ああ、がんばって、シンジ君
+es: Claro. Ánimo, Shinji.

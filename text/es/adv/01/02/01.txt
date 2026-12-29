@@ -1,0 +1,351 @@
+@480 リツコ
+ja: シンジ君、死徒についての分析結果が出たわ。美術室前の現場で採取されたレイの細胞の中に、面白いものが見つかったの
+es: Shinji, ya tengo el análisis del Ángel. Entre las células de Rei que recogimos frente al aula de arte apareció algo interesante.
+
+@620 シンジ
+ja: 面白いもの？
+es: ¿Algo interesante?
+
+@663 リツコ
+ja: レイの体細胞から、第１の被害者・香椎ユキのＤＮＡを持つ細胞が見つかったのよ
+es: Entre las células de Rei encontramos otras con el ADN de Yuki Kashii, la primera víctima.
+
+@737 シンジ
+ja: 取り込んだ細胞が見つかった、ってことですか？
+es: ¿O sea que encontraron células que había absorbido?
+
+@796 リツコ
+ja: いいえ、簡単に言えば、身体の一部が、途中から別人の身体に変化していたってことなの
+es: No. Dicho de forma sencilla, una parte del cuerpo se había transformado, a partir de cierto punto, en el cuerpo de otra persona.
+
+@891 シンジ
+ja: ……変化？　もしかして……
+es: ...¿Transformado? No me diga que...
+
+@941 リツコ
+ja: そう、死徒はヒトのＤＮＡをコピーし、自分の体内で再生することで、完璧なクローンとなることができるのよ。シンジ君の推測通りだったというわけね
+es: Exacto. El Ángel copia el ADN humano y lo reproduce dentro de su propio cuerpo, y así puede convertirse en un clon perfecto. Era tal como suponías, Shinji.
+
+@1047 シンジ
+ja: やっぱり……でも、これでますます捜査は難しくなりましたね。どうやって、別人だってことを証明すればいいんだろ……
+es: Lo sabía... Pero esto complica aún más la investigación. ¿Cómo voy a demostrar que se trata de otra persona...?
+
+@1139 リツコ
+ja: レイにはアリバイもないし、殺害時の目撃証言もある。ただ、ＤＮＡをコピーしたと言っても、性格や行動までコピーできるわけじゃないわ。もっと目撃証言を集めて、その違いを探すしかないんじゃないかしら？
+es: Rei no tiene coartada, y hay testigos del asesinato. Pero, por más que copie el ADN, no puede copiar también la personalidad ni la conducta. ¿No crees que solo queda reunir más testimonios y buscar esas diferencias?
+
+@1290 シンジ
+ja: ……そうですね。目撃者を探してみます
+es: ...Tiene razón. Voy a buscar testigos.
+
+@1678 シンジ
+ja: リツコさん、昨日の午後３時前後の監視カメラの映像はありませんか？
+es: Ritsuko, ¿no tiene las imágenes de las cámaras de seguridad de ayer, de alrededor de las 3 de la tarde?
+
+@1749 リツコ
+ja: 残念だけど、ここには何もないわ。死徒の波長に影響されて、すべての監視カメラが狂ってしまったの。唯一残っているのは、事件発生直後に私たちが見た、殺害現場の画像だけよ
+es: Lo siento, pero aquí no hay nada. La longitud de onda del Ángel trastornó todas las cámaras de seguridad. Lo único que queda es la imagen de la escena del crimen que vimos justo después de los hechos.
+
+@1958 シンジ
+ja: これだけですか……
+es: ¿Solo esto...?
+
+@2006 リツコ
+ja: ごめんなさい。力になれなくて……
+es: Perdona que no pueda ayudarte más...
+
+@2080 シンジ
+ja: いいえ。念のため、この画像をもらって行きます
+es: No se preocupe. Me llevo esta imagen, por si acaso.
+
+@2141 リツコ
+ja: ええ。シンジ君、がんばって
+es: Bien. Ánimo, Shinji.
+
+@2193 シンジ
+ja: はい。引き続き、目撃者や情報を探してみます
+es: Sí. Voy a seguir buscando testigos e información.
+
+@2485 マヤ
+ja: 負傷した隊員は第四武州病院に入院しています。行けば、話を聞けるはずよ
+es: El guardia herido está internado en el Cuarto Hospital Bushu. Si vas, podrás hablar con él.
+
+@2587 シンジ
+ja: （第四武州病院か……行ってみよう）
+es: (El Cuarto Hospital Bushu... Voy para allá.)
+
+@3269 シンジ
+ja: （殺害現場のリツコさんの所へ行こう）
+es: (Voy a la escena del crimen, donde está Ritsuko.)
+
+@3377 ミサト
+ja: どう、シンジ君。レイや死徒の手がかりは見つかった？
+es: ¿Qué tal, Shinji? ¿Encontraste alguna pista de Rei o del Ángel?
+
+@3443 シンジ
+ja: いえ、まだ……
+es: No, todavía no...
+
+@3491 シンジ
+ja: ミサトさんの方では何か情報が入ってきたりしていないんですか？
+es: ¿A usted no le ha llegado ninguna información, Misato?
+
+@3562 ミサト
+ja: 全然、全くね……
+es: Nada, nada de nada...
+
+@3611 シンジ
+ja: そうですか……
+es: Ya veo...
+
+@3659 ミサト
+ja: 何かあったらネルフシーバーで伝えるわ
+es: Si hay algo, te aviso por el transceptor de NERV.
+
+@3694 ミサト
+ja: シンジ君も、何かあれば連絡してね。どんな小さなことでも構わないから
+es: Tú también avísame si pasa algo, Shinji. Cualquier cosa, por pequeña que sea.
+
+@3768 シンジ
+ja: はい
+es: Sí.
+
+@3835 ミサト
+ja: まだ見ていない場所があるでしょう？
+es: Todavía te quedan lugares por ver, ¿no?
+
+@3869 ミサト
+ja: そこへ行ってみなさい。何か見つかるかもしれないわ
+es: Ve a echarles un vistazo. Quizá encuentres algo.
+
+@3988 ミサト
+ja: 行き詰っているみたいね、シンジ君
+es: Parece que estás atascado, Shinji.
+
+@4045 シンジ
+ja: え……わかりますか？
+es: ¿Eh...? ¿Se nota?
+
+@4096 ミサト
+ja: 顔に書いてあるわよ、わからないって
+es: Lo llevas escrito en la cara: "No entiendo nada".
+
+@4154 ミサト
+ja: まぁ、仕方ないことだけど、頼みの綱は君しかいないの
+es: Bueno, es comprensible, pero eres nuestra única esperanza.
+
+@4220 ミサト
+ja: お願いね
+es: Te lo encargo.
+
+@4265 シンジ
+ja: ……はい
+es: ...Sí.
+
+@4334 シンジ
+ja: バックアップ、よろしくお願いします
+es: Cuento con su apoyo.
+
+@4392 ミサト
+ja: オーケー、任せなさいって
+es: ¡Okey, déjamelo a mí!
+
+@4533 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@4637 シンジ
+ja: （遊んでる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No hay tiempo que perder! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@4756 シンジ
+ja: （１０時……くそっ、どうにかなるのか？）
+es: (Las 10... Maldición, ¿lo lograré?)
+
+@4853 シンジ
+ja: （ダメだ。弱音なんて吐いちゃ。綾波さんの命がかかってるんだ）
+es: (No. Nada de quejas. Está en juego la vida de Ayanami.)
+
+@4960 シンジ
+ja: （必ず証拠を掴んでみせるぞ）
+es: (Voy a conseguir una prueba, cueste lo que cueste.)
+
+@5039 シンジ
+ja: （誰かから話を聞こう。それが１番の情報になる）
+es: (Voy a hablar con alguien. Es la mejor fuente de información.)
+
+@5136 シンジ
+ja: （加古ナツコは２－Ｂの生徒だ。クラスメイトか先生に話を聞こう）
+es: (Natsuko Kako es alumna de la clase 2-B. Hablaré con sus compañeros o con algún profesor.)
+
+@5257 リツコ
+ja: 死徒の波長は電波とも磁力ともとれない特殊なものなの。それだけに、未だにはっきりしたことはわかっていないわ。でも、機械に悪影響があることだけは、今回はっきりしたわ
+es: La longitud de onda del Ángel es algo muy particular: no es ni onda de radio ni magnetismo. Por eso todavía no sabemos nada con certeza. Pero esta vez quedó claro que afecta a los aparatos.
+
+@5378 シンジ
+ja: はぁ……ＭＡＧＩでしたっけ？　あれが壊れなくて良かったですね
+es: Ah... MAGI, se llamaban, ¿no? Menos mal que esos no se dañaron.
+
+@5449 リツコ
+ja: まったくね
+es: Desde luego.
+
+@5521 リツコ
+ja: 油を売っている暇があって？　シンジ君
+es: ¿Te sobra tiempo para charlar, Shinji?
+
+@5637 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@5763 マヤ
+ja: 負傷した隊員は第四武州病院に入院しています。行けば、話を聞けるはずよ
+es: El guardia herido está internado en el Cuarto Hospital Bushu. Si vas, podrás hablar con él.
+
+@5821
+ja: 会話
+es: Hablar
+
+@5983 シンジ
+ja: （ネルフ……見たこともない機材と巨大なスクリーン……死徒を倒すための組織だって言ってたけど……本当なんだ。進んでじゃないにしろ僕は、その一員になった。自覚しなくちゃ……）
+es: (NERV... Aparatos que nunca había visto y una pantalla enorme... Decían que era una organización para vencer a los Ángeles... y era verdad. Aunque no fuera por gusto, ahora soy parte de ella. Tengo que asumirlo...)
+
+@6133 シンジ
+ja: （ぼぉっとしてる暇なんてない。早く死徒を見つけ出さないと！）
+es: (No es momento de quedarme embobado. ¡Tengo que encontrar pronto al Ángel!)
+
+@6269 シンジ
+ja: （新しい情報は無いみたいだ……ゆっくりしている場合じゃない、捜査を再開しよう）
+es: (No parece haber información nueva... No puedo quedarme aquí tan tranquilo. A seguir investigando.)
+
+@6373 シンジ
+ja: （また人が死ぬ……………………いや、死なせるもんか！）
+es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
+
+@6474 シンジ
+ja: （特に何もない。今はリツコさんがいる現場に急ごう）
+es: (No hay nada en especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
+
+@6585 シンジ
+ja: （さすがに綾波さんがここにいるわけないよな）
+es: (No creo que Ayanami esté precisamente aquí.)
+
+@6624 シンジ
+ja: （もしいたら、隊員の人が見つけてるもんな……）
+es: (Si estuviera aquí, los guardias ya la habrían encontrado...)
+
+@6710 シンジ
+ja: （ここで調べるものはないよ。別の場所に行ってみよう）
+es: (Aquí no hay nada que examinar. Iré a otro lugar.)
+
+@6810 シンジ
+ja: （学校内を探そう。ネルフの基地に手がかりがあるとは思えないよ）
+es: (Buscaré dentro de la escuela. No creo que haya pistas en la base de NERV.)
+
+@6967 シンジ
+ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
+es: (Las herramientas deben de estar en la sala de profesores. Me preocupa Aoi... ¡Tengo que traerlas rápido!)
+
+@7071 シンジ
+ja: （ゆっくり調べてる暇なんてない！　理科室に急がなくちゃ！！）
+es: (¡No tengo tiempo para examinar con calma! ¡Tengo que ir rápido al laboratorio de ciencias!)
+
+@7194 シンジ
+ja: （１つ１つ調べていくんじゃ時間がかかっちゃうよ。誰かから事件の話を聞こう）
+es: (Si voy examinando las cosas una por una, tardaré demasiado. Mejor le pregunto a alguien por el caso.)
+
+@7296 シンジ
+ja: （今は聴取に専念した方がいいよ）
+es: (Ahora es mejor concentrarme en los interrogatorios.)
+
+@7386 シンジ
+ja: （２－Ｂに行かなくちゃ！）
+es: (¡Tengo que ir a la clase 2-B!)
+
+@7489 シンジ
+ja: （みんな、すごい勢いでキーボードを叩いてる……）
+es: (Todos teclean a una velocidad increíble...)
+
+@7554 シンジ
+ja: （僕も頑張らなくちゃ）
+es: (Yo también tengo que esforzarme.)
+
+@7632 シンジ
+ja: （僕も頑張ろう）
+es: (Yo también voy a esforzarme.)
+
+@7714 シンジ
+ja: （時間もない。最後にアオイさんから話を聞いてみよう）
+es: (Ya no queda tiempo. Por último hablaré con Aoi.)
+
+@7812 シンジ
+ja: （あっ、もう１０時を過ぎてる！　もたもたしてられないぞ……）
+es: (¡Ah, ya pasaron de las 10! No puedo perder más tiempo...)
+
+@7866
+ja: 調べる
+es: Examinar
+
+@8091 ミサト
+ja: 対死徒捜査用の特殊装備品一式よ。どれから説明すればいいかしら？
+es: Es tu equipo especial para investigar Ángeles. ¿Qué te explico primero?
+
+@8225 ミサト
+ja: ネルフ手帳。これは、あなたが対死徒特別捜査官であることを証明する身分証明書よ。いわゆる警察手帳みたいなものね。こういう者ですが……と見せれば、どこにでも入れるわよ
+es: La identificación de NERV. Acredita que eres Investigador Especial Anti-Ángel. Es como la placa de un policía. La muestras, dices quién eres, y te dejan entrar en cualquier parte.
+
+@8396 ミサト
+ja: 捜査ファイル。これは、捜査でつかんだ情報を整理するためのデジタルファイルよ。有効に使ってね
+es: El expediente. Es un archivo digital para ordenar la información que consigas en la investigación. Aprovéchalo bien.
+
+@8531 ミサト
+ja: ネルフシーバー。これは、いつでもネルフ本部と連絡が取れる通信機能と、死徒レーダー機能が備わっているわ
+es: El transceptor de NERV. Con él puedes comunicarte en cualquier momento con el cuartel general de NERV, y además funciona como radar de Ángeles.
+
+@8617 ミサト
+ja: ネルフのスーパーコンピューターＭＡＧＩが、死徒出現のブルーパターンを感知すると、即座にこのネルフシーバーに伝わり、警告音を発するわ
+es: Cuando los MAGI, las supercomputadoras de NERV, detectan el patrón azul de un Ángel, la señal llega al instante a este transceptor y suena una alarma.
+
+@8763 ミサト
+ja: こんな風にね。死徒との距離によって、音量も変化するわよ
+es: Así, ¿ves? El volumen cambia según la distancia a la que esté el Ángel.
+
+@8860 シンジ
+ja: どうして、わざわざこんな形に？
+es: ¿Y por qué tenía que tener justo esta forma?
+
+@8925 ミサト
+ja: それがロマンってもんでしょ？
+es: ¿No crees que ahí está el encanto?
+
+@8988 シンジ
+ja: はぁ……
+es: Ah...
+
+@9621 ミサト
+ja: 他に聞いておきたいことは？
+es: ¿Algo más que quieras preguntar?
+
+@9873 日向
+ja: 死徒、東校舎の２階に移動しました！
+es: ¡El Ángel se movió al segundo piso del edificio este!
+
+@9944 ミサト
+ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
+es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú dale prioridad a proteger a los supervivientes.
+
+@10043 日向
+ja: ミサトさん！　パターン青の反応が弱まっています！
+es: ¡Misato! ¡La señal del patrón azul se está debilitando!
+
+@10121 ミサト
+ja: シンジ君、急いで！
+es: ¡Shinji, date prisa!
+
+@10207 ミサト
+ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
+es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú dale prioridad a proteger a los supervivientes.
+
+@10336 ミサト
+ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
+es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú dale prioridad a proteger a los supervivientes.

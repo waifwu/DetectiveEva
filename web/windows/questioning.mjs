@@ -2,7 +2,7 @@
 // the arrows 051. A statement of more than two rows is read with up and down or by the mark in the corner.
 
 import { isHalfWidth, wrap } from '../../engine/letters.mjs';
-import { isEnglish, quoteOf } from '../../engine/translation.mjs';
+import { isTranslated, quoteOf } from '../../engine/translation.mjs';
 import { goRound } from '../pages.mjs';
 import { Buttons } from './buttons.mjs';
 import { TurningScreen } from './turning.mjs';
@@ -17,7 +17,7 @@ const LATIN = { room: 455, size: 25 }; // the same for English, in pixels
 
 /** Cuts a statement into rows, wherever a row is full. English is cut between words. */
 export function cutRows(text) {
-  if (isEnglish()) return wrap(text, LATIN.room, LATIN.size);
+  if (isTranslated()) return wrap(text, LATIN.room, LATIN.size);
   const rows = [''];
   let halves = 0;
   for (const char of text) {

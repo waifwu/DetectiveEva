@@ -3,7 +3,7 @@
 // help, and adds a way back for those who have no keys.
 
 import { Cursor } from '../../engine/cursor.mjs';
-import { isEnglish, t } from '../../engine/translation.mjs';
+import { isTranslated, t } from '../../engine/translation.mjs';
 import { CHOSEN, Window } from '../../engine/windows.mjs';
 import { PLATE, colorPlate, shapePlate } from './plate.mjs';
 
@@ -110,7 +110,7 @@ export class Choice {
   #say(item) {
     const { about } = this.#options;
     // In English mode the game says some of it itself. Then there is nothing to add.
-    const isSaid = isEnglish() && !about && item?.label && t(item.label) === item.gloss;
+    const isSaid = isTranslated() && !about && item?.label && t(item.label) === item.gloss;
     return isSaid ? '' : [about, item?.gloss].filter(Boolean).join(' ');
   }
 

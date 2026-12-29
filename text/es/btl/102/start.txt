@@ -1,0 +1,163 @@
+@1514 [subtitle]
+ja: く、来るな！
+es: ¡N-no te acerques!
+
+@1928 [subtitle]
+ja: 来ないでよっ！！
+es: ¡Que no te acerques!
+
+@4444 [subtitle]
+ja: か、葛城さん……ですか？
+es: ¿U-usted es... Katsuragi?
+
+@4806 [subtitle]
+ja: ごめん、おまたせ！
+es: ¡Perdón por la demora!
+
+@5052 [subtitle]
+ja: い、いえ……
+es: N-no es nada...
+
+@5193 [subtitle]
+ja: ああっ！！
+es: ¡Aaah!
+
+@5524 [subtitle]
+ja: チッ！？　あのヤロー！
+es: ¡Rayos! ¡Ese desgraciado...!
+
+@5628 [subtitle]
+ja: トンズラかまそうったって
+es: ¿Crees que te vas a largar así como así?
+
+@5796 [subtitle]
+ja: そうはイカのナントカよっ！
+es: ¡Por mis santos calamares que no!
+
+@6431 [subtitle]
+ja: ……あの
+es: ...Disculpe...
+
+@7126 [subtitle]
+ja: ごめん！あいつを追わなきゃならないの！
+es: ¡Perdona! ¡Tengo que seguir a esa cosa!
+
+@7242 [subtitle]
+ja: すぐに救急車が来るわ。その子をお願いね！
+es: La ambulancia ya viene. ¡Te encargo a la chica!
+
+@7547 [subtitle]
+ja: 逃がすもんですか！
+es: ¡No te me vas a escapar!
+
+@8394 [subtitle]
+ja: うぅ……
+es: Uuh...
+
+@8514 [subtitle]
+ja: キミ、大丈夫？　もう少しの辛抱だから……
+es: ¿Estás bien? Aguanta solo un poco más...
+
+@8751 [subtitle]
+ja: 死徒を……追わないと……
+es: Hay que seguir... al Ángel...
+
+@8836 [subtitle]
+ja: シト？
+es: ¿Ángel?
+
+@9065 [subtitle]
+ja: ……また、人が死ぬ……
+es: ...Morirá más gente...
+
+@9992 [subtitle]
+ja: ダメだよ！
+es: ¡No puedes!
+
+@10045 [subtitle]
+ja: こんなケガしてるのに……キミが死んじゃうよ！
+es: Con esas heridas... ¡la que va a morir eres tú!
+
+@10213 [subtitle]
+ja: 私の代わりはいるもの……
+es: A mí pueden reemplazarme...
+
+@10459 [subtitle]
+ja: えっ……？
+es: ¿Eh...?
+
+@11108 [subtitle]
+ja: 綾波レイ、第四武州病院へ搬送されます
+es: Trasladan a Rei Ayanami al Cuarto Hospital Bushu.
+
+@11319 [subtitle]
+ja: ３０３号室を確保
+es: Habitación 303 asegurada.
+
+@11438 [subtitle]
+ja: 盗聴器の電波は検出されませんでした
+es: No se detectaron señales de micrófonos ocultos.
+
+@11586 [subtitle]
+ja: 上下左右の部屋もおさえて
+es: Aseguren también las de arriba, abajo y los lados.
+
+@11716 [subtitle]
+ja: やってます
+es: En eso estamos.
+
+@11831 [subtitle]
+ja: ミサト……葛城一尉は？
+es: ¿Y Misato...? ¿Y la capitana Katsuragi?
+
+@12037 [subtitle]
+ja: まだ連絡が取れません
+es: Seguimos sin poder comunicarnos.
+
+@12300 [subtitle]
+ja: ……警視庁の警官、８割が殉職
+es: ...El 80 % de la Policía Metropolitana, muerto en servicio.
+
+@12434 [subtitle]
+ja: 残るはあなた方、お偉いさんというわけですか
+es: O sea que solo quedan ustedes, los altos mandos.
+
+@12488 [subtitle]
+ja: ……ともかく、今から本件の捜査権は、君に移った
+es: ...En todo caso, desde ahora el caso queda en sus manos.
+
+@12607 [subtitle]
+ja: だが、君なら、勝てるのかね
+es: Pero ¿podrá usted ganar?
+
+@12751 [subtitle]
+ja: そのための、ネルフです
+es: Para eso existe NERV.
+
+@12855 [subtitle]
+ja: 期待してるよ
+es: Cuento con usted.
+
+@13157 [subtitle]
+ja: パターン青からオレンジ
+es: El patrón pasa de azul a naranja.
+
+@13281 [subtitle]
+ja: 死徒の反応は消失
+es: La señal del Ángel desapareció.
+
+@13322 [subtitle]
+ja: 現在位置不明！
+es: ¡Posición actual desconocida!
+
+@13477 [subtitle]
+ja: ほほう……正体を隠せるのか
+es: Vaya, vaya... Así que puede ocultar su identidad.
+
+@13606 [subtitle]
+ja: どうするつもりかね。レイは使えんよ
+es: ¿Qué piensas hacer? No podemos usar a Rei.
+
+@13656 [subtitle]
+ja: 問題ない。代わりは既に現着している
+es: No hay problema. Su reemplazo ya está aquí.

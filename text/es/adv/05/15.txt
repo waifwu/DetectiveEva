@@ -1,0 +1,19 @@
+@864 リツコ
+ja: これで検査は終わりよ。幸い、異常はどこにも見られないわ
+es: Con esto termina el examen. Por suerte, no hay nada anormal.
+
+@954 シンジ
+ja: ……リツコさん、あの２人は……？
+es: ...Ritsuko, ¿y esos dos...?
+
+@1017 リツコ
+ja: 鈴原君と相田君なら散々お説教されて、今帰ったところ
+es: ¿Suzuhara y Aida? Les dieron un buen sermón y acaban de irse a casa.
+
+@1074 シンジ
+ja: 綾波さんは？
+es: ¿Y Ayanami?
+
+@1127 リツコ
+ja: レイは、３０４号室よ
+es: Rei está en la habitación 304.

@@ -1,0 +1,55 @@
+@2706 碇
+ja: 死徒審判の申し立てが認められた
+es: Aceptaron la solicitud del Juicio de Ángel.
+
+@2773 ミサト
+ja: 本当ですか？
+es: ¿De verdad?
+
+@2808 碇
+ja: 本日、午前１０時開始だ
+es: Empieza hoy, a las 10 de la mañana.
+
+@2897 シンジ
+ja: ええっ……！？
+es: ¡¿Qué?!
+
+@2935 ミサト
+ja: なんですって！？
+es: ¡¿Qué?!
+
+@3133 シンジ
+ja: まだ、何も調べてないのに……間に合わないよ
+es: Pero si todavía no he investigado nada... No vamos a llegar a tiempo.
+
+@3183 碇
+ja: 間に合わせろ
+es: Llega a tiempo.
+
+@3220 シンジ
+ja: そんなのムリだよ！
+es: ¡Es imposible!
+
+@3258 碇
+ja: そうやって泣き言をいうヒマがあるなら、捜査しろ
+es: Si tienes tiempo para lloriquear, ponte a investigar.
+
+@3312 シンジ
+ja: 父さん……！
+es: ¡Padre...!
+
+@3370 ミサト
+ja: シンジ君、残念だけど、司令の言うとおりよ。今は、１分１秒でもムダにするべきじゃないわ
+es: Lo siento, Shinji, pero el comandante tiene razón. Ahora no podemos desperdiciar ni un minuto, ni un segundo.
+
+@3458 シンジ
+ja: ……わかりました……できる限りやってみます
+es: ...Entendido... Haré todo lo que pueda.
+
+@3530 冬月
+ja: 死徒の分析結果が出たそうだ。赤木君から詳しいことを聞いて欲しい
+es: Me informan que ya están los resultados del análisis del Ángel. Pídele los detalles a la doctora Akagi.
+
+@3592 シンジ
+ja: はい
+es: Sí.

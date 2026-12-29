@@ -1,0 +1,415 @@
+@2500 [subtitle]
+ja: カヲル君！
+es: ¡Kaworu!
+
+@7557 [subtitle]
+ja: ありがとう、シンジ君
+es: Gracias, Shinji.
+
+@7797 [subtitle]
+ja: カヲル君……キミは本当に死徒なんだな……
+es: Kaworu... De verdad eres un Ángel...
+
+@8057 [subtitle]
+ja: …………
+es: ...
+
+@8224 [subtitle]
+ja: 零号機や弐号機を操ったように
+es: Igual que controlaste las Unidades 00 y 02,
+
+@8510 [subtitle]
+ja: 初号機を操って
+es: controlaste la Unidad 01...
+
+@8549 [subtitle]
+ja: 加持さんや……父さんを殺したのは……
+es: El que mató a Kaji... y a mi padre...
+
+@8915 [subtitle]
+ja: キミなんだな！
+es: ¡fuiste tú!
+
+@9053 [subtitle]
+ja: …………
+es: ...
+
+@9227 [subtitle]
+ja: 教えてよ、カヲル君……
+es: Dímelo, Kaworu...
+
+@9391 [subtitle]
+ja: どうして、キミは父さんや加持さんを……
+es: ¿Por qué tú... a mi padre, a Kaji...?
+
+@9543 [subtitle]
+ja: ボクが生き続けることが、ボクの運命だからだよ
+es: Porque mi destino es seguir viviendo.
+
+@9718 [subtitle]
+ja: 結果、人が滅びてもね
+es: Aunque por ello perezca la humanidad.
+
+@9799 [subtitle]
+ja: だったら
+es: Entonces,
+
+@10143 [subtitle]
+ja: どうしてボクを助けたりしたんだよ……！
+es: ¡¿por qué me salvaste...?!
+
+@10425 [subtitle]
+ja: …………
+es: ...
+
+@10650 [subtitle]
+ja: ボクがエヴァに取り込まれた時
+es: Cuando el Eva me absorbió,
+
+@10805 [subtitle]
+ja: 心の世界にカヲル君、キミが現れた
+es: apareciste tú, Kaworu, en el mundo de mi corazón.
+
+@10954 [subtitle]
+ja: ボクは、自分の願望を夢に見たんだと思った
+es: Creí que había soñado con lo que deseaba.
+
+@11123 [subtitle]
+ja: でも、そうじゃなかった
+es: Pero no fue así.
+
+@11267 [subtitle]
+ja: キミはエヴァ初号機に入り込み
+es: Entraste en la Unidad 01,
+
+@11388 [subtitle]
+ja: シンクロ率を極限まで高めることで
+es: llevaste la tasa de sincronización al límite,
+
+@11436 [subtitle]
+ja: 生命のスープとなり、初号機と同化した
+es: te disolviste en la sopa de la vida y te fundiste con la Unidad 01.
+
+@11595 [subtitle]
+ja: そして、今度はシンクロ率を操作して
+es: Luego ajustaste la tasa de sincronización
+
+@11765 [subtitle]
+ja: 生命のスープとなったボクを
+es: y, aunque yo también me había disuelto en la sopa de la vida,
+
+@11924 [subtitle]
+ja: 元の人間に戻してくれた
+es: me devolviste mi forma humana.
+
+@12085 [subtitle]
+ja: そのとおりだよ……
+es: Así es...
+
+@12337 [subtitle]
+ja: どうしてなんだよ、カヲル君！
+es: ¡¿Por qué, Kaworu?!
+
+@12477 [subtitle]
+ja: キミと出会ったからさ……
+es: Porque te conocí...
+
+@12891 [subtitle]
+ja: そんなこと言ったって
+es: Aunque digas eso,
+
+@13101 [subtitle]
+ja: ヒトと死徒は敵同士じゃないか！
+es: ¡los humanos y los Ángeles somos enemigos!
+
+@13148 [subtitle]
+ja: 殺しあわなくちゃならないのに……
+es: Tenemos que matarnos unos a otros...
+
+@13296 [subtitle]
+ja: どちらかが死ななきゃならないのに……
+es: Uno de los dos tiene que morir...
+
+@13447 [subtitle]
+ja: だったら、助けないほうがいいじゃないか！
+es: ¡Entonces era mejor que no me salvaras!
+
+@13617 [subtitle]
+ja: ……死……そう
+es: ...La muerte... Sí.
+
+@13869 [subtitle]
+ja: 理由は、そこにある
+es: Ahí está la razón.
+
+@14011 [subtitle]
+ja: えっ……
+es: ¿Qué...?
+
+@14186 [subtitle]
+ja: ボクはこのまま死ぬこともできる
+es: También podría morir aquí, sin más.
+
+@14371 [subtitle]
+ja: 生と死は等価値なんだ
+es: La vida y la muerte tienen el mismo valor.
+
+@14413 [subtitle]
+ja: 自らの死、それが唯一ボクの絶対的自由なんだよ
+es: Mi propia muerte: esa es mi única libertad absoluta.
+
+@14568 [subtitle]
+ja: 何を……カヲル君？
+es: ¿Qué dices... Kaworu?
+
+@14731 [subtitle]
+ja: キミが何を言ってるのかわからないよ……
+es: No entiendo lo que estás diciendo...
+
+@14782 [subtitle]
+ja: カヲル君！
+es: ¡Kaworu!
+
+@14908 [subtitle]
+ja: 遺言だよ
+es: Es mi última voluntad.
+
+@15138 [subtitle]
+ja: …………！！
+es: ¡¡...!!
+
+@15448 [subtitle]
+ja: さあ、ボクを消してくれ
+es: Vamos, hazme desaparecer.
+
+@15630 [subtitle]
+ja: そうしなければキミらが消えることになる
+es: Si no lo haces, serán ustedes quienes desaparezcan.
+
+@15782 [subtitle]
+ja: 滅びの時を免れ、未来を与えられる生命体は
+es: Solo una forma de vida podrá sobrevivir a la destrucción
+
+@15834 [subtitle]
+ja: ひとつしか、選ばれないんだ
+es: y tener un futuro. Solo una será elegida.
+
+@15879 [subtitle]
+ja: そして、キミは死すべき存在ではない
+es: Y no eres tú quien debe morir.
+
+@16032 [subtitle]
+ja: キミたちには、未来が必要だ
+es: Ustedes necesitan un futuro.
+
+@16481 [subtitle]
+ja: ありがとう
+es: Gracias.
+
+@16745 [subtitle]
+ja: キミに逢えて、うれしかったよ
+es: Conocerte me hizo feliz.
+
+@19328 [subtitle]
+ja: なぜだ、シンジ君？
+es: ¿Por qué, Shinji?
+
+@19576 [subtitle]
+ja: できないよ……
+es: No puedo...
+
+@19840 [subtitle]
+ja: キミを殺すなんて、ボクにはできないよ……
+es: Yo no puedo matarte...
+
+@20032 [subtitle]
+ja: ボクを殺さなければ、キミたちが死ぬ
+es: Si no me matas, morirán ustedes.
+
+@20208 [subtitle]
+ja: それでいいのかい？
+es: ¿Es eso lo que quieres?
+
+@20350 [subtitle]
+ja: わかんないよ！
+es: ¡No lo sé!
+
+@20537 [subtitle]
+ja: どうして一緒に生きて行けないんだよ！
+es: ¡¿Por qué no podemos seguir viviendo juntos?!
+
+@20684 [subtitle]
+ja: 友だちを殺して、自分たちが生き残ったからって
+es: Matar a un amigo para que nosotros sobrevivamos...
+
+@20738 [subtitle]
+ja: そんなの全然うれしくないよ！
+es: ¡Eso no me haría nada feliz!
+
+@20886 [subtitle]
+ja: シンジ君……
+es: Shinji...
+
+@21206 [subtitle]
+ja: 好きなんだよ、カヲル君……
+es: Te quiero, Kaworu...
+
+@21454 [subtitle]
+ja: キミが父さんや加持さんを殺した犯人だとしても……
+es: Aunque seas tú quien mató a mi padre y a Kaji...
+
+@21508 [subtitle]
+ja: 人類を滅ぼす死徒だったとしても……
+es: Aunque seas un Ángel que va a destruir a la humanidad...
+
+@21739 [subtitle]
+ja: ボクはキミが好きなんだ！
+es: ¡Yo te quiero!
+
+@21897 [subtitle]
+ja: ボクたちは、友だちじゃないか！
+es: ¡¿Acaso no somos amigos?!
+
+@22061 [subtitle]
+ja: ボクは
+es: Tal vez yo
+
+@22212 [subtitle]
+ja: キミに逢うために生まれて来たのかもしれない
+es: nací para conocerte.
+
+@22400 [subtitle]
+ja: カヲル君……
+es: Kaworu...
+
+@22626 [subtitle]
+ja: やはり、ボクは死ななくてはならない
+es: Ya no hay duda: tengo que morir.
+
+@22819 [subtitle]
+ja: ボクもキミが好きだ……
+es: Yo también te quiero...
+
+@22862 [subtitle]
+ja: 大切な友だちを死なせたくない
+es: No quiero dejar morir a un amigo tan querido.
+
+@23007 [subtitle]
+ja: 早く殺してくれ
+es: Mátame pronto.
+
+@23184 [subtitle]
+ja: いやだよ！
+es: ¡No quiero!
+
+@23354 [subtitle]
+ja: 時間がないんだ……
+es: No queda tiempo...
+
+@23553 [subtitle]
+ja: これはボクの、友だちとしての
+es: Te lo pido como amigo,
+
+@23599 [subtitle]
+ja: 心からのお願いだ……
+es: de todo corazón...
+
+@23641 [subtitle]
+ja: ボクを殺してくれ、シンジ君……
+es: Mátame, Shinji...
+
+@23945 [subtitle]
+ja: いやだ……絶対にいやだ！
+es: No... ¡Jamás!
+
+@24075 [subtitle]
+ja: 一緒に生きようよ、カヲル君！
+es: ¡Vivamos juntos, Kaworu!
+
+@24223 [subtitle]
+ja: シンジ君……
+es: Shinji...
+
+@25488 [subtitle]
+ja: エヴァ乙型！！
+es: ¡¡El Eva Tipo B!!
+
+@27099 [subtitle]
+ja: カヲル君！！
+es: ¡¡Kaworu!!
+
+@27299 [subtitle]
+ja: エヴァ出現！！　初号機とゼーレの乙型です！
+es: ¡Evas a la vista! ¡La Unidad 01 y el Tipo B de SEELE!
+
+@27418 [subtitle]
+ja: いつの間に乙型が！？　反応はなかったわよ！
+es: ¡¿Cuándo llegó el Tipo B?! ¡No hubo ninguna señal!
+
+@27538 [subtitle]
+ja: 零号機と弐号機はどうなっている？
+es: ¿Cómo están la Unidad 00 y la Unidad 02?
+
+@27647 [subtitle]
+ja: レイとアスカ搭乗しました
+es: Rei y Asuka ya están a bordo.
+
+@27771 [subtitle]
+ja: 共に損傷率４０％を超えていますが、動きます！
+es: El daño supera el 40% en ambas, ¡pero se mueven!
+
+@27825 [subtitle]
+ja: 出せ。総力戦だ！
+es: Que salgan. ¡Es una batalla total!
+
+@28958 [subtitle]
+ja: シンジ！
+es: ¡Shinji!
+
+@29135 [subtitle]
+ja: 碇君
+es: Ikari.
+
+@29390 [subtitle]
+ja: もうすぐボクの心は消える……
+es: Pronto mi corazón se desvanecerá...
+
+@29509 [subtitle]
+ja: シンジ君、頼む……
+es: Shinji, te lo ruego...
+
+@29652 [subtitle]
+ja: ボクが出来ることは、もう死ぬことだけなんだ……
+es: Ya lo único que puedo hacer es morir...
+
+@30051 [subtitle]
+ja: カヲル君！！
+es: ¡¡Kaworu!!
+
+@30600 [subtitle]
+ja: アスカ、綾波さん……絶対に手を出さないで……
+es: Asuka, Ayanami... No intervengan por nada del mundo...
+
+@30701 [subtitle]
+ja: でも！
+es: ¡Pero...!
+
+@30763 [subtitle]
+ja: 手を出すなって言ってるんだ！
+es: ¡Dije que no intervengan!
+
+@30848 [subtitle]
+ja: 碇君……
+es: Ikari...
+
+@31011 [subtitle]
+ja: この戦いは……
+es: Esta batalla...
+
+@31096 [subtitle]
+ja: この死徒だけは、ボクが倒す！
+es: ¡A este Ángel tengo que vencerlo yo!
+
+@31553 [subtitle]
+ja: カヲル君……行くよ！
+es: Kaworu... ¡Ahí voy!

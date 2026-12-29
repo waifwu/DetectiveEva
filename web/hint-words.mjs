@@ -1,6 +1,6 @@
 // What the hints say: the way that `Guide` has found, in the words of the menus that the player goes through.
 
-import { isEnglish, t } from '../engine/translation.mjs';
+import { isTranslated, t } from '../engine/translation.mjs';
 
 const COMMANDS = ['移動', '話す', '調べる', 'ファイル'];
 const COMMAND = 'command';
@@ -27,7 +27,7 @@ function wordsOf({ request, answer }, nameOf) {
   switch (request.type) {
     case COMMAND: return t(COMMANDS[answer]);
     case 'choice': return t(answer === NOTHING ? BACK : request.options.find(({ index }) => index === answer).label);
-    case 'question': return `${t('証言')}${isEnglish() ? ' ' : ''}${answer + 1}`;
+    case 'question': return `${t('証言')}${isTranslated() ? ' ' : ''}${answer + 1}`;
     case 'items': return answer === NOTHING ? t(BACK) : nameOf(answer);
     case 'look': {
       const area = request.areas.find(({ id }) => id === answer.id);

@@ -1,0 +1,323 @@
+@481 ケンスケ
+ja: お、ガンバってるね、碇捜査官。この名探偵・相田ケンスケの力を借りに来たのかな？
+es: Oh, veo que te esfuerzas, investigador Ikari. ¿Vienes a pedir la ayuda del gran detective Kensuke Aida?
+
+@573 シンジ
+ja: い、いや、そういうわけじゃ……
+es: N-no, no es eso...
+
+@660 レイ
+ja: ……素人は用無し
+es: ...Los aficionados sobran.
+
+@724 シンジ
+ja: ちょ、ちょっと、綾波さん！　いくらなんでも、そんなにはっきり言っちゃ……
+es: ¡O-oye, Ayanami! ¡Tampoco hace falta decirlo tan claro...!
+
+@817 ケンスケ
+ja: …………
+es: ...
+
+@873 レイ
+ja: 行くわ
+es: Vámonos.
+
+@912 シンジ
+ja: あっ……ま、待って、綾波さん！
+es: Ah... ¡E-espera, Ayanami!
+
+@1001 ケンスケ
+ja: …………
+es: ...
+
+@1042 ケンスケ
+ja: ちょっと傷ついた……
+es: Eso dolió un poco...
+
+@1314 レイ
+ja: 確認するわ。被害者は薩摩ミミ・２３歳。第壱中学校の音楽教師
+es: Confirmo los datos. La víctima es Mimi Satsuma, 23 años. Profesora de música de la Primera Escuela Secundaria.
+
+@1379 シンジ
+ja: 死亡推定時刻は１６時１０分から１６時３０分の間。死因は……頚椎損傷によるもの、だね
+es: Hora estimada de la muerte: entre las 16:10 y las 16:30. La causa... una lesión de las vértebras cervicales, ¿no?
+
+@1455 レイ
+ja: 以上、検証始めます
+es: Eso es todo. Empecemos a examinar.
+
+@1820 シンジ
+ja: また、首の骨……か
+es: Otra vez... el cuello roto.
+
+@1868 レイ
+ja: 同じ手口ね
+es: El mismo método.
+
+@1932 シンジ
+ja: 他に外傷はなし……衣服の乱れもないし、今度もほとんど抵抗はしていないみたいだな
+es: Ninguna otra herida... La ropa no está desordenada, y parece que esta vez tampoco opuso casi resistencia.
+
+@2029 レイ
+ja: 委員長の話によると、直前までピアノを弾いていたということよ。那智先生のときと同じ
+es: Según la delegada, estuvo tocando el piano hasta el último momento. Igual que la profesora Nachi.
+
+@2109 シンジ
+ja: そうだね……
+es: Sí...
+
+@2283 シンジ
+ja: 死因は頚椎の損傷、衣服の乱れ、外傷もない
+es: Murió por una lesión de las cervicales. No tiene la ropa desordenada ni heridas externas.
+
+@2345 シンジ
+ja: 前の２件と同じだな……やっぱり、同一犯か……
+es: Igual que en los dos casos anteriores... Entonces sí es el mismo culpable...
+
+@2405 レイ
+ja: そう見えるけど、まだ決断をするには早すぎるわ
+es: Eso parece, pero todavía es muy pronto para decidirlo.
+
+@2446 レイ
+ja: もっと情報を集めてからじゃないと
+es: Antes hay que reunir más información.
+
+@2503 シンジ
+ja: そうだね……
+es: Sí...
+
+@2664 レイ
+ja: 次は部屋の方を調べましょう
+es: Ahora revisemos el aula.
+
+@2697 シンジ
+ja: ……そうだね。そうしよう
+es: ...Sí. Hagámoslo.
+
+@2894 シンジ
+ja: 遺体周辺の机や椅子が少し倒れてるくらいで、他には乱れもない。この辺は前の事件２つと同じだ
+es: Fuera de unos pupitres y sillas caídos cerca del cuerpo, no hay desorden. En eso es igual que los dos casos anteriores.
+
+@2993 レイ
+ja: 碇君。今回も監視カメラがやられてる
+es: Ikari. Esta vez también destrozaron la cámara de seguridad.
+
+@3067 シンジ
+ja: クソッ……
+es: Maldición...
+
+@3109 レイ
+ja: 同一犯ね。間違いないわ
+es: Es el mismo culpable. No hay duda.
+
+@3176 シンジ
+ja: キーボードが転がってる。側にある紙は、委員長が言ってた楽譜のコピーだね
+es: Hay un teclado tirado. El papel de al lado es la copia de la partitura que mencionó la delegada.
+
+@3248 レイ
+ja: 死徒が現れるための必要条件……３つの事件に共通するものって、一体、何？
+es: La condición necesaria para que aparezca el Ángel... ¿Qué tienen en común los tres casos?
+
+@3339 シンジ
+ja: …………
+es: ...
+
+@4171 レイ
+ja: 第３の事件、薩摩ミミ殺害現場よ
+es: El tercer caso: la escena del asesinato de Mimi Satsuma.
+
+@4239 シンジ
+ja: もう１度、じっくり見てみよう
+es: Mirémosla otra vez con calma.
+
+@4288 レイ
+ja: そうね。どこか気になるところはある？
+es: Sí. ¿Hay algo que te llame la atención?
+
+@4694 シンジ
+ja: 最新式のキーボードだ……確か、薩摩先生の私物だったよな
+es: Un teclado de último modelo... Era de la profesora Satsuma, ¿verdad?
+
+@4779 レイ
+ja: 音楽室が使えないから、委員長との練習のために持ち込んだものね。運んだのは相田君らしいけど
+es: Lo trajo para practicar con la delegada, porque no se puede usar el aula de música. Dicen que lo cargó Aida.
+
+@4906 シンジ
+ja: ……あ、まだ音が鳴る
+es: ...Ah, todavía suena.
+
+@4981 レイ
+ja: 壊れてはいないみたいね。先生が倒れた時に、机から落ちただけみたい
+es: Parece que no está roto. Solo se cayó de la mesa cuando la profesora se desplomó.
+
+@5072 シンジ
+ja: 教室に向かってた委員長が、薩摩先生がこれを弾く音を聴いてるんだったね。那智先生と同様、殺される直前まで弾いてたんだろうな……
+es: La delegada venía hacia el aula y oyó a la profesora Satsuma tocarlo, ¿no? Igual que la profesora Nachi, siguió tocando hasta justo antes de que la mataran...
+
+@5418 シンジ
+ja: 弾いているところを襲われたのかな？
+es: ¿La habrán atacado mientras tocaba?
+
+@5473 レイ
+ja: たぶん、その可能性が高いわね。争った形跡がないもの
+es: Es lo más probable. No hay señales de lucha.
+
+@5537 シンジ
+ja: うん、そうだね
+es: Sí, es cierto.
+
+@5734 シンジ
+ja: 薩摩先生が、委員長の楽譜をコピーしたものだね。確かに委員長のあの熱心さを見れば、どんな曲かって興味も沸くかも
+es: Es la copia que la profesora Satsuma hizo de la partitura de la delegada. Viéndola tan entusiasmada, es normal que le diera curiosidad la pieza.
+
+@5827 レイ
+ja: そういうもの？
+es: ¿Eso es normal?
+
+@5894 シンジ
+ja: 綾波さんは、全然興味ないの？
+es: ¿A ti no te interesa nada, Ayanami?
+
+@5947 レイ
+ja: 別に
+es: No especialmente.
+
+@6008 シンジ
+ja: そ、そう……
+es: Y-ya veo...
+
+@6053 レイ
+ja: それで？
+es: ¿Y?
+
+@6116 シンジ
+ja: あ、いや……この楽譜の曲なんだけど、結局ボクもきちんと最後まで聴いたことないんだよなぁ、と思って
+es: Ah, no... Es que pensaba que, al final, yo tampoco he escuchado nunca esta pieza completa.
+
+@6203 レイ
+ja: それなら、自分で弾いてみたら？
+es: Entonces, ¿por qué no la tocas tú?
+
+@6258 シンジ
+ja: 残念だけど、ピアノは弾けないんだ。チェロなら少しはできるんだけど……
+es: Lástima, pero no sé tocar el piano. El chelo sí, un poco...
+
+@6601 シンジ
+ja: 綾波さんは音楽とか聴かないの？
+es: ¿Tú no escuchas música, Ayanami?
+
+@6635 レイ
+ja: ええ、興味ないもの
+es: No. No me interesa.
+
+@6684 シンジ
+ja: ……そっか
+es: ...Ah.
+
+@6825 シンジ
+ja: 委員長の楽譜のコピー、か。那智先生と同じで演奏中に殺されている……
+es: La copia de la partitura de la delegada... La mataron mientras tocaba, igual que a la profesora Nachi...
+
+@6897 シンジ
+ja: この２人の接点はあるんだけどなぁ
+es: Entre ellas dos sí hay un punto en común, pero...
+
+@6932 レイ
+ja: ２人目の被害者、香椎エリカは演奏していなかった……
+es: La segunda víctima, Erika Kashii, no estaba tocando...
+
+@6996 シンジ
+ja: そうなんだよね
+es: Ese es el problema.
+
+@7713
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@7841 シンジ
+ja: 気落とすなよ……
+es: No te desanimes...
+
+@7892 ケンスケ
+ja: 慰めるな、余計傷つく
+es: No me consueles, que duele más.
+
+@7964 レイ
+ja: ……ズブの素人
+es: ...Aficionado total.
+
+@8014 ケンスケ
+ja: 碇……俺を殺してくれ
+es: Ikari... Mátame.
+
+@8087 シンジ
+ja: 一言でそこまで深い傷を！？
+es: ¡¿Una sola frase te hirió tan hondo?!
+
+@8162 レイ
+ja: ……帰れ素人
+es: ...Vete a casa, aficionado.
+
+@8211 ケンスケ
+ja: うわあああぁぁぁん！
+es: ¡Buaaaaaa!
+
+@8312 シンジ
+ja: あ、綾波さん！　やり過ぎだよ！
+es: ¡A-Ayanami! ¡Te pasaste!
+
+@8368 レイ
+ja: ……ちょっとすっきり
+es: ...Me siento un poco mejor.
+
+@8464 シンジ
+ja: あぁ……ケンスケ、そうとうダメージを受けたみたいだ
+es: Ay... Parece que Kensuke quedó muy maltrecho.
+
+@8530 レイ
+ja: ……やり過ぎたみたいね
+es: ...Creo que me pasé.
+
+@8646 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+es: Ayanami, perdona, pero ¿puedo ir a ver cómo está la delegada?
+
+@8714 レイ
+ja: 構わないわ
+es: Está bien.
+
+@8759 シンジ
+ja: ありがとう
+es: Gracias.
+
+@8863 レイ
+ja: 時間がないわ。早く他の現場も見て回りましょう
+es: No hay tiempo. Vamos rápido a recorrer las otras escenas.
+
+@8925 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@8989
+ja: 会話
+es: Hablar
+
+@9114
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@9228 シンジ
+ja: （へこんでるケンスケ以外、異常はない）
+es: (Aparte de Kensuke deprimido, nada fuera de lo normal.)
+
+@9347 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+es: (Aquí ya no queda nada que revisar. Ya examinamos la escena...)
+
+@9479 シンジ
+ja: （ここはすでに調べつくしたかな……残りの殺害現場へ急ごう）
+es: (Creo que aquí ya lo revisé todo... Voy rápido a las demás escenas del crimen.)
+
+@9550
+ja: 調べる
+es: Examinar

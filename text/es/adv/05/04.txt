@@ -1,0 +1,287 @@
+@192 トウジ証言１
+ja: いいんちょは、確かにいつもピアノの練習しとるで
+es: La delegada practica siempre el piano, eso es cierto.
+
+@285 トウジ証言２
+ja: 本人も言うとる通りヘッタクソでなぁ。毎回おんなじとこで間違えよる。聴いとるこっちも気ィ抜けるわ
+es: Como ella misma dice, toca malísimo. Siempre se equivoca en el mismo lugar. Hasta al que la oye se le van los ánimos.
+
+@405 トウジ証言３
+ja: ……おまえを殴ったときもそうや。ちょうど、いいんちょのピアノが聴こえとったろ？
+es: ...Cuando te pegué también. Justo se oía el piano de la delegada, ¿te acuerdas?
+
+@502 シンジ
+ja: …………
+es: ...
+
+@579 トウジ証言４
+ja: とにかく！　いいんちょの言うたことは全部ホンマのことや。絶対人殺しなんかしてへん、わかったか！
+es: ¡En fin! Todo lo que dijo la delegada es la pura verdad. Ella jamás mataría a nadie, ¡¿entendiste?!
+
+@744 トウジ証言１
+ja: いいんちょは、確かにいつもピアノの練習しとるで
+es: La delegada practica siempre el piano, eso es cierto.
+
+@828 シンジ
+ja: 委員長も言ってたけど、練習、見に行ってるの？
+es: La delegada también lo dijo... ¿Vas a verla practicar?
+
+@906 トウジ
+ja: あーまぁ……たまにやな。なに、ヒマつぶしみたいなもんや
+es: Eh, bueno... De vez en cuando. Nada, es para matar el tiempo.
+
+@995 ヒカリ
+ja: ヒマつぶしで人のジャマしないでよ！
+es: ¡No molestes a los demás para matar el tiempo!
+
+@1046 トウジ
+ja: ええやないか、減るモンやなし！
+es: ¡Qué más da, si no te cuesta nada!
+
+@1108 シンジ
+ja: …………
+es: ...
+
+@1212 トウジ証言２
+ja: 本人も言うとる通りヘッタクソでなぁ。毎回おんなじとこで間違えよる。聴いとるこっちも気ィ抜けるわ
+es: Como ella misma dice, toca malísimo. Siempre se equivoca en el mismo lugar. Hasta al que la oye se le van los ánimos.
+
+@1320 シンジ
+ja: た、確かに、いいとこで止まってたよね……
+es: S-Sí, es verdad que se cortaba en la mejor parte...
+
+@1374 トウジ
+ja: せやろ？　毎回アレや。ホンマに練習しとんのかっちゅー話やねん
+es: ¿Verdad? Siempre es igual. Uno se pregunta si de veras practica.
+
+@1466 ヒカリ
+ja: してるわよ、失礼ねっ！
+es: ¡Claro que practico, grosero!
+
+@1511 シンジ
+ja: ご、ごめん……
+es: P-Perdón...
+
+@1618 トウジ証言３
+ja: ……おまえを殴ったときもそうや。ちょうど、いいんちょのピアノが聴こえとったろ？
+es: ...Cuando te pegué también. Justo se oía el piano de la delegada, ¿te acuerdas?
+
+@1718 シンジ
+ja: そ、そう……だっけ
+es: ¿A-Ah, sí...?
+
+@1788 ミサト
+ja: 殴った？　へぇ、ケンカでもしたの？
+es: ¿Le pegaste? Vaya, ¿se pelearon?
+
+@1856 トウジ
+ja: いや……その……
+es: No... Es que... Bueno...
+
+@1898 シンジ
+ja: …………
+es: ...
+
+@1936 ミサト
+ja: ま、そこのところは後でゆっくり聞きましょ。ね、シンジ君
+es: Bueno, eso ya me lo contarán después con calma. ¿Verdad, Shinji?
+
+@1997 シンジ
+ja: うっ……
+es: Ugh...
+
+@2101 トウジ証言４
+ja: とにかく！　いいんちょの言うたことは全部ホンマのことや。絶対人殺しなんかしてへん、わかったか！
+es: ¡En fin! Todo lo que dijo la delegada es la pura verdad. Ella jamás mataría a nadie, ¡¿entendiste?!
+
+@2209 シンジ
+ja: ピアノの練習のことはわかったけど……それだけじゃ、彼女が殺してないって事実の証明にはならないと思う……
+es: Entiendo lo de la práctica de piano, pero... creo que eso solo no prueba que ella no la haya matado...
+
+@2311 トウジ
+ja: なんやと！？　ジブンまでいいんちょを疑うんか！
+es: ¡¿Qué dijiste?! ¡¿Tú también sospechas de la delegada?!
+
+@2368 シンジ
+ja: そ、そうじゃなくて、一般的な話の問題……！
+es: ¡N-No es eso, hablo en general...!
+
+@2440 トウジ
+ja: もっかいどついたろか、ワレェ！！
+es: ¡¿Quieres que te pegue otra vez, desgraciado?!
+
+@2517 ミサト
+ja: はいはい、ロープロープ。興奮しないの
+es: Ya, ya, cada uno a su esquina. Nada de alterarse.
+
+@2569 トウジ
+ja: 殺してへんっちゅーたら殺してへんのや！
+es: ¡Si digo que no la mató, es que no la mató!
+
+@2742 ミサト
+ja: やれやれ……もういいわね、シンジ君？
+es: Ay, ay, ay... Ya es suficiente, ¿no, Shinji?
+
+@2923 シンジ
+ja: すみません、もう少しだけ……
+es: Perdón, solo un poco más...
+
+@2971 ミサト
+ja: まだ聞くの？　はぁ……
+es: ¿Vas a seguir preguntando? Ay...
+
+@3111 シンジ
+ja: もう十分です……
+es: Ya es más que suficiente...
+
+@3168 ミサト
+ja: ま、言いたいことは言ってもらったわけだし、これでいいわね
+es: Bueno, ya dijo lo que quería decir, así que con esto terminamos.
+
+@3246 トウジ
+ja: ほんなら、いいんちょは……
+es: Entonces, la delegada...
+
+@3306 ミサト
+ja: 悪いけど、彼女には一緒に来てもらうわ
+es: Lo siento, pero ella viene con nosotros.
+
+@3374 ヒカリ
+ja: ……！！
+es: ¡¡...!!
+
+@3428 トウジ
+ja: なんでですか！　まだ信じてもらえへんのやったら、オレがなんぼでも……
+es: ¡¿Por qué?! Si todavía no me cree, yo le puedo contar todo lo que...
+
+@3511 ミサト
+ja: だ～か～ら～、そういう問題じゃないのよ。彼女には、保護が必要なの！
+es: ¡Que no se trata de eso! ¡Ella necesita protección!
+
+@3592 トウジ
+ja: ……保護？
+es: ...¿Protección?
+
+@3629 ミサト
+ja: 犯人がまだ見つかっていない以上、第１発見者が狙われる危険性もあるじゃない。そのために、保護が必要なの
+es: El culpable sigue suelto, así que quien descubrió el cuerpo podría ser su próximo blanco. Por eso necesita protección.
+
+@3729 ヒカリ
+ja: あたしが、狙われる……？
+es: ¿Su blanco... yo?
+
+@3807 レイ
+ja: 大丈夫。守るわ、私たちが
+es: No te preocupes. Te protegeremos. Nosotros.
+
+@3886 ミサト
+ja: ……そーいうワケよ。わかった、少年？
+es: ...Así es la cosa. ¿Entendiste, muchacho?
+
+@3936 トウジ
+ja: …………
+es: ...
+
+@4008 ヒカリ
+ja: 鈴原……ありがとう。あたし、行ってくる
+es: Suzuhara... Gracias. Voy con ellos.
+
+@4059 トウジ
+ja: いいんちょが、そない言うなら……なんも言えへんよ
+es: Si tú lo dices, delegada... yo ya no digo nada.
+
+@4133 ミサト
+ja: ハイ、決まり。彼女のことはネルフが責任をもって保護します。キミはもう帰りなさい、なんなら送らせるわよ？
+es: Bien, decidido. NERV se hace plenamente responsable de protegerla. Tú vete ya a casa. Si quieres, pido que te lleven.
+
+@4234 トウジ
+ja: いや……ええです、１人で帰れますよって
+es: No... Está bien, puedo volver solo.
+
+@4366 トウジ
+ja: ……頼むで、転校生
+es: ...Cuento contigo, nuevo.
+
+@4452 シンジ
+ja: う、うん……
+es: S-Sí...
+
+@4605 ミサト
+ja: 表に車が待ってるわ。レイ、彼女を送ってあげて
+es: Afuera espera un auto. Rei, acompáñala.
+
+@4675 レイ
+ja: 了解……行きましょう
+es: Entendido... Vamos.
+
+@4752 ヒカリ
+ja: う、うん……
+es: S-Sí...
+
+@4871 ミサト
+ja: やれやれ……
+es: Ay, qué cosas...
+
+@4943 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@4982 ミサト
+ja: 我ながら、『身柄の保護が目的』だなんてよく言ったもんね。あれで納得してくれるんだから、可愛いもんだわ
+es: Qué bien me salió eso de "el objetivo es protegerla". Y con eso se quedó conforme. Qué tierno.
+
+@5064 シンジ
+ja: …………
+es: ...
+
+@5115 ミサト
+ja: シンジ君、捜査に余計な先入観は不要よ。まだ何もわかっていない以上、すべての可能性を考慮した上で捜査を進めて
+es: Shinji, en una investigación sobran los prejuicios. Mientras no sepamos nada, investiga teniendo en cuenta todas las posibilidades.
+
+@5215 シンジ
+ja: わかってます……
+es: Ya lo sé...
+
+@5255 ミサト
+ja: よろしい。じゃ、現場検証に行ってらっしゃい
+es: Muy bien. Ahora ve a inspeccionar la escena del crimen.
+
+@5308 シンジ
+ja: はい
+es: Sí.
+
+@5462 シンジ
+ja: ……早く、死徒を見つけなきゃ
+es: ...Tengo que encontrar pronto al Ángel.
+
+@5660 捜査員Ａ
+ja: ご苦労様です。現時点で判明している事実を報告します
+es: Gracias por venir. Le informo de los hechos confirmados hasta el momento.
+
+@5717 シンジ
+ja: お願いします
+es: Por favor.
+
+@5756 捜査員Ａ
+ja: まず、被害者は那智キョウコ、２９歳。第壱中学の理科教師です
+es: Primero, la víctima es Kyoko Nachi, de 29 años. Profesora de ciencias de la Primera Escuela Secundaria.
+
+@5817 シンジ
+ja: 那智先生……
+es: La profesora Nachi...
+
+@5856 捜査員Ａ
+ja: 遺体は首の骨を折られており、ほぼ即死と思われます。死亡時刻は１７時００分～１７時３０分ごろと見られます
+es: El cuerpo tiene el cuello roto; se cree que la muerte fue casi instantánea. Se calcula que ocurrió entre las 17:00 y las 17:30.
+
+@5954 シンジ
+ja: つまり、殺されてすぐに、委員長に発見されたのか……
+es: O sea que la delegada la descubrió apenas la mataron...
+
+@6012 捜査員Ａ
+ja: 以上です。何かありましたら、声をかけてください
+es: Eso es todo. Si necesita algo, avíseme.
+
+@6082 シンジ
+ja: はい。ありがとうございました
+es: Sí. Muchas gracias.

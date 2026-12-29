@@ -1,0 +1,43 @@
+@990 [subtitle]
+ja: うわぁぁぁぁぁぁッ！！
+es: ¡¡Uaaaaaaah!!
+
+@1225 [subtitle]
+ja: シンジ君！！
+es: ¡Shinji!
+
+@1387 [subtitle]
+ja: エントリープラグ射出！！
+es: ¡Eyecten el Entry Plug!
+
+@1463 [subtitle]
+ja: 初号機、応答ありません！
+es: ¡La Unidad 01 no responde!
+
+@1874 [subtitle]
+ja: あれは……！？
+es: ¡¿Qué es eso...?!
+
+@2496 [subtitle]
+ja: 死の遣いよ、汝には冥府が相応しい
+es: Mensajero de la muerte, tu lugar está en el inframundo.
+
+@2839 [subtitle]
+ja: ……これが、サードチルドレンか
+es: ...Así que este es el Tercer Elegido.
+
+@4215 [subtitle]
+ja: や、やった……！
+es: ¡L-lo logré...!
+
+@5277 [subtitle]
+ja: よっしゃぁ！！
+es: ¡¡Sííí!!
+
+@5671 [subtitle]
+ja: さすがは、おまえの息子、だな
+es: Digno hijo tuyo, ¿no?
+
+@5875 [subtitle]
+ja: …………
+es: ...

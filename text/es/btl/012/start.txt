@@ -1,0 +1,3 @@
+@1421 [help]
+ja: 弐号機が体勢を崩しよろめいたときが/死徒に攻撃できる唯一のチャンス！/つかんだら□ボタンか×ボタンで攻撃！
+es: ¡Solo puedes atacar al Ángel cuando/la Unidad 02 se tambalea!/¡Agárrala y ataca con □ o ×!

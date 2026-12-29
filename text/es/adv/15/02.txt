@@ -1,0 +1,151 @@
+@227 シンジ
+ja: リツコさん……マヤさん……何してるんですか？
+es: Ritsuko... Maya... ¿Qué están haciendo?
+
+@321 マヤ
+ja: 今回の事件が解決するまで、初号機を封印するよう命令が出たの……
+es: Ordenaron sellar la Unidad 01 hasta que se resuelva el caso...
+
+@399 シンジ
+ja: ボク、エヴァに乗りたいんですけど……
+es: Yo quería subir al Eva...
+
+@470 リツコ
+ja: 今は、許可は出せないわ……
+es: Ahora no puedo darte permiso...
+
+@515 シンジ
+ja: そうですか……ミサトさんは……？
+es: Ah... ¿Y Misato...?
+
+@563 リツコ
+ja: まだゼーレで事情聴取を受けてるわ
+es: SEELE todavía la está interrogando.
+
+@627 シンジ
+ja: そうですか……でも、ミサトさんは、お父さんが生きてたんですよね？　よかったですね……
+es: Ah... Pero su padre estaba vivo, ¿no? Me alegro por ella...
+
+@701 リツコ
+ja: …………
+es: ...
+
+@1895 マヤ
+ja: えっ！？　どうして、エヴァが！？？　信じられない……！
+es: ¡¿Eh?! ¡¿Por qué el Eva...?! ¡No puede ser!
+
+@1994 青葉
+ja: どうした？　あっ、エヴァが！？
+es: ¿Qué pasa? ¡Ah! ¡¿El Eva?!
+
+@2077 リツコ
+ja: どういうこと？　起動状況をモニタして！
+es: ¿Qué significa esto? ¡Monitoreen la activación!
+
+@2219 ３人
+ja: はい！
+es: ¡Sí!
+
+@2392 日向
+ja: エヴァ初号機のステータスを確認！！
+es: ¡Verificando el estado de la Unidad 01!
+
+@2486 マヤ
+ja: うそ……シンクロ率が、２００％を超えてる……！？
+es: No es posible... ¡¿La tasa de sincronización supera el 200%?!
+
+@4788 リツコ
+ja: これがシンクロ率４００％の正体……
+es: Así que esto es en realidad una tasa de sincronización del 400%...
+
+@4879 アスカ
+ja: そんな……シンジはどうなったのよ？
+es: No... ¿Qué le pasó a Shinji?
+
+@4943 リツコ
+ja: エヴァ初号機に取り込まれてしまったわ……
+es: La Unidad 01 lo absorbió...
+
+@5015 レイ
+ja: 碇君を救うことはできないの？
+es: ¿No hay forma de salvar a Ikari?
+
+@5108 リツコ
+ja: ……シンジ君は今、個としての自我境界線を失い、原始の状態……すなわち、生命のスープとなっているの
+es: ...Shinji perdió la frontera del ego que lo definía como individuo y volvió a un estado primigenio... En otras palabras, se disolvió en la sopa de la vida.
+
+@5188 リツコ
+ja: シンジ君を救う手立てはただひとつ。サルベージ……
+es: Solo hay una manera de rescatarlo. Una operación de salvamento...
+
+@5278 アスカ
+ja: サルベージ……？
+es: ¿De salvamento...?
+
+@5318 リツコ
+ja: エヴァとのシンクロ率を任意に変動させ、生命のスープの中で身体を再構築し、精神を定着させる作業よ
+es: Variamos a voluntad su tasa de sincronización con el Eva, reconstruimos su cuerpo dentro de la sopa de la vida y fijamos en él su mente.
+
+@5417 冬月
+ja: 勝算はあるのかね？　ユイ君の時は、失敗に終わったのだよ
+es: ¿Hay posibilidades de éxito? Con Yui terminó en fracaso.
+
+@5514 リツコ
+ja: それは知っています。でも、碇司令を失った今、シンジ君まで失うわけにはいきません。時間をかけて、確実に彼を回収する方向で作業を……
+es: Lo sé. Pero, ahora que perdimos al comandante Ikari, no podemos perder también a Shinji. Nos tomaremos el tiempo necesario para recuperarlo sin riesgos y...
+
+@5664 ミサト
+ja: そんなヒマはないわ
+es: No hay tiempo para eso.
+
+@5747 リツコ
+ja: ミサト？
+es: ¿Misato?
+
+@5783 ミサト
+ja: 父の……葛城博士の死徒審判が、明日行われることに決まったわ。シンジ君の力が必要なの。時間がないのよ
+es: El Juicio de Ángel de mi padre... del doctor Katsuragi, se celebrará mañana. Necesito la ayuda de Shinji. No queda tiempo.
+
+@5864 リツコ
+ja: でも、どうやったって明日には間に合わないわ。ムリよ
+es: Pero es imposible tenerlo listo para mañana, hagamos lo que hagamos.
+
+@5936 ミサト
+ja: それを可能にするのが科学でしょうに！　あんたのお得意な科学で、今すぐシンジ君をここに戻しなさいよ！
+es: ¡Para eso está la ciencia, para hacerlo posible! ¡Usa esa ciencia que tanto dominas y trae de vuelta a Shinji ahora mismo!
+
+@6185 ミサト
+ja: ！！！
+es: ¡¡¡!!!
+
+@6244 リツコ
+ja: ……自分の都合で敵に回っておきながら、今度はシンジ君の力が必要だから無理やりにでもエヴァから連れ戻せ？　シンジ君はあなたのオモチャじゃないのよ！
+es: ...Te pasas al otro bando cuando te conviene, ¿y ahora que necesitas a Shinji quieres que lo saque del Eva aunque sea a la fuerza? ¡Shinji no es tu juguete!
+
+@6348 ミサト
+ja: リツコ……
+es: Ritsuko...
+
+@6385 リツコ
+ja: 辛いのは、あなただけじゃないわ！
+es: ¡No eres la única que sufre!
+
+@6493 リツコ
+ja: あなただけじゃ……ないのよ……
+es: No eres... la única...
+
+@6540 ミサト
+ja: ごめんなさい……あたし……
+es: Perdóname... Yo...
+
+@6585 リツコ
+ja: ……やるだけは、やるわ
+es: ...Haré todo lo que pueda.
+
+@6643 ミサト
+ja: えっ……！？
+es: ¿Eh...?
+
+@6681 リツコ
+ja: 暴走事件の直後から、将来的にサルベージが必要になった時に備えて、準備をすすめておいたのよ。それを使って、やるだけのことは、やってみるわ
+es: Desde que aquel Eva perdió el control, he ido preparando todo por si algún día hacía falta un salvamento. Lo usaré y haré todo lo que esté en mis manos.

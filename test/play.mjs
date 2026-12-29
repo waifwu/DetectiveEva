@@ -1,7 +1,7 @@
 // Plays the story without a screen and tries every choice it is offered.
 //
 //   node test/play.mjs explore [--chapter 1] [--cleared 0] [--seconds 40] [--seed 1] [--write] [--list]
-//   node test/play.mjs replay [--chapter 1] [--cleared 0] [--slow 0] [--skip 0] [--english 0]
+//   node test/play.mjs replay [--chapter 1] [--cleared 0] [--slow 0] [--skip 0] [--english 0] [--spanish 0]
 //
 // Exploring saves the game at each choice and goes back to try the others. It
 // keeps the shortest route found to the end of the chapter, and `--write`
@@ -10,7 +10,7 @@
 // `--cleared 1` plays as someone who has finished the game once before, and
 // `--slow 8` has every picture arrive 8 frames late, as in a browser. `--skip 1`
 // skips every cutscene, but answers the question with no the first time.
-// `--english 1` tells the story in English.
+// `--english 1` tells the story in English, `--spanish 1` in Spanish.
 //
 // Cutscenes run without their models here, so commands to characters are dropped.
 // `cutscenes.test.mjs` runs them with everything.
@@ -20,8 +20,8 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 import { Stage } from '../engine/stage.mjs';
 import { Silence, Story } from '../engine/story.mjs';
-import { useEnglish } from '../engine/translation.mjs';
-import { readEnglish } from '../text/english.mjs';
+import { useTexts } from '../engine/translation.mjs';
+import { readTexts } from '../text/texts.mjs';
 import { CHAPTERS, endOf } from './chapters.mjs';
 import { audioFile, listScripts, picture, pictureFile, readScript } from './files.mjs';
 import { walk } from './walk.mjs';
@@ -39,7 +39,8 @@ const seconds = setting('seconds', 40);
 const seed = setting('seed', 1);
 const slow = setting('slow', 0);
 const skip = setting('skip', 0);
-if (setting('english', 0)) useEnglish(readEnglish());
+if (setting('english', 0)) useTexts(readTexts('en'));
+if (setting('spanish', 0)) useTexts(readTexts('es'));
 const STORY_STEP = 12; // n[12] counts through a chapter: 1001000, 1002000, ...
 const HANDFUL = 30;
 const PLAYTHROUGHS = 14; // n[14] counts finished playthroughs

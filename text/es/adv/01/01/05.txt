@@ -1,0 +1,87 @@
+@285 シンジ
+ja: ……いたっ！！
+es: ...¡Ahí está!
+
+@695 ２人
+ja: うわあっ！
+es: ¡Uaaah!
+
+@975 トウジ
+ja: いてててて……どこ見てんねん！
+es: Ay, ay, ay... ¡Fíjate por dónde vas!
+
+@1068 シンジ
+ja: あっ、ごめん！
+es: ¡Ah, perdón!
+
+@1169 トウジ
+ja: この鈴原トウジ様をど突き飛ばしといて、その心無いゴメン……何様や！
+es: ¿Le das semejante empujón al gran Toji Suzuhara y me sales con un "perdón" así de frío? ¡¿Quién te crees que eres?!
+
+@1252 シンジ
+ja: ご、ごめんなさい！　ボクは碇シンジ。ちょっと人を探してて、急いでたんだ……
+es: ¡P-perdóname! Soy Shinji Ikari. Estoy buscando a alguien y tenía prisa...
+
+@1469 シンジ
+ja: あっ！！
+es: ¡Ah!
+
+@1551 トウジ
+ja: なんや、綾波に何か用か？
+es: ¿Qué pasa? ¿Quieres algo con Ayanami?
+
+@1613 シンジ
+ja: アヤナミ？
+es: ¿Ayanami?
+
+@1654 トウジ
+ja: そうや。綾波レイは、ワシのクラスメイトや。あいつがどうしたんじゃ？
+es: Claro. Rei Ayanami, una compañera de mi clase. ¿Qué pasa con ella?
+
+@1752 シンジ
+ja: 説明してるヒマはないんだ。ごめん！
+es: No tengo tiempo de explicarte. ¡Perdón!
+
+@1882 トウジ
+ja: こ、コラ、待たんかい！
+es: ¡O-oye! ¡Que esperes, te digo!
+
+@2564 シンジ
+ja: （話しかけられそうな人は……いないな）
+es: (Alguien con quien hablar... No, no hay nadie.)
+
+@2673 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+es: (No hay nadie con quien hablar... El chico de hace un rato debe de ir a la misma escuela que yo.)
+
+@2777 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+es: (Le mostraré la foto a la gente que pase.)
+
+@2872 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+es: (Ayanami... ¿Será que...? No, antes de pensar tengo que seguirla. Creo que se fue más allá del SAYYOU.)
+
+@2949
+ja: 会話
+es: Hablar
+
+@3094 シンジ
+ja: （遠くには行っていないはずなんだけど……おかしいな）
+es: (No puede haber ido muy lejos... Qué raro.)
+
+@3210 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+es: (Si pregunto por ahí con la foto que me dieron, quizá consiga alguna pista.)
+
+@3315 シンジ
+ja: （今は聞き込みの方が優先だ）
+es: (Ahora lo primero es preguntarle a la gente.)
+
+@3405 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+es: (Ya no hace falta examinar esta zona. Ahora debo seguir a esa chica, Ayanami.)
+
+@3465
+ja: 調べる
+es: Examinar

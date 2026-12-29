@@ -1,0 +1,299 @@
+@200 カヲル
+ja: エヴァシリーズ。アダムより生まれし、人間にとって、忌むべき存在。それを利用してまで生きようとするリリン。ボクにはわからないよ
+es: La serie Eva. Nacida de Adán, una abominación para el ser humano. Y los lilim se valen hasta de ella con tal de vivir. No logro entenderlo.
+
+@424 シンジ
+ja: カヲル君！　やめてよ！　どうしてだよ！
+es: ¡Kaworu! ¡Basta! ¡¿Por qué haces esto?!
+
+@499 カヲル
+ja: 運命（さだめ）か。人の希望は、悲しみで綴られているね
+es: El destino... La esperanza humana está escrita con tristeza.
+
+@648 アナウンス男
+ja: エヴァ両機、最下層に到達
+es: Ambos Evas llegaron al nivel más bajo.
+
+@695 アナウンス女
+ja: 目標、ターミナルドグマまであと、２０
+es: Objetivo a 20 del Dogma Terminal.
+
+@1036 青葉
+ja: 目標ロスト！
+es: ¡Objetivo perdido!
+
+@1094 日向
+ja: そんなバカな……この至近距離ではありえないぞ！
+es: No puede ser... ¡A tan corta distancia es imposible!
+
+@1169 マヤ
+ja: いえ、初号機、弐号機共に反応が消えてます
+es: No es solo él: se perdió la señal de la Unidad 01 y la Unidad 02.
+
+@1242 ミサト
+ja: まずい！　最後の結界を張ったんだわ！
+es: ¡Maldición! ¡Levantó la última barrera!
+
+@1291 マヤ
+ja: ダメです！　パイロットとの連絡も取れません！
+es: ¡Es inútil! ¡Tampoco hay contacto con el piloto!
+
+@1556 シンジ
+ja: カヲル君！
+es: ¡Kaworu!
+
+@1708 青葉
+ja: 最終安全装置解除！
+es: ¡Último seguro liberado!
+
+@1769 日向
+ja: ヘヴンズドアが開いていきます！
+es: ¡La Puerta del Cielo se está abriendo!
+
+@1837 ミサト
+ja: ついにたどり着いたのね、死徒が……
+es: Así que el Ángel por fin llegó...
+
+@2095 カヲル
+ja: ありがとう、シンジ君
+es: Gracias, Shinji.
+
+@2209 シンジ
+ja: カヲル君……キミは本当に死徒なんだな……
+es: Kaworu... De verdad eres un Ángel...
+
+@2261 カヲル
+ja: …………
+es: ...
+
+@2297 シンジ
+ja: 零号機や弐号機を操ったように、初号機を操って、加持さんや……父さんを殺したのは……キミなんだな！
+es: Igual que controlaste las Unidades 00 y 02, controlaste la Unidad 01... El que mató a Kaji... y a mi padre... ¡fuiste tú!
+
+@2377 カヲル
+ja: …………
+es: ...
+
+@2413 シンジ
+ja: 教えてよ、カヲル君……どうして、キミは父さんや加持さんを……
+es: Dímelo, Kaworu... ¿Por qué tú... a mi padre, a Kaji...?
+
+@2475 カヲル
+ja: ボクが生き続けることが、ボクの運命だからだよ。結果、人が滅びてもね
+es: Porque mi destino es seguir viviendo. Aunque por ello perezca la humanidad.
+
+@2540 シンジ
+ja: ……だったら、どうしてボクを助けたりしたんだよ……！
+es: ...Entonces, ¡¿por qué me salvaste...?!
+
+@2598 カヲル
+ja: …………
+es: ...
+
+@2634 シンジ
+ja: ボクがエヴァに取り込まれた時、心の世界にカヲル君、キミが現れた
+es: Cuando el Eva me absorbió, apareciste tú, Kaworu, en el mundo de mi corazón.
+
+@2697 シンジ
+ja: ボクは、自分の願望を夢に見たんだと思った。でも、そうじゃなかった
+es: Creí que había soñado con lo que deseaba. Pero no fue así.
+
+@2761 シンジ
+ja: キミはエヴァ初号機に入り込み、シンクロ率を極限まで高めることで、生命のスープとなり、初号機と同化した
+es: Entraste en la Unidad 01, llevaste la tasa de sincronización al límite, te disolviste en la sopa de la vida y te fundiste con la Unidad 01.
+
+@2843 シンジ
+ja: そして、今度はシンクロ率を操作して、生命のスープとなったボクを、元の人間に戻してくれた
+es: Luego ajustaste la tasa de sincronización y me devolviste mi forma humana, aunque yo también me había disuelto en la sopa de la vida.
+
+@2918 カヲル
+ja: そのとおりだよ……
+es: Así es...
+
+@2959 シンジ
+ja: どうしてなんだよ、カヲル君！
+es: ¡¿Por qué, Kaworu?!
+
+@3005 カヲル
+ja: キミと出会ったからさ……
+es: Porque te conocí...
+
+@3049 シンジ
+ja: そんなこと言ったって、ヒトと死徒は敵同士じゃないか！　殺しあわなくちゃならないのに……どちらかが死ななきゃならないのに……だったら、助けないほうがいいじゃないか！
+es: Aunque digas eso, ¡los humanos y los Ángeles somos enemigos! Tenemos que matarnos unos a otros... Uno de los dos tiene que morir... ¡Entonces era mejor que no me salvaras!
+
+@3162 カヲル
+ja: ……死……そう。理由は、そこにある
+es: ...La muerte... Sí. Ahí está la razón.
+
+@3211 シンジ
+ja: えっ……
+es: ¿Qué...?
+
+@3247 カヲル
+ja: ボクはこのまま死ぬこともできる。生と死は等価値なんだ。自らの死、それが唯一ボクの絶対的自由なんだよ
+es: También podría morir aquí, sin más. La vida y la muerte tienen el mismo valor. Mi propia muerte: esa es mi única libertad absoluta.
+
+@3328 シンジ
+ja: 何を……カヲル君？　キミが何を言ってるのかわかんないよ……カヲル君！
+es: ¿Qué dices... Kaworu? No entiendo lo que estás diciendo... ¡Kaworu!
+
+@3392 カヲル
+ja: 遺言だよ
+es: Es mi última voluntad.
+
+@3428 シンジ
+ja: …………
+es: ...
+
+@3464 カヲル
+ja: さあ、ボクを消してくれ。そうしなければキミらが消えることになる。滅びの時を免れ、未来を与えられる生命体はひとつつしか、選ばれないんだ
+es: Vamos, hazme desaparecer. Si no lo haces, serán ustedes quienes desaparezcan. Solo una forma de vida podrá sobrevivir a la destrucción y tener un futuro. Solo una será elegida.
+
+@3562 シンジ
+ja: …………
+es: ...
+
+@3598 カヲル
+ja: そして、キミは死すべき存在ではない
+es: Y no eres tú quien debe morir.
+
+@3647 カヲル
+ja: キミたちには、未来が必要だ
+es: Ustedes necesitan un futuro.
+
+@3692 シンジ
+ja: …………
+es: ...
+
+@3728 カヲル
+ja: ありがとう。キミに逢えて、うれしかったよ
+es: Gracias. Conocerte me hizo feliz.
+
+@4061 カヲル
+ja: ……なぜだ、シンジ君？
+es: ...¿Por qué, Shinji?
+
+@4104 シンジ
+ja: ……できないよ……キミを殺すなんて、ボクにはできないよ！
+es: ...No puedo... ¡Yo no puedo matarte!
+
+@4163 カヲル
+ja: ボクを殺さなければ、キミたちが死ぬ。それでいいのかい？
+es: Si no me matas, morirán ustedes. ¿Es eso lo que quieres?
+
+@4222 シンジ
+ja: ……わかんないよ！　どうして一緒に生きて行けないんだよ！　友だちを殺して、自分たちが生き残ったからって、そんなの全然うれしくないよ！
+es: ...¡No lo sé! ¡¿Por qué no podemos seguir viviendo juntos?! Matar a un amigo para que nosotros sobrevivamos... ¡Eso no me haría nada feliz!
+
+@4320 カヲル
+ja: シンジ君……
+es: Shinji...
+
+@4358 シンジ
+ja: 好きなんだよ、カヲル君……キミが父さんや加持さんを殺した犯人だとしても……人類を滅ぼす死徒だったとしても……ボクはキミが好きなんだ！　ボクたちは、友だちじゃないか！
+es: Te quiero, Kaworu... Aunque seas tú quien mató a mi padre y a Kaji... Aunque seas un Ángel que va a destruir a la humanidad... ¡Yo te quiero! ¡¿Acaso no somos amigos?!
+
+@4472 カヲル
+ja: ボクはキミに逢うために生まれて来たのかもしれない
+es: Tal vez yo nací para conocerte.
+
+@4528 シンジ
+ja: カヲル君……
+es: Kaworu...
+
+@4566 カヲル
+ja: やはり、ボクは死ななくてはならない。ボクもキミが好きだ……大切な友だちを死なせたくない。早く殺してくれ
+es: Ya no hay duda: tengo que morir. Yo también te quiero... No quiero dejar morir a un amigo tan querido. Mátame pronto.
+
+@4649 シンジ
+ja: いやだよ！
+es: ¡No quiero!
+
+@4686 カヲル
+ja: 時間がないんだ……これはボクの、友だちとしての、心からのお願いだ……
+es: No queda tiempo... Te lo pido como amigo, de todo corazón...
+
+@4752 カヲル
+ja: ボクを殺してくれ、シンジ君……
+es: Mátame, Shinji...
+
+@4799 シンジ
+ja: いやだ……絶対にいやだ！　一緒に生きようよ、カヲル君！
+es: No... ¡Jamás! ¡Vivamos juntos, Kaworu!
+
+@4858 カヲル
+ja: ……シンジ君……
+es: ...Shinji...
+
+@5057 シンジ
+ja: エヴァ乙型！！
+es: ¡¡El Eva Tipo B!!
+
+@5165 シンジ
+ja: カヲル君！！
+es: ¡¡Kaworu!!
+
+@5587 日向
+ja: エヴァ出現！！　初号機とゼーレの乙型です！
+es: ¡Evas a la vista! ¡La Unidad 01 y el Tipo B de SEELE!
+
+@5661 ミサト
+ja: いつの間に乙型が！？　反応はなかったわよ！
+es: ¡¿Cuándo llegó el Tipo B?! ¡No hubo ninguna señal!
+
+@5734 冬月
+ja: 零号機と弐号機はどうなっている？
+es: ¿Cómo están la Unidad 00 y la Unidad 02?
+
+@5802 青葉
+ja: レイとアスカ搭乗しました。共に損傷率４０％を超えていますが、動きます！
+es: Rei y Asuka ya están a bordo. El daño supera el 40% en ambas, ¡pero se mueven!
+
+@5868 冬月
+ja: 出せ。総力戦だ！
+es: Que salgan. ¡Es una batalla total!
+
+@6032 アスカ
+ja: シンジ！
+es: ¡Shinji!
+
+@6091 レイ
+ja: 碇君
+es: Ikari.
+
+@6154 カヲルの声
+ja: もうすぐボクの心は消える……シンジ君、頼む……ボクが出来ることは、もう死ぬことだけなんだ……
+es: Pronto mi corazón se desvanecerá... Shinji, te lo ruego... Ya lo único que puedo hacer es morir...
+
+@6234 エヴァ乙型
+ja: グオオオオオオオオッ！！（叫び）
+es: ¡¡Groooooooaaaar!!
+
+@6290 シンジ
+ja: カヲル君！！
+es: ¡¡Kaworu!!
+
+@6413 シンジ
+ja: アスカ、綾波さん……絶対に手を出さないで……
+es: Asuka, Ayanami... No intervengan por nada del mundo...
+
+@6491 アスカ
+ja: でも！
+es: ¡Pero...!
+
+@6526 シンジ
+ja: 手を出すなって言ってるんだ！
+es: ¡Dije que no intervengan!
+
+@6595 レイ
+ja: 碇君……
+es: Ikari...
+
+@6628 シンジ
+ja: この戦いは……この死徒だけは、ボクが倒す！
+es: Esta batalla... ¡A este Ángel tengo que vencerlo yo!
+
+@6753 シンジ
+ja: カヲル君……行くよ！
+es: Kaworu... ¡Ahí voy!

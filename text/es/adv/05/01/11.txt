@@ -1,0 +1,187 @@
+@693
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@804 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+es: Solo ayer murieron dos personas... Maldición, lo voy a encontrar cueste lo que cueste.
+
+@875 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+es: Ikari, no te precipites. Está bien tener ganas, pero primero hagamos lo que nos toca.
+
+@957 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+es: ...Tienes razón. Bien, vamos primero a las dos escenas del crimen de ayer.
+
+@1090 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@1149 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@1204 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@1278 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@1341 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@1391 シンジ
+ja: ………………
+es: ...
+
+@1481 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@1530 レイ
+ja: うん
+es: Sí.
+
+@1626 レイ
+ja: 現場検証に行きましょう
+es: Vamos a examinar la escena.
+
+@1677 シンジ
+ja: ２－Ａの教室だったね
+es: Era el aula 2-A, ¿no?
+
+@1815 シンジ
+ja: 病人がいるのにケンカなんかして……
+es: Pelearse así, con una enferma al lado...
+
+@1875 レイ
+ja: あの２人はいつもあんな感じだわ
+es: Esas dos siempre son así.
+
+@1934 シンジ
+ja: 仲が良いか悪いかわからないね
+es: No se sabe si se llevan bien o mal.
+
+@2037 シンジ
+ja: いつまでもここにいても仕方ない。３つの現場をもう１度調べよう
+es: No ganamos nada quedándonos aquí. Volvamos a examinar las tres escenas.
+
+@2110 レイ
+ja: そうね。急ぎましょう
+es: Sí. Démonos prisa.
+
+@2199 シンジ
+ja: いつまでもここにいても仕方ない。３つの現場をもう１度調べよう
+es: No ganamos nada quedándonos aquí. Volvamos a examinar las tres escenas.
+
+@2270 レイ
+ja: そうね。急ぎましょう
+es: Sí. Démonos prisa.
+
+@2328
+ja: 会話
+es: Hablar
+
+@2453
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@2569 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+es: (Esta no es una de las escenas del crimen de ayer. Lo dejaré para después.)
+
+@2690 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@2761 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@2807 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@2941 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+es: (Lo que debo investigar ahora es a la nueva víctima.)
+
+@3052 シンジ
+ja: （ドアの向こうからミサトさんとリツコさんの声が聞こえてくる）
+es: (Detrás de la puerta se oyen las voces de Misato y Ritsuko.)
+
+@3124
+ja: 調べる
+es: Examinar
+
+@3384 トウジ
+ja: 放せ！　放せ言うとるやろ！　放せや！！
+es: ¡Suéltenme! ¡Les digo que me suelten! ¡Suéltenme ya!
+
+@3494 シンジ
+ja: 何してるんですか！
+es: ¡¿Qué están haciendo?!
+
+@3535 トウジ
+ja: 転校生！
+es: ¡Nuevo!
+
+@3656 トウジ
+ja: いいんちょが大変やってケンスケから連絡もろてん。来てみたら、いいんちょは薬で眠っとったし、あの姉さんが大丈夫や言うもんで、帰るか思ったら……
+es: Kensuke me avisó que la delegada estaba mal. Vine y la encontré dormida por un medicamento. La señorita esa me dijo que estaba bien, y cuando ya me iba...
+
+@3758 トウジ
+ja: あの渚カヲルがゴツイのぎょーさん連れて来よった。そして言うたんや……いいんちょをナンタラの権限で逮捕するて！
+es: ¡Llegó ese Kaworu Nagisa con un montón de grandulones! Y dijo... ¡que iba a arrestar a la delegada por la autoridad de no sé qué!
+
+@3859 シンジ
+ja: カヲル君が……！
+es: ¡Kaworu...!
+
+@3915 トウジ
+ja: 詰め寄ったら、ジャマや言われてこのザマや。何やねんアイツ、何の権利があっていいんちょを連れてく気やねん！　どつくくらいじゃ済まされへんぞ！！
+es: Le fui a reclamar, me dijeron que estorbaba, y mira cómo me tienen. ¿Quién se cree ese? ¡¿Con qué derecho se quiere llevar a la delegada?! ¡Esto no se arregla con un puñetazo!
+
+@4033 レイ
+ja: 彼はゼーレの査察官よ。残念だけど、権利ならあるわ
+es: Es inspector de SEELE. Por desgracia, sí tiene derecho.
+
+@4089 トウジ
+ja: 知ったことかい！　おい転校生、いいんちょは無実やって証明してくれたんやないんか？なんで逮捕なんかされなあかんねん！
+es: ¡Y a mí qué! Oye, nuevo, ¿no habías demostrado que la delegada es inocente? ¡¿Por qué tienen que arrestarla?!
+
+@4193 シンジ
+ja: それは……
+es: Es que...
+
+@4248 トウジ
+ja: おまえ……何してたんや！
+es: ¡¿Y tú... qué estabas haciendo?!
+
+@4308 シンジ
+ja: …………
+es: ...
+
+@4416 トウジ
+ja: クソッ……放せや！！
+es: ¡Maldición... suéltenme!
+
+@4474 レイ
+ja: 碇君。中へ
+es: Ikari. Adentro.
+
+@4544 トウジ
+ja: コラ転校生！　説明せんかい、おまえが捜査してんのやろ！！
+es: ¡Eh, nuevo! ¡Explícate! ¡¿No eres tú el que investiga?!
+
+@4635 レイ
+ja: 碇君
+es: Ikari.
+
+@4687 シンジ
+ja: ……ごめん
+es: ...Perdón.

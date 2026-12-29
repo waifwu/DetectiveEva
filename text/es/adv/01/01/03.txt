@@ -1,0 +1,235 @@
+@84 シンジ
+ja: ……藤急はこっちのはずなんだけど
+es: ...El Tohkyu debería estar por aquí.
+
+@471 シンジ
+ja: えっ？
+es: ¿Eh?
+
+@649 シンジ
+ja: ……完全に見失った
+es: ...Le perdí el rastro por completo.
+
+@753 ケンスケ
+ja: やあ
+es: Hola.
+
+@804 シンジ
+ja: あっ、キミは……
+es: ¡Ah! Tú eres...
+
+@1169 シンジ
+ja: （彼の話を聞いた方がいいような気がするけど……）
+es: (Creo que debería escuchar lo que tiene que decir...)
+
+@1266 シンジ
+ja: （アーケード街か……早くあの子を追わないと……）
+es: (La galería comercial... Tengo que alcanzar pronto a esa chica...)
+
+@1327 シンジ
+ja: （アーケード街なら、きっと人目が多いはずだ。どこかのお店で写真を見せてみよう）
+es: (En la galería comercial seguro que hay muchos ojos. Voy a mostrar la foto en alguna tienda.)
+
+@1742 シンジ
+ja: （おかしい……なんであの子が……）
+es: (Qué raro... ¿Por qué esa chica...?)
+
+@1836 シンジ
+ja: （やっぱりおかしい。なんであの子が……）
+es: (Sí que es raro. ¿Por qué esa chica...?)
+
+@2393 ケンスケ
+ja: よっ！　バケモノは見つかった？
+es: ¡Hola! ¿Encontraste al monstruo?
+
+@2443 シンジ
+ja: いや……それが……こっちに来なかった？
+es: No... es que... ¿No pasó por aquí?
+
+@2519 ケンスケ
+ja: いや？　見てないよ。さっき警察にも聞かれたけど、完全に姿をくらましたみたいだね
+es: ¿Por aquí? No lo vi. La policía también me preguntó hace un rato, pero parece que se esfumó por completo.
+
+@2610 シンジ
+ja: 警察も見失っちゃったのか……
+es: Así que la policía también lo perdió...
+
+@2678 ケンスケ
+ja: ふむふむ、捜査は難航中……と
+es: Ajá, ajá... "La investigación está estancada"...
+
+@2789 シンジ
+ja: あの……
+es: Oye...
+
+@2885 ケンスケ
+ja: それで、他に手がかりは？　何かないの？
+es: ¿Y qué otras pistas hay? ¿No tienes nada?
+
+@2958 シンジ
+ja: 手がかり……
+es: Pistas...
+
+@3163 シンジ
+ja: （警報が鳴ったのに結構人がいるなぁ……）
+es: (Sonó la alarma, pero todavía hay bastante gente...)
+
+@3254 シンジ
+ja: （何か知っていそうな人は、残念だけどいそうにないな）
+es: (Por desgracia, no parece haber nadie que sepa algo.)
+
+@3380 シンジ
+ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
+es: (No hay nadie con quien hablar... El chico de hace un rato debe de ir a la misma escuela que yo.)
+
+@3488 シンジ
+ja: （通りかかった人に写真を見せてみよう）
+es: (Le mostraré la foto a la gente que pase.)
+
+@3588 シンジ
+ja: （綾波さん……か。もしかして……いや、考えるよりまずは追いかけないと。確か、ＳＡＹＹＯＵの向こうだったな）
+es: (Ayanami... ¿Será que...? No, antes de pensar tengo que seguirla. Creo que se fue más allá del SAYYOU.)
+
+@3667
+ja: 会話
+es: Hablar
+
+@3836 シンジ
+ja: （さっきの女の子……ボクを助けてくれた子に似てたような……）
+es: (Esa chica de hace un momento... se parecía a la que me salvó...)
+
+@3907 シンジ
+ja: （いや、まさかね……）
+es: (No, no puede ser...)
+
+@4009 シンジ
+ja: （でも、あれは似すぎだ。なにか、嫌な予感がする……）
+es: (Pero se parecía demasiado. Tengo un mal presentimiento...)
+
+@4102 シンジ
+ja: （なにか、嫌な予感がする……）
+es: (Tengo un mal presentimiento...)
+
+@4195 シンジ
+ja: （こんな時に……怖くないのかな？）
+es: (En un momento así... ¿no tienen miedo?)
+
+@4315 シンジ
+ja: （さっきもらった写真で聞き込みをすれば、何か手がかりがつかめるかもしれない）
+es: (Si pregunto por ahí con la foto que me dieron, quizá consiga alguna pista.)
+
+@4419 シンジ
+ja: （今は聞き込みの方が優先だ）
+es: (Ahora lo primero es preguntarle a la gente.)
+
+@4509 シンジ
+ja: （もう、この辺りを調べる必要はないよ。今は綾波さんって子を追ってみよう）
+es: (Ya no hace falta examinar esta zona. Ahora debo seguir a esa chica, Ayanami.)
+
+@4569
+ja: 調べる
+es: Examinar
+
+@4867 シンジ
+ja: 綾波レイって子なんだけど……
+es: Se trata de una chica llamada Rei Ayanami...
+
+@4942 ケンスケ
+ja: 綾波って……この綾波？
+es: ¿Ayanami...? ¿Esta Ayanami?
+
+@5139 シンジ
+ja: そう、この子だよ！　知ってるの？
+es: ¡Sí, es ella! ¿La conoces?
+
+@5216 ケンスケ
+ja: さあ、クラスメイトってだけで、詳しいことは何も知らないんだよなぁ。あんまり学校に来ないし、来てもほとんどしゃべらないし。謎だらけ
+es: Bueno, somos compañeros de clase, pero más que eso no sé nada. Casi no viene a la escuela, y cuando viene apenas habla. Es puro misterio.
+
+@5332 シンジ
+ja: その写真……もらえないかな？
+es: Esa foto... ¿me la darías?
+
+@5400 ケンスケ
+ja: いいぜ。でも……タダってワケには行かないな。捜査の秘密情報と交換だ
+es: Claro. Pero... gratis no puede ser. Te la cambio por información secreta de la investigación.
+
+@5486 シンジ
+ja: え？　何のこと？
+es: ¿Eh? ¿De qué hablas?
+
+@5588 ケンスケ
+ja: とぼけなくてもいいって。さあ、教えてくれよ
+es: No hace falta que disimules. Vamos, cuéntame.
+
+@5663 シンジ
+ja: え、えーと……秘密情報っていっても、これぐらいしか……
+es: Eh, bueno... Si hablamos de información secreta, no tengo más que esto...
+
+@5858 ケンスケ
+ja: やっぱり、綾波か……！　どうしてキミがこの写真を欲しがるのか？　そこに秘密があると思ったんだよなぁ
+es: ¡Entonces sí es Ayanami...! ¿Por qué querrías esta foto? Ya decía yo que ahí había un secreto.
+
+@5959 シンジ
+ja: 秘密って言っても、ちょっと気になることがあるだけで……
+es: No es ningún secreto, solo hay algo que me intriga...
+
+@6102 ケンスケ
+ja: 続けて続けて……
+es: Sigue, sigue...
+
+@6162 シンジ
+ja: キミも見てたと思うけど……彼女、救急車で運ばれて行っただろう。とても歩ける状態じゃなかった。それなのに、この辺で……何度も
+es: Creo que tú también lo viste... A ella se la llevaron en ambulancia. No estaba en condiciones de caminar. Y aun así, por aquí... la he visto varias veces.
+
+@6263 ケンスケ
+ja: ふむふむ……確かに妙な話だね。それで？
+es: Ajá... Sí que es extraño. ¿Y qué más?
+
+@6321 シンジ
+ja: それだけ……
+es: Eso es todo...
+
+@6381 ケンスケ
+ja: それだけか……
+es: ¿Eso es todo...?
+
+@6427 シンジ
+ja: ……ダメ？
+es: ...¿No basta?
+
+@6513 ケンスケ
+ja: 持って行きなよ
+es: Anda, llévatela.
+
+@6572 シンジ
+ja: いいの？
+es: ¿En serio?
+
+@6630 ケンスケ
+ja: ああ、その写真を使って、もっと大きな情報を掴んでくれよな！
+es: ¡Sí! ¡Usa esa foto y consigue información todavía más jugosa!
+
+@6711 シンジ
+ja: ありがとう！
+es: ¡Gracias!
+
+@6833 ケンスケ
+ja: そうだ、バケモノは見なかったけど綾波ならちらっと見かけたぜ
+es: Ah, cierto. Al monstruo no lo vi, pero a Ayanami sí, un momento.
+
+@6928 シンジ
+ja: ホントに？！
+es: ¡¿De verdad?!
+
+@6955 ケンスケ
+ja: ああ、遠目に見ただけだけどあれは間違いなく綾波だった。アーケード街の方に向かっていたみたいだね
+es: Sí, solo la vi de lejos, pero sin duda era Ayanami. Parecía ir hacia la galería comercial.
+
+@7045 シンジ
+ja: ありがとう！　さっそく行ってみるよ
+es: ¡Gracias! ¡Voy para allá!
+
+@7623
+ja: （よし……アーケード街か、確か向こうだったな。行ってみよう！）
+es: (Bien... La galería comercial. Creo que quedaba por allá. ¡Vamos!)

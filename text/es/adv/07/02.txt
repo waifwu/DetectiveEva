@@ -1,0 +1,99 @@
+@222 ミサト
+ja: …………
+es: ...
+
+@279 シンジ
+ja: あの……ミサトさん？　どうしたんですか？
+es: Este... ¿Misato? ¿Le pasa algo?
+
+@362 ミサト
+ja: え？　あ、ああ……なんでもないわ
+es: ¿Eh? A-ah... No es nada.
+
+@431 リツコ
+ja: ミサト。あなたから話しづらいようなら……
+es: Misato. Si te cuesta decirlo tú...
+
+@516 ミサト
+ja: みんな。現場検証の感触はどう？
+es: Chicos, ¿qué impresión sacaron de la escena?
+
+@584 アスカ
+ja: こっちは特に収穫なしね。遺留品らしい遺留品は見つからないわ。ファーストはどう？
+es: Por mi lado, nada de provecho. No encontré ningún objeto que valga la pena. ¿Y tú, Primera?
+
+@675 レイ
+ja: これといって、手がかりは見つからないわ
+es: No encontré ninguna pista en especial.
+
+@741 ミサト
+ja: シンジくんは？
+es: ¿Y tú, Shinji?
+
+@796 シンジ
+ja: そうですね……現時点では、参号機が限りなく怪しいと思いますが、いくつか気になる点もあります
+es: A ver... De momento, la Unidad 03 me parece de lo más sospechosa, pero hay varias cosas que me intrigan.
+
+@873 ミサト
+ja: ……そう。例えば？
+es: ...Ya. ¿Por ejemplo?
+
+@929 シンジ
+ja: 気になるっていうか、まず教えてもらいたいんですが、操縦者が乗っていたのは参号機だけなんですよね？
+es: Más que intrigarme, primero quisiera que me aclarara algo: la única que llevaba un piloto a bordo era la Unidad 03, ¿verdad?
+
+@1024 ミサト
+ja: そうよ
+es: Así es.
+
+@1059 シンジ
+ja: それなのに、なぜ四号機と伍号機が動けたんですか？
+es: Entonces, ¿cómo pudieron moverse las Unidades 04 y 05?
+
+@1154 リツコ
+ja: それについては、私から説明するわ。四号機と伍号機がパイロットなしで動けたのは……
+es: Eso lo explico yo. Las Unidades 04 y 05 pudieron moverse sin piloto...
+
+@1369 リツコ
+ja: このダミープラグを使っていたからよ
+es: ...porque usaban este Dummy Plug.
+
+@1448 アスカ
+ja: 何これ？　エントリープラグみたいね
+es: ¿Qué es eso? Parece un Entry Plug.
+
+@1497 リツコ
+ja: ある意味ではその通りよ。これは、あなたたちチルドレンの代わりをするプラグ。つまり『ダミー』なのよ
+es: En cierto sentido, lo es. Es un Plug que los sustituye a ustedes, los Elegidos. En otras palabras, un "dummy", un doble.
+
+@1607 シンジ
+ja: え！？　じゃ、じゃあ、これさえあれば、ボクらが乗らなくてもエヴァが動かせるっていうことですか？
+es: ¡¿Eh?! E-entonces, ¿con esto los Evas pueden moverse aunque no los pilotemos nosotros?
+
+@1686 リツコ
+ja: そうよ。昨夜は参号機のシンクロテストと並行して、ダミープラグのテストも行われるはずだったの。だから、四号機と伍号機には、このダミープラグが入っていたわ
+es: Sí. Anoche, además de la prueba de sincronización de la Unidad 03, iba a hacerse la del Dummy Plug. Por eso las Unidades 04 y 05 lo llevaban puesto.
+
+@1831 アスカ
+ja: そのダミープラグとやらが、実は死徒だったなんてオチじゃないでしょうね？
+es: No me vas a salir con que ese tal Dummy Plug era en realidad el Ángel, ¿verdad?
+
+@1898 リツコ
+ja: 可能性は排除できないわね。だから、四号機と伍号機に使われたプラグは、運用を停止しているわ
+es: No se puede descartar. Por eso los Plugs que usaron las Unidades 04 y 05 están fuera de servicio.
+
+@2004 シンジ
+ja: 中の解析はできないんですか？
+es: ¿No se puede analizar lo que tienen dentro?
+
+@2074 リツコ
+ja: ……許してくれないでしょうね。ゼーレが
+es: ...No creo que lo permitan. Me refiero a SEELE.
+
+@2125 シンジ
+ja: ダミープラグを見せてもらえますか？
+es: ¿Me dejaría ver el Dummy Plug?
+
+@2174 リツコ
+ja: 今、ケイジに置いてあるわ
+es: Ahora está en la Jaula.

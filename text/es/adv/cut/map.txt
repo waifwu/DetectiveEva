@@ -1,0 +1,19 @@
+@65 ケンスケ
+ja: それと、キミは噂の転校生だろ？　この街に明るくないだろうから、地図を買ったほうがいいね
+es: Por cierto, tú eres el nuevo del que todos hablan, ¿no? No conocerás bien la ciudad, así que te conviene comprar un mapa.
+
+@150 シンジ
+ja: 地図……
+es: Un mapa...
+
+@184 ケンスケ
+ja: 捜査の必需品だぜ。本屋に行けば手に入るはずだよ
+es: Es indispensable para investigar. Deberías encontrarlo en la librería.
+
+@249 シンジ
+ja: うん。色々ありがとう！
+es: Sí. ¡Gracias por todo!
+
+@354 本屋の店員
+ja: 第３新東京市の地図？　ごめんなさい……あいにく売り切れてるの。明日には入荷すると思うけど
+es: ¿Un mapa de Tokio-3? Lo siento... Por desgracia, está agotado. Aunque creo que mañana nos llegan más.

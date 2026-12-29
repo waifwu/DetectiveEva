@@ -52,7 +52,7 @@ en: But we haven't given you back the sheet music for that piece yet...
 
 @1273 ヒカリ
 ja: ええ。でも、ミミ先生はコピーを持ってたから
-en: No. But Ms. Mimi had a copy.
+en: That's right. But Ms. Mimi had a copy.
 
 @1350 レイ
 ja: あの楽譜のコピーを？

@@ -1,0 +1,155 @@
+@258 ヒカリ
+ja: 碇君！
+es: ¡Ikari!
+
+@307 シンジ
+ja: あ……委員長
+es: Ah... Delegada.
+
+@395 ヒカリ
+ja: おはよう。昨日はどうもありがとう……
+es: Buenos días. Muchas gracias por lo de ayer...
+
+@459 シンジ
+ja: いや……キミは、大丈夫？
+es: No fue nada... ¿Y tú, estás bien?
+
+@518 ヒカリ
+ja: ちょっと夢見は悪かったけど、平気よ。あの……キョウコ先生のことで、何か私に手伝えることがあったら言ってね
+es: Tuve algunas pesadillas, pero estoy bien. Oye... si puedo ayudar en algo con lo de la profesora Kyoko, dímelo.
+
+@616 シンジ
+ja: うん。もしかしたら話を聞きに行くかもしれない。そのときはよろしく
+es: Sí. Quizá vaya a hacerte algunas preguntas. Si es así, cuento contigo.
+
+@679 ヒカリ
+ja: ええ。私にできることは、それくらいだから……
+es: Claro. Es lo único que puedo hacer...
+
+@826 トウジ
+ja: …………
+es: ...
+
+@1078 シンジ
+ja: （事件の真っ最中でも、しっかり授業は受けさせられるんだもんなぁ……気になって集中なんかできなかったよ）
+es: (Ni en pleno caso me libro de las clases... Estaba tan pendiente de eso que no pude concentrarme.)
+
+@1222 シンジ
+ja: ……よし、行こう
+es: ...Bien, vamos.
+
+@1308 トウジ
+ja: あー……ちょお～待ち、転校生
+es: Eh... Espera un momento, nuevo.
+
+@1370 シンジ
+ja: え……？
+es: ¿Eh...?
+
+@1486 トウジ
+ja: …………
+es: ...
+
+@1537 シンジ
+ja: あの……ナニ？
+es: Eh... ¿Qué?
+
+@1592 トウジ
+ja: おう……まぁその、なんや……アレやな
+es: Sí... Bueno, pues, a ver... Ya sabes, eso.
+
+@1658 シンジ
+ja: アレ？
+es: ¿Eso?
+
+@1709 トウジ
+ja: せやから、ほら、アレや
+es: Pues eso, lo que tú sabes, ¡eso!
+
+@1752 シンジ
+ja: どれ？
+es: ¿Qué cosa?
+
+@1803 トウジ
+ja: だーっ！　わざとかジブン！！　わざとやな！？
+es: ¡Aaah! ¡¿Lo haces a propósito?! ¡Lo haces a propósito, ¿verdad?!
+
+@1872 シンジ
+ja: は！？
+es: ¡¿Eh?!
+
+@1923 トウジ
+ja: もうええ！　帰る！！
+es: ¡Ya, olvídalo! ¡Me voy!
+
+@2047 シンジ
+ja: ……？？　今のは、一体……
+es: ...¿Eh? ¿Y eso qué fue...?
+
+@2093 ケンスケ
+ja: トウジは不器用だからね
+es: Es que Toji es muy torpe para estas cosas.
+
+@2193 シンジ
+ja: 不器用って……
+es: ¿Torpe...?
+
+@2233 ケンスケ
+ja: 聞いたよ、昨日のこと。委員長が大変だったらしいじゃないか
+es: Supe lo de ayer. Que la delegada la pasó muy mal.
+
+@2293 シンジ
+ja: あ……うん……
+es: Ah... Sí...
+
+@2333 ケンスケ
+ja: 妹さんのことでは、お前のことを殴ったりしたけどさ。委員長が今日無事に学校に来てるの見て、トウジのヤツも思うところがあったんじゃないかなぁ？
+es: Te pegó por lo de su hermana y todo eso. Pero al ver que hoy la delegada vino a la escuela sana y salva, creo que Toji también se quedó pensando.
+
+@2449 シンジ
+ja: …………
+es: ...
+
+@2502 ケンスケ
+ja: お礼のひとつも満足に言えない、とことん不器用なヤツだけどさ。悪いヤツじゃないんだ
+es: Es un torpe sin remedio, no sabe ni dar las gracias. Pero no es mala persona.
+
+@2589 シンジ
+ja: ……わかってるよ
+es: ...Ya lo sé.
+
+@2646 ケンスケ
+ja: そう？　ならいいや
+es: ¿Sí? Entonces está bien.
+
+@2713 シンジ
+ja: ……あの……
+es: ...Oye...
+
+@2788 レイ
+ja: 碇君。行くわよ
+es: Ikari. Vamos.
+
+@2827 シンジ
+ja: 綾波さん……わかった
+es: Ayanami... Está bien.
+
+@2888 ケンスケ
+ja: 頑張れよ、碇。手伝えることがあったら何でも言ってくれよな
+es: ¡Ánimo, Ikari! Si puedo ayudar en algo, lo que sea, dímelo.
+
+@2963 シンジ
+ja: ……ありがとう
+es: ...Gracias.
+
+@3124 シンジ
+ja: 監視カメラのデータがない以上、現場から何かをつかむしかないな
+es: Sin los datos de la cámara de seguridad, hay que sacar algo de la escena del crimen.
+
+@3185 レイ
+ja: そうね
+es: Sí.
+
+@3220 シンジ
+ja: ……少しでも気になることがあれば、そこから考えよう
+es: ...Si hay algo que nos llame la atención, por mínimo que sea, partamos de ahí.

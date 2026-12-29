@@ -1,0 +1,243 @@
+@510 通行人
+ja: おいおい、何だよあれ？　ボウリング場の広告？
+es: Oye, ¿qué es eso? ¿Un anuncio de la bolera?
+
+@550 通行人
+ja: 気合入ってるなぁ……
+es: Qué empeño le pusieron...
+
+@602 通行人
+ja: あれは何のイベントですか？
+es: ¿Para qué evento es eso?
+
+@657 通行人
+ja: あのピンにサイズ合わせたボールも見てみたいね……
+es: También me gustaría ver una bola del tamaño de esos bolos...
+
+@723 通行人
+ja: 新吉祥寺ボウルの宣伝？　あそこって人気あったっけ？
+es: ¿Publicidad de la Bolera Nuevo Kichijoji? ¿Ese lugar era popular?
+
+@790 通行人
+ja: なんだ、あの無性に倒したくなる造形は！
+es: ¡Pero qué forma tienen! ¡Dan unas ganas locas de derribarlos!
+
+@858
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@959 加持
+ja: シンジ君、鈴原君たちはボウリング場にいなかったのかい？
+es: Shinji, ¿Suzuhara y los otros no estaban en la bolera?
+
+@1033 シンジ
+ja: はい
+es: No.
+
+@1082 アスカ
+ja: ったく、どこいったのよ、あいつらは……
+es: Caray, ¿dónde se habrán metido esos...?
+
+@1147 加持
+ja: イライラしてると、解決できる事件も解決できないぞ
+es: Si te irritas, no resolverás ni los casos que tienen solución.
+
+@1218 アスカ
+ja: うっ……はい
+es: Ugh... Sí.
+
+@1246 加持
+ja: よし、いい子だ
+es: Muy bien, así me gusta.
+
+@1299 加持
+ja: シンジ君、アスカはまだこの街に不慣れだ。サポートしてやってくれ
+es: Shinji, Asuka todavía no conoce bien esta ciudad. Échale una mano.
+
+@1377 シンジ
+ja: はい、わかりました
+es: Sí, entendido.
+
+@1458 アスカ
+ja: シンジのサポートなんて必要ないわよ
+es: No necesito la ayuda de Shinji.
+
+@1521 レイ
+ja: じゃあ、私が
+es: Entonces, la mía.
+
+@1574 アスカ
+ja: もっといらない！
+es: ¡Esa menos todavía!
+
+@1682 加持
+ja: おいおい、もっと仲良くしたらどうなんだ？シンジ君も困ってるだろ？
+es: Vamos, vamos, ¿por qué no se llevan mejor? Ponen a Shinji en apuros.
+
+@1761 アスカ
+ja: だって～
+es: Es que...
+
+@1835 レイ
+ja: そりが合わない？
+es: ¿No congeniamos?
+
+@1890 アスカ
+ja: そう、それよ！
+es: ¡Eso, eso mismo!
+
+@1944 シンジ
+ja: なかなか馬が合ってるんじゃないかな？
+es: Yo creo que se entienden bastante bien.
+
+@2062 加持
+ja: チームワークも大切だぞ
+es: El trabajo en equipo también es importante.
+
+@2120 アスカ
+ja: は～い
+es: Está bieeen.
+
+@2235 アスカ
+ja: そうよ、そうよ！　中学生３人が見つからずに店外へ出るなんて不可能に等しいわ！
+es: ¡Eso, eso! ¡Es casi imposible que tres de secundaria salgan del local sin que nadie los vea!
+
+@2315 アスカ
+ja: ってことは、まだ店内にいるってことじゃない！　ファースト、あんたは気づかなかったの？
+es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
+
+@2398 レイ
+ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
+es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+
+@2477 アスカ
+ja: 言ってくれるじゃない……
+es: Mira nada más lo que dice...
+
+@2531 シンジ
+ja: まぁ、ヒントが出てきてよかったよ
+es: Bueno, menos mal que apareció una pista.
+
+@2643 シンジ
+ja: ３人がボウリング場の中にいたとすると、一体どこにいるんだろう？　僕らがあそこにいた時間を考えるとなさそうだし……
+es: Si los tres están dentro de la bolera, ¿dónde estarán? Con todo el tiempo que pasamos allí, no parece posible...
+
+@2740 レイ
+ja: 私たちを避ける理由もないわ
+es: Tampoco tienen motivo para evitarnos.
+
+@2795 アスカ
+ja: 面倒かけてくれるわ、まったく！
+es: ¡Cuántas molestias causan, caramba!
+
+@2894 アスカ
+ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
+es: Vamos a la bolera. ¡Si la Primera está en lo cierto, los tres no han salido de ahí!
+
+@3047 アスカ
+ja: ったく、何よこんな時に！
+es: ¡Rayos! ¡Justo en este momento!
+
+@3101 シンジ
+ja: 仕方ないよ。死徒はこっちの都合なんて考えてくれないんだからさ
+es: Qué se le va a hacer. A los Ángeles no les importa si nos viene bien o mal.
+
+@3173 アスカ
+ja: わかってるわよ、んなこと！
+es: ¡Eso ya lo sé!
+
+@3270 アスカ
+ja: こっちよ！
+es: ¡Por aquí!
+
+@3317 シンジ
+ja: アスカに任せよう
+es: Dejémoselo a Asuka.
+
+@3437 アスカ
+ja: こんな時にミサトもリツコも何やってんのよ！？
+es: ¡¿Qué están haciendo Misato y Ritsuko en un momento así?!
+
+@3501 シンジ
+ja: ミサトさんがいないのも気になるけど、リツコさんがいないってことにはびっくりだ
+es: Me preocupa que Misato no esté, pero lo que me sorprende es que no esté Ritsuko.
+
+@3580 レイ
+ja: 博士は休暇でも本部にいることが多いわ
+es: La doctora suele estar en el cuartel general hasta en sus días libres.
+
+@3640 アスカ
+ja: もうおばさんに足かかってるのに迷子になんてなってるんじゃないわよ！
+es: ¡Ya casi son unas señoras, y se andan perdiendo como niñas!
+
+@3715 シンジ
+ja: ２人の前で言ったら殺されてるよ、アスカ
+es: Si lo dijeras delante de ellas, te matarían, Asuka.
+
+@3818 アスカ
+ja: ミサトとリツコは後回しよ。まず、青葉さんたちに本部へ帰るように伝えましょう
+es: Misato y Ritsuko pueden esperar. Primero, avisemos a Aoba y los demás que vuelvan al cuartel general.
+
+@3896 レイ
+ja: 場所はボウリング場よ
+es: Están en la bolera.
+
+@3973
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4024
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4056
+ja: 会話
+es: Hablar
+
+@4205 シンジ
+ja: （みんなあの巨大なピンを見上げてる……まぁ見ない方がおかしいか……）
+es: (Todos miran hacia arriba, a esos bolos gigantes... Bueno, lo raro sería no mirar...)
+
+@4325 シンジ
+ja: （さて、通行人に話を聞いてみよう）
+es: (Bien, voy a preguntarle a la gente que pasa.)
+
+@4360 シンジ
+ja: （なるべく、たくさんの場所に回って聞きたいけど……）
+es: (Quisiera preguntar en la mayor cantidad de lugares posible...)
+
+@4425 シンジ
+ja: （そういえば、ボウリング場があるんだっけ？　そこにも行ってみよう）
+es: (Ahora que recuerdo, hay una bolera, ¿no? Vayamos también allí.)
+
+@4532
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@4611 シンジ
+ja: （あそこでブラブラしてるのは……加持さんだ）
+es: (El que anda dando vueltas por ahí... es Kaji.)
+
+@4722 シンジ
+ja: （巨大ボウリングピンは今も佇んでいる。死徒なのか、とも思ったけれど、ネルフシーバーの反応はない）
+es: (Los bolos gigantes siguen ahí plantados. Pensé que podían ser un Ángel, pero el transceptor de NERV no reacciona.)
+
+@4859 シンジ
+ja: （通りには多くの人がいる。こんなところで死徒が暴れたら、大変なことになるぞ……）
+es: (Hay mucha gente en la calle. Si un Ángel ataca en un lugar así, será una catástrofe...)
+
+@4988 シンジ
+ja: （街を歩く人たちは死徒の出現を知らない。騒ぎになる前に片付けられればいいけど……）
+es: (La gente de la calle no sabe que apareció un Ángel. Ojalá podamos acabar con él antes de que cunda el pánico...)
+
+@5090
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5141
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@5173
+ja: 調べる
+es: Examinar

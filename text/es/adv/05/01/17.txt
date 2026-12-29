@@ -1,0 +1,199 @@
+@415 シンジ
+ja: 委員長！？
+es: ¡¿Delegada?!
+
+@458 ヒカリ
+ja: あ……あ、あ……
+es: Ah... a-ah...
+
+@523 シンジ
+ja: 委員長、一体……
+es: Delegada, ¿qué...?
+
+@591 ヒカリ
+ja: いや……どうして……！？　いやあああ！！
+es: No... ¡¿Por qué...?! ¡Nooooo!
+
+@668 レイ
+ja: 碇君、中よ！
+es: ¡Ikari, adentro!
+
+@730 シンジ
+ja: ！！！
+es: ¡¡¡!!!
+
+@1229
+ja: （また死徒なのか……でも、一体どこに？）
+es: (Un Ángel otra vez... Pero ¿dónde estará?)
+
+@1340 シンジ
+ja: 昨日だけで２人も死んだのか……くそっ、絶対に見つけてやる
+es: Solo ayer murieron dos personas... Maldición, lo voy a encontrar cueste lo que cueste.
+
+@1411 レイ
+ja: 碇君、焦りは禁物よ。意気込むのもいいけど、まずは私達のやるべきことをやりましょう
+es: Ikari, no te precipites. Está bien tener ganas, pero primero hagamos lo que nos toca.
+
+@1493 シンジ
+ja: ……そうだね。よし、まずは昨日の２つの殺害現場に行こう
+es: ...Tienes razón. Bien, vamos primero a las dos escenas del crimen de ayer.
+
+@1626 シンジ
+ja: 綾波さん、急ごう！　また被害者が出る
+es: ¡Rápido, Ayanami! ¡Va a haber otra víctima!
+
+@1685 レイ
+ja: どうしてそうだとわかるの？
+es: ¿Por qué estás tan seguro?
+
+@1740 シンジ
+ja: 今回の死徒が現れたのは２度。そのどちらでも死者が出てしまっている
+es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
+
+@1814 シンジ
+ja: たぶん、この出現でも誰かを狙って現れたんだ！
+es: ¡Seguro que ahora también apareció porque viene por alguien!
+
+@1877 レイ
+ja: もしそうなら……
+es: Si es así...
+
+@1927 シンジ
+ja: ………………
+es: ...
+
+@2017 シンジ
+ja: 急ごう、綾波さん
+es: Démonos prisa, Ayanami.
+
+@2066 レイ
+ja: うん
+es: Sí.
+
+@2162 レイ
+ja: 現場検証に行きましょう
+es: Vamos a examinar la escena.
+
+@2213 シンジ
+ja: ２－Ａの教室だったね
+es: Era el aula 2-A, ¿no?
+
+@2312 シンジ
+ja: 綾波さん、悪いんだけど、委員長の様子を見に行っていいかな？
+es: Ayanami, perdona, pero ¿puedo ir a ver cómo está la delegada?
+
+@2380 レイ
+ja: 構わないわ
+es: Está bien.
+
+@2425 シンジ
+ja: ありがとう
+es: Gracias.
+
+@2518 レイ
+ja: 時間がないわ。早く現場を見て回りましょう
+es: No hay tiempo. Recorramos rápido las escenas.
+
+@2578 シンジ
+ja: うん、わかってるよ
+es: Sí, ya lo sé.
+
+@2629
+ja: 会話
+es: Hablar
+
+@2754
+ja: （死徒のいる気配は無いな。他の場所を調べてみよう）
+es: (No hay señales del Ángel por aquí. Voy a revisar otro lugar.)
+
+@2870 シンジ
+ja: （ここは昨日の殺害現場じゃないな。ここを調べるのは後回しだ）
+es: (Esta no es una de las escenas del crimen de ayer. Lo dejaré para después.)
+
+@2991 シンジ
+ja: はぁ、はぁ、はぁ……ここじゃない。どこだ、どこにいるんだ
+es: Uf, uf, uf... Aquí no es. ¿Dónde, dónde está?
+
+@3062 レイ
+ja: 碇君落ち着いて……焦って闇雲に探すのは効率が悪いわ
+es: Ikari, cálmate... Buscar a ciegas, con prisas, es poco eficiente.
+
+@3108 シンジ
+ja: わかってるさ、でも……、人がまた死ぬかもしれないんだ。落ち着いていられないよ、急がないと！
+es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay que darse prisa!
+
+@3242 シンジ
+ja: （今調べるべきは新たに出てしまった被害者だ）
+es: (Lo que debo investigar ahora es a la nueva víctima.)
+
+@3353 シンジ
+ja: （もう調べるようなものはないよ。現場検証も済んだし……）
+es: (Aquí ya no queda nada que revisar. Ya examinamos la escena...)
+
+@3472 シンジ
+ja: （こんな場所を調べている時間はないな。殺害現場をもう１度全部見てみよう）
+es: (No tengo tiempo para revisar un lugar así. Volveré a ver todas las escenas del crimen.)
+
+@3550
+ja: 調べる
+es: Examinar
+
+@3931 ケンスケ
+ja: あ、碇……ミミ先生が殺されたってホントかよ！
+es: Ah, Ikari... ¡¿Es verdad que mataron a la profesora Mimi?!
+
+@4012 シンジ
+ja: う、うん……
+es: S-sí...
+
+@4059 ケンスケ
+ja: なんでだよ！　死徒はどうして美人ばっかり狙うんだよ！！　この世から美人がいなくなっちゃうじゃないか～！
+es: ¡¿Por qué?! ¡¿Por qué los Ángeles solo van por las mujeres hermosas?! ¡El mundo se va a quedar sin bellezas!
+
+@4170 レイ
+ja: ……早く帰ったら？
+es: ...¿Por qué no te vas a casa?
+
+@4220 ケンスケ
+ja: 教室に荷物、置きっぱなしなんだよ。ミミ先生に追い出されちゃってさ。取りに戻ろうとしたら、封鎖されて入れないし！
+es: Es que dejé mis cosas en el aula. La profesora Mimi me echó y, cuando volví a buscarlas, ¡estaba clausurada y no pude entrar!
+
+@4337 シンジ
+ja: ……え？　追い出されたって、どういうこと？
+es: ...¿Eh? ¿Cómo que te echó?
+
+@4419 ケンスケ
+ja: ああ、オレ、教室にキーボード運ぶの手伝ったんだ。せっかくだから何か弾いてもらおうと思ったんだけど、これから委員長と女の子同士の秘密練習だから出てけって。ひどいよなぁ～あれが最後の逢瀬だなんて……
+es: Ah, es que la ayudé a cargar un teclado hasta el aula. Ya que estaba, quería que me tocara algo, pero me dijo que me fuera, que iba a tener un ensayo secreto entre chicas con la delegada. Qué cruel... Y pensar que ese fue nuestro último encuentro...
+
+@4576 レイ
+ja: それはいつごろ？
+es: ¿A qué hora fue?
+
+@4645 ケンスケ
+ja: えーっと、確か１６時の……１０分か１５分くらい？
+es: Eh... Creo que a las 16:10... ¿o a las 16:15, más o menos?
+
+@4730 シンジ
+ja: つまり……先生の死亡推定時刻は、１６時１０分から遺体が発見された１６時３０分の間ってことか
+es: Entonces... la hora estimada de la muerte está entre las 16:10 y las 16:30, cuando encontraron el cuerpo.
+
+@4814 レイ
+ja: ご協力感謝します
+es: Agradecemos tu colaboración.
+
+@4900 ケンスケ
+ja: はっ！
+es: ¡A sus órdenes!
+
+@4961 レイ
+ja: 行くわよ碇君
+es: Vámonos, Ikari.
+
+@5028 シンジ
+ja: あ、うん
+es: Ah, sí.
+
+@5115 ケンスケ
+ja: ハッ……おーい！　オレの荷物～っ！！
+es: Ah... ¡Eeeh! ¡Mis cosas!

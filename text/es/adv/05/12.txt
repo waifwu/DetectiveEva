@@ -1,0 +1,123 @@
+@388 シンジ
+ja: いよいよだ……
+es: Llegó la hora...
+
+@427 カヲル
+ja: キミの弾くチェロが聴けるなんて、思いがけない幸運だな
+es: Poder oírte tocar el chelo... Qué suerte inesperada.
+
+@540 シンジ
+ja: あまり、上手くないけど
+es: No toco muy bien.
+
+@598 カヲル
+ja: 音は人の心を写す鏡さ。キミの奏でる音楽は、どんな心を見せてくれるのか……楽しみにしているよ
+es: El sonido es el espejo del corazón humano. ¿Qué corazón nos mostrará la música que toques? Estoy deseando oírla.
+
+@796 青葉
+ja: 第壱中学校、封鎖完了
+es: Primera Escuela Secundaria, sellada.
+
+@884 日向
+ja: 同じく、作戦現場の防音準備完了しました
+es: Insonorización de la zona de operaciones, también lista.
+
+@952 ミサト
+ja: 零号機は？
+es: ¿La Unidad 00?
+
+@1023 リツコ
+ja: 間もなく搬送完了。対音波防御システムも搭載済みよ
+es: El traslado está por terminar. El sistema de defensa contra ondas sonoras ya está instalado.
+
+@1079 ミサト
+ja: 了解
+es: Entendido.
+
+@1175 ミサト
+ja: シンジ君、そろそろよ。準備に入って
+es: Shinji, ya casi es hora. Prepárate.
+
+@1224 シンジ
+ja: はい
+es: Sí.
+
+@1290 ミサト
+ja: レイ、準備はいい？
+es: Rei, ¿estás lista?
+
+@1330 レイ
+ja: 問題ありません
+es: No hay problema.
+
+@1369 ミサト
+ja: よろしく頼むわね
+es: Contamos contigo.
+
+@1408 レイ
+ja: 了解
+es: Entendido.
+
+@1465 ミサト
+ja: 頑張ってね……２人とも……
+es: Ánimo... a los dos...
+
+@1752 シンジ
+ja: ……行きます
+es: ...Empiezo.
+
+@1790 レイ
+ja: …………
+es: ...
+
+@2023 ミサト
+ja: そろそろだわ
+es: Ya falta poco.
+
+@2099 青葉
+ja: パターン青！　学校全域に死徒の反応出ています
+es: ¡Patrón azul! Hay señal del Ángel en toda la escuela.
+
+@2197 リツコ
+ja: センサーを音楽室に集中させて
+es: Concentra los sensores en el aula de música.
+
+@2277 マヤ
+ja: 了解
+es: Entendido.
+
+@2447 シンジ
+ja: （まだか……どこで現れるんだ……）
+es: (¿Todavía no...? ¿Dónde va a aparecer...?)
+
+@2629 マヤ
+ja: 音楽室内部に、異常な高エネルギー反応を確認！　急速に上昇を続けています！
+es: ¡Reacción de energía anormalmente alta dentro del aula de música! ¡Sigue subiendo a toda velocidad!
+
+@2714 リツコ
+ja: これだわ
+es: Es esto.
+
+@2767 ミサト
+ja: レイ、来るわよ！
+es: ¡Rei, ahí viene!
+
+@2844 カヲル
+ja: 嘆きと悲しみ……そして、その中でかすかに光る希望。キミの旋律は、確かに届いたようだ
+es: Lamento y tristeza... y, en medio de ellos, una esperanza que brilla débilmente. Parece que tu melodía llegó a su destino.
+
+@2979 カヲル
+ja: シンジ君。キミはまさに人類の希望……そして、ボクの希望を賭けるに足る存在なのかも知れない
+es: Shinji. Tú eres de veras la esperanza de la humanidad... y quizá también alguien digno de que apueste en él mi propia esperanza.
+
+@3216 レイ
+ja: ……来た
+es: ...Ahí está.
+
+@3385 日向
+ja: 死徒、出現！
+es: ¡Apareció el Ángel!
+
+@3440 ミサト
+ja: レイ！！
+es: ¡¡Rei!!

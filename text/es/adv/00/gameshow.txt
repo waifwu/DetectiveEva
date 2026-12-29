@@ -1,0 +1,51 @@
+@109 レイ
+ja: 体験版“名探偵エヴァンゲリオン”をプレイしていただき、誠にありがとうございます
+es: Muchas gracias por jugar la versión de prueba de "Detective Evangelion".
+
+@163 レイ
+ja: ゲームショウ体験版はここまでとなります
+es: La versión de prueba para la feria termina aquí.
+
+@241 アスカ
+ja: ちょっと！　何勝手に進めてるのよ！　私が全然出てないじゃない！
+es: ¡Oye! ¡¿Quién te dio permiso para seguir sola?! ¡Yo casi ni aparezco!
+
+@309 レイ
+ja: ……そう？
+es: ...¿Ah, no?
+
+@331 アスカ
+ja: 優等生のくせに、私より目立とうったってそうはいかないわよ！
+es: ¡Por muy alumna modelo que seas, no voy a dejar que llames más la atención que yo!
+
+@397 レイ
+ja: でも……出てないのは事実だから
+es: Pero... es un hecho que no apareces.
+
+@450 アスカ
+ja: ムッキー！　あんたマジむかつくわ！
+es: ¡Grrr! ¡De verdad que me sacas de quicio!
+
+@504 レイ
+ja: それでは、続きは製品版でお楽しみ下さい。本日は誠にありがとうございました
+es: Disfruten de la continuación en la versión completa. Muchas gracias por su visita.
+
+@600 アスカ
+ja: ちょ、ちょっと……人の話を聞きなさいよ！
+es: ¡O-oye...! ¡Escucha a la gente cuando te habla!
+
+@658 アスカ
+ja: ……あ
+es: ...Ah.
+
+@699 アスカ
+ja: ……コホン
+es: ...Ejem.
+
+@742 アスカ
+ja: とゆうわけで、製品版での私の活躍をお楽しみにね！
+es: ¡Así que no se pierdan mi gran actuación en la versión completa!
+
+@815 アスカ
+ja: ファースト！　こら！　待てっていってるでしょ！
+es: ¡Primera! ¡Oye! ¡Te estoy diciendo que esperes!

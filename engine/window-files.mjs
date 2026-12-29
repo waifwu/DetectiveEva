@@ -3,7 +3,7 @@
 
 import { ROOT_BONE, readUvAnimations } from '../formats/animation.mjs';
 import { notesOf } from '../formats/model.mjs';
-import { isEnglish, language } from './translation.mjs';
+import { isTranslated } from './translation.mjs';
 
 /** Text areas are the nodes 300, 301 ... (0x34b620) */
 export const FIRST_TEXT = 300;
@@ -29,13 +29,13 @@ const WITHOUT_CURVES = [5, 20, 33, 46];
 const TEXT_BLOCKS = [25, 41, 60];
 const NARROW = { window: 35, areas: 14, squeeze: 0.7 }; // the names of the tunes, not the page number (0x35ae60)
 
-/** How wide a line of a window can be in English, in pixels. Japanese ones always fit. The lists 39, 40, 42 and 59 grow up to it. */
+/** How wide a line of a window can be in Latin letters, in pixels. Japanese ones always fit. The lists 39, 40, 42 and 59 grow up to it. */
 const ROOMS = {
   8: 570, 11: 180, 16: 500, 18: 450, 24: 330, 25: 440, 29: 500, 34: 440, 35: 220, 36: 460, 37: 172, 38: 300, 39: 504, 40: 552, 41: 480,
   42: 552, 44: 330, 54: 320, 59: 540, 60: 480,
 };
 
-/** How far apart the rows of a text are in English, by window: its letters reach below their line, and would touch the next. */
+/** How far apart the rows of a text are in Latin letters, by window: these reach below their line, and would touch the next. */
 const LATIN_LINES = { 10: 32, 13: 29, 25: 26, 30: 32, 36: 32 };
 
 /** All files of a window: `{ model, clips, ready, missing }`. They start to load with this. */
@@ -65,7 +65,7 @@ function readArea(id, notes, n) {
   const number = (name, usual) => (Number.isFinite(parseFloat(notes[name])) ? parseFloat(notes[name]) : usual);
   const size = number('fontsize', TEXT_SIZE);
   const usual = number('linespace', size);
-  const line = isEnglish() ? Math.max(usual, LATIN_LINES[n] ?? 0) : usual;
+  const line = isTranslated() ? Math.max(usual, LATIN_LINES[n] ?? 0) : usual;
   const block = TEXT_BLOCKS.includes(n);
   return {
     ...plainArea(),
@@ -76,18 +76,19 @@ function readArea(id, notes, n) {
     align: number('fontcenter', 0) ? 'center' : number('fontright', 0) ? 'right' : 'left',
     block,
     squeeze: n === NARROW.window && id < FIRST_TEXT + NARROW.areas ? NARROW.squeeze : 1,
-    room: isEnglish() ? ROOMS[n] ?? Infinity : Infinity,
+    room: isTranslated() ? ROOMS[n] ?? Infinity : Infinity,
     color: ['r', 'g', 'b'].map((part) => number(`fontcolor_${part}`, 1)),
     alpha: number('fontcolor_a', 1),
   };
 }
 
-/** By language, for the lines have other places, and by model, for many windows can share one file. */
-const layouts = { en: new WeakMap(), ja: new WeakMap() };
+/** By the kind of letters, for the lines have other places, and by model, for many windows can share one file. */
+const layouts = { translated: new WeakMap(), ja: new WeakMap() };
+const ourLayouts = () => layouts[isTranslated() ? 'translated' : 'ja'];
 
 /** What a window needs from its model: nodes in the file's order, meshes and text areas. */
 export function layoutOf(model, n) {
-  const known = layouts[language()].get(model);
+  const known = ourLayouts().get(model);
   if (known) return known;
   const [{ frames, bones, geometries, atomics }] = model.clumps;
   const shifts = new Map((model.uvAnimations ? readUvAnimations(model.uvAnimations) : []).map((one) => [one.name, one]));
@@ -118,7 +119,7 @@ export function layoutOf(model, n) {
     areas: frames.flatMap(({ bone, userData }, i) => (
       bone >= FIRST_TEXT && bone < ROOT_BONE && !withMesh.has(i) ? [readArea(bone, notesOf(userData), n)] : [])),
   };
-  layouts[language()].set(model, layout);
+  ourLayouts().set(model, layout);
   return layout;
 }
 

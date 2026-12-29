@@ -29,9 +29,9 @@
   <script type="module">
 // Every window of the fights, with the real files and a fight that only pretends. `?show=pause` picks one, `&bare` leaves
 // out the links, `&still` waits for `look.step(steps)`, `&calm` is for reduced motion, `&device=touch`, `gamepad` or `xbox` for
-// its words, and `&en` for English. `look.fight` is the fight.
+// its words, and `&en` or `&es` for English or Spanish. `look.fight` is the fight.
 import { Assets } from '/engine/assets.mjs';
-import { useEnglish } from '/engine/translation.mjs';
+import { useTexts } from '/engine/translation.mjs';
 import { fakeFight } from '/test/fake-fight.mjs';
 import { el } from '/web/dom.mjs';
 import { WindowView } from '/web/three/window-view.mjs';
@@ -40,7 +40,8 @@ import { Hotspots } from '/web/windows/hotspots.mjs';
 import { FightHud } from '/web/windows/hud/fight-hud.mjs';
 
 const query = new URLSearchParams(location.search);
-if (query.has('en')) useEnglish(await (await fetch('/english.json')).json());
+if (query.has('en')) useTexts(await (await fetch('/english.json')).json());
+if (query.has('es')) useTexts(await (await fetch('/spanish.json')).json());
 const gloss = document.querySelector('#gloss');
 
 const TUTORIAL = ['□ボタンでパンチ　×ボタンでキック　○ボタンで防御', '防御中に左スティックで入力方向に回避を行います'];

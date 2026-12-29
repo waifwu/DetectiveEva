@@ -1,0 +1,115 @@
+@1478 [subtitle]
+ja: よりによって、こんな時に……まいったわね
+es: Tenía que ser justo ahora... Qué problema.
+
+@2870 [subtitle]
+ja: 通じないや……やっぱり、来るんじゃなかった
+es: No hay línea... Sabía que no debía venir.
+
+@3342 [subtitle]
+ja: はぁ……
+es: Uff...
+
+@3549 [subtitle]
+ja: 避難って、どこに行けばいいんだよ……？
+es: ¿Refugiarme? ¿Y adónde se supone que vaya...?
+
+@3783 [subtitle]
+ja: 止まれ、止まらんと撃つぞ！
+es: ¡Alto! ¡Alto o disparo!
+
+@4090 [subtitle]
+ja: ん？
+es: ¿Eh?
+
+@4435 [subtitle]
+ja: ……近くだ！？
+es: ...¡Fue aquí cerca!
+
+@5251 [subtitle]
+ja: 犯人追跡中の警官隊全滅！
+es: ¡El escuadrón que perseguía al criminal fue aniquilado!
+
+@5323 [subtitle]
+ja: 現場の映像、出ます！
+es: ¡Imagen del lugar, en pantalla!
+
+@5936 [subtitle]
+ja: ……なんてこと……
+es: ...No puede ser...
+
+@6234 [subtitle]
+ja: マギが謎の信号を補足！
+es: ¡Los MAGI captaron una señal desconocida!
+
+@6430 [subtitle]
+ja: 謎の信号？
+es: ¿Una señal desconocida?
+
+@6516 [subtitle]
+ja: 初めて見る波形です……
+es: Nunca había visto esta onda...
+
+@6624 [subtitle]
+ja: 分析パターン青！！
+es: Análisis: ¡patrón azul!
+
+@6792 [subtitle]
+ja: まさか……！？
+es: ¡¿Acaso es...?!
+
+@7245 [subtitle]
+ja: ……１５年ぶりだな
+es: ...El primero en 15 años.
+
+@7339 [subtitle]
+ja: ああ、間違いない
+es: Sí, no hay duda.
+
+@7467 [subtitle]
+ja: 死徒だ
+es: Es un Ángel.
+
+@8650 [subtitle]
+ja: これは……！
+es: ¡¿Qué es esto...?!
+
+@13922 [subtitle]
+ja: 血を……吸ってる？
+es: ¿Le está... chupando la sangre?
+
+@14419 [subtitle]
+ja: 逃げて……！
+es: ¡Huye...!
+
+@14678 [subtitle]
+ja: ……え？……で、でも……！
+es: ...¿Eh? ...¡P-pero...!
+
+@15497 [subtitle]
+ja: この子！
+es: ¡Ese chico...!
+
+@15826 [subtitle]
+ja: …………
+es: ...
+
+@16006 [subtitle]
+ja: 葛城一尉に連絡を取って！
+es: ¡Comuníquenme con la capitana Katsuragi!
+
+@16107 [subtitle]
+ja: つながりません！
+es: ¡No hay conexión!
+
+@16199 [subtitle]
+ja: 何やってるのよ、ミサト……
+es: ¿Qué estás haciendo, Misato...?
+
+@16791 [subtitle]
+ja: や、やめ……
+es: ¡B-basta...!
+
+@16945 [subtitle]
+ja: やめろよっ！
+es: ¡Ya basta!

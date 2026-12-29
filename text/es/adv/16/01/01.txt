@@ -1,0 +1,199 @@
+@294
+ja: 会話
+es: Hablar
+
+@718 シンジ
+ja: リツコさん！
+es: ¡Ritsuko!
+
+@864 シンジ
+ja: リツコさん……やっぱりリツコさんが犯人なんですね
+es: Ritsuko... Así que la culpable sí era usted.
+
+@920 リツコ
+ja: そうよ……でも、よくわかったわね……
+es: Así es... Pero me sorprende que lo descubrieras...
+
+@990 シンジ
+ja: リツコさん、どうして……
+es: Ritsuko, ¿por qué...?
+
+@1034 リツコ
+ja: あなたが法廷で言った通りよ。私は、碇司令に復讐したかった。あの人は、自分の目的のために赤木ナオコ、赤木リツコ、２人の女を利用した。利用されてるだけだってことは、わかってた……それでも、私たち親子は……あの人を愛さずにはいられなかった……
+es: Es como dijiste en el tribunal. Quería vengarme del comandante Ikari. Por su objetivo utilizó a dos mujeres: Naoko Akagi y Ritsuko Akagi. Sabía que solo nos utilizaba... Y aun así, ni mi madre ni yo... pudimos dejar de amarlo...
+
+@1226 レイ
+ja: ……それなら殺すことはなかったはずよ
+es: ...Entonces no hacía falta matarlo.
+
+@1276 リツコ
+ja: ……何も知らなければ、あるいはそうだったかもしれない
+es: ...Quizá habría sido así, si no hubiera sabido nada.
+
+@1353 アスカ
+ja: 何も知らなければ？
+es: ¿Si no hubieras sabido qué?
+
+@1394 リツコ
+ja: とある実験の最中、誤って私と碇司令の心の壁が崩れてしまったことがあったの。その時、私には碇司令の心がすべて見えてしまった……あの人の心の中には、私たち親子の居場所も、レイ、あなたの居場所さえもどこにもなかった……
+es: Una vez, durante un experimento, se derrumbó por error el muro entre el corazón del comandante Ikari y el mío. Entonces vi todo lo que había en el suyo... Allí no había lugar para mi madre ni para mí. Ni siquiera para ti, Rei...
+
+@1532 レイ
+ja: …………
+es: ...
+
+@1643 リツコ
+ja: あの人の中にあったのは……フフフ……
+es: Lo que había dentro de él era... Je, je, je...
+
+@1742 シンジ
+ja: リツコさん！
+es: ¡Ritsuko!
+
+@1780 リツコ
+ja: だから、私は悪魔に魂を売った……あの人を殺し、すべてを葛城博士になすりつけ、そして、あの人の求めていた人類補完計画を無にしてやろうと考えた
+es: Por eso le vendí el alma al diablo... Decidí matarlo, echarle toda la culpa al doctor Katsuragi y reducir a la nada el Proyecto de Complementación Humana que él tanto deseaba.
+
+@1905 アスカ
+ja: 加持さんを殺したのは、あなたなの！？
+es: ¡¿Tú mataste a Kaji?!
+
+@1955 リツコ
+ja: ええ……加持君はとてもカンのいい人だったから……私の計画に気づいてしまったの。どうしようか迷ったけど、加持君には協力してもらうことにしたの……
+es: Sí... Kaji siempre tuvo muy buen olfato... Descubrió mi plan. Dudé sobre qué hacer, pero al final decidí que me ayudara...
+
+@2058 アスカ
+ja: 協力……？
+es: ¿Que te ayudara...?
+
+@2095 シンジ
+ja: 加持さんを殺したのは、父さんを追い込むためですね……？
+es: Mató a Kaji para acorralar a mi padre, ¿verdad...?
+
+@2177 レイ
+ja: 碇司令を追い込むため……？
+es: ¿Para acorralar al comandante Ikari...?
+
+@2222 リツコ
+ja: ……わかってたの、シンジ君……
+es: ...Así que lo sabías, Shinji...
+
+@2269 シンジ
+ja: セカンドインパクトのことを調べた時、あまりにもボクたちに都合の良い情報だけが見つかるのは変だと思ったんです
+es: Cuando investigamos el Segundo Impacto, solo encontramos información que nos convenía demasiado. Me pareció extraño.
+
+@2354 リツコ
+ja: さすがね……
+es: Tan agudo como siempre...
+
+@2392 シンジ
+ja: 加持さんを殺し、すべての状況証拠が父さんが犯人であると仕向け、ゼーレの法廷に立たせ、何をさせたかったんですか！？
+es: Mató a Kaji, hizo que todas las pruebas circunstanciales señalaran a mi padre y lo llevó ante el tribunal de SEELE. ¡¿Qué quería que hiciera allí?!
+
+@2480 リツコ
+ja: あれは、私の最後の賭けだったの……
+es: Esa fue mi última apuesta...
+
+@2529 シンジ
+ja: 賭け……？
+es: ¿Su apuesta...?
+
+@2566 リツコ
+ja: あの人の心の中に、私がいないことはわかってた。それでも、みんなの前で、一言でもいい、ウソでもいいから……あの人が言ってくれたら……私は計画を捨てるつもりだった……でも、あの人は……
+es: Sabía que yo no estaba en su corazón. Pero si, delante de todos, me hubiera dicho una sola palabra, aunque fuera mentira... pensaba abandonar el plan... Y sin embargo, él...
+
+@2688 シンジ
+ja: …………
+es: ...
+
+@2724 リツコ
+ja: こんな風にも考えたことがあるわ……サードインパクトが起こってしまえばいい。そうすれば、私もあの人も生命のスープとなって、身も心もひとつになれるって……
+es: Hubo momentos en que hasta deseé que ocurriera el Tercer Impacto... Así, él y yo nos disolveríamos en la sopa de la vida y seríamos uno solo, en cuerpo y alma...
+
+@2831 アスカ
+ja: リツコ……
+es: Ritsuko...
+
+@2868 リツコ
+ja: ふふっ……女ってバカね……
+es: Je... Qué tontas somos las mujeres...
+
+@2967 シンジ
+ja: リツコさん！　やめてください！　ミサトさんは、ミサトさんはリツコさんを殺さないでって……
+es: ¡Ritsuko! ¡No lo haga! Misato... Misato me pidió que no la matara...
+
+@3043 リツコ
+ja: ……あなたたちはそれでガマンできるの……？
+es: ...¿Y ustedes podrían soportar eso...?
+
+@3080 ３人
+ja: …………
+es: ...
+
+@3138 リツコ
+ja: ごめんなさいね、アスカ……あなたの大好きな加持君を殺しちゃって……
+es: Perdóname, Asuka... por haber matado a Kaji, a quien tanto querías...
+
+@3203 リツコ
+ja: ごめんなさいね、レイ……碇司令を殺しちゃって
+es: Perdóname, Rei... por haber matado al comandante Ikari.
+
+@3257 リツコ
+ja: ごめんなさいね、シンジ君……
+es: Perdóname, Shinji...
+
+@3303 シンジ
+ja: リツコさん……
+es: Ritsuko...
+
+@3342 リツコ
+ja: あなたの大好きなお父さんを奪って……
+es: Por haberte quitado a tu querido padre...
+
+@3392 リツコ
+ja: ミサトに伝えて……バカねって……
+es: Dile a Misato... que es una tonta...
+
+@3440 シンジ
+ja: えっ……？
+es: ¿Eh...?
+
+@3477 リツコ
+ja: それから、ごめんなさいって……
+es: Y también... que me perdone...
+
+@3655 シンジ
+ja: リツコさん！！
+es: ¡¡Ritsuko!!
+
+@3849 シンジ
+ja: リツコさん……どうして、どうしてこんなことに……
+es: Ritsuko... ¿Por qué? ¿Por qué terminó todo así...?
+
+@3926 レイ
+ja: 碇君、赤木博士の最後の言葉、気になる……
+es: Ikari, las últimas palabras de la doctora Akagi me inquietan...
+
+@3978 アスカ
+ja: 私もよ。バカね……ごめんなさいって……どういう意味かしら？
+es: A mí también. "Que es una tonta"... "Que me perdone"... ¿Qué habrá querido decir?
+
+@4039 シンジ
+ja: ……まさか……
+es: ...No puede ser...
+
+@4077 レイ
+ja: どうしたの？
+es: ¿Qué pasa?
+
+@4115 シンジ
+ja: あなたの大好きなお父さんを奪って……が、ボクにじゃなくて、ミサトさんに対して言ったことだとしたら？
+es: "Por haberte quitado a tu querido padre..." ¿Y si no me lo decía a mí, sino a Misato?
+
+@4196 アスカ
+ja: えっ？　何よ、何が起きるって言うのよ！？
+es: ¿Eh? ¡¿Qué?! ¡¿Qué es lo que va a pasar?!
+
+@4248 シンジ
+ja: ミサトさんのところに急ごう！
+es: ¡Rápido, vamos a buscar a Misato!

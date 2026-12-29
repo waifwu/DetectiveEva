@@ -1,0 +1,23 @@
+@50 ミサト
+ja: 死徒から身を守るための個人武装よ。気休め程度の効果しかないかもしれないけど、通常兵器よりははるかにまし
+es: Es un arma personal, para protegerte de los Ángeles. Quizá solo sirva para darte algo de tranquilidad, pero es mucho mejor que un arma convencional.
+
+@159 シンジ
+ja: いきなり渡されても……
+es: Pero así, de repente...
+
+@195 ミサト
+ja: 言ったでしょ？　気休めだって。お守り代わりに持ってなさい
+es: Ya te lo dije, ¿no? Es para tu tranquilidad. Llévala como amuleto.
+
+@248 シンジ
+ja: はぁ……
+es: Ah... bueno...
+
+@277 ミサト
+ja: あなたの本当の武器はこんなものじゃないわ。本当の武器はその灰色の脳細胞！　それをフルに使って、危険を回避するのよ
+es: Tu verdadera arma no es esta. ¡Tu verdadera arma son esas pequeñas células grises! Úsalas al máximo para evitar el peligro.
+
+@358 シンジ
+ja: わ、わかりました……
+es: E-entendido...

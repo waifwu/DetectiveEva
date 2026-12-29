@@ -5,7 +5,7 @@ import {
   LinearMipmapLinearFilter, Matrix4, MirroredRepeatWrapping, NearestFilter, NoColorSpace, RGBAFormat,
   RepeatWrapping, Sphere, Texture, Vector3,
 } from '../vendor/three/three.module.js';
-import { englishPicture } from '../../engine/translation.mjs';
+import { translatedPicture } from '../../engine/translation.mjs';
 import { readUvAnimations } from '../../formats/animation.mjs';
 import { notesOf } from '../../formats/model.mjs';
 import { readPicture } from '../disc.mjs';
@@ -277,7 +277,7 @@ export class ModelKit {
 
   /** A sign can occur in several models. Its name and UVs are the same in each. */
   #texture(one) {
-    const address = englishPicture(`3d/${one.name}`);
+    const address = translatedPicture(`3d/${one.name}`);
     if (!address) return textureOf(one);
 
     // Keep the texture object the materials refer to. The signs have finer lettering

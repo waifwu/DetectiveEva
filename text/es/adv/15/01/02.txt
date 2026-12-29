@@ -1,0 +1,223 @@
+@151 シンジ
+ja: ……ここが現場か
+es: ...Así que esta es la escena del crimen.
+
+@214 レイ
+ja: 碇君、大丈夫？
+es: Ikari, ¿estás bien?
+
+@271 シンジ
+ja: うん。捜査を始めるよ
+es: Sí. Voy a empezar la investigación.
+
+@337 アスカ
+ja: シンジ……
+es: Shinji...
+
+@722 アスカ
+ja: シンジ、何か見つかった？　私に出来ることがあったら、何でも……
+es: Shinji, ¿encontraste algo? Si puedo ayudarte, lo que sea...
+
+@772 シンジ
+ja: 別に大丈夫だよ。僕だけで十分
+es: No hace falta. Me basto yo solo.
+
+@829 アスカ
+ja: あ、あんたね……
+es: O-oye, tú...
+
+@879 レイ
+ja: 今は、碇君に任せましょう
+es: Por ahora, dejémoselo a Ikari.
+
+@1028 マヤ
+ja: ＭＡＧＩのデータベースが必要になったら言ってね
+es: Si necesitas la base de datos de los MAGI, avísame.
+
+@1070 シンジ
+ja: ありがとうございます。でも、すぐに片付くと思いますから……
+es: Muchas gracias. Pero creo que terminaré enseguida...
+
+@1141 マヤ
+ja: シンジ君……いえ、何でもないわ。頑張ってね
+es: Shinji... No, no es nada. Ánimo.
+
+@1280 シンジ
+ja: （鑑識の人はまだいない）
+es: (Todavía no hay nadie de Criminalística.)
+
+@1310 シンジ
+ja: （ボクの調査の邪魔にならないようにしてくれたのだろうか？）
+es: (¿Será que no quieren estorbar mi investigación?)
+
+@1480 マヤ
+ja: 部屋全体に化学調査が入るわ。これで、また色々とわかると思う
+es: Van a hacer un análisis químico de toda la sala. Con eso sabremos muchas más cosas.
+
+@1527 シンジ
+ja: そうですか。お願いします
+es: Ya veo. Se lo encargo.
+
+@1579 マヤ
+ja: レイから連絡が行ったと思うけど、病院で司令と面会できるわ……
+es: Supongo que Rei ya te avisó, pero puedes ver al comandante en el hospital...
+
+@1627 シンジ
+ja: わかってます……
+es: Ya lo sé...
+
+@1748 シンジ
+ja: （鑑識官が大勢いるが、顔見知りはいない）
+es: (Hay muchos peritos de Criminalística, pero ninguno conocido.)
+
+@1823
+ja: 会話
+es: Hablar
+
+@2033 シンジ
+ja: （ガレキが散乱して、廃墟のような有様だ）
+es: (Hay escombros por todas partes. Esto parece una ruina.)
+
+@2170 シンジ
+ja: （鑑識官が何人か作業している）
+es: (Algunos peritos de Criminalística están trabajando.)
+
+@2203 シンジ
+ja: （これから、もっと増えるだろう）
+es: (Seguramente vendrán más.)
+
+@2336 シンジ
+ja: （さっきより大勢の鑑識官が作業している）
+es: (Hay más peritos trabajando que antes.)
+
+@2374 シンジ
+ja: （僕が歩き回ったら邪魔になるだろう……）
+es: (Si ando dando vueltas, solo voy a estorbar...)
+
+@2436
+ja: 調べる
+es: Examinar
+
+@2887 リツコ
+ja: 碇司令の死因は……圧死よ。かなり巨大で重く平たいものに、まんべんなく押さえつけられて……
+es: El comandante Ikari murió... aplastado. Algo enorme, pesado y plano le oprimió todo el cuerpo por igual...
+
+@2989 シンジ
+ja: …………
+es: ...
+
+@3052 リツコ
+ja: 身体に刺さっている鉄骨や、体表のコンクリート片は、崩れた壁や天井のものよ……壁を壊し、碇司令を……被害者を襲ったのではなく、建物ごと押し潰したと考えられるわ
+es: La viga clavada en el cuerpo y los trozos de concreto en la piel son de la pared y el techo derrumbados... No rompieron la pared para atacar al comandante Ikari... a la víctima. Creemos que lo aplastaron junto con el edificio.
+
+@3188 シンジ
+ja: …………
+es: ...
+
+@3251 リツコ
+ja: 現場の様子を外から見れば、よく分かると思うわ。必要なら監視モニターで見てみて
+es: Si miras la escena desde fuera, lo entenderás bien. Si te hace falta, usa el monitor de vigilancia.
+
+@3347 シンジ
+ja: …………
+es: ...
+
+@3478 シンジ
+ja: （もう、声も聞けないのか）
+es: (Ya ni siquiera podré oír su voz...)
+
+@3509 シンジ
+ja: （あんなに嫌いだった声だけど、今はそれでも……）
+es: (Odiaba tanto esa voz, pero ahora, aun así...)
+
+@3574 リツコ
+ja: シンジ君？　大丈夫？
+es: ¿Shinji? ¿Estás bien?
+
+@3602 シンジ
+ja: ……はい
+es: ...Sí.
+
+@3756 シンジ
+ja: ……丸みのあるもの……
+es: ...Algo redondeado...
+
+@3862 シンジ
+ja: 例えば建造物破壊用の鉄球
+es: Por ejemplo, una bola de demolición.
+
+@3892 シンジ
+ja: 地下に持ち込むことが出来れば使用が可能だが、そこまでネルフの眼は悪くない
+es: Podría usarse si lograran meterla bajo tierra, pero NERV no es tan ciega.
+
+@3946 シンジ
+ja: これは消える
+es: Descartado.
+
+@3970 シンジ
+ja: 球状の死徒の襲来か
+es: ¿El ataque de un Ángel esférico?
+
+@3997 シンジ
+ja: いや、昨夜には死徒が出た記録がない
+es: No, no hay registro de que anoche apareciera un Ángel.
+
+@4032 シンジ
+ja: これも消える
+es: Descartado también.
+
+@4102 アスカ
+ja: し、シンジ……？
+es: ¿Sh-Shinji...?
+
+@4128 シンジ
+ja: ＭＡＧＩの故障……いや、その可能性も極めて……
+es: Una falla de los MAGI... No, esa posibilidad también es sumamente...
+
+@4349 シンジ
+ja: この壊れ方……たぶん……
+es: Esta forma de romperse... Quizá...
+
+@7129 シンジ
+ja: …………
+es: ...
+
+@7211 シンジ
+ja: 殺害方法がわかりました
+es: Ya sé cómo lo mataron.
+
+@7255 一同
+ja: ええっ？
+es: ¡¿Qué?!
+
+@7343 シンジ
+ja: 犯人は、この建物の外からやってきた。そして、丸くて平たくて重いものを押し付け、被害者を圧殺しました……
+es: El culpable vino de fuera de este edificio. Presionó contra él algo redondo, plano y pesado, y aplastó a la víctima hasta matarla...
+
+@7472 アスカ
+ja: なんなの、それは？
+es: ¿Y qué es eso?
+
+@7558 シンジ
+ja: オシリだよ
+es: Un trasero.
+
+@7596 一同
+ja: オシリ！？
+es: ¡¿Un trasero?!
+
+@7635 シンジ
+ja: 監視モニターを見てください
+es: Miren el monitor de vigilancia, por favor.
+
+@7764 シンジ
+ja: 建物の壊れた形は、オシリの形としか考えようがありません
+es: El edificio se rompió con la forma de un trasero. No se me ocurre otra explicación.
+
+@7849 マヤ
+ja: でも、こんな巨大なオシリって……
+es: Pero un trasero tan enorme...
+
+@7899 シンジ
+ja: エヴァです。今から、それを確かめて来ます
+es: Es de un Eva. Voy a comprobarlo ahora mismo.

@@ -1,0 +1,179 @@
+@105 シンジ
+ja: （いたっ、ミサトさんと葛城博士だ）
+es: (¡Ahí están! Misato y el doctor Katsuragi.)
+
+@204 シンジ
+ja: ミサトさん、葛城博士！　無事でよかった……
+es: ¡Misato, doctor Katsuragi! Qué bueno que están bien...
+
+@304 ミサト
+ja: シンジ君、リツコは……？
+es: Shinji, ¿y Ritsuko...?
+
+@368 アスカ
+ja: 死んだわ……自分の銃で……
+es: Murió... Con su propia pistola...
+
+@433 ミサト
+ja: ……そう……それで、どうしたの、３人ともあたしに用があったみたいだけど？
+es: ...Ya veo... ¿Y qué pasa? Parece que los tres me buscaban para algo.
+
+@519 レイ
+ja: 赤木博士が死ぬ間際、気になることを言ったから……
+es: Antes de morir, la doctora Akagi dijo algo que nos inquieta...
+
+@594 ミサト
+ja: 気になること……？
+es: ¿Algo que les inquieta...?
+
+@647 リツコの声
+ja: ミサトに伝えて……バカねって……
+es: Dile a Misato... que es una tonta...
+
+@692 リツコの声
+ja: それから、ごめんなさいって……
+es: Y también... que me perdone...
+
+@758 ミサト
+ja: ……リツコが……？
+es: ...¿Eso dijo Ritsuko...?
+
+@837 シンジ
+ja: それで、心配になって、２人を探してたんです
+es: Nos quedamos preocupados y los estábamos buscando.
+
+@910 ミサト
+ja: 大丈夫よ、リツコは素直じゃないだけだから
+es: No pasa nada. Es que a Ritsuko le cuesta ser sincera.
+
+@981 アスカ
+ja: そうかしら？　あれはもう、私たちの知ってるリツコじゃなかったわ……
+es: ¿Tú crees? Esa ya no era la Ritsuko que conocíamos...
+
+@1046 ミサト
+ja: 付き合いはあたしのほうがずっと長いのよ。まあ、とにかくここで考えても始まらないわ。とにかく、一旦本部に戻りましょう
+es: Yo la conozco desde hace mucho más tiempo. En fin, aquí no vamos a resolver nada. Por ahora volvamos al cuartel general.
+
+@1183 葛城博士
+ja: ううう……
+es: Uuuh...
+
+@1219 一同
+ja: ！！？
+es: ¡¿?!
+
+@1302 ミサト
+ja: お父さん！？　どうしたの？
+es: ¡¿Papá?! ¿Qué te pasa?
+
+@1395 葛城博士
+ja: ううう……ううううっ！！！
+es: Uuuh... ¡Uuuuuh!
+
+@1509 シンジ
+ja: 死徒の反応だ！　まさか……！
+es: ¡Es la señal de un Ángel! ¡No puede ser...!
+
+@1613 葛城博士
+ja: うがあああああああああああッ！！
+es: ¡¡Uaaaaaaaaaaaaah!!
+
+@1797 シンジ
+ja: これは、Ｓ２機関！　まさか、サルベージの確率を上げるために！？
+es: ¡Esto es un Motor S2! ¡¿Se lo puso para aumentar las probabilidades del salvamento?!
+
+@1881 レイ
+ja: 赤木博士の最後の言葉、このことを言っていたのね
+es: De esto hablaban las últimas palabras de la doctora Akagi.
+
+@1958 アスカ
+ja: あの女、最低じゃないの！
+es: ¡Esa mujer es lo peor!
+
+@2044 葛城博士
+ja: ぐあああああああああああ……！
+es: ¡Aaaaaaaaaaaaah...!
+
+@2113 ミサト
+ja: お父さん……！
+es: ¡Papá...!
+
+@2152 シンジ
+ja: ミサトさん、お父さんを止める方法はないんですか！
+es: ¡Misato! ¡¿No hay forma de detener a su padre?!
+
+@2208 ミサト
+ja: ……ない！　あったとしても、リツコが死んだ今、もうどうにもならない！
+es: ...¡No! ¡Y aunque la hubiera, con Ritsuko muerta ya no se puede hacer nada!
+
+@2274 アスカ
+ja: どうなっちゃうのよ！
+es: ¡¿Qué va a pasarle?!
+
+@2316 ミサト
+ja: 決まってるでしょ！　Ｓ２機関に取り込まれたヒトは……死徒になるのよ！
+es: ¡¿No es obvio?! ¡Un humano absorbido por un Motor S2... se convierte en un Ángel!
+
+@2430 シンジ
+ja: やめてよ、ミサトさん！
+es: ¡No lo haga, Misato!
+
+@2473 ミサト
+ja: 止めないで、シンジ君！　こうなった以上、もうお父さんを元に戻す方法はないわ！　せめて、ヒトに被害を及ぼす前に……！
+es: ¡No me detengas, Shinji! ¡Ya no hay forma de devolver a papá a como era! ¡Por lo menos, antes de que le haga daño a alguien...!
+
+@2562 シンジ
+ja: でも！　ダメだよ！　お父さんを殺すなんて、そんなの辛すぎるよ！
+es: ¡Pero...! ¡No puede hacerlo! ¡Matar a su propio padre es demasiado doloroso!
+
+@2625 ミサト
+ja: それがあたしの仕事なのよ！　どきなさい、シンジ君！
+es: ¡Ese es mi trabajo! ¡Quítate, Shinji!
+
+@2682 シンジ
+ja: イヤだ！　絶対にイヤだ！
+es: ¡No! ¡De ninguna manera!
+
+@2727 葛城博士
+ja: ミ、ミサト……私を……殺してくれ……頼む……
+es: Mi-Misato... Mátame... Te lo ruego...
+
+@2781 ミサト
+ja: お父さん……
+es: Papá...
+
+@2820 葛城博士
+ja: 私は、もう……ううっ……うがあああああああああ！
+es: Yo ya... Ngh... ¡Uaaaaaaaaah!
+
+@2876 ミサト
+ja: お父さん！！
+es: ¡Papá!
+
+@3051 ミサト
+ja: ……撃てない……私には……撃てないよっ！お父さん！
+es: ...No puedo disparar... No... ¡No puedo dispararte! ¡Papá!
+
+@3109 葛城博士
+ja: うおおおおおおおおおおお……！！
+es: ¡¡Uoooooooooooh...!!
+
+@3222 ミサト
+ja: お父さぁぁぁぁぁぁぁぁぁん！！
+es: ¡¡Papaaaaaaaaaá!!
+
+@3558 ミサト
+ja: シンジ君……アスカ、レイ……死徒を……お父さんを倒して……エヴァンゲリオンで！
+es: Shinji... Asuka, Rei... Venzan al Ángel... Venzan a papá... ¡con los Evangelion!
+
+@3665 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@3721 ミサト
+ja: これは……命令よ！！
+es: ¡Es... una orden!
+
+@3904 ミサト
+ja: エヴァンゲリオン……発進！
+es: ¡Evangelion... lanzamiento!

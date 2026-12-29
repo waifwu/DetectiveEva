@@ -1,0 +1,139 @@
+@186 アスカ
+ja: どう、シンジ？
+es: ¿Y bien, Shinji?
+
+@246 シンジ
+ja: ……アスカと綾波さんの情報で、この事件の裏に、何かの力が働いてることはわかった……でも、まだ情報が足りない……
+es: ...Con lo que averiguaron Asuka y Ayanami, sé que detrás de este caso hay una fuerza en juego... Pero todavía me falta información...
+
+@348 アスカ
+ja: あ～ん、何か思い出せそうで出てこないわ……！
+es: ¡Aaah! ¡Lo tengo en la punta de la lengua y no me sale...!
+
+@422 レイ
+ja: ……もう１度、話を聞いて……
+es: ...Escúchanos otra vez...
+
+@696 シンジ
+ja: （せっかく２人が調査してきてくれたんだ。話を聞かなくちゃ）
+es: (Se tomaron la molestia de investigar por mí. Tengo que escucharlas.)
+
+@952 アスカ
+ja: ちょっとちょっと、せっかく情報持ってきてあげたんだから、私たちの話を聞いてよ
+es: Oye, oye, que te trajimos información. Escucha lo que tenemos que decirte.
+
+@1050 シンジ
+ja: あ、ごめん。ちゃんと聞くよ
+es: Ah, perdón. Las escucho.
+
+@1142 レイ
+ja: 碇君、何をしているの？
+es: Ikari, ¿qué haces?
+
+@1212 シンジ
+ja: う、うん……ちょっと緊張しちゃって。話はちゃんと聞くよ
+es: S-sí... Es que me puse un poco nervioso. Ahora sí las escucho.
+
+@1825 シンジ
+ja: 徳さん、白瀬市長、先生……３人の話はあいまいだったって言ってたけど……どうあいまいだったの？
+es: Toku, el alcalde Shirase, el profesor... Dijeron que los tres habían respondido con vaguedades... ¿Qué clase de vaguedades?
+
+@1927 アスカ
+ja: うーん、思い出して来たわ……徳さんは……
+es: Mmm, ya me voy acordando... Toku me dijo...
+
+@2042 徳さん
+ja: えっとね、それは……その……えっと……ま、まあ……あの時の天気の話とか、船の話とか……たいした話じゃなかったよ
+es: Este, verás... Eso fue... Este... Bu-bueno... Hablamos del tiempo que hacía entonces, del barco... Nada importante, en serio.
+
+@2205 アスカ
+ja: ……って感じで、あからさまにボカしてる感じ。で、白瀬市長は……
+es: ...Algo así, evitando el tema descaradamente. Y el alcalde Shirase...
+
+@2332 白瀬市長
+ja: まあ、そのなんだね……記憶にないと言うか、たいして面白くもない、私の経歴についてとか……まあ、その……
+es: Bueno, cómo decirlo... No lo recuerdo bien. Fue sobre mi trayectoria, que no tiene nada de interesante... Y, bueno... eso...
+
+@2468 アスカ
+ja: ……そんな感じ。政治家っぽいって言うか。先生は……
+es: ...Más o menos así. Como todo un político. Y el profesor...
+
+@2577 先生
+ja: 思い出話に花が咲いたと言いますか……キミたちが生まれる前の話ですけどね……
+es: Digamos que nos pusimos a recordar viejos tiempos... Aunque son cosas de antes de que ustedes nacieran...
+
+@2726 アスカ
+ja: ……ざっと、こんな感じ……
+es: ...En resumen, eso fue todo...
+
+@2773 シンジ
+ja: どれも……昔のことを聞いてるっぽいな……
+es: Parece que a todos... les preguntó por cosas del pasado...
+
+@2827 アスカ
+ja: そう言われればそうね……
+es: Ahora que lo dices, sí...
+
+@2889 シンジ
+ja: ボクたちが生まれる前に、何があったんだ……
+es: ¿Qué pasó antes de que naciéramos...?
+
+@3091 シンジ
+ja: さっきのアリバイの一覧だけど……もう１度確かめてみよう
+es: Volvamos a la lista de coartadas de hace un rato... Revisémosla otra vez.
+
+@3149
+ja: ゲンドウ：執務室で仕事。外出の記録ナシ
+es: Gendo: trabajando en su despacho. Sin registro de salidas.
+
+@3181
+ja: 冬月：ゼーレにてキール、渚カヲルの事情聴取を受けていた
+es: Fuyutsuki: en SEELE, interrogado por Keel y Kaworu Nagisa.
+
+@3221
+ja: リツコ：ラボにてダミーシステムの検証。監視映像あり
+es: Ritsuko: en el laboratorio, verificando el Sistema Dummy. Hay video de seguridad.
+
+@3259
+ja: 日向：青葉、マヤらと発令所にて待機
+es: Hyuga: de guardia en el centro de mando con Aoba y Maya.
+
+@3558 シンジ
+ja: 冬月副司令のアリバイは完璧だな……
+es: La coartada del subcomandante Fuyutsuki es perfecta...
+
+@3648 レイ
+ja: キールがウソの証言をするとは思えない
+es: No creo que Keel diera un testimonio falso.
+
+@3779 シンジ
+ja: リツコさんは１人か……
+es: Ritsuko estaba sola...
+
+@3848 レイ
+ja: でも、監視カメラの映像があるわ
+es: Pero hay video de la cámara de seguridad.
+
+@3899 シンジ
+ja: だよね……
+es: Cierto...
+
+@4016 シンジ
+ja: 日向さんたちは、発令所にいたんだから、これはもうゴマかしようがないよね……
+es: Hyuga y los demás estaban en el centro de mando, así que ahí no hay forma de engañar a nadie...
+
+@4167 シンジ
+ja: 父さんは執務室で仕事か……外出の記録がないって、どういうことかな？
+es: Mi padre trabajaba en su despacho... ¿Qué significa que no haya registro de salidas?
+
+@4258 レイ
+ja: 執務室のドアが開閉した記録がないそうよ
+es: Que no hay registro de que la puerta del despacho se abriera o se cerrara.
+
+@4331 シンジ
+ja: ……監視カメラの画像とかはないの？
+es: ...¿Y no hay imágenes de la cámara de seguridad?
+
+@4383 レイ
+ja: 司令の部屋は、重要機密ばかりだから、監視カメラはないって……
+es: En la habitación del comandante no hay cámaras, porque está llena de secretos importantes.

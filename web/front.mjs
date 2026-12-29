@@ -4,17 +4,16 @@
 // behind the `#`, so that the browser's Back closes it.
 
 import { byId, el } from './dom.mjs';
-import { addressFor, firstLanguage, keepLanguage, showLanguage } from './language.mjs';
+import { LANGUAGES, addressFor, firstLanguage, keepLanguage, showLanguage } from './language.mjs';
 import { PAGES } from './windows/help-pages.mjs';
 
-const TITLES = { en: 'Detective Evangelion', ja: '名探偵エヴァンゲリオン' };
-const ART = { en: '/en/tex/cg/997.png', ja: '/tex/cg/997.png' };
-const OTHER = { en: 'ja', ja: 'en' };
-const NAMES = { en: 'English', ja: '日本語' };
+const TITLES = { en: 'Detective Evangelion', es: 'Detective Evangelion', ja: '名探偵エヴァンゲリオン' };
+const ART = { en: '/en/tex/cg/997.png', es: '/en/tex/cg/997.png', ja: '/tex/cg/997.png' };
 const STEPS = { ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1 };
 
 const root = document.documentElement;
 const links = [...document.querySelectorAll('.suspects a')];
+const switches = [...document.querySelectorAll('.switches a')];
 const sections = [...document.querySelectorAll('.file section')];
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const nameOf = (link) => link.hash.slice(1);
@@ -27,34 +26,84 @@ function speak(language) {
   byId('art').src = ART[language];
   byId('art').alt = TITLES[language];
   byId('play').href = `/play${location.search}`;
-  const other = OTHER[language];
-  Object.assign(byId('switch'), { lang: other, textContent: NAMES[other], href: addressFor(other, location.search) || '/' });
+  for (const one of switches) {
+    one.hidden = one.lang === language;
+    one.href = addressFor(one.lang, location.search) || '/';
+  }
 }
 
-byId('switch').addEventListener('click', (event) => {
-  event.preventDefault();
-  const language = OTHER[root.lang];
-  keepLanguage(language);
-  speak(language);
-});
+for (const one of switches) {
+  one.addEventListener('click', (event) => {
+    event.preventDefault();
+    keepLanguage(one.lang);
+    speak(one.lang);
+    switches.find(({ hidden }) => !hidden).focus({ preventScroll: true }); // the one that was used is gone
+  });
+}
 
 /* The keys, from the pages of the help in the game */
 
+/** What stands there in Spanish, by the Japanese, or by the key. */
+const SPANISH = {
+  Space: 'Espacio',
+  ボタン機能: 'En la historia',
+  '決定／テキストを進める': 'confirmar o pasar a la línea siguiente',
+  キャンセル: 'cancelar o abrir el menú de pausa',
+  読み返しモード: 'abrir el historial para releer los diálogos y volver a escucharlos',
+  メニューを開く: 'abrir el menú de archivos y opciones',
+  表示中の台詞の音声を再生: 'volver a escuchar la frase actual',
+  ウインドウを消す: 'ocultar las ventanas y ver la imagen completa',
+  オートテキスト: 'activar o desactivar el avance automático del texto',
+  テキストスキップ: 'omitir texto o una escena completa. Mantén presionada la tecla Ctrl para avanzar rápido',
+  サブメニュー: 'menú de pausa',
+  'ボタン確認を開く／閉じる': 'mostrar u ocultar esta ayuda',
+  'ボタン機能（戦闘）': 'En los combates',
+  '移動（Shiftで歩く）': 'correr o mantener presionada la tecla Shift para caminar',
+  'パンチ／投げる': 'dar un puñetazo o lanzar lo que sostienes',
+  キック: 'patada',
+  '防御／回避': 'defenderte o esquivar si presionas también una tecla de dirección',
+  ジャンプ: 'saltar',
+  つかむ: 'agarrar y sostener mientras mantienes la tecla presionada',
+  ロックオン: 'fijar el blanco. Vuelve a presionar la tecla para soltarlo',
+  目標の切り替え: 'cambiar de blanco',
+  必殺技: 'presionar las tres teclas a la vez para dar un golpe especial',
+  ポーズ: 'pausa',
+  'ボタン機能（その他）': 'Más teclas, mouse y pantalla táctil',
+  クイックセーブ: 'guardar rápidamente sin pedir confirmación',
+  クイックロード: 'cargar el guardado rápido',
+  ヒント: 'pedir una pista sobre el siguiente paso',
+  フローチャート: 'ver el diagrama de la historia y volver a un punto anterior',
+  フルスクリーン: 'activar o desactivar la pantalla completa',
+  'セーブの書き出し／読み込み': 'en el menú Archivos, exportar todas las partidas a un archivo o importarlas desde uno',
+  'キャンセル／ポーズ': 'cancelar o abrir el menú de pausa',
+  '早送り／戻る': 'avanzar rápido mientras tocas la pantalla o retroceder en un menú',
+  右クリック: 'Clic derecho',
+  'ホイール↑': 'Rueda arriba',
+  下スワイプ: 'Deslizar hacia abajo',
+  長押し: 'Mantener pulsado',
+};
+
+/** One element for each language, of which front.css shows one. */
+const inEach = (tag, texts) => LANGUAGES.map((language) => el(tag, { lang: language }, texts[language]));
+
 function keysOf({ keys, said, join }) {
-  const joint = join ? ['+', '+'] : [' or ', '／'];
-  const caps = keys.flatMap((key, i) => [
-    ...(i ? [el('span', { lang: 'en' }, joint[0]), el('span', { lang: 'ja' }, joint[1])] : []),
-    ...(said ? [el('kbd', { lang: 'en' }, said), el('kbd', { lang: 'ja' }, key)] : [el('kbd', {}, key.normalize('NFKC'))]),
-  ]);
+  const joint = join ? { en: '+', es: '+', ja: '+' } : { en: ' or ', es: ' o ', ja: '／' };
+  const caps = keys.flatMap((key, i) => {
+    const narrow = key.normalize('NFKC');
+    return [
+      ...(i ? inEach('span', joint) : []),
+      ...(said || SPANISH[key] ? inEach('kbd', { en: said ?? narrow, es: SPANISH[key], ja: said ? key : narrow }) : [el('kbd', {}, narrow)]),
+    ];
+  });
   return el('th', { scope: 'row' }, ...caps);
 }
 
 function tableOf({ title, gloss, lines }) {
   return el('table', {},
-    el('caption', {}, el('span', { lang: 'en' }, gloss), el('span', { lang: 'ja' }, title)),
+    el('caption', {}, ...inEach('span', { en: gloss, es: SPANISH[title], ja: title })),
     el('tbody', {}, ...lines.map((line) => el('tr', {},
       keysOf(line),
-      el('td', {}, el('span', { lang: 'en' }, line.gloss), el('span', { lang: 'ja' }, line.label))))));
+      el('td', {}, ...inEach('span', { en: line.gloss, es: SPANISH[line.label], ja: line.label }))))));
 }
 
 byId('keys').append(...PAGES.filter(({ lines }) => lines.every(({ keys }) => keys)).map(tableOf));

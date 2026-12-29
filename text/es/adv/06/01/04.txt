@@ -1,0 +1,675 @@
+@169 青葉
+ja: さて、現場はここだな。キミたちは場内を調べるんだろ？　俺たちはここで現場保存に協力するよ
+es: Bien, el lugar es este, ¿no? Ustedes van a revisar el local, ¿verdad? Nosotros nos quedamos aquí para ayudar a preservar la escena.
+
+@295 シンジ
+ja: あ、お願いします。他のお客さんが入ってきちゃうと困るので
+es: Ah, se lo agradezco. Sería un problema que entraran otros clientes.
+
+@377 青葉
+ja: ああ。まかせてくれよ。留守番は得意だからな
+es: Sí, déjanoslo a nosotros. Quedarme de guardia es lo mío.
+
+@457 アスカ
+ja: 自慢するほどのことじゃないでしょうに……ま、いいわ。場内を調べてみましょう
+es: Eso no es para presumir... En fin, da igual. Revisemos el local.
+
+@684 カヲル
+ja: この種の事件においては、初動捜査の遅れは悲劇の拡大につながる……
+es: En los casos de este tipo, demorar las primeras diligencias solo agranda la tragedia...
+
+@792 カヲル
+ja: みんなの楽しみを奪うまいとするシンジくんの優しさが、裏目に出てしまったようだね
+es: No quisiste quitarle la diversión a la gente, Shinji, y parece que tu bondad resultó contraproducente.
+
+@938 シンジ
+ja: カヲルくん！？
+es: ¡¿Kaworu?!
+
+@981 カヲル
+ja: シンジくん。話は聞いたよ。このボウリング場は明らかに怪しい。封鎖して調べるべきだね
+es: Shinji. Ya me contaron. Esta bolera es claramente sospechosa. Habría que cerrarla y registrarla.
+
+@1102 アスカ
+ja: ちょっと！　脇から急に出てきて、勝手に仕切らないでくれる？　これは私のヤマよ！
+es: ¡Oye! ¿Quién te crees para aparecer de repente y ponerte a dar órdenes? ¡Este caso es mío!
+
+@1177 カヲル
+ja: キミは、惣流・アスカ・ラングレーだね？　キミも捜査官の端くれなら、ゼーレの査察官がネルフの捜査官より上位の権限を持っていることはわかっているはずだろう？
+es: Tú eres Asuka Langley Soryu, ¿verdad? Si eres investigadora, aunque sea de las últimas, sabrás que un inspector de SEELE tiene más autoridad que un investigador de NERV, ¿no?
+
+@1336 アスカ
+ja: 権限が何よ！　その権限とやらを振りかざして、手柄を横取りしようっての！？　いい度胸じゃないの！
+es: ¡¿Y qué con la autoridad?! ¡¿Piensas usarla para robarme el mérito?! ¡Tienes agallas!
+
+@1436 カヲル
+ja: やれやれ……新人捜査官は、縄張り意識だけは一人前のようだね。でも、安心してくれ。手柄を横取りするつもりはないよ。ただ、これ以上の被害を防ぎたいだけさ
+es: Vaya, vaya... Para marcar territorio, la investigadora novata ya es toda una veterana. Pero quédate tranquila: no pienso robarte el mérito. Solo quiero evitar más víctimas.
+
+@1568 レイ
+ja: 当然ね
+es: Es lo lógico.
+
+@1624 シンジ
+ja: アスカ、いずれにしても、このボウリング場はもう一度調べ直さなきゃならないんだ。カヲルくんと協力しようよ
+es: Asuka, de todos modos tenemos que revisar otra vez esta bolera. Colaboremos con Kaworu.
+
+@1728 アスカ
+ja: ……気に入らないけど……いいわ、封鎖でもなんでも好きにしなさい。でも、調べるのはこの私よ！
+es: ...No me gusta, pero... está bien. Ciérrala o haz lo que quieras. ¡Pero la que investiga soy yo!
+
+@1826 カヲル
+ja: 了解した。しっかりやってくれ
+es: De acuerdo. Esmérate.
+
+@1893 アスカ
+ja: 当たり前よ！　まずは、消えた連中を探すわよ！　２人とも！　ついてきなさい！
+es: ¡Por supuesto! ¡Primero, a buscar a los que desaparecieron! ¡Ustedes dos, síganme!
+
+@2023 カヲル
+ja: 惣流・アスカ・ラングレー……その鼻息も、いつまで続くのかな？
+es: Asuka Langley Soryu... ¿Cuánto le durarán esos aires?
+
+@2359 レイ
+ja: 碇君、どこへ行くの？
+es: Ikari, ¿adónde vas?
+
+@2412 アスカ
+ja: そうよ。まだ調査中よ
+es: Eso. Todavía estamos investigando.
+
+@2616 シンジ
+ja: （レーンや近くにあるものを調べて見よう）
+es: (Voy a revisar las pistas y lo que hay cerca.)
+
+@2654 シンジ
+ja: （トウジたちの行方が分かるかもしれない）
+es: (Quizás averigüe dónde están Toji y los otros.)
+
+@2735
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@2786
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@2837
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@2917 シンジ
+ja: トウジたちに続いて青葉さんたちまで……
+es: Primero Toji y los otros, y ahora también Aoba y los demás...
+
+@2954 シンジ
+ja: いったい、どうなってるんだ……？
+es: ¿Qué diablos está pasando...?
+
+@3010 レイ
+ja: わからない。でも、ただごとじゃないわ
+es: No lo sé. Pero no es nada normal.
+
+@3069 アスカ
+ja: 早速調査に入るわよ。私の邪魔だけはしないでよ
+es: Empezamos a investigar ya mismo. Y no me estorben.
+
+@3177 シンジ
+ja: （ここにはいないみたいだ……）
+es: (Parece que aquí no está...)
+
+@3210 シンジ
+ja: （さっきまでいたのに、どこいったんだろう？）
+es: (Si estaba hace un momento... ¿Adónde habrá ido?)
+
+@3274
+ja: 会話
+es: Hablar
+
+@3479
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@3530
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@3581
+ja: セリフ追加待ち
+es: (línea por añadir)
+
+@3760 シンジ
+ja: （特に変わったところもないみたいだ）
+es: (No parece haber nada fuera de lo normal.)
+
+@3796 シンジ
+ja: （変化は店長がいなくなっただけ、か……）
+es: (Lo único que cambió es que el gerente ya no está...)
+
+@3858
+ja: 調べる
+es: Examinar
+
+@4404 シンジ
+ja: ここにはお客さんを入れずに、開けておいてくれたんですね？
+es: Nos dejó esto libre, sin otros clientes, ¿verdad?
+
+@4468 国分寺
+ja: ええ。まあ一応。混雑がひどいんで、早くここも使えるようにしてほしいんですけどねえ……
+es: Sí, bueno, por si acaso. Pero esto está llenísimo, y me gustaría poder usar pronto esta pista...
+
+@4639 シンジ
+ja: やっぱり、変わったところはないみたいだね
+es: Parece que no hay nada raro, como pensaba.
+
+@4742 アスカ
+ja: そんなはずないでしょ！　もっとしっかり調べなさいよ！
+es: ¡No puede ser! ¡Busca mejor!
+
+@4821 シンジ
+ja: 他の場所を探したほうがいいんじゃないかな？
+es: ¿No sería mejor buscar en otro lado?
+
+@4900 レイ
+ja: これ以上は、無駄だと思うわ
+es: Creo que seguir aquí es inútil.
+
+@4949 アスカ
+ja: 仕方ないわね！
+es: ¡Qué remedio!
+
+@5100 シンジ
+ja: ……おかしいな？　使った形跡がほとんどない。実際に遊んだんなら、ジュースの空き缶ぐらいは残ってるものなんだけど
+es: ...Qué raro. Casi no hay señales de que la usaran. Si de verdad hubieran jugado, quedaría al menos alguna lata vacía de jugo.
+
+@5214 アスカ
+ja: ３人の私物は残ってないの？
+es: ¿No quedaron cosas de los tres?
+
+@5308 レイ
+ja: 残っていないわ
+es: No quedó nada.
+
+@5374 シンジ
+ja: それに、ボールも置いてないよ？　ボールを用意する前に消えたって言うことなのかな？
+es: Además, tampoco hay bolas. ¿Querrá decir que desaparecieron antes de traerlas?
+
+@5467 アスカ
+ja: 私が知るわけないじゃない！
+es: ¡¿Cómo quieres que lo sepa?!
+
+@5680 シンジ
+ja: （ベンチを使った形跡がない。３人はいつ消えたんだろう？）
+es: (No hay señales de que usaran el banco. ¿Cuándo desaparecieron los tres?)
+
+@5843 シンジ
+ja: これは、点数を自動的に計算してくれる機械だな。トウジ、ケンスケ、ヒカリ、と名前が残ってるけど……点数は記録されてない
+es: Esta es la máquina que calcula la puntuación automáticamente. Todavía están los nombres: Toji, Kensuke, Hikari... Pero no hay puntos registrados.
+
+@5983 アスカ
+ja: 少なくとも、ここに来たのは確かね
+es: Al menos es seguro que vinieron aquí.
+
+@6180 シンジ
+ja: （スコアラーに３人の名前があるけど、本人たちはいない。どうゆうことだろう？）
+es: (En el marcador están los nombres de los tres, pero ellos no. ¿Qué querrá decir?)
+
+@6350 アスカ
+ja: とりあえず、鈴原たちはここにはいないみたいね。外に探しに行くわよ！
+es: Por lo pronto, Suzuhara y los otros no están aquí. ¡Vamos a buscarlos afuera!
+
+@6456 青葉
+ja: ちょっといいかい？　一応、このレーンは監視しておく必要があるんじゃないか？
+es: ¿Puedo decir algo? ¿No convendría mantener vigilada esta pista, por si acaso?
+
+@6546 シンジ
+ja: どういうことですか？
+es: ¿Qué quieren decir?
+
+@6587 青葉
+ja: だって、鈴原君たちが、ここに戻ってくるかも知れないだろ？
+es: Es que Suzuhara y los otros podrían volver aquí, ¿no?
+
+@6662 シンジ
+ja: は、はあ……
+es: S-sí, supongo...
+
+@6715 青葉
+ja: だから、オレたちが続けてここで留守番してるよ。君たちは安心して捜査に行ってくれ
+es: Así que nosotros seguimos aquí de guardia. Ustedes vayan tranquilos a investigar.
+
+@6802 アスカ
+ja: はぁ！？……つまり、あんたら、どさくさにまぎれてボウリングがしたいのね
+es: ¡¿Cómo?! ...O sea que quieren aprovechar la confusión para jugar a los bolos.
+
+@6868 青葉
+ja: いやいや、実際にボウリングをしてみることで、何かがつかめるかもしれないし
+es: No, no. Es que, si probamos a jugar de verdad, quizás descubramos algo.
+
+@6956 レイ
+ja: そうね
+es: Es cierto.
+
+@6991 シンジ
+ja: わ、わかりました。それじゃ、お願いします……
+es: E-está bien. Entonces, se lo encargamos...
+
+@7060 青葉
+ja: ああ！　まかせてくれよ。それじゃ、店長さん、すみませんが、ここは引き続き閉鎖という事で！
+es: ¡Sí, déjanoslo a nosotros! Señor gerente, disculpe, ¡pero esta pista sigue cerrada!
+
+@7413 シンジ
+ja: ここはさっきも調べたけど……手がかりはないよね
+es: Aquí ya miramos hace un rato... No hay ningún indicio, ¿verdad?
+
+@7518 アスカ
+ja: そんなことないって！　現場百遍っていうでしょ！　何かを見落としてるはずよ！
+es: ¡Eso no lo sabes! ¡Como dicen, a la escena del crimen hay que volver cien veces! ¡Seguro que se nos pasó algo!
+
+@7609 シンジ
+ja: このレーンのどこに隠れるの？　隠れ場所はないと思うけど
+es: ¿En qué parte de esta pista se van a esconder? No veo ningún escondite.
+
+@7690 アスカ
+ja: う……
+es: Ugh...
+
+@7747 シンジ
+ja: 他をあたろう
+es: Busquemos en otro lado.
+
+@7861 シンジ
+ja: 時間の無駄だね。他をさがそう
+es: Es una pérdida de tiempo. Busquemos en otra parte.
+
+@7933 レイ
+ja: そうね
+es: Es cierto.
+
+@7991 アスカ
+ja: そこ！　２人で勝手に捜査を進めない！
+es: ¡Eh, ahí! ¡No sigan investigando los dos por su cuenta!
+
+@8151 シンジ
+ja: トウジたちの時もそうだったけど……あまりボウリングで遊んだ感じじゃないなあ
+es: Con Toji y los otros fue igual... No da la impresión de que hayan jugado mucho.
+
+@8269 レイ
+ja: そうね。ボールは置いてあるけど、２つしかない
+es: Cierto. Hay bolas, pero solo 2.
+
+@8327 シンジ
+ja: そう。誰かが、まだボールを選んでいなかった、つまり、ゲームを始める前だった、ということだと思うんだ
+es: Eso. Alguien todavía no había elegido la suya. O sea, creo que fue antes de empezar la partida.
+
+@8435 アスカ
+ja: でも、荷物はあるわね。そういえば、３人は仕事帰りだから、バッグとか持ってたわ
+es: Pero sus cosas sí están. Ahora que lo pienso, los tres venían del trabajo y traían bolsos.
+
+@8508 レイ
+ja: 置いてあるということは、すぐに戻るつもりなのかしら？
+es: Si las dejaron aquí, ¿pensaban volver enseguida?
+
+@8587 シンジ
+ja: 戻って来れるところにいるといいけど……
+es: Ojalá estén en un lugar del que puedan volver...
+
+@8798 シンジ
+ja: トウジたちも青葉さんたちも、ゲームを開始する前に姿を消してしまった……
+es: Tanto Toji y los otros como Aoba y los demás desaparecieron antes de empezar a jugar...
+
+@8873 レイ
+ja: そうゆうことになるわね
+es: Eso parece.
+
+@8925 アスカ
+ja: 他も見て回るわよ。どんな細かいことも見逃さないようにしなさいよね！
+es: Vamos a ver el resto. ¡Que no se les escape ni el más mínimo detalle!
+
+@9089 シンジ
+ja: 悪いけど、バッグの中を見せてもらおう
+es: Con perdón de ellos, veamos qué hay en los bolsos.
+
+@9305 レイ
+ja: 筆記用具に、ノートパソコン、雑誌……
+es: Cosas para escribir, una computadora portátil, una revista...
+
+@9376 シンジ
+ja: あまり手がかりになりそうなものはないなあ……
+es: No veo nada que pueda servir de pista...
+
+@9457 アスカ
+ja: 一応、鑑識に回すわよ
+es: De todas formas, lo mandaremos a Criminalística.
+
+@9680 シンジ
+ja: マヤさんはノートパソコン。青葉さんは筆記用具とミュージックプレイヤー。日向さんは雑誌……
+es: La computadora portátil es de Maya. Las cosas para escribir y el reproductor de música, de Aoba. La revista, de Hyuga...
+
+@9765 アスカ
+ja: 特に事件との関連性は見出せないわね
+es: No veo nada que tenga relación con el caso.
+
+@9913 シンジ
+ja: そうだ、機械に名前は入ってるかな？
+es: ¡Ah, sí! ¿Habrá nombres en la máquina?
+
+@10011 レイ
+ja: あるわ
+es: Los hay.
+
+@10073 アスカ
+ja: って、何よ。この名前！　『ロンゲアオバ』はともかく、『ヒュウガミサト』と『アカギマヤ』って……
+es: ¡¿Y estos nombres qué son?! "Aoba Melenudo" todavía, pero "Misato Hyuga" y "Maya Akagi"...
+
+@10173 シンジ
+ja: ん！？
+es: ¡¿Eh?!
+
+@10271 シンジ
+ja: あー……なるほど。そういうことか
+es: Ah... Claro. Conque es eso.
+
+@10361 アスカ
+ja: なによ！　あんた、何ひとりで納得してんのよ！
+es: ¡¿Qué?! ¡¿Qué es lo que entendiste tú solo?!
+
+@10436 シンジ
+ja: いや、ほら、さっき青葉さんが言ってただろ？　日向さんは、ミサトさんのことが好きだって
+es: No, es que Aoba lo dijo hace un rato, ¿no? Que a Hyuga le gusta Misato.
+
+@10531 アスカ
+ja: それが何よ？
+es: ¿Y eso qué?
+
+@10573 シンジ
+ja: それだから、この名前なんだよ。ほら、小学生の男子とかがＲＰＧをやるとき、自分のキャラに気になる女の子の名前を入れてみたりすることあるじゃない……
+es: Por eso puso ese nombre. Mira, como los niños de primaria que, cuando juegan un RPG, le ponen a su personaje el nombre de la niña que les gusta...
+
+@10715 アスカ
+ja: それでこんな名前入れたっての？　バッカみたい！
+es: ¿Y por eso pusieron nombres así? ¡Qué idiotez!
+
+@10792 シンジ
+ja: そ、そう？
+es: ¿T-te parece?
+
+@10833 アスカ
+ja: ナニうろたえてんのよ。あんた、やったことあるの？
+es: ¿Por qué te pones nervioso? ¿Tú lo hiciste alguna vez?
+
+@10911 シンジ
+ja: いや、ボクはないけど……アスカ、そういうことってないの？
+es: No, yo no... ¿Y tú, Asuka? ¿Nunca hiciste algo así?
+
+@10992 アスカ
+ja: あるわけないでしょ！　私は、ゲームはいつでも正々堂々、本名プレイよ！
+es: ¡Claro que no! ¡Yo siempre juego limpio, con mi nombre verdadero!
+
+@11079 シンジ
+ja: そ、そうなんだ……でも、これで３人が確実にここに来たってことはわかったね
+es: Y-ya veo... Pero al menos ahora sabemos con certeza que los tres estuvieron aquí.
+
+@11175 レイ
+ja: …………
+es: ...
+
+@11233 シンジ
+ja: どうしたの、綾波さん？
+es: ¿Qué pasa, Ayanami?
+
+@11279 レイ
+ja: 赤木博士やミサトの名前も……入っているのね
+es: Los nombres de la doctora Akagi y de Misato... también están.
+
+@11353 シンジ
+ja: あっ！
+es: ¡Ah!
+
+@11409 アスカ
+ja: 何よ。それがどうしたっていうの？
+es: ¿Qué? ¿Y eso qué importa?
+
+@11478 シンジ
+ja: ……いや、２人がいなくなったっていうのと、トウジたちとの失踪は関連があるのかな、と思って
+es: ...No, es que me pregunto si la desaparición de ellas dos tendrá que ver con la de Toji y los otros.
+
+@11575 アスカ
+ja: そんなこと、いなくなった連中を見つければすぐにわかるわ！　ホラ、他の場所を探すわよ！
+es: ¡Eso lo sabremos en cuanto encontremos a los desaparecidos! ¡Vamos, a buscar en otro lado!
+
+@11689 シンジ
+ja: あ、待ってよ、アスカ～！
+es: ¡Ah, espera, Asuka!
+
+@11921 シンジ
+ja: 青葉さんたちがスコアラーに入れた名前は、『ヒュウガミサト』『アカギマヤ』『ロンゲアオバ』……名前だけなら５人分だ
+es: Los nombres que Aoba y los demás pusieron en el marcador son "Misato Hyuga", "Maya Akagi" y "Aoba Melenudo"... Si contamos solo los nombres, hay para 5 personas.
+
+@12017 レイ
+ja: 鈴原たちも名前を入れたはずだわ
+es: Suzuhara y los otros también debieron de poner sus nombres.
+
+@12073 アスカ
+ja: それで８人。ボウリングのピンと数が合うけど、それだけで関係性があるなんていえないわね
+es: Con eso son 8. Coincide con el número de bolos, pero solo por eso no se puede decir que haya relación.
+
+@12156 シンジ
+ja: うん。もうちょっと色々調べてみよう
+es: Sí. Investiguemos un poco más.
+
+@12301 シンジ
+ja: レーンの後ろには、何かあるんですか？
+es: ¿Hay algo detrás de las pistas?
+
+@12387 国分寺
+ja: はい。ピンを並べるための機械やなんかが並んでるんですが……
+es: Sí. Ahí están las máquinas que colocan los bolos y demás...
+
+@12474 レイ
+ja: 見せて
+es: Muéstrenos.
+
+@12513 国分寺
+ja: わかりました。こちらです
+es: De acuerdo. Es por aquí.
+
+@12654 国分寺
+ja: 狭いから、気をつけてくださいね？
+es: Es estrecho, así que tengan cuidado, ¿sí?
+
+@12723 シンジ
+ja: へえ……レーンの中ってこうなってたんだ。これがピンを並べる機械なんだね
+es: Vaya... Conque así es por dentro. Esta es la máquina que coloca los bolos, ¿no?
+
+@12817 アスカ
+ja: 感心してないで仕事仕事っ！
+es: ¡Menos admirarse y más trabajar!
+
+@12882 レイ
+ja: この狭さでは、３人が隠れるのは無理ね
+es: En un espacio tan estrecho, es imposible que se escondan los tres.
+
+@12953 シンジ
+ja: やっぱり、他のところか
+es: Entonces tiene que ser en otro lado.
+
+@13082 アスカ
+ja: 自分で無理って言っておいてまだ探すわけ？
+es: ¿Tú mismo dices que es imposible y todavía quieres seguir buscando?
+
+@13143 シンジ
+ja: 無理って言ったのは綾波さんだよ
+es: La que dijo que era imposible fue Ayanami.
+
+@13199 アスカ
+ja: 細かいことグジグジ言ってんじゃないわよ！
+es: ¡No me vengas con pequeñeces!
+
+@13260 シンジ
+ja: な、なんだよ、自分が間違ったくせに……
+es: ¿P-pero qué...? Si la que se equivocó fuiste tú...
+
+@13320 シンジ
+ja: まあ、確かに別のところを調べた方がいいな
+es: Bueno, sí, es mejor revisar en otra parte.
+
+@13430 シンジ
+ja: ここはもう十分だ。他を回ろう
+es: Aquí ya vimos suficiente. Vamos a otro lado.
+
+@13584 シンジ
+ja: アスカ、いくらなんでもこの裏に隠れるのは無理だよ
+es: Asuka, por más que quieras, es imposible esconderse aquí atrás.
+
+@13690 アスカ
+ja: うるさいわね！　わかってるわよ！
+es: ¡Cállate! ¡Ya lo sé!
+
+@13764 レイ
+ja: 他を探しましょう
+es: Busquemos en otra parte.
+
+@13886 シンジ
+ja: ここはさすがにないよ……
+es: No, aquí sí que no puede ser...
+
+@14071 シンジ
+ja: トウジと、青葉さんの名前は確かにあるけど……
+es: Los nombres de Toji y de Aoba sí están, pero...
+
+@14174 レイ
+ja: これといって怪しい名前はないわね
+es: No hay ningún nombre especialmente sospechoso.
+
+@14226 シンジ
+ja: そうだね。名前だけじゃ、なんとも言えないよ……
+es: Cierto. Solo con los nombres no se puede decir nada...
+
+@14451 シンジ
+ja: 代表の１人が名前を書いたんだね
+es: Se ve que firmó uno solo en nombre de cada grupo.
+
+@14506 レイ
+ja: そうね。日向さんや委員長の名前はないもの
+es: Sí. No están los nombres de Hyuga ni de la delegada.
+
+@14683 アスカ
+ja: どうなってんのよ！　ここまで調べて、なんの手がかりもないってどういうこと！？
+es: ¡¿Qué pasa aquí?! ¡¿Revisamos todo esto y no hay ni una sola pista?!
+
+@14795 シンジ
+ja: ボクにそんなこと言われても……
+es: A mí no me lo preguntes...
+
+@14857 アスカ
+ja: ……こうなったら、このレーンで、ボウリングをしてみるしかないわね！　ちょっと！　店長さん、こっちに来て！
+es: ...¡Entonces no queda otra que jugar a los bolos en esta pista! ¡Oiga! ¡Gerente, venga acá!
+
+@14989 国分寺
+ja: は、はい！？
+es: ¡¿S-sí?!
+
+@15027 アスカ
+ja: この碇捜査官が、今からボールを投げてみるわ！　ピンを並べて！
+es: ¡El investigador Ikari va a lanzar una bola ahora mismo! ¡Coloque los bolos!
+
+@15118 シンジ
+ja: え！？　ボ、ボクなの！？
+es: ¡¿Eh?! ¡¿Y-yo?!
+
+@15177 アスカ
+ja: そうよ？　何か問題？
+es: Claro. ¿Algún problema?
+
+@15234 シンジ
+ja: い、いや……でも、ちょっと心配だな。トウジたちみたいに消えちゃうかも知れないし……
+es: N-no... Pero me preocupa un poco. Podría desaparecer como Toji y los otros...
+
+@15322 アスカ
+ja: あんたバカぁ？　消えるかどうかを確かめるために投げるんでしょうが！
+es: ¿Eres idiota o qué? ¡La vas a lanzar justo para comprobar si desapareces o no!
+
+@15402 シンジ
+ja: でも……それだったらボクじゃなくアスカでもいいじゃないか
+es: Pero... entonces no tengo que ser yo. Podrías hacerlo tú, Asuka.
+
+@15477 アスカ
+ja: 言ったでしょ？　このヤマを仕切るのは私。トップの私が消えちゃったら、捜査が混乱をきたすじゃないの！
+es: Ya te lo dije, ¿no? Este caso lo dirijo yo. ¡Si desaparece la jefa, la investigación se vuelve un caos!
+
+@15558 シンジ
+ja: アスカは捜査をひっかき回してるだけじゃないか
+es: Pero si lo único que haces es enredar la investigación...
+
+@15627 アスカ
+ja: ゴチャゴチャ言ってんじゃないの！　これも任務よ！　早くボール持ってきなさい！
+es: ¡Deja de protestar! ¡Esto también es parte de la misión! ¡Ve a traer una bola, rápido!
+
+@15697 シンジ
+ja: い、いやだよそんなの……
+es: N-no quiero...
+
+@15761 レイ
+ja: ……私がやる？
+es: ...¿Lo hago yo?
+
+@15833 シンジ
+ja: え？
+es: ¿Eh?
+
+@15866 レイ
+ja: 私がやる？
+es: ¿Lo hago yo?
+
+@15919 シンジ
+ja: え、えと……それは……いや、いい。やっぱりボクがやるよ
+es: Eh, este... Bueno... No, está bien. Mejor lo hago yo.
+
+@16012 アスカ
+ja: 何よアンタ。私の時とえらく態度が違うじゃないの
+es: ¿Y a ti qué te pasa? Conmigo tu actitud era muy distinta.
+
+@16067 シンジ
+ja: そ、そういうわけじゃないよ。でも、やっぱり女の子を危険な目にあわせられないと思ってさ……
+es: N-no es eso. Es que pienso que no se puede poner en peligro a una chica...
+
+@16158 アスカ
+ja: だったら早くやんなさいよ。ほら！　準備する！
+es: Entonces hazlo ya. ¡Vamos! ¡Prepárate!
+
+@16227 シンジ
+ja: わ、わかったよ……
+es: E-está bien...
+
+@16301 アスカ
+ja: 店長！　あんたもピンを用意して！
+es: ¡Gerente! ¡Usted también, prepare los bolos!
+
+@16365 国分寺
+ja: は、はい……わかりました
+es: S-sí... Entendido.
+
+@16543 国分寺
+ja: 準備できましたよ
+es: Ya está todo listo.
+
+@16598 アスカ
+ja: ごくろーさま！　それじゃ、シンジ！　やりなさい！
+es: ¡Buen trabajo! ¡Vamos, Shinji! ¡Lánzala!
+
+@16669 シンジ
+ja: ボウリングは自信ないんだけどなぁ……
+es: No soy nada bueno en los bolos...
+
+@16734 アスカ
+ja: いいから！　やってみなさい！
+es: ¡No importa! ¡Inténtalo!
+
+@16902 シンジ
+ja: 投げなきゃだめだ……投げなきゃだめだ、投げなきゃだめだっ！
+es: Debo lanzar... Debo lanzar, ¡debo lanzar!
+
+@16986 シンジ
+ja: や、やるぞ！
+es: ¡V-voy!

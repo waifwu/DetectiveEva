@@ -1,0 +1,55 @@
+@1595 [subtitle]
+ja: あーあ。こんなことやってたって
+es: Aaah... Por más que hagamos esto,
+
+@1708 [subtitle]
+ja: ぶっ壊れた死徒が動き出すわけないじゃない
+es: un Ángel hecho trizas no se va a mover.
+
+@1757 [subtitle]
+ja: バッカみたい！
+es: ¡Qué tontería!
+
+@1795 [subtitle]
+ja: でも、仕事だから
+es: Pero es el trabajo.
+
+@1893 [subtitle]
+ja: 火はいいね。一瞬たりとも同じ形を留めることがなく
+es: Qué hermoso es el fuego. Nunca conserva la misma forma:
+
+@2030 [subtitle]
+ja: 常に移ろいつづける。見ていて飽きないよ
+es: cambia sin cesar. No me canso de mirarlo.
+
+@2078 [subtitle]
+ja: そう思わないかい？　シンジ君
+es: ¿No te parece, Shinji?
+
+@2123 [subtitle]
+ja: そ、そうだね……
+es: S-sí, claro...
+
+@2266 [subtitle]
+ja: みんな、聞こえる？
+es: Chicos, ¿me oyen?
+
+@2368 [subtitle]
+ja: 現時点を持って、警備任務は中止よ！
+es: ¡Desde este momento se suspende la guardia!
+
+@2416 [subtitle]
+ja: 何かあったのかしら？
+es: ¿Habrá pasado algo?
+
+@2492 [subtitle]
+ja: さあ？
+es: Quién sabe.
+
+@2552 [subtitle]
+ja: とにかく、行ってみよう。シンジ君
+es: Vamos a ver, Shinji.
+
+@2640 [subtitle]
+ja: うん！
+es: ¡Sí!

@@ -1,0 +1,447 @@
+@29 シンジ
+ja: ２０１５年、第３新東京市に死徒が現れた
+es: En 2015, los Ángeles aparecieron en Tokio-3.
+
+@80 シンジ
+ja: ボクはエヴァに乗って、死徒と戦うことになった
+es: Yo terminé subiendo al Eva y luchando contra los Ángeles.
+
+@134 シンジ
+ja: ボクをエヴァに乗せたのは父さんだった
+es: Quien me hizo subir al Eva fue mi padre.
+
+@184 シンジ
+ja: 綾波さん、アスカ、ミサトさん、リツコさん、加持さん……ボクには大勢の仲間と呼べる人たちができた
+es: Ayanami, Asuka, Misato, Ritsuko, Kaji... Ahora tenía mucha gente a la que podía llamar compañeros.
+
+@263 シンジ
+ja: でも、加持さんが殺された
+es: Pero mataron a Kaji.
+
+@307 シンジ
+ja: 父さんも殺された
+es: También mataron a mi padre.
+
+@347 シンジ
+ja: そして、死んだはずのミサトさんのお父さんがその犯人として、死徒として逮捕された……
+es: Y el padre de Misato, que debía estar muerto, fue arrestado como el culpable. Como un Ángel...
+
+@420 シンジ
+ja: みんな傷ついた。みんな涙を流した
+es: Todos salieron heridos. Todos derramaron lágrimas.
+
+@468 シンジ
+ja: 死徒のせいだ。死徒が殺したんだ。死徒がみんなを傷つけたんだ。でも……
+es: Es culpa de los Ángeles. Los Ángeles los mataron. Los Ángeles nos hirieron a todos. Pero...
+
+@534 シンジ
+ja: どうして死徒はボクたちを襲うんだろう
+es: ¿Por qué nos atacan los Ángeles?
+
+@584 シンジ
+ja: 死徒とヒトは、どうして戦わなくちゃいけないんだろう。どうして？　どうして？
+es: ¿Por qué tienen que luchar los Ángeles y los humanos? ¿Por qué? ¿Por qué?
+
+@651 シンジ
+ja: その謎を解くすべてのカギは……セカンドインパクト、そして……人類補完計画
+es: La clave de todo el misterio... es el Segundo Impacto y... el Proyecto de Complementación Humana.
+
+@719 シンジ
+ja: ボクは……ボクたちは今、その謎に挑む……
+es: Ahora yo... ahora nosotros vamos a enfrentar ese misterio...
+
+@1173 カヲル
+ja: …………
+es: ...
+
+@1266 シンジ
+ja: …………
+es: ...
+
+@1401 キール
+ja: それではこれより、葛城ヒデアキ、死徒審判を開廷する
+es: Se abre la sesión del Juicio de Ángel de Hideaki Katsuragi.
+
+@1585 カヲル
+ja: 被告、葛城ヒデアキ、５７歳は死徒である
+es: El acusado, Hideaki Katsuragi, de 57 años, es un Ángel.
+
+@1636 カヲル
+ja: 昨日１０月３１日０時９分頃、ネルフ本部において、本件被害者、碇ゲンドウを殺害した
+es: Ayer, 31 de octubre, hacia las 00:09, asesinó en el cuartel general de NERV a la víctima de este caso, Gendo Ikari.
+
+@1708 カヲル
+ja: その際、被告人はエヴァンゲリオン初号機を使用し、ネルフ本部の建物ごと被害者を圧殺した
+es: Para ello, el acusado usó la Unidad 01 de Evangelion y aplastó a la víctima junto con el edificio del cuartel general de NERV.
+
+@1782 カヲル
+ja: エヴァは特定のパイロットにしか操縦できないが、被告は死徒であるため、その特殊能力によって操縦が可能だった
+es: Solo ciertos pilotos pueden manejar un Eva, pero el acusado es un Ángel y pudo hacerlo gracias a sus capacidades especiales.
+
+@1866 カヲル
+ja: ネルフ隊員だった加持リョウジも、同様の手口で殺害した。連続殺人もまた、被告が死徒だということを裏付けている
+es: También asesinó con el mismo método a Ryoji Kaji, miembro de NERV. Que se trate de asesinatos en serie confirma igualmente que el acusado es un Ángel.
+
+@1951 カヲル
+ja: 以上です
+es: Eso es todo.
+
+@2133 キール
+ja: それではこれから事件に対する審理に入るが、その前に被告人に注意しておきたいことがある。汝には、黙秘権がある。審理中、汝は様々な質問を受けるが、答えたいことに答え、そうでないことには答えなくてもかまわない。また、汝自らが話したいことがあれば、いつでも私の許可を受けて話すことができる。ただし、汝がこの法廷で述べたことは、その内容が汝にとって有利不利を問わず、この事件の証拠となることを忘れないように。良いか？
+es: Antes de examinar el caso, una advertencia al acusado. Tiene derecho a guardar silencio: responda solo a lo que quiera. Con mi permiso, podrá hablar en cualquier momento. Pero no olvide que todo lo que diga aquí será prueba en este caso, lo favorezca o no. ¿Entendido?
+
+@2421 葛城博士
+ja: わかりました
+es: Entendido.
+
+@2560 キール
+ja: 被告人、葛城ヒデアキ。起訴状の内容に誤りはないか？　汝に異議あるか？
+es: Acusado Hideaki Katsuragi, ¿hay algún error en el acta de acusación? ¿Tiene alguna objeción?
+
+@2679 葛城博士
+ja: ……わかりません
+es: ...No lo sé.
+
+@2736 キール
+ja: どういうことかね？
+es: ¿Qué quiere decir?
+
+@2796 葛城博士
+ja: 碇司令と会った直後から、逮捕されるまでの記憶が定かではないからです
+es: Porque no recuerdo con claridad nada desde que me reuní con el comandante Ikari hasta que me arrestaron.
+
+@2878 キール
+ja: では、ネルフの捜査官に尋ねる。碇シンジ、汝はいかがか？
+es: Entonces le pregunto al investigador de NERV. Shinji Ikari, ¿qué responde usted?
+
+@2978 シンジ
+ja: 無罪を主張します。詳細は、後ほどの証人尋問で明らかにしたいと思います
+es: Sostenemos que es inocente. Los detalles los aclararemos más adelante, al interrogar a los testigos.
+
+@3071 キール
+ja: よかろう。ならば、ゼーレより始めたまえ
+es: Muy bien. Que comience SEELE.
+
+@3139 カヲル
+ja: はい。では、被告への証人尋問を行いたいと思います
+es: Sí. Quisiera interrogar al acusado como testigo.
+
+@3296 キール
+ja: 証人は、氏名と職業を述べたまえ
+es: Que el testigo diga su nombre y su profesión.
+
+@3396 葛城博士
+ja: 葛城ヒデアキ。職業は、南極調査隊のクルー、各種博士号を持っています
+es: Hideaki Katsuragi. Soy miembro de la expedición antártica y tengo varios doctorados.
+
+@3502 カヲル
+ja: 葛城博士、あなたは事件直前、被害者の碇ゲンドウ氏と会っていましたか？
+es: Doctor Katsuragi, ¿se reunió usted con la víctima, el señor Gendo Ikari, justo antes del crimen?
+
+@3587 葛城博士
+ja: はい、会っていました
+es: Sí, me reuní con él.
+
+@3646 カヲル
+ja: 被害者とは、どういった要件で会っていたのですか？
+es: ¿Para qué se reunió con la víctima?
+
+@3721 葛城博士
+ja: それが……先ほども言いましたが、事件の前後のことはよく思い出せないんです
+es: Pues... como ya dije, no logro recordar bien lo que pasó antes y después del crimen.
+
+@3806 カヲル
+ja: 何も覚えていないんですか？
+es: ¿No recuerda nada?
+
+@3870 葛城博士
+ja: 何か重要な用事があって、碇さんのところへ行きました。そして、話をしていると……突然、天井が崩れ始めたんです。気づくと吉祥寺の街なかを歩いていました。そこにあなたが来て……それ以降はあなたも知っての通りです
+es: Fui a ver al señor Ikari por un asunto importante. Y mientras hablábamos... de pronto el techo empezó a caerse. Cuando me di cuenta, caminaba por las calles de Kichijoji. Entonces llegó usted... y lo demás ya lo sabe.
+
+@4021 カヲル
+ja: あなたは、被害者と会うことを誰かに話しましたか？
+es: ¿Le dijo a alguien que iba a reunirse con la víctima?
+
+@4096 葛城博士
+ja: ……いえ、話してないと思います
+es: ...No, creo que no.
+
+@4160 カヲル
+ja: つまり、事件当時、被害者が司令執務室に確実にいることを知っていたのは、あなただけ、ということになりますね
+es: Es decir que, a la hora del crimen, usted era el único que sabía con certeza que la víctima estaba en el despacho del comandante.
+
+@4263 葛城博士
+ja: どういう意味ですか？
+es: ¿Qué quiere decir?
+
+@4322 カヲル
+ja: 被害者を司令執務室に引き止め、エヴァを遠隔操作し、外からオシリで潰すことができたのはあなただけ、ということです
+es: Que solo usted pudo retener a la víctima en el despacho del comandante, manejar el Eva a distancia y aplastarla desde fuera con el trasero del Eva.
+
+@4452 シンジ
+ja: 異議あり！　偶然、巻き込まれただけかもしれません！
+es: ¡Protesto! ¡Quizá solo se vio envuelto por casualidad!
+
+@4526 キール
+ja: 異議を認める
+es: Se admite la protesta.
+
+@4581 カヲル
+ja: 質問を変えます。動機に関わる話です。そもそも、あなたと被害者とは、どういう関係だったのですか？
+es: Cambiaré de pregunta. Hablemos del motivo. Para empezar, ¿qué relación tenía usted con la víctima?
+
+@4679 葛城博士
+ja: 私も、碇さんも、それから傍聴席にいる冬月さんも、南極調査隊のメンバーでした。私の娘も同行していました
+es: El señor Ikari, el señor Fuyutsuki, que está entre el público, y yo éramos miembros de la expedición antártica. Mi hija también nos acompañaba.
+
+@4778 カヲル
+ja: なかなかしっかりした記憶ですね。その記憶にあると良いのですが……あなたは、被害者に対して、何か恨みを持っていましたか？
+es: Qué memoria tan clara. Ojalá también recuerde esto... ¿Le guardaba usted algún rencor a la víctima?
+
+@4888 葛城博士
+ja: ……いいえ
+es: ...No.
+
+@4942 カヲル
+ja: 何か、トラブルのようなものはありませんでしたか？
+es: ¿No hubo entre ustedes ningún problema?
+
+@5036 葛城博士
+ja: ……いいえ、なかったと思います
+es: ...No, creo que no.
+
+@5100 カヲル
+ja: セカンドインパクトの前日に、被害者と冬月氏が南極を離れたのは覚えていますか？
+es: ¿Recuerda que la víctima y el señor Fuyutsuki se marcharon de la Antártida un día antes del Segundo Impacto?
+
+@5189 葛城博士
+ja: ええ、確か、急用だとか何とかで……
+es: Sí. Por algo urgente, si no me equivoco...
+
+@5255 カヲル
+ja: その話を聞いたとき、何か変だと思いませんでしたか？
+es: Cuando se enteró, ¿no le pareció extraño?
+
+@5331 葛城博士
+ja: ……いえ、特にそういうことは
+es: ...No, no especialmente.
+
+@5394 カヲル
+ja: では、セカンドインパクトが発生すると判ったときは、いかがでしたか？
+es: ¿Y cuando supo que iba a ocurrir el Segundo Impacto?
+
+@5478 葛城博士
+ja: どういうことでしょう？
+es: ¿A qué se refiere?
+
+@5538 カヲル
+ja: 調査隊の重要人物が２人そろって南極を離れた翌日に、大事故が起こった。何か因果関係を感じたのではありませんか？
+es: Dos personas importantes de la expedición se marchan juntas de la Antártida y, al día siguiente, ocurre una catástrofe. ¿No pensó que había una relación?
+
+@5643 葛城博士
+ja: 因果関係？
+es: ¿Una relación?
+
+@5697 カヲル
+ja: 例えば、２人はセカンドインパクトが起こるのを知っていた。あるいは、２人が起こした。もしそうだとすれば、あなたはその２人を許せますか？
+es: Por ejemplo, que los dos sabían que iba a ocurrir el Segundo Impacto. O que ellos lo provocaron. Si así fuera, ¿podría usted perdonarlos?
+
+@5814 葛城博士
+ja: ……それは……
+es: ...Eso...
+
+@5872 シンジ
+ja: 異議あり！　誘導です！
+es: ¡Protesto! ¡Está induciendo la respuesta!
+
+@5956 キール
+ja: 異議を認める
+es: Se admite la protesta.
+
+@6035 カヲル
+ja: では、セカンドインパクトが発生した時の状況を教えていただけませんか？
+es: Entonces, ¿podría contarnos cuál era la situación cuando ocurrió el Segundo Impacto?
+
+@6118 キール
+ja: 渚カヲル、その質問に何か意味はあるのか？
+es: Kaworu Nagisa, ¿tiene algún sentido esa pregunta?
+
+@6187 カヲル
+ja: あります。セカンドインパクト発生の理由は、本件に大きく関わっていると考えられます
+es: Lo tiene. Creemos que la causa del Segundo Impacto está muy relacionada con este caso.
+
+@6276 キール
+ja: …………
+es: ...
+
+@6329 カヲル
+ja: 続けてもよろしいでしょうか？
+es: ¿Puedo continuar?
+
+@6392 キール
+ja: よかろう
+es: Adelante.
+
+@6445 カヲル
+ja: あたらめてお聞きします。葛城博士、セカンドインパクトが発生した時の状況を教えてください
+es: Se lo pregunto de nuevo. Doctor Katsuragi, cuéntenos cuál era la situación cuando ocurrió el Segundo Impacto.
+
+@6562 葛城博士
+ja: ……ううっ……すいません、思い出せません……
+es: ...Ngh... Lo siento, no puedo recordarlo...
+
+@6633 カヲル
+ja: ずいぶん都合のいい記憶ですね
+es: Qué memoria tan conveniente.
+
+@6698 葛城博士
+ja: ……ほ、本当に思い出せないんだ……ううっ……頭が痛い……
+es: ...D-de verdad no puedo recordarlo... Ngh... Me duele la cabeza...
+
+@6775 キール
+ja: 被告がウソを言っているようには思えん。質問を変えたまえ。これ以上続けて、被告が話せなくなれば、尋問はそこまでとする
+es: No me parece que el acusado mienta. Cambia de pregunta. Si sigues con esto y el acusado ya no puede hablar, el interrogatorio terminará ahí.
+
+@6881 カヲル
+ja: ……ツイていましたね。被告も、あなたも
+es: ...Han tenido suerte. El acusado, y usted también.
+
+@6949 キール
+ja: ……どういう意味だ……
+es: ...¿Qué quieres decir con eso...?
+
+@7009 カヲル
+ja: フッ……質問を変えます。根本的な質問です。葛城博士、そもそもあなたは、セカンドインパクトで死んだと思われていた。娘さんの話によれば、最初の死徒に殺されたと。そのあなたが、どうやって南極から生還し、この１５年間、どこで何をしていたのでしょうか？
+es: Je... Haré otra pregunta, una fundamental. Doctor Katsuragi, a usted se le creía muerto en el Segundo Impacto. Según su hija, lo mató el primer Ángel. ¿Cómo pudo volver vivo de la Antártida? ¿Y dónde estuvo y qué hizo durante estos 15 años?
+
+@7181 葛城博士
+ja: ……わからない。ただ、セカンドインパクトで、私は死んだ記憶がない……
+es: ...No lo sé. Pero no recuerdo haber muerto en el Segundo Impacto...
+
+@7264 カヲル
+ja: 死んだ記憶がない？　それは、あなたがすでに死んだ人物だからではありませんか？　今ここにいるあなたは葛城博士本人ではなく、博士のＤＮＡをコピーして擬態した死徒なのではありませんか？
+es: ¿No recuerda haber muerto? ¿No será porque usted ya está muerto? ¿Porque quien está aquí no es el doctor Katsuragi, sino un Ángel que copió su ADN y adoptó su forma?
+
+@7404 シンジ
+ja: 異議アリ！
+es: ¡Protesto!
+
+@7458 カヲル
+ja: では、どうやって生還したのか教えてください。ＤＮＡをコピーした死徒には記憶はありません。あなたが本物のヒトなら、記憶があるはずです
+es: Entonces explíquenos cómo volvió con vida. Un Ángel que copió el ADN no tiene recuerdos. Si usted es un humano de verdad, debería tenerlos.
+
+@7574 葛城博士
+ja: ……それは……思い出せないんです
+es: ...Eso... no puedo recordarlo.
+
+@7639 カヲル
+ja: 思い出せないのではなく、記憶がないのではありませんか？
+es: No es que no pueda recordarlo. Es que no tiene recuerdos, ¿verdad?
+
+@7717 シンジ
+ja: 異議あり！
+es: ¡Protesto!
+
+@7773 葛城博士
+ja: ……覚えているのは……ただ、とても温かいところにいた……心安らかな場所に。そう、母親に抱かれて眠っていた、そんな感じがする……
+es: ...Lo que recuerdo... es que estaba en un lugar muy cálido... Un lugar donde me sentía en paz. Sí, como si durmiera en brazos de mi madre...
+
+@7885 シンジ
+ja: …………
+es: ...
+
+@7938 カヲル
+ja: ……では、いつあなたは目覚め、被害者に会おうと思ったのですか？
+es: ...Entonces, ¿cuándo despertó y decidió reunirse con la víctima?
+
+@8020 葛城博士
+ja: ……それは……ううっ……あ、ああっ……アタマが……割れるように痛い……
+es: ...Eso... Ngh... A-ah... Mi cabeza... Me duele como si se me partiera...
+
+@8104 カヲル
+ja: 本当にアタマが痛いんですか……？
+es: ¿De verdad le duele la cabeza...?
+
+@8171 シンジ
+ja: 異議アリ！　キール委員長！　被告へのこれ以上の尋問は危険です
+es: ¡Protesto! ¡Presidente Keel! ¡Es peligroso seguir interrogando al acusado!
+
+@8252 カヲル
+ja: これは仮病です！
+es: ¡Está fingiendo!
+
+@8343 キール
+ja: 異議を認める。被告には黙秘権がある。いざとなれば黙秘すればよいだけのこと。わざわざ仮病を使うまでもない
+es: Se admite la protesta. El acusado tiene derecho a guardar silencio. Llegado el caso, le bastaría con callar. No necesita fingirse enfermo.
+
+@8443 カヲル
+ja: …………
+es: ...
+
+@8496 キール
+ja: 被告の尋問はここまでとするが、その場合、ネルフの反対尋問もできない。それでも良いか？
+es: El interrogatorio del acusado termina aquí, pero en ese caso NERV tampoco podrá contrainterrogarlo. ¿Está de acuerdo?
+
+@8587 シンジ
+ja: ……かまいません
+es: ...No hay inconveniente.
+
+@8644 キール
+ja: では、これで被告の証人尋問を終わる。被告は自分の席に戻ってよろしい
+es: Con esto termina el interrogatorio del acusado. Puede volver a su asiento.
+
+@8728 葛城博士
+ja: ……すみません
+es: ...Lo siento.
+
+@8798 カヲル
+ja: ……うちでの小槌を振ると、いくらでもすばらしい言葉が出るようですね。被告人に、それを貸してあげたらいかがですか？
+es: ...Ese mazo suyo debe de ser mágico: lo golpea y salen todas las bellas palabras que quiera. ¿Por qué no se lo presta al acusado?
+
+@8903 キール
+ja: ……渚カヲル。これ以上、無礼なことを口走れば、汝を法廷侮辱罪で逮捕する
+es: ...Kaworu Nagisa. Una insolencia más y te haré arrestar por desacato al tribunal.
+
+@9026 アスカ
+ja: ねえ、ちょっと渚カヲルは何を考えてんの？あいつは、ゼーレの手先なんじゃないの？
+es: Oye, ¿en qué está pensando Kaworu Nagisa? ¿No era un títere de SEELE?
+
+@9119 シンジ
+ja: ……カヲル君は、真実を暴こうとしているんだ。ボクたちと、目的は同じはずだ
+es: ...Kaworu intenta sacar a la luz la verdad. Su objetivo debe de ser el mismo que el nuestro.
+
+@9187 アスカ
+ja: …………
+es: ...
+
+@9234 キール
+ja: では、次の証人を
+es: Que pase el siguiente testigo.
+
+@9291 カヲル
+ja: ありません
+es: No tengo más testigos.
+
+@9345 キール
+ja: では、ネルフ、証人の申請を
+es: Entonces, que NERV presente a su testigo.
+
+@9407 シンジ
+ja: ネルフは、葛城ミサトを証人として申請します
+es: NERV llama como testigo a Misato Katsuragi.
+
+@9477 キール
+ja: ゼーレの査察官、よろしいか？
+es: ¿Está de acuerdo el inspector de SEELE?
+
+@9540 カヲル
+ja: 異議はありません
+es: No tengo objeción.
+
+@9597 キール
+ja: 葛城ミサトを証人として認める。葛城証人は、証言台へ
+es: Se admite como testigo a Misato Katsuragi. Que la testigo Katsuragi suba al estrado.
+
+@9696 ミサト
+ja: はい……
+es: Sí...

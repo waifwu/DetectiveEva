@@ -1,0 +1,107 @@
+@371 トウジ
+ja: ちょ、ちょっと待ってや、センセ。参号機が虫歯なんはわかった。でも、なんでワシが乗らなならんのや？
+es: E-espérate un poco, maestro. Ya entendí que la Unidad 03 tiene una muela picada. ¿Pero por qué tengo que subirme yo?
+
+@492 リツコ
+ja: 口を開いていてもらわないと、検診できないからよ
+es: Porque sin alguien que le abra la boca no se puede hacer la revisión.
+
+@571 アスカ
+ja: いつまでもギャーギャーうるさいのよ！　男だったら、覚悟決めなさい！
+es: ¡Deja de quejarte de una vez! ¡Si eres hombre, ármate de valor!
+
+@636 トウジ
+ja: ううう……わ、わかった！　ワシも男や！　早いとこ診察してんか！
+es: Aaay... ¡E-está bien! ¡Yo también soy un hombre! ¡Revísenme rápido!
+
+@699 リツコ
+ja: わかったわ。それじゃ、口を開けて
+es: De acuerdo. A ver, abre la boca.
+
+@747 トウジ
+ja: あ、あの、お願いですから……痛くせんといて……
+es: E-este... Se lo pido por favor... Que no me duela...
+
+@810 リツコ
+ja: シンジ君。カメラを参号機の口の中に
+es: Shinji, mete la cámara en la boca de la Unidad 03.
+
+@883 シンジ
+ja: はい
+es: Sí.
+
+@1143 碇
+ja: でかいな
+es: Es grande.
+
+@1199 冬月
+ja: ああ
+es: Sí.
+
+@1356 リツコ
+ja: 想像以上に、虫歯が進んでるわね
+es: La caries está más avanzada de lo que imaginaba.
+
+@1423 マヤ
+ja: 虫歯から、パターン青を検出！　かなり強い波長です！
+es: ¡Patrón azul detectado en la caries! ¡La longitud de onda es muy fuerte!
+
+@1480 リツコ
+ja: 早く処理しなければ、歯の神経から、やがては参号機の体全体が死徒のコントロール下に置かれることになるわね
+es: Si no la tratamos pronto, pasará por el nervio del diente y al final todo el cuerpo de la Unidad 03 quedará bajo el control del Ángel.
+
+@1584 ミサト
+ja: どうするの？
+es: ¿Qué hacemos?
+
+@1637 リツコ
+ja: 決まってるじゃない。虫歯は……抜くのよ
+es: Está claro. Una muela picada... se saca.
+
+@1712 トウジ
+ja: なんやてえぇ！？
+es: ¡¿Cómo diceee?!
+
+@1787 リツコ
+ja: レイ、アスカ、２人で参号機の口を開いて固定して！　シンジ君！　虫歯を調べて、引っこ抜くのよ！
+es: ¡Rei, Asuka, ábranle la boca a la Unidad 03 entre las dos y sujétenla! ¡Shinji! ¡Busca la muela picada y arráncala!
+
+@1865 トウジ
+ja: ほんはへっひょうひゃぁ！
+es: ¡Eho eh huy hrueeel!
+
+@1932 レイ
+ja: 痛そう……それに、出血しそうね
+es: Eso debe de doler... Y seguro que sangrará.
+
+@2003 アスカ
+ja: 死ぬのに比べたら、そのくらいの痛み、どうってことないわよ！　シンジ！　ちゃっちゃと抜きましょう
+es: ¡Comparado con morirse, ese dolorcito no es nada! ¡Shinji! ¡Saquémosla de una vez!
+
+@2082 トウジ
+ja: うあああああああああ！
+es: ¡Uaaaaaaaaah!
+
+@2149 シンジ
+ja: トウジ！　ごめんっ！
+es: ¡Toji! ¡Perdóname!
+
+@3139 シンジ
+ja: これが……死徒？
+es: ¿Este es... el Ángel?
+
+@3403 シンジ
+ja: こいつだ！　こいつが死徒の正体なんだ！
+es: ¡Es este! ¡Esta es la verdadera forma del Ángel!
+
+@3477 シンジ
+ja: 逃がすか！
+es: ¡No te escaparás!
+
+@3554 碇
+ja: シンジ、おまえが倒すんだ
+es: Shinji, derrótalo tú.
+
+@3598 シンジ
+ja: そんなこと、父さんに言われなくても！
+es: ¡No hace falta que me lo digas, padre!

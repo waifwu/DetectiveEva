@@ -1,11 +1,15 @@
 // Keeps the page in step with the game: the picture, and the words and buttons over it as long as no window draws them.
 // All that the player can do besides stands in the pause menu.
 
-import { language, quoteOf, t } from '../engine/translation.mjs';
+import { isTranslated, language, quoteOf, t } from '../engine/translation.mjs';
 import { byId } from './dom.mjs';
+import { writeInPage } from './language.mjs';
 import { Painter } from './painter.mjs';
 import { focusOf } from './windows/hud/focus.mjs';
 import { MessageScreen } from './windows/message.mjs';
+
+/** What never changes but with the language, by the element. */
+const FIXED = { 'open-pause': 'Menu', loading: 'Loading', 'no-3d': "This browser can't draw 3D, so this scene has no picture." };
 
 export class PageView {
   #game;
@@ -36,7 +40,8 @@ export class PageView {
   /** For the fonts and for screen readers. */
   showLanguage() {
     for (const id of ['place', 'subtitle', 'speaker', 'lines']) byId(id).lang = language();
-    document.documentElement.classList.toggle('english', language() === 'en');
+    document.documentElement.classList.toggle('latin', isTranslated());
+    for (const [id, words] of Object.entries(FIXED)) writeInPage(byId(id), words, language());
   }
 
   /** The page has other parts when the windows are drawn than with the plain menus. */
@@ -75,11 +80,11 @@ export class PageView {
     const isTouch = pad.device === 'touch'; // others have the Escape key and the right button of the mouse
     show('open-pause', isTouch && menus.offersPause);
     show('skip-scene', canSkipScene || (canSkipFight && !isFightPaused));
-    setText('skip-scene', canSkipFight ? 'Skip fight' : 'Skip scene');
+    writeInPage(byId('skip-scene'), canSkipFight ? 'Skip fight' : 'Skip scene', language());
     byId('game').classList.toggle('fighting', Boolean(story?.battle));
     byId('game').classList.toggle('lesson', story?.battle?.talk?.state === 'parked');
     show('pause-fight', canPauseFight || (isTouch && isFightPaused)); // the pause has a line for it, small for a finger
-    setText('pause-fight', isFightPaused ? 'Go on' : 'Pause');
+    writeInPage(byId('pause-fight'), isFightPaused ? 'Go on' : 'Pause', language());
     pad.draw({ isFree: isFighting && !scenery.loading });
     this.#drawMessage(isDrawn || desk.hidden ? null : story?.window);
   }

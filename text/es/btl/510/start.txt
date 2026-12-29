@@ -1,0 +1,15 @@
+@2330 [subtitle]
+ja: はぁはぁはぁ……
+es: Ah... ah... ah...
+
+@2516 [subtitle]
+ja: やった……の……？
+es: ¿Lo... lograste...?
+
+@3593 [subtitle]
+ja: ＡＴフィールド……！
+es: ¡Un Campo AT...!
+
+@9012 [subtitle]
+ja: 来い！
+es: ¡Ven!

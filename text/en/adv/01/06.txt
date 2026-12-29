@@ -156,7 +156,7 @@ en: ......
 
 @4102 カヲル
 ja: 綾波レイは警察官惨殺現場に居合わせた。その後、吉祥寺区内を徘徊。第壱中学に着くや、美術室前で女生徒を殺害。ネルフの隊員３名が犯人は綾波レイだと証言。並びにその様子は監視カメラの映像にも収められている。そして、その現場に残された指紋ならびにＤＮＡは、綾波レイ本人のものと完全に合致した。そして、それらを調べたのは他でもない、碇シンジ君、キミじゃないか
-en: Rei Ayanami was there when the police were slaughtered, roamed Kichijoji, then killed a girl outside First Junior High's art room. Three NERV personnel named her. A camera saw it all. The prints and DNA match perfectly. Who examined them? You, Shinji Ikari.
+en: Rei Ayanami was there when the officers were killed. She wandered through Kichijoji, then killed a girl outside the art room at First Junior High. Three NERV agents identified her as the killer. A security camera caught it all. The prints and DNA at the scene match Rei's exactly. And who investigated all this? You, Shinji Ikari.
 
 @4322 シンジ
 ja: で、でも……彼女は……

@@ -12,7 +12,7 @@ import { Script } from '../engine/source.mjs';
 import { Stage, picturePath } from '../engine/stage.mjs';
 import { Silence, Story } from '../engine/story.mjs';
 import { TITLE_MUSIC, TITLE_PICTURES, TitleScreen } from '../engine/title.mjs';
-import { language, scriptOf, useEnglish } from '../engine/translation.mjs';
+import { language, scriptOf, useTexts } from '../engine/translation.mjs';
 import { Variables } from '../engine/variables.mjs';
 import { Chart, chapterOf, chapterOfStep, stepOf } from './chart.mjs';
 import { filesOnDisc, readDisc } from './disc.mjs';
@@ -21,7 +21,7 @@ import { textOfFight } from './fight-files.mjs';
 import { FullScreen } from './full-screen.mjs';
 import { linesOf } from './hint-words.mjs';
 import { Input } from './input.mjs';
-import { keepLanguage, loadEnglish } from './language.mjs';
+import { keepLanguage, loadTexts } from './language.mjs';
 import { OwnMenus } from './own-menus.mjs';
 import { FightPad } from './pad.mjs';
 import { PageView } from './page.mjs';
@@ -462,21 +462,21 @@ export class Game {
   }
 
   /**
-   * The game goes on in the other language where it is, 'en' or 'ja', and starts in it from now on. Only the signs in a 3D
-   * scene that is on stay as they are until the next one. False if the server didn't give the English: then nothing has changed.
+   * The game goes on in another language where it is, 'en', 'es' or 'ja', and starts in it from now on. Only the signs in a 3D
+   * scene that is on stay as they are until the next one. False if the server didn't give its texts: then nothing has changed.
    */
   async changeLanguage(name) {
     this.#nextLanguage = name;
     let texts = null;
     try {
-      if (name === 'en') texts = await loadEnglish();
+      texts = await loadTexts(name);
     } catch (error) {
-      console.warn(`The English texts can't be loaded: ${error.message}`);
+      console.warn(`The texts of the language can't be loaded: ${error.message}`);
       return false;
     }
     await null; // not in the middle of a key press, for all screens are opened anew
     if (name !== this.#nextLanguage || name === language()) return true;
-    useEnglish(texts);
+    useTexts(texts);
     keepLanguage(name);
     this.#readItems();
     this.story?.changeLanguage();

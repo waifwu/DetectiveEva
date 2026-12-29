@@ -1,0 +1,91 @@
+@197 トウジ
+ja: 来たか、シンジ……
+es: Ya viniste, Shinji...
+
+@258 シンジ
+ja: ……ボクに、何か用……？
+es: ...¿Querías algo... de mí?
+
+@324 ケンスケ
+ja: ……鈴原が、助けてもらったお礼、したいんだってさ
+es: ...Dice Suzuhara que quiere agradecerte que lo salvaras.
+
+@398 シンジ
+ja: そんな、お礼だなんて……
+es: No hace falta que me agradezcas...
+
+@463 トウジ
+ja: シンジ……２発もド突いたりして悪かった。ワシを殴ってくれ！
+es: Shinji... Perdón por haberte pegado dos veces. ¡Pégame tú a mí!
+
+@542 シンジ
+ja: えっ、そんなこと、できないよ
+es: ¿Eh? No puedo hacer eso.
+
+@590 トウジ
+ja: 頼むから。せやないと、ワシの気持ちが済まん……
+es: Por favor. Si no, no me quedo en paz...
+
+@667 ケンスケ
+ja: こういう恥ずかしいヤツなんだよ。ま、それで丸く収まるなら殴ったら？
+es: Así de vergonzoso es. Bueno, si con eso queda todo arreglado, ¿por qué no le pegas?
+
+@750 シンジ
+ja: ……わかった……行くよ……
+es: ...Está bien... Ahí voy...
+
+@797 トウジ
+ja: 手加減なしや
+es: Y sin contenerte.
+
+@837 シンジ
+ja: ……ッ！！
+es: ¡...!
+
+@1040 トウジ
+ja: ウッ……！
+es: ¡Ugh...!
+
+@1108 ケンスケ
+ja: アイタタタタ……
+es: Ay, ay, ay...
+
+@1212 シンジ
+ja: ご、ごめん……
+es: P-Perdón...
+
+@1274 トウジ
+ja: 謝るのはワシや。おまえが……シンジがどういう思いで戦っとるか、わかった。シンジのこと、とやかく言うヤツがおったら、ワシがパチキかましたる
+es: El que pide perdón soy yo. Ya entendí lo que tú... lo que sientes cuando peleas, Shinji. Si alguien habla mal de ti, le doy un cabezazo.
+
+@1396 ケンスケ
+ja: それから、今度遊びに行こうぜ。シンジの歓迎会
+es: Y otra cosa: salgamos a divertirnos un día de estos. Será tu fiesta de bienvenida, Shinji.
+
+@1515 トウジ
+ja: じゃあな！
+es: ¡Nos vemos!
+
+@1594 ケンスケ
+ja: じゃあな！
+es: ¡Nos vemos!
+
+@1706 シンジ
+ja: あっ……
+es: Ah...
+
+@1729 シンジ
+ja: （いっちゃった……）
+es: (Se fueron...)
+
+@1776 シンジ
+ja: （でも……歓迎会、か……少し楽しみだな……）
+es: (Pero... una fiesta de bienvenida... La verdad, tengo un poco de ganas de que llegue...)
+
+@1830
+ja: （……あっ、そうだ。ケイジでミサトさんが待ってるんだった）
+es: (...Ah, es cierto. Misato me espera en la Jaula.)
+
+@1888
+ja: （何を言われるか、だいたいわかるけど……行かなくちゃ）
+es: (Ya me imagino lo que me va a decir... pero tengo que ir.)

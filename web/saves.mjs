@@ -2,7 +2,7 @@
 
 import { twoDigits, widen } from '../engine/digits.mjs';
 import { isHalfWidth, textWidth } from '../engine/letters.mjs';
-import { isEnglish, quoteOf, t } from '../engine/translation.mjs';
+import { isTranslated, quoteOf, t } from '../engine/translation.mjs';
 import { PREFIX, read, write } from './storage.mjs';
 
 export const SLOTS = Array.from({ length: 40 }, (_, i) => String(i + 1));
@@ -105,7 +105,7 @@ function shorten(text, room) {
 /** Who「what. The end is cut off where there is no room for it (0x354960). Old saves don't know who. */
 function quote({ speaker, line }) {
   if (!line) return '';
-  if (isEnglish()) return shorten(quoteOf(speaker ?? '', line).replace(/^: /, ''), QUOTE_ROOM);
+  if (isTranslated()) return shorten(quoteOf(speaker ?? '', line).replace(/^: /, ''), QUOTE_ROOM);
   let text = '';
   let room = QUOTE_BYTES;
   for (const char of `${speaker ?? ''}「${line}`) {

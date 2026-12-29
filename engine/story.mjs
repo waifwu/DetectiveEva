@@ -16,13 +16,13 @@ import { threeDigits } from './digits.mjs';
 import { letterWidth, wrap } from './letters.mjs';
 import { Runner, countdown } from './runner.mjs';
 import { Script } from './source.mjs';
-import { language, messageAt, sayingAt, textAt } from './translation.mjs';
+import { isTranslated, language, messageAt, sayingAt, textAt } from './translation.mjs';
 import { Variables } from './variables.mjs';
 import { World } from './world.mjs';
 
 const COLUMNS = 20;
 const LINES = 2;
-/** The same for English lines, in pixels, and the size of the letters. */
+/** The same for lines in Latin letters, in pixels, and the size of the letters. */
 export const LATIN = { room: 515, size: 25 };
 const NAME_LENGTH = 15;
 const WON = 1; // n[10] after a fight: 1 won, 2 lost
@@ -52,7 +52,7 @@ function columnAfter(column, second, third) {
 
 /** The lines that a whole message takes. */
 function linesOf(text) {
-  if (language() === 'en') return wrap(text, LATIN.room, LATIN.size);
+  if (isTranslated()) return wrap(text, LATIN.room, LATIN.size);
   const lines = [''];
   let column = 0;
   for (let i = 0; i < text.length; i += 1) {
@@ -662,8 +662,8 @@ export class Story {
   }
 
   #typeInOurLanguage(at) {
-    const english = messageAt(at.script, at.pos);
-    if (english !== undefined) this.runner.retell(linesOf(english).join('\n'));
+    const translated = messageAt(at.script, at.pos);
+    if (translated !== undefined) this.runner.retell(linesOf(translated).join('\n'));
   }
 
   /** The next letter of a translated line. Its rows end where there is a \n. */

@@ -1,0 +1,115 @@
+@425 ミサト
+ja: 私の見た地獄
+es: El infierno que vi.
+
+@519 ミサト
+ja: 消せない記憶
+es: Un recuerdo que no puedo borrar.
+
+@628 隊員たちの声
+ja: ガフの扉が開くと同時に熱滅却処理を開始
+es: En cuanto se abra la Puerta de Guf, inicien la eliminación térmica.
+
+@682 隊員たちの声
+ja: 表面の発光を止めろ！　予定限界値を超えている！
+es: ¡Detengan la luminiscencia de la superficie! ¡Supera el límite previsto!
+
+@740 隊員たちの声
+ja: 槍だ、槍を引き戻せ！
+es: ¡La Lanza! ¡Retiren la Lanza!
+
+@785 隊員たちの声
+ja: ＡＴフィールドが、全て解放されていきます
+es: ¡Se están liberando todos los Campos AT!
+
+@840 隊員たちの声
+ja: コンマ１秒でいい！　やつ自身にアンチＡＴフィールドに干渉可能な、エネルギーを絞り出させるんだ！
+es: ¡Basta una décima de segundo! ¡Oblíguenlo a generar la energía necesaria para interferir con el Anti-Campo AT!
+
+@969 加持
+ja: 『シェルターの扉が閉まる直前、あたしはお父さんにオルゴール付きのペンダントを見せた。そして、そのすぐ後、お父さんから血の雨が降ってきた。気付くとお父さんの胸に大きな穴が空いていて、その向こうに、何か恐ろしい影が笑ってた……』と、生存者の少女は語った。当時の担当医の診察記録にはそうある
+es: "Justo antes de que se cerrara el refugio, le mostré a papá mi colgante con caja de música. Enseguida llovió sangre de papá. Tenía un gran agujero en el pecho y, al otro lado, una sombra horrible se reía..." Eso contó la niña sobreviviente, según el informe del médico que la atendió.
+
+@1164 ミサト
+ja: …………
+es: ...
+
+@1439 ミサト
+ja: ……お父さんは、あたしをかばって、死徒に殺された……
+es: ...Papá me protegió, y el Ángel lo mató...
+
+@1523 加持
+ja: …………
+es: ...
+
+@1559 ミサト
+ja: …………
+es: ...
+
+@1612 加持
+ja: そのオルゴール……救助された時に、キミが握り締めてたっていう……
+es: Esa caja de música... Dicen que la apretabas en la mano cuando te rescataron...
+
+@1676 ミサト
+ja: そう。南極に行く前日、お父さんがくれたの……でも、その日、ケンカしちゃって……お礼も言わずに受け取って……ホントは嬉しかったの……だから、最後にそのことを伝えたくて……お父さんに見せたのよ。だけど……その時、お父さんが笑顔だったのかどうか……どうしても思い出せないの……
+es: Sí. Papá me la dio un día antes de salir para la Antártida... Pero ese día peleamos y la acepté sin darle ni las gracias... En realidad me hizo feliz... Quise decírselo al final, por eso se la mostré. Pero... no logro recordar si papá sonreía en ese momento...
+
+@1842 加持
+ja: そうか……
+es: Ya veo...
+
+@1894 ミサト
+ja: ……あの犯人……あの死徒を見つけ出して、この手で討つまで、あたしのセカンドインパクトは終わらない……
+es: ...Hasta que encuentre a ese asesino... a ese Ángel, y lo elimine con mis propias manos, mi Segundo Impacto no terminará...
+
+@2144 カヲル
+ja: １５年前、南極大陸で発生したセカンドインパクトは、人為的に引き起こされたものだった
+es: El Segundo Impacto que ocurrió hace 15 años en la Antártida fue provocado por la mano del hombre.
+
+@2217 カヲル
+ja: 加持リョウジが命と引き換えに残したマイクロチップは、未曾有の大惨事に人類補完委員会が関与していたことを示していた
+es: El microchip que Ryoji Kaji dejó a cambio de su vida revelaba que el Comité de Complementación Humana estuvo implicado en aquella catástrofe sin precedentes.
+
+@2305 カヲル
+ja: シンジ君は、繰り返される死徒事件と人類補完計画の秘密に迫ろうとしている……
+es: Shinji se está acercando al secreto de los casos de Ángeles, que no dejan de repetirse, y del Proyecto de Complementación Humana...
+
+@2374 カヲル
+ja: でも、シンジ君、キミは忘れてるんじゃないのかい？　セカンドインパクトの直前に、キミのお父さんが南極を離れたことを
+es: Pero ¿no estás olvidando algo, Shinji? Justo antes del Segundo Impacto, tu padre se marchó de la Antártida.
+
+@2907 碇
+ja: シンジ……
+es: Shinji...
+
+@3465 リツコ
+ja: ……あなたにとっては酷かもしれない。でも、この事件を解決できるのは、そして、解決しなくてはならないのはシンジ君、あなたなの……
+es: ...Tal vez sea cruel para ti. Pero quien puede resolver este caso, y quien tiene que resolverlo, eres tú, Shinji...
+
+@3584 シンジ
+ja: ……はい。わかりました
+es: ...Sí. Entiendo.
+
+@3627 リツコ
+ja: レイ、アスカ、シンジ君のフォローをお願いね
+es: Rei, Asuka, apoyen a Shinji, por favor.
+
+@3703 レイ
+ja: 了解
+es: Entendido.
+
+@3737 アスカ
+ja: ……ホントにやらせるつもりなの？
+es: ...¿De verdad piensas encargárselo a él?
+
+@3785 リツコ
+ja: やるしかないのよ……シンジ君が生きていくために
+es: No hay otra opción... Para que Shinji pueda seguir viviendo.
+
+@3868 リツコ
+ja: ……シンジ君、あなたを信じてるから
+es: ...Shinji, confío en ti.
+
+@3917 シンジ
+ja: はい……
+es: Sí...

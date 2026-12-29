@@ -15,9 +15,10 @@ import { Script } from '../engine/source.mjs';
 import { Stage } from '../engine/stage.mjs';
 import { Story } from '../engine/story.mjs';
 import { TITLE_MUSIC } from '../engine/title.mjs';
+import { t, useTexts } from '../engine/translation.mjs';
 import { Variables } from '../engine/variables.mjs';
 import { readExtras } from '../extras.mjs';
-import { ITEMS, readEnglish } from '../text/english.mjs';
+import { ITEMS, LANGUAGES, readTexts } from '../text/texts.mjs';
 import { CUT_CONTENT, CUT_PAGES, CUT_PARTS, recordingsOf } from '../web/cut-content.mjs';
 import { pathOf } from '../web/enlarged.mjs';
 import { OwnMenus } from '../web/own-menus.mjs';
@@ -192,17 +193,22 @@ test('fights 17 and 18: the enemies are copies of Unit-01, with the health of th
 
 // The page
 
-test('all of it is in English, too, and the pictures are in neither the gallery nor in use twice', () => {
-  const { words } = readEnglish();
-  for (const { head } of CUT_PARTS) assert.ok(words[head], head);
+for (const language of ['ja', ...LANGUAGES]) test(`${language}: the cut content has labels and descriptions that fit`, (context) => {
+  const book = language === 'ja' ? null : readTexts(language);
+  useTexts(book);
+  context.after(() => useTexts(null));
+  const hasText = (key) => assert.ok(book ? book.words[key] : key, key);
+  for (const { head } of CUT_PARTS) hasText(head);
   for (const { label, about, codes } of CUT_CONTENT) {
-    assert.ok(words[label] && words[about], label);
-    for (const text of [about, words[about]]) {
-      const rows = text.split('\n');
-      assert.ok(rows.length <= (codes === undefined ? 3 : 2), text);
-      assert.ok(rows.every((row) => textWidth(row, 18) <= 535), text); // a little more than the room: that is pressed together
-    }
+    hasText(label);
+    hasText(about);
+    const rows = t(about).split('\n');
+    assert.ok(rows.length <= (codes === undefined ? 3 : 2), t(about));
+    assert.ok(rows.every((row) => textWidth(row, 18) <= 535), t(about)); // a little more than the room: that is pressed together
   }
+});
+
+test('the pictures are in neither the gallery nor in use twice', () => {
   const shown = new Set(readExtras().gallery.flatMap(({ pictures }) => pictures));
   const cut = CUT_CONTENT.flatMap(({ pictures = [] }) => pictures);
   assert.equal(new Set(cut).size, cut.length);

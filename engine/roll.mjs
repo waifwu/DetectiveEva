@@ -9,7 +9,7 @@
 import { Arguments, splitCommand } from './arguments.mjs';
 import { threeDigits } from './digits.mjs';
 import { Tween } from './stage.mjs';
-import { isEnglish } from './translation.mjs';
+import { isTranslated } from './translation.mjs';
 import { Variables } from './variables.mjs';
 import { World } from './world.mjs';
 
@@ -42,7 +42,7 @@ export function parse(script) {
       pos = end;
     } else {
       const [line] = /^[^<\n]*\n?/.exec(text.slice(pos));
-      const shown = isEnglish() ? line.trim() : line.replace(/[ \t\r\n]/g, '');
+      const shown = isTranslated() ? line.trim() : line.replace(/[ \t\r\n]/g, '');
       if (shown) steps.push(shown);
       pos += line.length;
     }

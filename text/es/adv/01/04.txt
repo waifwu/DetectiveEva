@@ -1,0 +1,107 @@
+@218 ミサト
+ja: じゃあ、早速捜査開始と行くわよ。サードチルドレンの実力を見せてちょうだい
+es: Muy bien, ¡empecemos la investigación! Muéstrame de qué es capaz el Tercer Elegido.
+
+@327 シンジ
+ja: サードチルドレンって何ですか？
+es: ¿Qué es eso de "Tercer Elegido"?
+
+@375 ミサト
+ja: チルドレンというのは、死徒を捜査し、死徒と戦う能力を持った選ばれし者。適任者ってことよ
+es: Los Elegidos son aquellos con la capacidad de investigar a los Ángeles y pelear contra ellos. Los más indicados, vaya.
+
+@464 シンジ
+ja: ……サードってことは、ボクの他にも……
+es: ...Si soy el tercero, entonces además de mí...
+
+@529 ミサト
+ja: ええ、いるわ。レイも選ばれし者の１人よ。今はあれこれ考えずに、捜査のことだけ考えればいいわ
+es: Sí, hay más. Rei también es una de ellos. Por ahora no le des tantas vueltas y piensa solo en la investigación.
+
+@607 シンジ
+ja: はい
+es: Sí.
+
+@655 ミサト
+ja: いい返事ね。じゃあ、まずはこれよ
+es: Así me gusta. Bien, empecemos por esto.
+
+@904 ミサト
+ja: 対死徒捜査用の特殊装備品一式よ。どれから説明すればいいかしら？
+es: Es tu equipo especial para investigar Ángeles. ¿Qué te explico primero?
+
+@1042 ミサト
+ja: ネルフ手帳。これは、あなたが対死徒特別捜査官であることを証明する身分証明書よ。いわゆる警察手帳みたいなものね。こういう者ですが……と見せれば、どこでも入れるわよ
+es: La identificación de NERV. Acredita que eres Investigador Especial Anti-Ángel. Es como la placa de un policía. La muestras, dices quién eres, y te dejan entrar en cualquier parte.
+
+@1212 ミサト
+ja: 捜査ファイル。これは、捜査でつかんだ情報を整理するためのデジタルファイルよ。有効に使ってね
+es: El expediente. Es un archivo digital para ordenar la información que consigas en la investigación. Aprovéchalo bien.
+
+@1347 ミサト
+ja: ネルフシーバー。これは、いつでもネルフ本部と連絡が取れる通信機能と、死徒レーダー機能が備わっているわ
+es: El transceptor de NERV. Con él puedes comunicarte en cualquier momento con el cuartel general de NERV, y además funciona como radar de Ángeles.
+
+@1433 ミサト
+ja: ネルフのスーパーコンピューターＭＡＧＩが、死徒出現のブルーパターンを感知すると、即座にこのネルフシーバーに伝わり、警告音を発するわ
+es: Cuando los MAGI, las supercomputadoras de NERV, detectan el patrón azul de un Ángel, la señal llega al instante a este transceptor y suena una alarma.
+
+@1579 ミサト
+ja: こんな風にね。死徒との距離によって、音量も変化するわよ
+es: Así, ¿ves? El volumen cambia según la distancia a la que esté el Ángel.
+
+@1676 シンジ
+ja: どうして、わざわざこんな形に？
+es: ¿Y por qué tenía que tener justo esta forma?
+
+@1741 ミサト
+ja: それがロマンってもんでしょ？
+es: ¿No crees que ahí está el encanto?
+
+@1804 シンジ
+ja: はぁ……
+es: Ah...
+
+@2438 ミサト
+ja: 他に聞いておきたいことは？
+es: ¿Algo más que quieras preguntar?
+
+@2625 シンジ
+ja: ありません
+es: No, nada.
+
+@2663 ミサト
+ja: シンジ君、プレッシャーをかけるつもりはないけど、すべてはあなたにかかってるわ……あたしたち人類が生きるのも、滅ぶのも……
+es: Shinji, no quiero presionarte, pero todo depende de ti... Que la humanidad viva o que desaparezca...
+
+@2756 シンジ
+ja: …………
+es: ...
+
+@2793 ミサト
+ja: 気休めにしかならないかもしれないけど、あなたには人を生かす力がある。自分を信じて
+es: Quizá no te sirva de mucho consuelo, pero tú tienes el poder de hacer que otros vivan. Cree en ti.
+
+@2864 シンジ
+ja: 人を生かす力……
+es: El poder de hacer que otros vivan...
+
+@2948 ミサト
+ja: （顔つきが変わった……行ける……）
+es: (Le cambió la expresión... Esto va a funcionar...)
+
+@2998 シンジ
+ja: ミサトさん……
+es: Misato...
+
+@3069 ミサト
+ja: うん、サードチルドレン・碇シンジの初出動ね！
+es: ¡Muy bien! ¡Primera misión del Tercer Elegido, Shinji Ikari!
+
+@3125 シンジ
+ja: ……行ってきます
+es: ...Allá voy.
+
+@3197 ミサト
+ja: （死なないでね、シンジ君……）
+es: (No te mueras, Shinji...)

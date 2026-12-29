@@ -1,0 +1,207 @@
+@128 青葉
+ja: 目標消失！
+es: ¡Objetivo desaparecido!
+
+@200 日向
+ja: 死徒の反応、すべて消失しました
+es: Se perdió toda señal del Ángel.
+
+@264 ミサト
+ja: 逃げた……！？
+es: ¡¿Se escapó...?!
+
+@320 リツコ
+ja: これは……まさか……
+es: Esto es... ¿Será posible...?
+
+@470 シンジ
+ja: どうして……
+es: ¿Por qué...?
+
+@626 ミサト
+ja: レイ、シンジ君、無事ね？
+es: Rei, Shinji, ¿están bien?
+
+@690 レイ
+ja: はい
+es: Sí.
+
+@741 シンジ
+ja: 大丈夫です……でも、死徒が……
+es: Estoy bien... Pero el Ángel...
+
+@788 ミサト
+ja: すぐに本部に戻ってちょうだい。リツコが何か掴んだわ
+es: Vuelvan enseguida al cuartel general. Ritsuko descubrió algo.
+
+@860 シンジ
+ja: わかりました
+es: De acuerdo.
+
+@918 レイ
+ja: 了解
+es: Entendido.
+
+@1119 ミサト
+ja: ２人とも無事で何よりだわ。お疲れさま……と言いたいところだけど、ここからが本番よ
+es: Me alegro mucho de que los dos estén bien. Quisiera decirles que ya pueden descansar, pero lo importante empieza ahora.
+
+@1207 シンジ
+ja: 死徒の正体がわかったんですか？
+es: ¿Descubrieron la verdadera identidad del Ángel?
+
+@1271 ミサト
+ja: ええ。赤木博士、報告を
+es: Sí. Doctora Akagi, el informe.
+
+@1348 リツコ
+ja: はい。解析の結果、死徒は『空気の波』であることが判明
+es: Sí. El análisis reveló que el Ángel es una "onda de aire".
+
+@1422 レイ
+ja: 空気の……波？
+es: ¿Una onda... de aire?
+
+@1461 リツコ
+ja: そう。固体や液体ではなく、一定の波長を持った空気の震動。それが今回の死徒の正体よ
+es: Exacto. No es un sólido ni un líquido, sino una vibración del aire con una longitud de onda determinada. Esa es la verdadera identidad de este Ángel.
+
+@1550 シンジ
+ja: 音って言うのは、空気の波だって理科で習ったんですけど……それと同じようなものですか？
+es: En ciencias nos enseñaron que el sonido es una onda de aire... ¿Es algo así?
+
+@1641 リツコ
+ja: そうね。そう考えてもらえばいいわ。耳には聞こえない、計器にも感知できない。そんな音として、空気に溶け込む。それが今回の死徒の能力なのよ。この死徒が姿をあらわすのは、自分の波長と干渉するような、特定の波長を持った空気の流れをぶつけられたときだけ
+es: Sí, puedes pensarlo así. Un sonido que el oído no oye y los instrumentos no detectan, fundido en el aire: esa es la capacidad de este Ángel. Solo se muestra cuando lo golpea una corriente de aire con una longitud de onda específica que interfiere con la suya.
+
+@1811 ミサト
+ja: ……ホントになんでもありなのね。死徒って奴は
+es: ...De verdad que con los Ángeles todo es posible.
+
+@1883 シンジ
+ja: その波長が、あの曲だっていうことなんですね？
+es: Y esa longitud de onda es la de aquella pieza, ¿verdad?
+
+@1954 ミサト
+ja: つまり、あの曲が流れている間だけ実体化するということね
+es: O sea, que solo se materializa mientras suena esa pieza.
+
+@2030 リツコ
+ja: そういうこと
+es: Eso mismo.
+
+@2085 シンジ
+ja: じゃ……死徒と戦うためには、誰かがずっと演奏を続けていなければならないってことですか
+es: Entonces... ¿para luchar contra el Ángel alguien tiene que estar tocando todo el tiempo?
+
+@2176 リツコ
+ja: 大丈夫。さっきのシンジ君の演奏を記録してあるわ。それをスピーカーで流し続け、実体化したところをエヴァで叩くのよ
+es: Tranquilo. Grabé lo que tocaste hace un rato. Lo pondremos sin parar por los altavoces y, cuando el Ángel se materialice, lo atacarán con los Evas.
+
+@2280 ミサト
+ja: あなたたちは、死徒が現れ次第応戦。……やれるわね？
+es: En cuanto aparezca el Ángel, ustedes lo enfrentan. ...¿Podrán hacerlo?
+
+@2354 シンジ
+ja: ……はい
+es: ...Sí.
+
+@2406 レイ
+ja: 問題ありません
+es: No hay problema.
+
+@2477 ミサト
+ja: よし！　死徒迎撃に向け、総員準備開始！！
+es: ¡Bien! ¡Todo el personal, a prepararse para interceptar al Ángel!
+
+@2546 青葉
+ja: 了解。初号機、零号機、共に出撃準備開始します
+es: Entendido. Iniciamos los preparativos de salida de la Unidad 01 y la Unidad 00.
+
+@2617 リツコ
+ja: マヤ。さっきの零号機の戦闘データ、解析を進めて
+es: Maya. Sigue analizando los datos de combate de la Unidad 00.
+
+@2706 マヤ
+ja: 了解。マギ、データ解析、実行します
+es: Entendido. MAGI, ejecutando análisis de datos.
+
+@2792 ミサト
+ja: あなたたちのおかげで、洞木ヒカリちゃんの容疑も晴れたわ。これでもう、彼女の身は安全よ
+es: Gracias a ustedes, Hikari Horaki quedó libre de sospecha. Ya está a salvo.
+
+@2909 シンジ
+ja: よかった……
+es: Qué alivio...
+
+@2966 ミサト
+ja: あとは死徒を叩くだけ。頑張ってね
+es: Solo falta acabar con el Ángel. ¡Ánimo!
+
+@3031 シンジ
+ja: はい！
+es: ¡Sí!
+
+@5800 リツコ
+ja: シンジ君、これを使って死徒を誘き出すのよ
+es: Shinji, con esto harás salir al Ángel.
+
+@5874 シンジ
+ja: これは……この形は、音叉……？
+es: Esto... Por la forma, ¿es un diapasón...?
+
+@5921 リツコ
+ja: 零号機の戦闘データから、死徒が出現する際の周波数を解析したわ。この音叉を叩くと、干渉波が発生し、死徒が側にいた場合、強制的に実体化させることができます
+es: Con los datos de combate de la Unidad 00 analicé la frecuencia con la que aparece el Ángel. Al golpear este diapasón se generan ondas de interferencia y, si el Ángel está cerca, se lo obliga a materializarse.
+
+@6045 シンジ
+ja: これで……死徒を……
+es: Con esto... al Ángel...
+
+@6094 リツコ
+ja: 葛城一尉。再度エヴァの出撃を要請します！
+es: Capitana Katsuragi. ¡Solicito de nuevo la salida de los Evas!
+
+@6168 ミサト
+ja: 了解……ったく、こんなのがあるんなら最初から出せっつーの
+es: Entendido... Caray, si tenías algo así, ¿por qué no lo sacaste desde el principio?
+
+@6228 リツコ
+ja: たった今、できたのよ
+es: Lo acabo de terminar.
+
+@6270 ミサト
+ja: はいはい……
+es: Sí, sí...
+
+@6434 ミサト
+ja: 初号機・零号機、共に市街地へ移動。音叉で死徒の存在を探りつつ、実体化させ次第、攻撃に移ります
+es: Unidad 01 y Unidad 00, trasládense a la zona urbana. Busquen al Ángel con el diapasón y, en cuanto se materialice, pasen al ataque.
+
+@6538 シンジ
+ja: はい！
+es: ¡Sí!
+
+@6598 レイ
+ja: 了解
+es: Entendido.
+
+@6927 トウジ
+ja: なんや……？
+es: ¿Qué pasa...?
+
+@6982 ケンスケ
+ja: 非常警報だ！　敵が現れたんだよ！！
+es: ¡Es la alarma de emergencia! ¡Apareció el enemigo!
+
+@7049 トウジ
+ja: アイツが……戦うんか……
+es: Entonces, él... va a pelear...
+
+@7112 ケンスケ
+ja: こうしちゃいられないっ……！
+es: ¡No puedo quedarme aquí...!
+
+@7219 トウジ
+ja: おい！　どこ行くんや、コラ！！　待たんかい！
+es: ¡Oye! ¡¿Adónde vas, tonto?! ¡Espera!

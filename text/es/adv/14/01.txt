@@ -1,0 +1,51 @@
+@547 レイ
+ja: ……いよいよね
+es: ...Llegó el momento.
+
+@625 アスカ
+ja: シンジ、寝不足みたいだけど、大丈夫？　また私を想ってエッチなことでも考えてたんでしょ？
+es: Shinji, tienes cara de no haber dormido. ¿Estás bien? Seguro que otra vez estuviste pensando en mí e imaginando cochinadas, ¿no?
+
+@742 シンジ
+ja: ……そうだよ
+es: ...Pues sí.
+
+@795 アスカ
+ja: ええっ！？
+es: ¡¿Quéee?!
+
+@847 シンジ
+ja: ウソだよ、アスカ。考え事はしてたんだけど、ボクが考えてたのは『どうしてボクらは死徒と戦ってるのか』ってことなんだ
+es: Es mentira, Asuka. Sí estuve pensando, pero en "por qué luchamos contra los Ángeles".
+
+@950 アスカ
+ja: あんた、まだそんなこと……
+es: ¿Tú todavía sigues con eso...?
+
+@1010 シンジ
+ja: うん。でも、答えが出たよ
+es: Sí. Pero ya encontré la respuesta.
+
+@1069 アスカ
+ja: 答えって？
+es: ¿Y cuál es?
+
+@1121 シンジ
+ja: ふふっ、ナイショ
+es: Jeje, es un secreto.
+
+@1176 アスカ
+ja: ……ナニよソレ～！
+es: ...¡¿Cómo que un secreto?!
+
+@1237 レイ
+ja: ……今日の碇君、いつもと少し違う
+es: ...Ikari está un poco distinto hoy.
+
+@1301 シンジ
+ja: そうかな？
+es: ¿Tú crees?
+
+@1374 シンジ
+ja: 時間だ。行こう
+es: Es la hora. Vamos.

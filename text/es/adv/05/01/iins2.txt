@@ -1,0 +1,31 @@
+@230 シンジ
+ja: ミサトさん！
+es: ¡Misato!
+
+@285 ミサト
+ja: やられたわ。あたしたちが駆けつけたときには既にこの状態
+es: Nos ganó. Cuando llegamos, ya estaba así.
+
+@360 レイ
+ja: 死徒は
+es: ¿Y el Ángel?
+
+@412 リツコ
+ja: たった今、反応は消失したそうよ。これも前と同じね
+es: Me avisan que la señal acaba de desaparecer. Esto también es igual que la otra vez.
+
+@468 ミサト
+ja: まったく、やってくれるわね！
+es: ¡Maldita sea, se está burlando de nosotros!
+
+@529 リツコ
+ja: イラ立っていても何も解決しないわよ、葛城一尉
+es: Con irritarte no resuelves nada, capitana Katsuragi.
+
+@598 ミサト
+ja: わかってる。シンジ君、まずは第１発見者の私たちから、状況を説明するわ
+es: Ya lo sé. Shinji, primero te explicamos la situación nosotras, que encontramos el cuerpo.
+
+@681 シンジ
+ja: はい、お願いします
+es: Sí, por favor.

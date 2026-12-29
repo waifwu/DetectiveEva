@@ -1,0 +1,191 @@
+@225 ヒカリ証言１
+ja: 実は、今日の放課後に、ミミ先生にピアノを教えてもらう約束をしてたの……
+es: La verdad es que hoy, después de clases, había quedado con la profesora Mimi para que me enseñara piano...
+
+@312 ヒカリ証言２
+ja: あたしが練習してたあの曲を、教えてくれることになっていて……
+es: Me iba a enseñar esa pieza que yo estaba practicando...
+
+@394 ヒカリ証言３
+ja: 教室に向かってたら、ピアノの音が聞こえてきて……もう来てるんだと思ったところで、不意に演奏が止まったの
+es: Iba hacia el aula cuando oí el piano... Pensé que ella ya había llegado, y justo entonces la música se cortó de golpe.
+
+@497 ヒカリ証言４
+ja: そして……ドアを開けたら、ミミ先生が……あんな……！
+es: Y... cuando abrí la puerta, la profesora Mimi... ¡estaba así...!
+
+@648 ヒカリ証言１
+ja: 実は、今日の放課後に、ミミ先生にピアノを教えてもらう約束をしてたの……
+es: La verdad es que hoy, después de clases, había quedado con la profesora Mimi para que me enseñara piano...
+
+@740 シンジ
+ja: 約束？
+es: ¿Habían quedado?
+
+@777 ヒカリ
+ja: ええ。昼休みにたまたま会って、そのときにね
+es: Sí. Nos encontramos por casualidad a la hora del almuerzo y lo acordamos ahí.
+
+@832 シンジ
+ja: その約束は、１６時３０分に教室で、ということ？
+es: ¿Quedaron en verse en el aula a las 16:30?
+
+@889 ヒカリ
+ja: そうよ
+es: Así es.
+
+@926 シンジ
+ja: だけど、教室でピアノの練習なんて……
+es: Pero ¿practicar piano en un aula común...?
+
+@978 ヒカリ
+ja: 音楽室はまだ使えないし、ミミ先生は私物のキーボードを持ってたから、それでやることになってたの
+es: El aula de música sigue cerrada, y como la profesora Mimi tenía un teclado propio, íbamos a usar ese.
+
+@1130 ヒカリ証言２
+ja: あたしが練習してたあの曲を、教えてくれることになっていて……
+es: Me iba a enseñar esa pieza que yo estaba practicando...
+
+@1217 シンジ
+ja: でも、あの曲の楽譜は、まだ返してないのに……
+es: Pero todavía no te hemos devuelto la partitura...
+
+@1273 ヒカリ
+ja: ええ。でも、ミミ先生はコピーを持ってたから
+es: Sí, pero la profesora Mimi tenía una copia.
+
+@1350 レイ
+ja: あの楽譜のコピーを？
+es: ¿Una copia de esa partitura?
+
+@1394 ヒカリ
+ja: そうよ。あたしがあんまり熱心だからって、興味を持ってたみたい。おととい、自分も弾いてみたいからコピーさせてって言われたの
+es: Sí. Como me veía tan entusiasmada, parece que le dio curiosidad. Anteayer me dijo que ella también quería tocarla y me pidió permiso para copiarla.
+
+@1488 シンジ
+ja: 音楽の先生なら、すぐに弾けるだろうしね
+es: Una profesora de música podría tocarla enseguida, claro.
+
+@1541 ヒカリ
+ja: でも、昼に会ったときには、忙しくてまだ弾いてないって言ってたわ。だから、放課後一緒に練習しましょうって……
+es: Pero cuando la vi al mediodía, me dijo que había estado ocupada y que aún no la había tocado. Por eso quedamos en practicar juntas después de clases...
+
+@1700 ヒカリ証言３
+ja: 教室に向かってたら、ピアノの音が聞こえてきて……もう来てるんだと思ったところで、不意に演奏が止まったの
+es: Iba hacia el aula cuando oí el piano... Pensé que ella ya había llegado, y justo entonces la música se cortó de golpe.
+
+@1808 シンジ
+ja: その演奏って……
+es: Y lo que se oía era...
+
+@1850 ヒカリ
+ja: ええ、あの楽譜の曲だったわ。あたしがつっかえてたところも綺麗に弾けてて、さすがだと思ったんだもの
+es: Sí, la pieza de esa partitura. Hasta tocaba perfectamente la parte donde yo me trababa. Pensé que por algo era profesora.
+
+@2004 ヒカリ証言４
+ja: そして……ドアを開けたら、ミミ先生が……あんな……！
+es: Y... cuando abrí la puerta, la profesora Mimi... ¡estaba así...!
+
+@2087 シンジ
+ja: そのとき、教室の中には誰もいなかった？
+es: ¿En ese momento no había nadie más en el aula?
+
+@2140 ヒカリ
+ja: いなかった……と、思うわ
+es: No había nadie... creo.
+
+@2209 リツコ
+ja: 曖昧なのね
+es: No estás muy segura.
+
+@2248 ヒカリ
+ja: だって、入ってすぐに先生が倒れてるのが目に入って……怖くて、何が何だかわからなくて……
+es: Es que al entrar vi enseguida a la profesora tirada en el suelo... Tuve tanto miedo que no entendía nada...
+
+@2325 シンジ
+ja: 委員長が教室から飛び出してきたのと、ボクたちが教室に着いたのはほぼ同時でした。もしそのとき中に誰かいたなら、ボクたちが気づかないはずないと思います
+es: La delegada salió corriendo del aula casi en el mismo instante en que llegamos nosotros. Si hubiera habido alguien adentro, nos habríamos dado cuenta.
+
+@2432 リツコ
+ja: ……確かに、そうね
+es: ...Sí, tienes razón.
+
+@2604 リツコ
+ja: 大体これくらいね。シンジ君、まだ何かある？
+es: Eso es más o menos todo. Shinji, ¿algo más?
+
+@2778 シンジ
+ja: すみません、もう少しだけ……
+es: Perdón, solo un poco más...
+
+@2826 リツコ
+ja: ……どうぞ
+es: ...Adelante.
+
+@2967 シンジ
+ja: とりあえず、こんなところで……
+es: Por ahora, con esto basta...
+
+@3032 ヒカリ
+ja: あ、あたしっ……どうして！？　仲のいい先生ばっかり！
+es: Y-Yo... ¡¿Por qué?! ¡Siempre son las profesoras con las que me llevo bien!
+
+@3125 シンジ
+ja: 委員長……
+es: Delegada...
+
+@3178 ヒカリ
+ja: あたしに優しくしてくれたから？　あたしが悪いの？　あたしが……
+es: ¿Porque fueron buenas conmigo? ¿La culpa es mía? ¿Es por mí...?
+
+@3256 シンジ
+ja: 委員長、落ち着いて……
+es: Delegada, tranquilízate...
+
+@3316 リツコ
+ja: 昨日の今日で、彼女もかなり消耗しているのよ。睡眠剤を打ちましょう。少し眠りなさい
+es: Después de lo de ayer, está agotada. Voy a ponerle un somnífero. Duerme un poco.
+
+@3406 ヒカリ
+ja: …………
+es: ...
+
+@3486 リツコ
+ja: ここは私に任せて、あなたたちは捜査を続けて
+es: Yo me quedo con ella. Ustedes sigan investigando.
+
+@3572 レイ
+ja: 了解
+es: Entendido.
+
+@3622 シンジ
+ja: …………
+es: ...
+
+@3782 ミサト
+ja: これで３人目ね……
+es: Con esta ya son tres...
+
+@3823 シンジ
+ja: すみません
+es: Lo siento.
+
+@3860 ミサト
+ja: 悔やんでても仕方ないわ。とりあえず現場検証……あまり時間がないわよ、シンジ君
+es: De nada sirve lamentarse. Por ahora, inspeccionen la escena... No tenemos mucho tiempo, Shinji.
+
+@3945 シンジ
+ja: え？
+es: ¿Eh?
+
+@3979 ミサト
+ja: そろそろ面倒なのが動きそうだから
+es: Es que los que dan problemas están por moverse.
+
+@4043 レイ
+ja: ……捜査、続行します
+es: ...Continuamos la investigación.
+
+@4085 ミサト
+ja: 頼むわ
+es: Se los encargo.

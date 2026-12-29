@@ -1,0 +1,7 @@
+@1626 [subtitle]
+ja: 順調のようだな
+es: Parece que todo marcha bien.
+
+@1694 [subtitle]
+ja: ああ
+es: Sí.

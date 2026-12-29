@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/web/icon/tab-192.png">
   <link rel="apple-touch-icon" href="/web/icon/phone-180.png">
   <!-- It stands before the styles, or it would wait for them. The other files are added by preloads.mjs. -->
-  <script>if (!/[?&]ja\b/.test(location.search)) document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'fetch', crossOrigin: 'anonymous', href: '/english.json' }));</script>
+  <script>if (!/[?&]ja\b/.test(location.search)) document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'fetch', crossOrigin: 'anonymous', href: /[?&]es\b/.test(location.search) ? '/spanish.json' : '/english.json' }));</script>
   <link rel="stylesheet" href="/web/style.css">
   <link rel="stylesheet" href="/web/plain.css">
   <!-- main.mjs tells of all other errors. This is for itself and the few files that it needs to do so. -->

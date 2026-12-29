@@ -1,0 +1,227 @@
+@152 キール
+ja: それでは、碇ゲンドウの死徒審判を再開する
+es: Bien, se reanuda el Juicio de Ángel de Gendo Ikari.
+
+@245 カヲル
+ja: その必要はありません
+es: No es necesario.
+
+@306 キール
+ja: なに？
+es: ¿Cómo?
+
+@358 カヲル
+ja: 碇ゲンドウ氏の死徒審判の取り下げを求めます！
+es: ¡Solicito que se retire el Juicio de Ángel contra Gendo Ikari!
+
+@456 ミサト
+ja: ちょっと、どういうことなの！？
+es: ¡Oye, ¿qué significa esto?!
+
+@520 キール
+ja: 説明したまえ
+es: Explícate.
+
+@575 カヲル
+ja: 我々の捜査の過程で重大なミスがありました。碇ゲンドウ氏を死徒だとし、逮捕したのはボクの勇み足でした
+es: Hubo un grave error en nuestra investigación. Me precipité al tomar a Gendo Ikari por un Ángel y arrestarlo.
+
+@676 ミサト
+ja: ちょっと、あ、あんた本気で言ってるの？
+es: Oye, ¿lo... lo dices en serio?
+
+@751 カヲル
+ja: ボクの仕事は無実の人間を殺すことじゃない！
+es: ¡Mi trabajo no es matar a inocentes!
+
+@804 ミサト
+ja: …………
+es: ...
+
+@857 キール
+ja: 渚カヲル、今ならまだ審判を再開できるが？
+es: Kaworu Nagisa, todavía estás a tiempo de reanudar el juicio.
+
+@950 カヲル
+ja: その必要はありません
+es: No es necesario.
+
+@1009 キール
+ja: 碇シンジ、汝らの意見を聞かせて欲しい……
+es: Shinji Ikari, deseo oír la opinión de ustedes...
+
+@1102 シンジ
+ja: 異論はありません。もともとボクたちは被告の無罪を主張しているんですからね！
+es: Ninguna objeción. ¡Al fin y al cabo, nosotros sosteníamos desde el principio que el acusado es inocente!
+
+@1188 キール
+ja: ううむ……
+es: Mmm...
+
+@1242 カヲル
+ja: どうされましたキール委員長。あるいは、碇ゲンドウ氏の審判を続けることで、別の何かを引き出そうとされているなんてことはありませんよね？
+es: ¿Qué le ocurre, presidente Keel? No será que, al seguir con el juicio de Gendo Ikari, pretendía sacar a la luz alguna otra cosa, ¿verdad?
+
+@1357 キール
+ja: …………
+es: ...
+
+@1426 キール
+ja: ……渚カヲルの申し立てを認める。本件、死徒審判は無効。被告人・碇ゲンドウは無罪として、即時釈放とする
+es: ...Se admite la petición de Kaworu Nagisa. Este Juicio de Ángel queda anulado. El acusado, Gendo Ikari, es inocente y queda en libertad de inmediato.
+
+@1548 碇
+ja: …………
+es: ...
+
+@1626 シンジ
+ja: やったぁ！
+es: ¡Bien!
+
+@1687 アスカ
+ja: やったわね、シンジ！
+es: ¡Lo lograste, Shinji!
+
+@1729 シンジ
+ja: うん！
+es: ¡Sí!
+
+@1806 ミサト
+ja: こんなの納得できません！　一体何があったって言うのよ！
+es: ¡Esto no lo puedo aceptar! ¡¿Se puede saber qué pasó?!
+
+@1889 カヲル
+ja: 何もなかった。故にこの審判は無効となったんですよ
+es: No pasó nada. Por eso el juicio quedó anulado.
+
+@1945 ミサト
+ja: 白々しい事を！　カヲル、シンジ君、あんたたち裏で取引したのね！　汚いわよ！
+es: ¡Qué descaro! ¡Kaworu, Shinji, ustedes hicieron un trato a escondidas! ¡Eso es juego sucio!
+
+@2014 カヲル
+ja: ミサトさん、審判は終わったんです。これ以上は見苦しいだけですよ。行きましょう
+es: Misato, el juicio terminó. Insistir más sería bochornoso. Vámonos.
+
+@2138 ミサト
+ja: …………
+es: ...
+
+@2268 シンジ
+ja: …………
+es: ...
+
+@2423 シンジ
+ja: 父さん……
+es: Padre...
+
+@2479 碇
+ja: よくやったな、シンジ
+es: Bien hecho, Shinji.
+
+@2536 シンジ
+ja: 父さん……ボクは……ボクは……
+es: Padre... Yo... Yo...
+
+@2618 アスカ
+ja: あーあ、男のクセに泣いちゃってさ
+es: Ay, mírenlo, tan hombre y llorando.
+
+@2686 レイ
+ja: …………これが涙……私、泣いているの？
+es: ...Así que estas son las lágrimas... ¿Estoy llorando?
+
+@2754 アスカ
+ja: でも、よかったですね、司令
+es: Pero qué bueno que salió bien, ¿no, comandante?
+
+@2835 碇
+ja: ああ……
+es: Sí...
+
+@2937 ミサト
+ja: 碇司令……あたしは諦めない……お父さんを殺し、加持君を殺した犯人を、必ず追い詰めてみせるわ！
+es: Comandante Ikari... Yo no me rindo... ¡Al que mató a mi padre y mató a Kaji lo voy a acorralar, cueste lo que cueste!
+
+@3013 碇
+ja: それが君の仕事だ。これまで通り任務に精進し、犯人逮捕に全力を尽くしてくれ
+es: Ese es su trabajo. Siga dedicándose a su misión como hasta ahora y haga todo lo posible por arrestar al culpable.
+
+@3081 ミサト
+ja: ええ、そうします。ゼーレがなんと言おうと、犯人はあたしが見つけ出す……そして、この手で必ず……
+es: Sí, eso haré. Diga lo que diga SEELE, al culpable lo voy a encontrar yo... Y con mis propias manos...
+
+@3158 碇
+ja: それがキミの仕事だ
+es: Ese es su trabajo.
+
+@3199 ミサト
+ja: ……失礼します
+es: ...Con permiso.
+
+@3287 冬月
+ja: それにしても、一体どんな手を使って、あの渚カヲルを引き下がらせたのかね……？
+es: Dicho sea de paso, ¿qué recurso empleaste para hacer retroceder nada menos que a Kaworu Nagisa...?
+
+@3399 シンジ
+ja: ……父さん、『人類補完計画』って何なの……？
+es: ...Padre, ¿qué es el "Proyecto de Complementación Humana"...?
+
+@3507 碇・冬月
+ja: …………
+es: ...
+
+@3595 碇
+ja: 『人類補完計画』は……おまえが知る必要のないものだ
+es: El "Proyecto de Complementación Humana"... es algo que no necesitas saber.
+
+@3667 シンジ
+ja: でも……
+es: Pero...
+
+@3701 碇
+ja: 仕事に戻れ。まだ真犯人は捕まっていない
+es: Vuelve al trabajo. El verdadero culpable sigue libre.
+
+@3768 シンジ
+ja: …………
+es: ...
+
+@3854 アスカ
+ja: 何なの、アレ……誰のおかげで助かったと思ってんのよ！
+es: ¿Y a ese qué le pasa...? ¡¿Gracias a quién cree que se salvó?!
+
+@3950 シンジ
+ja: ……父さんの言うとおりだよ。仕事に戻ろう……
+es: ...Mi padre tiene razón. Volvamos al trabajo...
+
+@4019 アスカ
+ja: えっ？
+es: ¿Eh?
+
+@4054 シンジ
+ja: 加持さんの事件に、セカンドインパクトや『人類補完計画』が深く関わってるのは間違いない。ボクたちが死徒にたどりつく事ができれば、必ず真実が見えてくるはずだよ
+es: No hay duda de que el Segundo Impacto y el "Proyecto de Complementación Humana" tienen mucho que ver con el caso de Kaji. Si logramos llegar hasta el Ángel, seguro que veremos la verdad.
+
+@4178 アスカ
+ja: シンジ……
+es: Shinji...
+
+@4235 レイ
+ja: あのマイクロチップ、碇司令に渡さなくてもいいの？
+es: ¿No hay que darle ese microchip al comandante Ikari?
+
+@4291 シンジ
+ja: ……なんとなくだけど、あれは大人には渡しちゃいけないような気がする……ボクたちだけでやるしかない
+es: ...No sé por qué, pero siento que no debemos dárselo a los adultos... Tenemos que hacerlo nosotros solos.
+
+@4386 アスカ
+ja: あんた、ずいぶんやる気じゃない？
+es: Vaya, qué ganas tienes, ¿eh?
+
+@4434 シンジ
+ja: やる気にもなるよ……だって……
+es: Cómo no voy a tenerlas... Es que...
+
+@4546 碇の声
+ja: よくやったな、シンジ
+es: Bien hecho, Shinji.
