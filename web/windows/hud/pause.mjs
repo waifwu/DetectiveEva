@@ -31,6 +31,8 @@ const LIST = {
 const ROW = { left: 20, right: 620, y: 456, height: 34, gap: 8, size: 16, small: 14, few: 4, reach: 22 };
 const WHITE = [1, 1, 1];
 
+const idsOf = (ways) => ways.map(({ id }) => id).join();
+
 /** Each column begins where the one before it leaves room. What is too wide for that stands in a single column. */
 function columnsOf(controls, { columns, size, aside: most }) {
   const rows = Math.ceil(controls.length / columns);
@@ -70,15 +72,15 @@ export class FightPause extends Screen {
 
   #controls = null; // those in the list
   #layer = null;
+  #help = null; // the window of the help text
+  #ways = []; // the lines of the menu
+  #plates = []; // and the plate of each, `{ plate, box }`
 
   open() {
     const { fight: { help, id }, desk } = this;
     this.openWindow(58, { z: Z.word });
-    // The words know the text as a whole, as it stands in the script: in English its lines break elsewhere.
-    if (help?.length) {
-      const text = help.join('/');
-      this.openWindow(59, { z: Z.help }).setList((wordingOf(text, this.device()) ?? t(text)).split('/'));
-    }
+    this.#help = help?.length ? this.openWindow(59, { z: Z.help }) : null;
+    this.#showHelp();
     this.#layer = this.openWindow(null, { z: Z.list });
     const controls = controlsShown(id, this.device());
     this.#controls = JSON.stringify(controls);
@@ -88,30 +90,61 @@ export class FightPause extends Screen {
       .filter(Boolean).join(' '));
   }
 
+  /** The words know the text as a whole, as it stands in the script: in English its lines break elsewhere. */
+  #showHelp() {
+    const text = this.fight.help?.join('/');
+    this.#help?.setList((wordingOf(text, this.device()) ?? t(text)).split('/'));
+  }
+
   #openWays() {
-    const ways = this.ways();
-    if (!ways.length) return;
-    const { left, right, y, height, gap, reach } = ROW;
-    const size = ways.length > ROW.few ? ROW.small : ROW.size;
-    const width = (right - left - gap * (ways.length - 1)) / ways.length;
-    const plates = ways.map(({ label }, i) => {
-      const plate = this.openWindow(PLATE, { z: Z.list });
-      const x = left + width / 2 + i * (width + gap);
-      shapePlate(plate, { text: label, x, y, width, height, size });
-      return { plate, label, box: () => [x - width / 2, y - reach, x + width / 2, y + reach] };
-    });
+    this.#openPlates(this.ways());
+    if (!this.#ways.length) return;
     this.choose({
       name: 'Pause',
       sideways: true,
-      items: ways.map(({ label, gloss, disabled }, i) => ({ label, gloss, disabled, box: plates[i].box })),
-      light: (index) => plates.forEach(({ plate, label }, i) => colorPlate(plate, label, i === index ? CHOSEN : WHITE)),
+      items: this.#items,
+      light: (index) => this.#plates.forEach(({ plate }, i) => colorPlate(plate, this.#ways[i].label, i === index ? CHOSEN : WHITE)),
       pick: (index) => {
-        if (ways[index].closes) this.close();
-        return ways[index].go();
+        const { closes, go } = this.#ways[index];
+        if (closes) this.close();
+        return go();
       },
       cancel: () => this.close(),
       back: false,
     });
+  }
+
+  #openPlates(ways) {
+    const { left, right, y, height, gap, reach } = ROW;
+    const size = ways.length > ROW.few ? ROW.small : ROW.size;
+    const width = (right - left - gap * (ways.length - 1)) / ways.length;
+    this.#ways = ways;
+    this.#plates = ways.map(({ label }, i) => {
+      const plate = this.openWindow(PLATE, { z: Z.list });
+      const x = left + width / 2 + i * (width + gap);
+      shapePlate(plate, { text: label, x, y, width, height, size });
+      return { plate, box: () => [x - width / 2, y - reach, x + width / 2, y + reach] };
+    });
+  }
+
+  get #items() {
+    return this.#ways.map(({ label, gloss, disabled }, i) => ({ label, gloss, disabled, box: this.#plates[i].box }));
+  }
+
+  /** The buttons of a gamepad have a line only while the player has one in hand. The cursor stays on its line. */
+  #renewWays() {
+    const ways = this.ways();
+    if (!this.choice || idsOf(ways) === idsOf(this.#ways)) return;
+    const old = this.#plates.map(({ plate }) => plate);
+    for (const plate of old) {
+      plate.instant = true;
+      plate.close();
+    }
+    this.windows = this.windows.filter((window) => !old.includes(window));
+    const { id } = this.#ways[this.choice.index];
+    this.#openPlates(ways);
+    for (const { plate } of this.#plates) plate.finish();
+    this.choice.change({ items: this.#items, index: Math.max(0, ways.findIndex((way) => way.id === id)) });
   }
 
   #openList(controls) {
@@ -146,6 +179,8 @@ export class FightPause extends Screen {
     if (JSON.stringify(controls) === this.#controls) return;
     this.#controls = JSON.stringify(controls);
     this.#openList(controls);
+    this.#showHelp();
+    this.#renewWays();
   }
 
   /** No key gets past it. */

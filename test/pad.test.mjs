@@ -14,6 +14,7 @@ import { VolumePage } from '../web/windows/options.mjs';
 import { FightPause } from '../web/windows/hud/pause.mjs';
 import { wordingOf } from '../web/windows/hud/wordings.mjs';
 import { PauseMenu } from '../web/windows/pause.mjs';
+import { PLATE } from '../web/windows/plate.mjs';
 import { makeDesk } from './bare-desk.mjs';
 import { fakeFight } from './fake-fight.mjs';
 
@@ -77,12 +78,12 @@ async function makeGame({ story = null, more = {} } = {}) {
   return Object.assign(page, { game, pad, heard, input, press, tap });
 }
 
-/** A fight in its pause. */
-async function makePause() {
-  const fight = fakeFight();
+/** A fight in its pause. `device`: what the player has in hand. */
+async function makePause({ device = 'gamepad', help = [] } = {}) {
+  const fight = Object.assign(fakeFight(), { help });
   const page = await makeGame({ story: { battle: fight, variables: { flag: () => false } }, more: { isFightPaused: true } });
   const { game, desk, pad, run } = page;
-  page.tap('l1'); // the player has it in hand
+  if (device === 'gamepad') page.tap('l1');
   pad.step(fight);
   fight.pause();
   const pause = desk.open(new FightPause({ fight, device: () => pad.device, ways: () => pauseWays(game) }));
@@ -315,6 +316,25 @@ test('from the pause of a fight its buttons can be changed, and the pause shows 
   assert.ok(texts.includes('△'));
   assert.equal(nameOf('punch', 'gamepad'), '△');
   assert.equal(game.pad.asks, null);
+});
+
+test('the line for the buttons comes and goes with the gamepad, also in the middle of the pause, and the help names them', async () => {
+  const text = '次は攻撃、パンチ系の攻撃は□ボタン';
+  const { pause, pad, tap, run, shown } = await makePause({ device: 'keys', help: [text] });
+  const help = () => pause.windows.find(({ n }) => n === 59).areas.get(300).lines.map((line) => line.text).join('/');
+  const usual = ['戦闘に戻る', '戦闘をスキップ', 'オプション', 'タイトルに戻る'];
+  const plates = () => pause.windows.filter(({ n }) => n === PLATE).length;
+  assert.deepEqual([pad.device, shown(), plates(), help()], ['keys', usual, 4, wordingOf(text, 'keys')]);
+  tap('left');
+  assert.equal(pad.device, 'gamepad');
+  assert.deepEqual([shown(), plates(), help()], [usual.toSpliced(3, 0, 'ボタン確認'), 5, text]);
+  assert.equal(pause.choice.caption, 'Back to the title', 'the cursor stays on its line');
+  tap('left');
+  assert.match(pause.choice.caption, /how to change them/);
+  pad.takeKeys();
+  run(20);
+  assert.deepEqual([shown(), plates()], [usual, 4]);
+  assert.match(pause.caption, /goes on/, 'or goes back to the first one');
 });
 
 test('a gamepad that goes pauses the fight, but no press is kept for one that stands already or is not to be paused', () => {
