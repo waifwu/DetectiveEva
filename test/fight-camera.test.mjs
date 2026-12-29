@@ -81,6 +81,23 @@ test('zones choose the rail in map 3, walls push the eye out, and zshift takes t
   assert.equal(place.railZone([311.7, 2000, 812.2]), null);
 });
 
+test('the rail camera remembers only where its subject really is', () => {
+  const place = makePlace(2);
+  const viewAt = (position, player = put(someone(), { position })) => {
+    const camera = new FightCamera({ place, fighters: [], cmn });
+    camera.rail(player, { frames: 0 });
+    camera.update(1);
+    return [player, camera];
+  };
+  const spots = [[0, 2, 1900], [0, 2, 1900], [40, 2, 1900], [40, 30, 1900], [0, 2, 1900], [0, 2, 1880]];
+  const [player, camera] = viewAt([...spots[0]]);
+  for (const spot of spots) {
+    spot.forEach((part, i) => { player.position[i] = part; }); // in the same list, as a body may do it
+    camera.update(1);
+    assert.deepEqual(camera.view, viewAt(spot)[1].view, spot.join());
+  }
+});
+
 test('rails can be switched off, and a place without rails refuses them', () => {
   const player = put(someone(), { position: [300, 2, 500] });
   const camera = new FightCamera({ place: makePlace(3), fighters: [], cmn });

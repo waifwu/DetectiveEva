@@ -413,6 +413,7 @@ const branches = (nodes) => nodes.flatMap((node) => [node, ...branches(node.chil
 /** The balls and boxes of a hit file with one of the bits of `mask`, where they are now. */
 export class Solids {
   #joined = []; // `{ solids, frames }` of others that go along
+  #sets; // the own ones and each of those that go along
 
   constructor(hits, mask) {
     const nodes = hits.roots ? branches(hits.roots) : hits.nodes;
@@ -423,6 +424,7 @@ export class Solids {
         axes: new Float64Array([1, 0, 0, 0, 1, 0, 0, 0, 1]), scale: [1, 1, 1], reach: box ? Math.hypot(...half) : radius, there: node.bone < 0,
         around: node.center ?? center, middle: [...node.center ?? center], group: node.radius ?? Infinity, sized: false,
       })));
+    this.#sets = [this.list];
   }
 
   /** A clip changes the size of a ball, the first with that number (0x2aba30, 0x2abc90). The one of its group stays. */
@@ -457,28 +459,23 @@ export class Solids {
   /** Those of a thing in the hands count too, after the own ones (0x2981f0). */
   join(solids, frames) {
     this.#joined.push({ solids, frames });
+    this.#sets.push(solids.list);
   }
 
   part(solids) {
     this.#joined = this.#joined.filter((other) => other.solids !== solids);
-  }
-
-  /** All that count. `list` has only the own ones. */
-  get all() {
-    return this.#joined.length ? [this, ...this.#joined.map(({ solids }) => solids)].flatMap(({ list }) => list) : this.list;
+    this.#sets = [this.list, ...this.#joined.map(({ solids: { list } }) => list)];
   }
 
   move(x, z, y = 0) {
-    for (const { at, middle } of this.all) for (const place of [at, middle]) {
-      place[0] += x;
-      place[1] += y;
-      place[2] += z;
+    for (const list of this.#sets) for (const { at, middle } of list) {
+      at[0] += x;
+      at[1] += y;
+      at[2] += z;
+      middle[0] += x;
+      middle[1] += y;
+      middle[2] += z;
     }
-  }
-
-  /** The own ones and each of those that go along. */
-  get #sets() {
-    return [this.list, ...this.#joined.map(({ solids }) => solids.list)];
   }
 
   /**
