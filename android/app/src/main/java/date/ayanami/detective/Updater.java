@@ -2,6 +2,7 @@ package date.ayanami.detective;
 
 import android.app.AlertDialog;
 import android.app.PendingIntent;
+import android.content.ActivityNotFoundException;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -47,8 +48,13 @@ final class Updater {
     private String newest;
     private long size;
     private boolean asksPermission;
+    /** The box that was shown last. */
+    private AlertDialog last;
     private volatile boolean isOver;
     private volatile Thread loading;
+    private volatile boolean isStopped;
+    /** That of the download. */
+    private volatile HttpURLConnection connection;
 
     Updater(MainActivity activity) {
         this.activity = activity;
@@ -62,6 +68,8 @@ final class Updater {
     void close() {
         isOver = true;
         activity.unregisterReceiver(receiver);
+        stop();
+        if (last != null) last.dismiss();
     }
 
     /** `f` on the thread of the screen, unless the app has ended meanwhile. */
@@ -136,13 +144,18 @@ final class Updater {
         return new AlertDialog.Builder(activity).setTitle(activity.say(title, newest)).setMessage(activity.say(text, values));
     }
 
+    /** Shows a box, and keeps it for `close`: Android wants none left when the activity ends. */
+    private AlertDialog put(AlertDialog.Builder box) {
+        last = box.show();
+        return last;
+    }
+
     private void offer() {
         Runnable decline = () -> kept.edit().putString("declined", newest).putLong("declinedAt", System.currentTimeMillis()).apply();
-        box(R.string.found, R.string.found_more, BuildConfig.VERSION_NAME, (size + 999999) / 1000000)
+        put(box(R.string.found, R.string.found_more, BuildConfig.VERSION_NAME, (size + 999999) / 1000000)
                 .setPositiveButton(activity.say(R.string.update), (box, which) -> begin())
                 .setNegativeButton(activity.say(R.string.later), (box, which) -> decline.run())
-                .setOnCancelListener((box) -> decline.run())
-                .show();
+                .setOnCancelListener((box) -> decline.run()));
     }
 
     private boolean mayInstall() {
@@ -154,14 +167,19 @@ final class Updater {
             load();
             return;
         }
-        box(R.string.allow, R.string.allow_more)
+        put(box(R.string.allow, R.string.allow_more)
                 .setPositiveButton(activity.say(R.string.settings), (box, which) -> {
                     kept.edit().putString("wanted", newest).commit(); // at once: the app may be ended there
                     asksPermission = true;
-                    activity.startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + activity.getPackageName())));
+                    try {
+                        activity.startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + activity.getPackageName())));
+                    } catch (ActivityNotFoundException e) { // not every device has this page
+                        asksPermission = false;
+                        kept.edit().remove("wanted").apply();
+                        fail(e.getMessage());
+                    }
                 })
-                .setNegativeButton(activity.say(R.string.later), null)
-                .show();
+                .setNegativeButton(activity.say(R.string.later), null));
     }
 
     /** The app is in front again. */
@@ -183,19 +201,17 @@ final class Updater {
         frame.addView(bar);
         String version = newest;
         long length = size;
-        AlertDialog box = new AlertDialog.Builder(activity)
+        isStopped = false;
+        AlertDialog box = put(new AlertDialog.Builder(activity)
                 .setTitle(activity.say(R.string.loading, version))
                 .setView(frame)
                 .setPositiveButton(activity.say(R.string.play), null) // it goes on
-                .setNegativeButton(activity.say(R.string.cancel), (one, which) -> {
-                    if (loading != null) loading.interrupt();
-                })
-                .setCancelable(false)
-                .show();
+                .setNegativeButton(activity.say(R.string.cancel), (one, which) -> stop())
+                .setCancelable(false));
         loading = new Thread(() -> {
             int id = -1;
             try {
-                for (PackageInstaller.SessionInfo old : installer.getMySessions()) installer.abandonSession(old.getSessionId());
+                for (PackageInstaller.SessionInfo old : installer.getMySessions()) abandon(old.getSessionId());
                 PackageInstaller.SessionParams params = new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
                 params.setAppPackageName(activity.getPackageName());
                 params.setSize(length);
@@ -206,8 +222,8 @@ final class Updater {
                 show(() -> offerInstall(session));
             } catch (IOException | RuntimeException e) {
                 Log.w(TAG, "The download broke off", e);
-                if (id >= 0) installer.abandonSession(id);
-                if (!Thread.interrupted() && !(e instanceof Stopped)) show(() -> fail(e.getMessage()));
+                if (id >= 0) abandon(id);
+                if (!isStopped) show(() -> fail(e.getMessage()));
             } finally {
                 loading = null;
                 show(box::dismiss);
@@ -216,11 +232,24 @@ final class Updater {
         loading.start();
     }
 
-    /** The player has stopped the download. */
-    private static final class Stopped extends RuntimeException { }
+    /** Ends the download. Closing the connection does so even while nothing comes, which an interrupt doesn't. */
+    private void stop() {
+        isStopped = true;
+        HttpURLConnection open = connection;
+        if (open != null) open.disconnect();
+    }
+
+    /** The session may be gone already: the app has begun a new one since, or Android has cleared it away. */
+    private void abandon(int id) {
+        try {
+            installer.abandonSession(id);
+        } catch (SecurityException e) {
+            Log.i(TAG, "No session to abandon: " + e);
+        }
+    }
 
     private void write(int id, String version, long length, ProgressBar bar) throws IOException {
-        HttpURLConnection connection = open(addressOf(version), "GET");
+        connection = open(addressOf(version), "GET");
         try (PackageInstaller.Session session = installer.openSession(id);
              InputStream in = connection.getInputStream();
              OutputStream out = session.openWrite("app", 0, length)) {
@@ -228,7 +257,7 @@ final class Updater {
             long have = 0;
             int shown = 0;
             for (int count = in.read(piece); count >= 0; count = in.read(piece)) {
-                if (Thread.interrupted() || isOver) throw new Stopped();
+                if (isStopped) throw new IOException("Stopped");
                 out.write(piece, 0, count);
                 have += count;
                 int now = (int) (have * 1000 / length);
@@ -245,10 +274,9 @@ final class Updater {
 
     /** What is downloaded stays there, and is offered again at the next start. */
     private void offerInstall(int id) {
-        box(R.string.ready, R.string.ready_more)
+        put(box(R.string.ready, R.string.ready_more)
                 .setPositiveButton(activity.say(R.string.install), (box, which) -> install(id))
-                .setNegativeButton(activity.say(R.string.later), null)
-                .show();
+                .setNegativeButton(activity.say(R.string.later), null));
     }
 
     private void install(int id) {
@@ -274,6 +302,6 @@ final class Updater {
     }
 
     private void fail(String reason) {
-        new AlertDialog.Builder(activity).setTitle(activity.say(R.string.failed)).setMessage(reason).setPositiveButton(activity.say(R.string.ok), null).show();
+        put(new AlertDialog.Builder(activity).setTitle(activity.say(R.string.failed)).setMessage(reason).setPositiveButton(activity.say(R.string.ok), null));
     }
 }

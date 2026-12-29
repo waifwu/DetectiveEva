@@ -4,15 +4,17 @@
 
 import { execFile, spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { constants, createWriteStream, mkdtempSync, rmSync } from 'node:fs';
-import { access, mkdir, mkdtemp, rename, rm } from 'node:fs/promises';
+import { constants, createWriteStream } from 'node:fs';
+import { access, mkdir, mkdtemp, readdir, rename, rm, rmdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { Transform } from 'node:stream';
+import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { tmpdir } from 'node:os';
 import { promisify } from 'node:util';
 
 const run = promisify(execFile);
+
+const SILENCE = 60000; // ms without anything new until a download counts as broken off
 
 /** Whether version `a`, like 1.2.10, comes after `b`. */
 export function isNewer(a, b) {
@@ -37,8 +39,17 @@ export function readRelease(text) {
 /** Keep both moves on the same disk. No pre-existing path beside the app belongs to this update. */
 export const makeStage = (app) => mkdtemp(join(dirname(app), '.detective-update-'));
 
+/** Removes what makeStage made for updates that never came to their end, as the app was killed for example. */
+export async function clearStages(app, log) {
+  const names = await readdir(dirname(app)).catch(() => []);
+  for (const name of names.filter((one) => /^\.detective-update-\w{6}$/.test(one))) {
+    await rm(join(dirname(app), name), { recursive: true, force: true }).catch((error) => log.warn(error));
+  }
+}
+
 /**
- * Waits until the app has ended, and puts the new one in its place. If that fails, the old one comes back.
+ * Waits until the app has ended, and puts the new one in its place. If that fails, the old one comes back, and the new one
+ * goes: it takes as much room as the game.
  * Arguments are the process number, the app, this update's private directory and "open" to start again.
  */
 export const SWAP = `
@@ -48,8 +59,24 @@ old="$3/old.app"
 if [ -d "$fresh" ] && [ ! -e "$old" ] && [ ! -L "$old" ] && mv "$2" "$old"; then
   if mv "$fresh" "$2"; then rm -rf "$old"; else mv "$old" "$2"; fi
 fi
+if [ -d "$2" ]; then rm -rf "$fresh"; fi
 rmdir "$3" 2>/dev/null || :
 if [ "$4" = open ]; then open "$2"; fi`;
+
+/** Copies the app out of a disk image, and looks whether it is whole and the right one. */
+export async function unpack(image, version, fresh, log) {
+  const place = await mkdtemp(join(tmpdir(), 'detective-'));
+  try {
+    await run('/usr/bin/hdiutil', ['attach', image, '-nobrowse', '-readonly', '-noautoopen', '-mountpoint', place]);
+    await run('/usr/bin/ditto', [join(place, 'Detective Evangelion.app'), fresh]);
+  } finally {
+    await run('/usr/bin/hdiutil', ['detach', place, '-force']).catch((error) => log.warn(error));
+    await rmdir(place).catch((error) => log.warn(error)); // only if it is empty: the image may still be in it
+  }
+  await run('/usr/bin/codesign', ['--verify', '--deep', '--strict', fresh]);
+  const { stdout } = await run('/usr/bin/plutil', ['-extract', 'CFBundleShortVersionString', 'raw', join(fresh, 'Contents', 'Info.plist')]);
+  if (stdout.trim() !== version) throw new Error(`The disk image holds version ${stdout.trim()}.`);
+}
 
 export class MacUpdate {
   #release = null;
@@ -64,7 +91,11 @@ export class MacUpdate {
   async find() {
     const { app, net } = await import('electron');
     this.fetch = net.fetch;
-    this.folder = join(app.getPath('userData'), 'updates');
+    if (!this.folder) { // the first time: what an earlier start has left takes room for nothing
+      this.folder = join(app.getPath('userData'), 'updates');
+      await rm(this.folder, { recursive: true, force: true }).catch((error) => this.log.warn(error));
+      await clearStages(this.app, this.log);
+    }
     const answer = await this.fetch(`${this.releases}/latest/download/latest-mac.yml`, { cache: 'no-store', signal: AbortSignal.timeout(20000) });
     if (answer.status === 404) return null; // there is no release yet
     if (!answer.ok) throw new Error(`${new URL(this.releases).host}: ${answer.status}`);
@@ -78,26 +109,43 @@ export class MacUpdate {
     await rm(this.folder, { recursive: true, force: true });
     await mkdir(this.folder, { recursive: true });
     const image = join(this.folder, `DetectiveEvangelion-${version}.dmg`);
-    const answer = await this.fetch(`${this.releases}/download/v${version}/${name}`, { cache: 'no-store' });
-    if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
     const hash = createHash('sha512');
+    const broken = new AbortController();
+    const { signal } = broken;
+    let silence;
+    const wait = () => {
+      clearTimeout(silence);
+      silence = setTimeout(() => broken.abort(new DOMException('The operation was aborted due to timeout', 'TimeoutError')), SILENCE);
+    };
     let have = 0;
     const count = new Transform({
       transform(piece, _, done) {
+        wait();
         hash.update(piece);
         have += piece.length;
         progress(Math.min(have / size, 0.999));
         done(null, piece);
       },
     });
-    await pipeline(answer.body, count, createWriteStream(`${image}.part`));
-    if (have !== size || hash.digest('base64') !== sha512) throw new Error('The download is damaged.');
+    wait();
+    try {
+      const answer = await this.fetch(`${this.releases}/download/v${version}/${name}`, { cache: 'no-store', signal });
+      if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
+      // `pipeline` never comes back from a stream of the web that says nothing, not even with a signal.
+      await pipeline(Readable.fromWeb(answer.body), count, createWriteStream(`${image}.part`), { signal });
+      if (have !== size || hash.digest('base64') !== sha512) throw new Error('The download is damaged.');
+    } catch (error) {
+      await rm(this.folder, { recursive: true, force: true }).catch((e) => this.log.warn(e));
+      throw signal.aborted ? signal.reason : error;
+    } finally {
+      clearTimeout(silence);
+    }
     await rename(`${image}.part`, image);
     progress(1);
     if (await this.#mayReplace()) {
       try {
         this.#stage = await makeStage(this.app);
-        await this.#unpack(image, version, join(this.#stage, 'new.app'));
+        await unpack(image, version, join(this.#stage, 'new.app'), this.log);
         await rm(this.folder, { recursive: true, force: true });
         return true;
       } catch (error) {
@@ -114,20 +162,6 @@ export class MacUpdate {
   async #mayReplace() {
     if (!this.app.endsWith('.app') || this.app.includes('/AppTranslocation/')) return false;
     return access(dirname(this.app), constants.W_OK).then(() => true, () => false);
-  }
-
-  async #unpack(image, version, fresh) {
-    const place = mkdtempSync(join(tmpdir(), 'detective-'));
-    await run('/usr/bin/hdiutil', ['attach', image, '-nobrowse', '-readonly', '-noautoopen', '-mountpoint', place]);
-    try {
-      await run('/usr/bin/ditto', [join(place, 'Detective Evangelion.app'), fresh]);
-    } finally {
-      await run('/usr/bin/hdiutil', ['detach', place, '-force']).catch((error) => this.log.warn(error));
-      rmSync(place, { recursive: true, force: true });
-    }
-    await run('/usr/bin/codesign', ['--verify', '--deep', '--strict', fresh]);
-    const { stdout } = await run('/usr/bin/plutil', ['-extract', 'CFBundleShortVersionString', 'raw', join(fresh, 'Contents', 'Info.plist')]);
-    if (stdout.trim() !== version) throw new Error(`The disk image holds version ${stdout.trim()}.`);
   }
 
   install({ restart }) {

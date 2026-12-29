@@ -43,7 +43,9 @@ function rangeOf(header, size) {
 }
 
 async function respond(request, response) {
-  const { hostname, pathname } = new URL(request.url, `http://${request.headers.host}`);
+  // Each by itself: an address like //localhost/play has a host of its own, which would stand in for the real one.
+  const { hostname } = new URL(`http://${request.headers.host}`);
+  const { pathname } = new URL(`http://localhost${request.url}`);
   if (!LOCAL.has(hostname) || !['GET', 'HEAD'].includes(request.method)) {
     response.writeHead(403).end();
     return;

@@ -1,5 +1,5 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, join, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { CUT_SCRIPTS, readCutScript } from '../cut-scripts.mjs';
@@ -19,7 +19,7 @@ export function readScript(path) {
 export function listScripts(folder) {
   return readdirSync(join(SCRIPTS, folder), { recursive: true })
     .filter((name) => name.endsWith('.txt'))
-    .map((name) => `${folder}/${name.slice(0, -4)}`)
+    .map((name) => `${folder}/${name.slice(0, -4).split(sep).join('/')}`)
     .sort();
 }
 
