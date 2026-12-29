@@ -125,10 +125,11 @@ function enterBox({ center, half }, from, way) {
 /** A point or a direction in the space of a frame. Its axes needn't have the length 1: those of map 2 are a little shorter. */
 function intoFrame(matrix, [x, y, z], isPoint) {
   const [a, b, c] = isPoint ? [x - matrix[12], y - matrix[13], z - matrix[14]] : [x, y, z];
-  return [0, 4, 8].map((axis) => {
+  const along = (axis) => {
     const [i, j, k] = [matrix[axis], matrix[axis + 1], matrix[axis + 2]];
     return (a * i + b * j + c * k) / (i * i + j * j + k * k);
-  });
+  };
+  return [along(0), along(4), along(8)];
 }
 
 /**
@@ -176,7 +177,10 @@ function search(nodes, mask, frames, visit, enters = () => true) {
   return null;
 }
 
-const outOfFrame = (matrix, [x, y, z]) => [0, 1, 2].map((i) => matrix[i] * x + matrix[4 + i] * y + matrix[8 + i] * z + matrix[12 + i]);
+function outOfFrame(matrix, [x, y, z]) {
+  const along = (i) => matrix[i] * x + matrix[4 + i] * y + matrix[8 + i] * z + matrix[12 + i];
+  return [along(0), along(1), along(2)];
+}
 
 /** The smallest ball around two balls. */
 function around(a, b) {
@@ -204,9 +208,15 @@ export function gatherBalls(nodes, frames = null) {
  * The nodes that a body looks into when it feels for the walls of a place, all of it being in that ball: none on a
  * branch whose own ball it doesn't touch (0x295aa0). Where a wall has moved since `gatherBalls`, its ends can lie outside.
  */
-export function nodesNear(nodes, { center, radius }) {
-  return nodes.filter((node) => node.bone >= 0 || Math.hypot(...node.center.map((part, i) => part - center[i])) < node.radius + radius)
-    .flatMap((node) => [node, ...nodesNear(node.children, { center, radius })]);
+export function nodesNear(nodes, ball, near = []) {
+  const [x, y, z] = ball.center;
+  for (const node of nodes) {
+    const [u, v, w] = node.center;
+    if (!(node.bone >= 0 || Math.hypot(u - x, v - y, w - z) < node.radius + ball.radius)) continue;
+    near.push(node);
+    nodesNear(node.children, ball, near);
+  }
+  return near;
 }
 
 /**

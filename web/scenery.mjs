@@ -170,6 +170,11 @@ export class Scenery {
     }
   }
 
+  /** Whether the last `draw` has made another picture. */
+  get isNew() {
+    return this.#view?.isNew ?? false;
+  }
+
   /** Lets go of everything. Does nothing if that has happened already. */
   clear() {
     if (!this.#used) return;

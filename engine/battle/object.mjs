@@ -233,9 +233,13 @@ const SINKS = 10; // cm that its lowest corner may lie under the ground of the p
 const GROUND_GAP = 1;
 const WALL_BOUNCE = 0.7;
 
-const sum = (points, key, wanted) => points.reduce(
-  (total, point, i) => (wanted(i) ? total.map((part, k) => part + point[key][k]) : total), [0, 0, 0],
-);
+function sum(points, key, wanted) {
+  const total = [0, 0, 0];
+  points.forEach((point, i) => {
+    if (wanted(i)) for (let k = 0; k < 3; k += 1) total[k] += point[key][k];
+  });
+  return total;
+}
 const minus = (a, b) => a.map((part, i) => part - b[i]);
 const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const unit = (v) => {
@@ -365,8 +369,8 @@ export class SoftObject extends FightObject {
       for (const spring of this.#springs) pullTogether(this.#points[spring.a], this.#points[spring.b], spring);
       for (const point of this.#points) {
         point.step();
-        point.at = point.at.map((part, k) => part + point.moved[k]);
-        point.moved = [0, 0, 0];
+        for (let k = 0; k < 3; k += 1) point.at[k] += point.moved[k];
+        point.moved.fill(0);
       }
     }
   }

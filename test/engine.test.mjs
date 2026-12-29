@@ -216,6 +216,12 @@ test('a save stays as it is when the story goes on, and so does one that was loa
   assert.equal(JSON.stringify(save), before);
 });
 
+test('a save has all flags but those of pictures seen and messages read', () => {
+  const variables = new Variables();
+  for (const i of [0, 7, 18999, 19000, 25000, 29999, 30000, 34999]) variables.setFlag(i, true);
+  assert.deepEqual(variables.save().flags, [0, 7, 18999, 30000, 34999]);
+});
+
 test('a save taken on a message brings that message back', () => {
   const text = 'n[4]=9\n<bg n=5>\n<chr n=1 L p=2>\nシンジ：<m 3>「こんにちは」\nn[0]=1\n「おわり」';
   const first = play(text, { frames: 600 });
@@ -231,6 +237,18 @@ test('a save taken on a message brings that message back', () => {
   assert.equal(story.stage.sprites[0].pose, 2);
   assert.equal(story.variables.number(4), 9);
   assert.equal(story.variables.number(0), 0);
+});
+
+test('a save can be tried without its pictures, and a damaged one is still turned down', () => {
+  const text = '<bg n=5>\n<chr n=1 L p=2>\nシンジ：<m 3>「こんにちは」';
+  const state = play(text, { frames: 600 }).story.save();
+  const { story } = play(text, { frames: 0 });
+  story.stage.loadPicture = () => null;
+  story.load(state);
+  assert.equal(story.stage.pictureId, 5);
+  assert.equal(story.stage.sprites.length, 1);
+  assert.throws(() => story.load({ ...state, at: { ...state.at, stack: [{ script: 'no/such', pos: 0 }] } }), /does not exist/);
+  assert.throws(() => story.load({ ...state, stage: {} }));
 });
 
 /** A story whose commands do their work but never leave the script. */

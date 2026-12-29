@@ -335,9 +335,10 @@ export class Game {
     return save && !save.broken && this.#works(save, slot) ? save : null;
   }
 
-  #works({ state }, slot) {
+  /** Its pictures are loaded with it, so that they are there early. `picture` can keep them out. */
+  #works({ state }, slot, picture) {
     try {
-      this.#newStory(new Silence()).load(state);
+      this.#newStory(new Silence(), { picture }).load(state);
       return true;
     } catch (error) {
       console.warn(`Save ${slot} is damaged: ${error.message}`);
@@ -353,7 +354,7 @@ export class Game {
 
   /** The same way back: what `readSaveFile` says of its text. The game knows of the lasting record in it at once. */
   readSaveFile(text) {
-    const found = readSaveFile(text, (save) => this.#works(save, 'in the file'));
+    const found = readSaveFile(text, (save) => this.#works(save, 'in the file', () => null)); // or 40 saves would load all theirs
     return found && {
       ...found,
       commit: () => {

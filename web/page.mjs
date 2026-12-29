@@ -96,7 +96,7 @@ export class PageView {
     const painter = this.#painter;
     if (roll) painter.drawRoll(roll, this.#draw3D(roll.world, steps));
     else if (viewing) painter.drawStill(viewing.handle, viewing.down);
-    else if (story) painter.draw(story.stage, plain.look, this.#draw3D(story.world, steps, story.stage));
+    else if (story) painter.draw(story.stage, plain.look, this.#draw3D(story.world, steps, story.stage), this.#game.scenery.isNew);
     else painter.draw(title.stage);
   }
 

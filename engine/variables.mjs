@@ -69,7 +69,10 @@ export class Variables {
 
   save() {
     const flags = [];
-    this.flags.forEach((on, i) => on && !(i >= SEEN_FROM && i < SEEN_TO) && flags.push(i));
+    for (let i = 0; i < FLAGS; i += 1) { // a hint saves thousands of times
+      if (i === SEEN_FROM) i = SEEN_TO;
+      if (this.flags[i]) flags.push(i);
+    }
     const numbers = {};
     this.numbers.forEach((value, i) => value && (numbers[i] = value));
     return { flags, numbers, strings: [...this.strings] };

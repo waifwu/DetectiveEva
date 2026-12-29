@@ -152,17 +152,21 @@ export class MassPoint {
 
 /** A spring between two mass points that know where they are: `at` in cm, `rest` in m (0x279650). */
 export function pullTogether(a, b, { rest, strength, damping }) {
-  const way = b.at.map((part, i) => part - a.at[i]);
-  const length = Math.hypot(...way);
+  for (let i = 0; i < 3; i += 1) along[i] = b.at[i] - a.at[i];
+  const length = Math.hypot(along[0], along[1], along[2]);
   if (!(length > 0)) return;
-  const along = way.map((part) => part / length);
-  const speed = along.reduce((sum, part, i) => sum + part * (a.velocity[i] - b.velocity[i]), 0);
+  let speed = 0;
+  for (let i = 0; i < 3; i += 1) {
+    along[i] /= length;
+    speed += along[i] * (a.velocity[i] - b.velocity[i]);
+  }
   const force = strength * (length / CM - rest) - damping * speed;
-  along.forEach((part, i) => {
-    a.force[i] += part * force;
-    b.force[i] -= part * force;
-  });
+  for (let i = 0; i < 3; i += 1) {
+    a.force[i] += along[i] * force;
+    b.force[i] -= along[i] * force;
+  }
 }
+const along = [0, 0, 0]; // a soft thing has 28 springs, so they make no garbage
 
 /**
  * What fighters and objects have in common. `World` calls the same steps as for any `Character`, and
