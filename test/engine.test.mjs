@@ -151,6 +151,24 @@ test('decimals have digits, a point and a sign in front, and nothing else', () =
   assert.equal(new Arguments([], new Variables()).nextDecimal(), undefined);
 });
 
+test('a part that is left with jump again and again doesn\'t stop the script', () => {
+  // Room for 16 ways back (0x2b5f00), and for as many more in a file that is included.
+  const files = {
+    'adv/t': '[AGAIN]\nn[1]+=1\nif n[1]<40 {<call A>}\n<include part>\nn[2]+=1\n<wait 9999>\n[A]\n<jump AGAIN>',
+    'adv/part': '[AGAIN]\nn[3]+=1\nif n[3]<40 {<call B>}\n<call C>\nn[5]=n[4]\n<wait 9999>\n[B]\n<jump AGAIN>\n[C]\nn[4]=1\n<wait 9999>',
+  };
+  const story = new Story({ script: (path) => files[path] ?? null, stage: new Stage(blankPicture) });
+  story.start({ name: 't' });
+  for (let i = 0; i < 10; i += 1) story.update();
+  assert.deepEqual([1, 3, 4].map((i) => story.variables.number(i)), [40, 40, 1]);
+  assert.deepEqual(['adv/t', 'adv/part'].map((name) => story.runner.stack.filter(({ script }) => script.name === name).length), [17, 16]);
+
+  // In the hall of chapter 5, Rei keeps Shinji out of the west building as often as he tries.
+  const { story: hall } = play('<move 05/01/01>', { answers: Array(200).fill(0), frames: 20000, press: pressWhenWaiting });
+  assert.match(hall.location, /05\/01\/01/);
+  assert.equal(hall.runner.stack.length, 16);
+});
+
 test('include, call and ret come back to the right place', () => {
   const { story } = play('<call SUB>n[1]=n[0]+1\n<end>\n[SUB]n[0]=5\n<ret>');
   assert.equal(story.variables.number(1), 6);

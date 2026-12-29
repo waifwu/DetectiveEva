@@ -5,7 +5,7 @@ import { splitCommand } from './arguments.mjs';
 import { Evaluator } from './expression.mjs';
 import { isSingleByte, readMessage, skipBlank } from './source.mjs';
 
-const STACK = 16;
+const STACK = 16; // places that a script knows its way back to
 const MAX_STEPS = 200000;
 
 /** False for as many steps as given, then true. A negative number is over at once. */
@@ -150,8 +150,12 @@ export class Runner {
     else this.pos = to;
   }
 
+  /**
+   * A part that is left with `<jump>` leaves its way back behind, as in 05/01/01 whenever Rei keeps Shinji out of the west
+   * building. When there is no room for more, the script goes on without (0x2b5f00).
+   */
   call(label) {
-    if (this.script.find(label) >= 0) this.#push();
+    if (this.script.find(label) >= 0 && this.#hasRoom) this.#push();
     this.jump(label);
   }
 
@@ -169,8 +173,13 @@ export class Runner {
     this.goBack();
   }
 
+  /** Each file has room of its own, so that one that is included finds its way back in any case. */
+  get #hasRoom() {
+    const last = this.stack.slice(-STACK);
+    return last.length < STACK || last.some(({ script }) => script !== this.script);
+  }
+
   #push() {
-    if (this.stack.length >= STACK) throw new Error(`calls nested too deep in ${this.location}`);
     this.stack.push({ script: this.script, pos: this.pos });
   }
 }
