@@ -27,8 +27,8 @@ export function addressFor(language, search) {
 }
 
 /**
- * Stays with a language that the player has chosen. It goes into the address, too: the server loads the English ahead for
- * every page without `?ja`, and an address that says something else would win over the choice.
+ * Stays with a language that the player has chosen. It goes into the address, too: the page loads the English ahead
+ * without `?ja`, and an address that says something else would win over the choice.
  */
 export function keepLanguage(language) {
   write('language', { isJapanese: Number(language === JAPANESE) });

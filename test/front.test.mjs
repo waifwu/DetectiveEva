@@ -6,6 +6,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PAGES } from '../web/windows/help-pages.mjs';
+import { FRESH } from '../site.mjs';
 import { GAME } from './files.mjs';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
@@ -32,7 +33,7 @@ test('each figure leads to a section, and Play to the game', () => {
   assert.deepEqual(all(html, /<section data-name="(\w+)"/g), links);
   for (const name of links) assert.match(html, new RegExp(`<h2 id="${name}-title" tabindex="-1">`), name);
   assert.match(html, /<a class="play" id="play" href="\/play"/);
-  assert.match(read('../server.mjs'), /pathname === '\/play'/);
+  assert.ok(FRESH['/play']);
 });
 
 test('every text of it stands there in English and in Japanese', () => {

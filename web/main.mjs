@@ -41,7 +41,7 @@ try {
   console.error(error);
   preloader.remove();
   byId('menu').replaceChildren(notice(
-    `The game couldn't start (${error.message}). Check that the server is running, that the extracted game folder is in place and that the browser is up to date, then reload this page.`,
+    `The game couldn't start (${error.message}). Check the connection to the server and that the browser is up to date, then reload this page.`,
     [['Reload', () => location.reload()]],
   ));
 }

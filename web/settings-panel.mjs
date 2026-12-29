@@ -37,7 +37,7 @@ export class SettingsPanel {
         languages.setCustomValidity('');
         if (await changeLanguage(languages.value)) return;
         languages.value = language();
-        languages.setCustomValidity("The English texts can't be loaded. Check that the server is running.");
+        languages.setCustomValidity("The English texts can't be loaded. Check the connection to the server.");
         languages.reportValidity();
       },
     }, el('option', { value: 'en' }, 'English'), el('option', { value: 'ja', lang: 'ja' }, '日本語'));

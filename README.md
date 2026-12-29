@@ -2,6 +2,8 @@
 
 A rewrite of the PlayStation 2 game 名探偵エヴァンゲリオン (*Meitantei Evangelion*) that runs in a browser. It is plain JavaScript, with no build step and nothing to install besides Node.js. The 3D is drawn with [three.js](https://threejs.org), which is included.
 
+**Play it at [detective.ayanami.date](https://detective.ayanami.date).** To run it on your own computer, see below.
+
 - The whole story: six chapters, the 3D cutscenes, the ending, the picture gallery and the music room
 - All 17 fights of the story
 - English and Japanese, which can be switched at any moment
@@ -81,10 +83,37 @@ Controls on the front page lists all of them. So does the help in the game (H), 
 
 The translation is in `text/en`, one file for each script, with the Japanese above every line. Change an `en:` line, reload the page, and it is there. `words.txt` has the names, places, choices and menus. [`text/en/PICTURES.md`](text/en/PICTURES.md) explains the pictures with English words.
 
+## Put it on Cloudflare
+
+The game at detective.ayanami.date is a [Cloudflare Pages](https://developers.cloudflare.com/pages/) project. The site is only files, so nothing runs on Cloudflare. It holds the game's files, though: whoever has the address can fetch them, and the copy must stay out of this repository.
+
+1. Make the copy, `dist`. It has about 11,300 files with 430 MB. The free plan takes 20,000 files of 25 MB each.
+
+   ```bash
+   node tools/cloudflare.mjs
+   ```
+
+2. Upload it. `wrangler.toml` names the project. The first time, Cloudflare's tool asks for the login and makes the project, with `main` as its production branch.
+
+   ```bash
+   npx wrangler pages deploy --branch main
+   ```
+
+3. The first time, add your domain in the Cloudflare dashboard: the project, Custom domains, Set up a custom domain. Set the Browser Cache TTL of the domain to Respect Existing Headers, or players keep an old program for hours.
+
+4. Compare every file of the site with yours:
+
+   ```bash
+   node tools/cloudflare.mjs --check https://your.domain
+   ```
+
+Music streams from your own domain. The project's address, `*.pages.dev`, gives only whole files, and there the page loads each tune before it plays.
+
 ## Tools
 
 - `node tools/convert.mjs --help` turns the 3D models into `.glb` files for Blender and other 3D programs.
 - `node tools/opus.mjs` makes the small voice and music files out of FLACs. It needs ffmpeg.
+- `node tools/cloudflare.mjs` makes the copy of the site for Cloudflare, and checks it once it is online.
 
 ## Tests
 
@@ -103,7 +132,7 @@ They need the game's files, too, and `data/packs` besides.
 | `formats` | Readers for the game's file formats |
 | `text` | The English text and pictures |
 | `test` | Tests, and pages that show single figures, scenes and windows |
-| `tools` | The two tools above |
+| `tools` | The tools above |
 | `research` | Notes on how the original's fights work. Comments in the code call `research/fights` "specs" |
 
 ## Known limits

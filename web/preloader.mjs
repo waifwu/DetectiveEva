@@ -42,7 +42,7 @@ export class Preloader {
 export async function readJson(url, progress) {
   const response = await fetch(url);
   if (!response.ok) throw new Error(`the server answered ${response.status}`);
-  const size = Number(response.headers.get('content-length'));
+  const size = Number(response.headers.get('x-size')); // unpacked. The length of the answer is that of the packed file, if any
   let have = 0;
   const count = new TransformStream({
     transform(piece, out) {

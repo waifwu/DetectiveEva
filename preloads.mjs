@@ -8,7 +8,6 @@ import { fileURLToPath } from 'node:url';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const START = ['/web/main.mjs', '/web/game.mjs'];
 const DATA = ['/scripts.json', '/extras.json', '/3d.json'];
-const ENGLISH = '/english.json';
 /** `from './x.mjs'` and `import './x.mjs'`. */
 const IMPORTS = /\b(?:from|import)\s*(['"])(\.{1,2}\/[^'"]+)\1/g;
 
@@ -21,11 +20,10 @@ export function pageModules() {
   return [...found];
 }
 
-/** The page with all that in its head. In Japanese it doesn't need the English texts. */
-export function withPreloads(html, { isEnglish = true } = {}) {
-  const data = isEnglish ? [ENGLISH, ...DATA] : DATA;
+/** The page with all that in its head. It asks for the English texts itself, as it doesn't need them in Japanese. */
+export function withPreloads(html) {
   const links = [
-    ...data.map((address) => `<link rel="preload" as="fetch" crossorigin href="${address}">`),
+    ...DATA.map((address) => `<link rel="preload" as="fetch" crossorigin href="${address}">`),
     ...pageModules().map((address) => `<link rel="modulepreload" href="${address}">`),
   ];
   return html.replace('</head>', () => `${links.map((link) => `  ${link}\n`).join('')}</head>`);

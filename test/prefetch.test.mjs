@@ -189,7 +189,7 @@ test('the page names all its program files and its first data in its head', () =
   const links = (page, rel) => [...page.matchAll(/<link rel="(\w+)"[^>]* href="([^"]+)"/g)].filter(([, one]) => one === rel).map(([, , href]) => href);
   const page = withPreloads(html);
   assert.deepEqual(links(page, 'modulepreload'), modules);
-  assert.deepEqual(links(page, 'preload'), ['/english.json', '/scripts.json', '/extras.json', '/3d.json']);
+  assert.deepEqual(links(page, 'preload'), ['/scripts.json', '/extras.json', '/3d.json']);
   assert.ok(page.indexOf('modulepreload') < page.indexOf('</head>'));
-  assert.ok(!links(withPreloads(html, { isEnglish: false }), 'preload').includes('/english.json'));
+  assert.match(page, /search\)\) document\.head\.append\(.*'\/english\.json'/); // not in Japanese
 });

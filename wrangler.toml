@@ -1,0 +1,6 @@
+# Cloudflare Pages. `node tools/cloudflare.mjs` writes the site to dist/, then `npx wrangler pages deploy`, from this folder,
+# puts it up. The site is only files: nothing runs on Cloudflare. `name` is the project, and its address is https://<name>.pages.dev
+name = "detective-evangelion"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-28"
+send_metrics = false

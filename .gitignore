@@ -1,6 +1,10 @@
 # Decompiled code of the original game
 /research/decompiled/
 
+# The copy for Cloudflare, which holds the game's files
+/dist/
+/.wrangler/
+
 # Leftovers of test runs
 /output/
 /t/

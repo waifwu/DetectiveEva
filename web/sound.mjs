@@ -3,6 +3,7 @@
 
 import { threeDigits, twoDigits } from '../engine/digits.mjs';
 import { hearFrom } from './hearing.mjs';
+import { dropPlayer, playerFor } from './tune-player.mjs';
 
 const KEEP = 120; // a fight has more sounds than anything else, and those of the lines after it come on top
 const WAKING = 1000; // ms to wait for sound to come back before going on without it
@@ -32,28 +33,21 @@ export async function fetchSound(kind, name) {
 const TUNES_AHEAD = 2;
 const tunes = new Map(); // by address: players that load, and wait for `Sound.music`
 
-/**
- * Has a tune load ahead of time. It streams, and so the player that will play it does this itself. If the page fetched the
- * file, a player that starts meanwhile would have to wait for the end of it.
- */
+/** Has a tune load ahead of time. The player that will play it does this itself. */
 export function loadTune(n) {
   const url = musicUrl(n);
   if (tunes.has(url)) return;
-  const player = new Audio();
-  player.preload = 'auto';
-  player.src = url;
-  tunes.set(url, player);
+  tunes.set(url, playerFor(url));
   if (tunes.size <= TUNES_AHEAD) return;
   const [oldest, unused] = tunes.entries().next().value;
   tunes.delete(oldest);
-  unused.removeAttribute('src');
-  unused.load(); // it stops loading
+  dropPlayer(unused);
 }
 
-function playerFor(url) {
+function takePlayer(url) {
   const player = tunes.get(url);
   tunes.delete(url);
-  return player && !player.error ? player : new Audio(url);
+  return player && !player.error ? player : playerFor(url);
 }
 
 /** A voice, effect or jingle. It counts as playing from the moment it is asked for. */
@@ -254,7 +248,7 @@ export class Sound {
   #playTune() {
     const { tune, hidden, held, paused } = this;
     this.#refused = false;
-    if (!tune || tune.next || hidden || (held && !tune.player.loop) || (paused && !tune.isSample)) return;
+    if (!tune || tune.next || !tune.player.src || hidden || (held && !tune.player.loop) || (paused && !tune.isSample)) return;
     tune.player.play().catch(({ name }) => { this.#refused = name === 'NotAllowedError'; });
   }
 
@@ -332,12 +326,13 @@ export class Sound {
     const wait = this.#clearPlayer(n, frames);
     if (!n) return;
     // Music is long, so it streams instead of being unpacked whole.
-    const player = playerFor(musicUrl(n));
+    const player = takePlayer(musicUrl(n));
     player.loop = loop;
     const gain = new GainNode(this.context, { gain: volume });
     new MediaElementAudioSourceNode(this.context, { mediaElement: player }).connect(gain).connect(this.groups.music);
     const tune = { n, volume, player, gain, next: null };
     this.tune = tune;
+    player.addEventListener('source', () => { if (this.tune === tune) this.#playTune(); }, { once: true });
     if (wait > 0) {
       tune.next = setTimeout(() => {
         tune.next = null;
@@ -411,8 +406,7 @@ export class Sound {
     ramp(this.context, tune.gain.gain, 0, frames);
     const end = () => {
       clearTimeout(timer);
-      tune.player.pause();
-      tune.player.removeAttribute('src');
+      dropPlayer(tune.player);
       tune.gain.disconnect();
       if (this.leavingTune === tune) this.leavingTune = null;
     };

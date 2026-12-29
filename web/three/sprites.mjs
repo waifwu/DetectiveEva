@@ -99,8 +99,8 @@ export class SpriteKit {
   surroundings = new Surroundings();
 
   constructor() {
-    this.particle = this.#picture('tex/particle0.png');
-    this.shadow = this.#picture('tex/battle3d.png');
+    this.particle = this.#picture('/tex/particle0.png');
+    this.shadow = this.#picture('/tex/battle3d.png');
     this.load();
     /** For getting the two shaders ready, and to keep them while no sprite is about. */
     this.samples = new Group().add(...[PARTICLE, LOOSE].map((shader) => (

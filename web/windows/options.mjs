@@ -315,7 +315,7 @@ export class DisplayPage extends Page {
     if (await this.#game.changeLanguage(name) || !this.isOpen) return;
     this.desk.open(new Notice({
       text: '英語のテキストを読み込めませんでした。\nサーバーを確認してください。',
-      about: "The English texts can't be loaded. Check that the server is running.",
+      about: "The English texts can't be loaded. Check the connection to the server.",
       done: () => {},
     }));
   }

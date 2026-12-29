@@ -4,48 +4,16 @@
 //
 // PORT picks another port. GAME_DIR picks another extracted game folder.
 
-import { createReadStream, existsSync, readdirSync } from 'node:fs';
-import { readFile, stat } from 'node:fs/promises';
+import { createReadStream, existsSync } from 'node:fs';
+import { stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
-import { dirname, extname, join, normalize, sep } from 'node:path';
+import { extname, join, normalize, sep } from 'node:path';
 import { pipeline } from 'node:stream';
-import { fileURLToPath } from 'node:url';
 
-import { CUT_SCRIPTS } from './cut-scripts.mjs';
-import { readExtras } from './extras.mjs';
-import { withPreloads } from './preloads.mjs';
-import { GAME, listScripts, readScript } from './test/files.mjs';
-import { PICTURES, readEnglish } from './text/english.mjs';
+import { FOLDERS, FRESH, KINDS_3D, TYPES, readData } from './site.mjs';
+import { GAME } from './test/files.mjs';
 
-const HERE = dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT ?? 8130);
-
-const FOLDERS = {
-  web: join(HERE, 'web'),
-  engine: join(HERE, 'engine'),
-  formats: join(HERE, 'formats'),
-  test: join(HERE, 'test'),
-  audio: join(GAME, 'audio'),
-  tex: join(GAME, 'data', 'DATA01', 'd', 'tex'),
-  win: join(GAME, 'data', 'DATA01', 'd', 'win', 'tex'),
-  // The 3D files: characters, places, windows and particles.
-  '3d': join(GAME, 'data', 'DATA01', 'd'),
-  // Pictures with English words, by the same names: /en/tex/cg/804.png for /tex/cg/804.png.
-  en: PICTURES,
-};
-const TYPES = {
-  '.html': 'text/html; charset=utf-8',
-  '.css': 'text/css; charset=utf-8',
-  '.mjs': 'text/javascript; charset=utf-8',
-  '.js': 'text/javascript; charset=utf-8',
-  '.json': 'application/json; charset=utf-8',
-  '.png': 'image/png',
-  '.jpg': 'image/jpeg',
-  '.flac': 'audio/flac',
-  '.opus': 'audio/ogg',
-  '.webm': 'audio/webm',
-  ...Object.fromEntries(['.rp2', '.han', '.hat', '.asd', '.ink', '.pnt', '.ptd', '.hpd'].map((kind) => [kind, 'application/octet-stream'])),
-};
 const LOCAL = new Set(['localhost', '127.0.0.1', '[::1]']);
 
 if (!existsSync(join(GAME, 'text_utf8'))) {
@@ -53,28 +21,13 @@ if (!existsSync(join(GAME, 'text_utf8'))) {
   process.exit(1);
 }
 
-/** The names of the 3D files. The program asks for some that the disc doesn't have, and the page needn't. */
-const list3D = () => ['chr', 'map', 'win', 'ptd', 'prm'].flatMap((kind) =>
-  readdirSync(join(FOLDERS['3d'], kind), { recursive: true }).map((name) => `${kind}/${name.split(sep).join('/')}`));
-
-const asJson = (data) => Buffer.from(JSON.stringify(data));
-
-/** Made once at the start: every story and cutscene script in one file, the tables behind EXTRA and the list of 3D files. */
-const READY = {
-  '/scripts.json': asJson(
-    Object.fromEntries([...listScripts('adv'), ...listScripts('btl'), ...CUT_SCRIPTS].map((path) => [path, readScript(path)])),
-  ),
-  '/extras.json': asJson(readExtras()),
-  '/3d.json': asJson(list3D()),
-};
-
-/** Made anew each time, so that a change of the English shows as soon as the page is loaded again. */
-const FRESH = { '/english.json': () => asJson(readEnglish()) };
+/** Made once at the start. */
+const READY = readData();
 
 /** The file an address stands for, or null if it is outside the folders above. */
 function fileFor(pathname) {
   const [, folder, ...rest] = decodeURIComponent(pathname).split('/');
-  if (!Object.hasOwn(FOLDERS, folder)) return null;
+  if (!Object.hasOwn(FOLDERS, folder) || (folder === '3d' && !KINDS_3D.includes(rest[0]))) return null;
   const root = FOLDERS[folder];
   const file = normalize(join(root, ...rest));
   return file.startsWith(root + sep) && Object.hasOwn(TYPES, extname(file)) ? file : null;
@@ -90,24 +43,16 @@ function rangeOf(header, size) {
 }
 
 async function respond(request, response) {
-  const { hostname, pathname, searchParams } = new URL(request.url, `http://${request.headers.host}`);
+  const { hostname, pathname } = new URL(request.url, `http://${request.headers.host}`);
   if (!LOCAL.has(hostname) || !['GET', 'HEAD'].includes(request.method)) {
     response.writeHead(403).end();
     return;
   }
-  const data = Object.hasOwn(READY, pathname) ? READY[pathname] : Object.hasOwn(FRESH, pathname) ? FRESH[pathname]() : null;
-  if (data) {
-    // The page shows by its length how much of it is there.
-    response.writeHead(200, { 'content-type': TYPES['.json'], 'content-length': data.length, 'cache-control': 'no-cache' }).end(data);
-    return;
-  }
-  if (pathname === '/') {
-    response.writeHead(200, { 'content-type': TYPES['.html'], 'cache-control': 'no-cache' }).end(await readFile(join(FOLDERS.web, 'front.html')));
-    return;
-  }
-  if (pathname === '/play') {
-    const page = withPreloads(await readFile(join(FOLDERS.web, 'index.html'), 'utf8'), { isEnglish: !searchParams.has('ja') });
-    response.writeHead(200, { 'content-type': TYPES['.html'], 'cache-control': 'no-cache' }).end(page);
+  const made = Object.hasOwn(READY, pathname) ? READY[pathname] : Object.hasOwn(FRESH, pathname) ? FRESH[pathname]() : null;
+  if (made) {
+    const type = TYPES[extname(pathname) || '.html'];
+    // The page shows by `x-size` how much of the data is there.
+    response.writeHead(200, { 'content-type': type, 'content-length': made.length, 'x-size': made.length, 'cache-control': 'no-cache' }).end(made);
     return;
   }
   const file = fileFor(pathname);

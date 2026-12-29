@@ -44,14 +44,14 @@ export async function readDisc(path, { priority = 'auto' } = {}) {
 const pictures = new Map(); // by path: a promise of each
 
 /**
- * A picture beside the models as a `Blob`, or null if there is none: its path counts from `d`. English ones have their own
- * address. It is kept, because every figure of a model asks for the same ones.
+ * A picture beside the models as a `Blob`, or null if there is none: its path counts from `d`. Those from elsewhere, such as
+ * the English ones, have their own address, which starts with a `/`. It is kept, because every figure of a model asks for the same ones.
  */
 export function readPicture(path, { priority = 'auto' } = {}) {
   const known = pictures.get(path);
   if (known) return known;
   const read = async () => {
-    const answer = await fetch(path.startsWith('/en/') ? path : `/3d/${path}`, { priority });
+    const answer = await fetch(path.startsWith('/') ? path : `/3d/${path}`, { priority });
     return answer.ok ? answer.blob() : null;
   };
   const picture = read();

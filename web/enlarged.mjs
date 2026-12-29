@@ -64,7 +64,7 @@ export class Enlarged {
 
   /** What keeps it from showing, or '' if nothing does. */
   get status() {
-    if (this.handle.missing) return 'This picture couldn\'t be loaded. Is the server still running?';
+    if (this.handle.missing) return 'This picture couldn\'t be loaded. Check the connection to the server.';
     return !this.handle.ready && this.#waited > SLOW ? 'Loading the picture.' : '';
   }
 
