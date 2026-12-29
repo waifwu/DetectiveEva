@@ -81,6 +81,7 @@ export class Silence {
   soundVolume() {}
   stopSound() {}
   stopLoops() {}
+  fadeEffects() {}
   soundPlaying() { return false; }
   stopAll() {}
   /** What a fighter says in a fight, next to the voices of the scripts. */
@@ -273,6 +274,7 @@ export class Story {
    * Skips the part of the cutscene now running, without asking. The screen goes black, the script
    * runs on to where the part ends, and next to nothing it says is done (`WHILE_SKIPPING`).
    * Of the waits only `<wait>` is cut short. The others, such as for the camera, run out behind the black.
+   * The effects go with the picture: what would have ended them in the script isn't done, and the car of 102 lasts 41 seconds.
    */
   skipCutscene() {
     if (!this.canSkipCutscene) return;
@@ -285,6 +287,7 @@ export class Story {
     this.talk = null;
     if (audio.jinglePlaying()) audio.stopJingle(SKIP_JINGLE_FADE);
     audio.stopVoice();
+    audio.fadeEffects(SKIP_FADE);
     this.waits = this.waits.filter(({ frames }) => !frames);
   }
 

@@ -171,6 +171,38 @@ for (const scene of SCENES) {
   });
 }
 
+test('the effects of a scene end when it is skipped, however long they are', () => {
+  for (const { id, effect } of [{ id: 101, effect: 155 }, { id: 102, effect: 157 }]) { // an announcement, and Misato's car
+    const audio = new Clock();
+    const story = new Story({
+      script: (path) => (path === 'adv/t' ? `<battle ${id}>\n<wait 9999>` : readScript(path)),
+      stage: new Stage(picture), audio, assets: createAssets(), random: () => 0.3,
+    });
+    story.playsFights = false;
+    let isHeard = false;
+    const { sound } = audio;
+    audio.sound = (slot, n, options) => {
+      isHeard ||= n === effect;
+      sound.call(audio, slot, n, options);
+    };
+    const step = () => {
+      story.update();
+      audio.now += 1;
+    };
+    story.start({ name: 't' });
+    for (let i = 0; i < 90 * SECOND && !(isHeard && story.canSkipCutscene); i += 1) step();
+    assert.ok(isHeard && audio.effects.length > 0, `effect ${effect} of ${id}`);
+    story.skipCutscene();
+    assert.deepEqual(audio.effects, [], `scene ${id}`);
+    const isOver = () => !story.rushingScene || story.request?.type === 'fight';
+    for (let i = 0; i < LATEST_SKIP && !isOver(); i += 1) {
+      step();
+      assert.deepEqual(audio.effects, [], `scene ${id} behind the black`);
+    }
+    assert.ok(isOver(), `scene ${id} still runs at ${story.location}`);
+  }
+});
+
 test('the menus of 501 can also lead back to the story', () => {
   // Examine, the second thing, and back at the menu examine again and the first thing.
   const { next, requests, problems } = run({ id: 501, answers: [2, 1, 2, 0] }, createAssets(), false);

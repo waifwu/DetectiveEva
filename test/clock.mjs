@@ -82,6 +82,10 @@ export class Clock extends Silence {
   jinglePlaying() { return this.#playing('jingle'); }
   sound(slot, n, { loop = false } = {}) { this.#play(slot, audioFile.effect(n), loop); }
   stopSound(slot) { this.#ends.delete(slot); }
+  /** The slots of the effects that can be heard now. */
+  get effects() { return [...this.#ends.keys()].filter((key) => Number.isInteger(key) && this.#playing(key)); }
+  stopLoops() { for (const slot of this.effects) if (this.#ends.get(slot) === Infinity) this.stopSound(slot); }
+  fadeEffects() { for (const slot of this.effects) this.stopSound(slot); }
   soundPlaying(slot) { return this.#ends.get(slot) !== Infinity && this.#playing(slot); }
 
   /** Fighters speak over the voices of the scripts. */
