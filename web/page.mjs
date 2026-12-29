@@ -92,7 +92,6 @@ export class PageView {
   #drawPicture(steps) {
     const { story, roll, plain, title } = this.#game;
     const viewing = plain.extra?.viewing;
-    if (viewing) plain.extra.update();
     byId('screen').classList.toggle('sliding', Boolean(viewing && plain.extra.isTall));
     const painter = this.#painter;
     if (roll) painter.drawRoll(roll, this.#draw3D(roll.world, steps));

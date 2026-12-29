@@ -8,7 +8,7 @@ import { SceneView } from './three/scene-view.mjs';
 
 const SLOW = 500; // ms until the player should hear about it
 const LONGEST_FRAME = 100; // more means that the page was out of sight
-const GONE = 300; // pictures without the graphics card until the player should hear about it
+const GONE = 5000; // ms without the graphics card until the player should hear about it
 const NOWHERE = { camera: null };
 const MOST_AHEAD = 2; // scenes and fights whose files wait for them
 const LOOKS = 100; // ms between two looks whether the files of one ask for more
@@ -30,7 +30,8 @@ export class Scenery {
   #next = null; // the scene that is getting ready
   #used = false;
   #failed = false;
-  #dark = 0;
+  #dark = 0; // ms without the graphics card
+  #drawn = 0; // when it drew last
   #ahead = new Map(); // by name: the files of scenes and fights that may come
 
   #canDraw = null; // not known yet
@@ -134,7 +135,9 @@ export class Scenery {
 
   /** As `SceneView.draw`: a canvas, or null if there is nothing to show. */
   draw(world, options) {
-    this.#dark = this.#view?.lost ? this.#dark + 1 : 0;
+    const now = performance.now();
+    this.#dark = this.#view?.lost ? this.#dark + Math.min(now - this.#drawn, LONGEST_FRAME) : 0;
+    this.#drawn = now;
     try {
       return this.#view?.draw(world, options) ?? null;
     } catch (error) {

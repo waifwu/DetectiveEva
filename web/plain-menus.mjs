@@ -177,8 +177,9 @@ export class PlainMenus {
 
   // Input
 
-  /** Every step: the arrow keys move the point that is examined. */
+  /** Every step. The arrow keys move the point that is examined. */
   update() {
+    this.extra?.update();
     if (!this.look || !this.#held.size) return;
     const pushed = (key) => (this.#held.has(key) ? LOOK_SPEED : 0);
     this.look.move(pushed('ArrowRight') - pushed('ArrowLeft'), pushed('ArrowDown') - pushed('ArrowUp'));

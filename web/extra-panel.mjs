@@ -195,7 +195,7 @@ export class ExtraPanel {
     this.viewedFrom.focus();
   }
 
-  /** Once a frame while a picture is up: its size is known only once it has loaded. */
+  /** Every step while a picture is up: its size is known only once it has loaded. */
   update() {
     const { viewing } = this;
     if (!viewing) return;
