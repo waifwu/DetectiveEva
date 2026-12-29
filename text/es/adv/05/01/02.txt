@@ -1,6 +1,6 @@
 @481 ケンスケ
 ja: お、ガンバってるね、碇捜査官。この名探偵・相田ケンスケの力を借りに来たのかな？
-es: Oh, veo que te esfuerzas, investigador Ikari. ¿Vienes a pedir la ayuda del gran detective Kensuke Aida?
+es: Oh, trabajando duro, ¿eh, investigador Ikari? ¿Vienes a pedir la ayuda del gran detective Kensuke Aida?
 
 @573 シンジ
 ja: い、いや、そういうわけじゃ……
@@ -44,7 +44,7 @@ es: Hora estimada de la muerte: entre las 16:10 y las 16:30. La causa... una les
 
 @1455 レイ
 ja: 以上、検証始めます
-es: Eso es todo. Empecemos a examinar.
+es: Eso es todo. Examinemos la escena.
 
 @1820 シンジ
 ja: また、首の骨……か
@@ -56,7 +56,7 @@ es: El mismo método.
 
 @1932 シンジ
 ja: 他に外傷はなし……衣服の乱れもないし、今度もほとんど抵抗はしていないみたいだな
-es: Ninguna otra herida... La ropa no está desordenada, y parece que esta vez tampoco opuso casi resistencia.
+es: Ninguna otra herida... La ropa no está desordenada, y parece que otra vez la víctima casi no opuso resistencia.
 
 @2029 レイ
 ja: 委員長の話によると、直前までピアノを弾いていたということよ。那智先生のときと同じ
@@ -76,7 +76,7 @@ es: Igual que en los dos casos anteriores... Entonces sí es el mismo culpable..
 
 @2405 レイ
 ja: そう見えるけど、まだ決断をするには早すぎるわ
-es: Eso parece, pero todavía es muy pronto para decidirlo.
+es: Eso parece, pero todavía es muy pronto para afirmarlo.
 
 @2446 レイ
 ja: もっと情報を集めてからじゃないと
@@ -176,11 +176,11 @@ es: ¿Eso es normal?
 
 @5894 シンジ
 ja: 綾波さんは、全然興味ないの？
-es: ¿A ti no te interesa nada, Ayanami?
+es: ¿A ti no te interesa para nada, Ayanami?
 
 @5947 レイ
 ja: 別に
-es: No especialmente.
+es: La verdad, no.
 
 @6008 シンジ
 ja: そ、そう……
@@ -200,7 +200,7 @@ es: Entonces, ¿por qué no la tocas tú?
 
 @6258 シンジ
 ja: 残念だけど、ピアノは弾けないんだ。チェロなら少しはできるんだけど……
-es: Lástima, pero no sé tocar el piano. El chelo sí, un poco...
+es: Por desgracia, no sé tocar el piano. El chelo sí, un poco...
 
 @6601 シンジ
 ja: 綾波さんは音楽とか聴かないの？
@@ -244,7 +244,7 @@ es: No me consueles, que duele más.
 
 @7964 レイ
 ja: ……ズブの素人
-es: ...Aficionado total.
+es: ...Un completo aficionado.
 
 @8014 ケンスケ
 ja: 碇……俺を殺してくれ
@@ -272,7 +272,7 @@ es: ...Me siento un poco mejor.
 
 @8464 シンジ
 ja: あぁ……ケンスケ、そうとうダメージを受けたみたいだ
-es: Ay... Parece que Kensuke quedó muy maltrecho.
+es: Ay... Parece que Kensuke quedó destrozado.
 
 @8530 レイ
 ja: ……やり過ぎたみたいね

@@ -56,7 +56,7 @@ es: Aoba...
 
 @1363 青葉
 ja: シンジ君たちもオレたちも死徒と戦うために働いてるんだ。そのための捜査にＭＡＧＩを使って何が悪い？　始末書ならオレが書く
-es: Tanto ustedes como nosotros trabajamos para luchar contra los Ángeles. ¿Qué tiene de malo usar los MAGI en una investigación para eso? Si hay que escribir una disculpa oficial, la escribo yo.
+es: Tanto ustedes como nosotros trabajamos para luchar contra los Ángeles. ¿Qué tiene de malo usar los MAGI en una investigación para eso? Si hace falta una carta de disculpa, la escribo yo.
 
 @1469 日向
 ja: オレも手伝うよ。命令無視は上司たるミサトさんの十八番だしね
@@ -104,7 +104,7 @@ es: Mi padre y el subcomandante Fuyutsuki también escaparon juntos de la Antár
 
 @3111 アスカ
 ja: しっかし、悪運の強いヒトたちね……
-es: Hay que ver la suerte que tienen esos dos...
+es: Vaya suerte la de esos dos...
 
 @3397 マヤ
 ja: 出ました……でも何かしらコレ……？
@@ -128,11 +128,11 @@ es: Mi padre y el subcomandante Fuyutsuki también escaparon juntos de la Antár
 
 @3953 アスカ
 ja: しっかし、悪運の強いヒトたちね……
-es: Hay que ver la suerte que tienen esos dos...
+es: Vaya suerte la de esos dos...
 
 @4218 日向
 ja: ゲルヒンというのは、『Ｅ計画』の推進を目的に、セカンドインパクトの後に作られた組織さ。それが、発展解消してネルフになったんだ
-es: Gehirn es una organización que se creó después del Segundo Impacto para impulsar el "Proyecto E". Luego se disolvió, creció y se convirtió en NERV.
+es: Gehirn es una organización que se creó después del Segundo Impacto para impulsar el "Proyecto E". Más tarde se reorganizó, creció y se convirtió en NERV.
 
 @4335 アスカ
 ja: 市長は、ゲルヒンに出入りしてたってワケね……
@@ -160,7 +160,7 @@ es: ¿Qué es eso de Gehirn?
 
 @5110 日向
 ja: ゲルヒンというのは、『Ｅ計画』の推進を目的に、セカンドインパクトの後に作られた組織さ。それが、発展解消してネルフになったんだ
-es: Gehirn es una organización que se creó después del Segundo Impacto para impulsar el "Proyecto E". Luego se disolvió, creció y se convirtió en NERV.
+es: Gehirn es una organización que se creó después del Segundo Impacto para impulsar el "Proyecto E". Más tarde se reorganizó, creció y se convirtió en NERV.
 
 @5234 アスカ
 ja: 市長は、ゲルヒンに出入りしてたってワケね……

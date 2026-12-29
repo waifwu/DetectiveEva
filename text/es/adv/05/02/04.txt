@@ -100,7 +100,7 @@ es: Está bien que gaste dinero en sus juguetes, pero no olvide lo esencial. Ese
 
 @1830 委員４
 ja: アメリカやドイツでも、死徒の襲撃が報告されているとはいえ、それは理由にならんよ
-es: Es cierto que también se informan ataques de Ángeles en Estados Unidos y Alemania, pero eso no sirve de excusa.
+es: Es cierto que también se reportan ataques de Ángeles en Estados Unidos y Alemania, pero eso no sirve de excusa.
 
 @1919 キール
 ja: 左様。人類補完計画。我々にとって、この計画こそが、この絶望的状況下における唯一の希望なのだ

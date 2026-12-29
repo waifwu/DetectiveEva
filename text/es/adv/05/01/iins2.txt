@@ -4,7 +4,7 @@ es: ¡Misato!
 
 @285 ミサト
 ja: やられたわ。あたしたちが駆けつけたときには既にこの状態
-es: Nos ganó. Cuando llegamos, ya estaba así.
+es: Se nos adelantó. Cuando llegamos, ya estaba así.
 
 @360 レイ
 ja: 死徒は

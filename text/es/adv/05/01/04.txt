@@ -16,7 +16,7 @@ es: A Kashii le rompieron el cuello, igual que a la profesora Nachi...
 
 @1157 レイ
 ja: 死因は同じ。もしかしたら、殺された状況も同じだったかも
-es: La causa de la muerte es la misma. Tal vez las circunstancias también lo fueron.
+es: La causa de la muerte es la misma. Tal vez también las circunstancias.
 
 @1244 シンジ
 ja: どういうこと？
@@ -100,7 +100,7 @@ es: Parte del equipo de video está encima del cuerpo. ¿El culpable lo habrá r
 
 @2933 レイ
 ja: そう考えるのが妥当ね。彼女が抵抗したにしては、破損範囲が小さすぎるもの
-es: Es lo más lógico. Si fuera porque ella se resistió, los daños abarcarían más.
+es: Es lo más lógico. Si se hubieran roto porque ella se resistió, los daños serían más extensos.
 
 @3027 シンジ
 ja: そういえば、教室のカギは開いてたって言ってたね
@@ -160,7 +160,7 @@ es: O sea que atacó primero la cámara, desde un punto ciego. Si pudiéramos ve
 
 @4469 レイ
 ja: ないものは仕方がないわ
-es: Lo que no hay, no hay.
+es: Si no hay, no hay.
 
 @4539 シンジ
 ja: わかってるさ
@@ -172,7 +172,7 @@ es: Es un crimen que no se puede cometer sin conocer el edificio y la posición 
 
 @4790 レイ
 ja: そう、相手は死徒。人の法則は通用しない
-es: Exacto, se trata de un Ángel. Las leyes humanas no le sirven.
+es: Exacto, se trata de un Ángel. Las leyes humanas no valen para él.
 
 @4848 シンジ
 ja: 死徒の法則を見つけないといけないのか
@@ -244,7 +244,7 @@ es: ¿Hasta dónde habrá llegado con el análisis...?
 
 @7320 レイ
 ja: 真相は闇の中ね
-es: La verdad quedó en la oscuridad.
+es: La verdad quedará en el misterio.
 
 @7989
 ja: （また死徒なのか……でも、一体どこに？）
@@ -276,7 +276,7 @@ es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
 
 @8550 シンジ
 ja: たぶん、この出現でも誰かを狙って現れたんだ！
-es: ¡Seguro que ahora también apareció porque viene por alguien!
+es: ¡Seguramente esta vez también apareció para atacar a alguien!
 
 @8613 レイ
 ja: もしそうなら……

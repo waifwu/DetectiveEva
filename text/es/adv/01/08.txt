@@ -12,7 +12,7 @@ es: ...Fue solo un instante... Pero creo que no era Rei Ayanami, sino esta chica
 
 @580 シンジ
 ja: 思います、か……証言としては弱い。あの、他に何か覚えていませんか？　どんな些細なことでもいいんです
-es: Lo cree, ¿eh...? Es débil como testimonio. Disculpe, ¿no recuerda nada más? Cualquier detalle sirve, por pequeño que sea.
+es: Lo cree, ¿eh...? Como testimonio es débil. Disculpe, ¿no recuerda nada más? Cualquier detalle sirve, por pequeño que sea.
 
 @678 ネルフ隊員
 ja: ……ううん……うっ、アタマが割れるように痛い……！
@@ -40,7 +40,7 @@ es: Ya veo...
 
 @1161 看護士
 ja: それより、彼女の持ち物、持っていっていただけませんか？　こちらで処分するわけにも行きませんし……
-es: Por cierto, ¿podría llevarse las pertenencias de ella? No podemos tirarlas sin más...
+es: Por cierto, ¿podría llevarse las pertenencias de la paciente? No podemos tirarlas sin más...
 
 @1258 シンジ
 ja: 持ち物……はあ……
@@ -56,7 +56,7 @@ es: Huele a Ayanami...
 
 @1699 シンジ
 ja: ……って、そういう問題じゃない。このケガ……こんなケガをしたのに、まだ犯人を追いかけようとしてたなんて……
-es: ...Bueno, eso no viene al caso. Estas heridas... Pensar que, herida así, todavía quería perseguir al culpable...
+es: ...Bueno, eso no viene al caso. Estas heridas... Pensar que, en ese estado, todavía quería perseguir al culpable...
 
 @1882 シンジ
 ja: こここここれは……見ちゃダメだ、見ちゃダメだ見ちゃダメだ見ちゃダメだ……でも、捜査なんだ、こ、これは……
@@ -124,7 +124,7 @@ es: ...
 
 @3821 カヲル
 ja: ミサトさん。あなたの努力には、心から敬意を表しますよ。でも、ここまでのようですね。キール委員長、審判を！
-es: Misato, le expreso mi más sincero respeto por su esfuerzo. Pero parece que hasta aquí ha llegado. ¡Presidente Keel, el veredicto!
+es: Misato, le expreso mi más sincero respeto por su esfuerzo. Pero parece que hasta aquí llegó. ¡Presidente Keel, el veredicto!
 
 @3921 キール
 ja: うむ……では、審判を下す。被告、綾波レイは……死徒……
@@ -164,11 +164,11 @@ es: El primer caso ocurrió ayer por la tarde en el distrito de Kichijoji. Las v
 
 @5619 カヲル
 ja: 第壱中学の美術室前で起こった第２の事件。被害者は加古ナツコと、軽傷を負ったネルフ隊員３名
-es: El segundo caso se produjo frente al aula de arte de la Primera Escuela Secundaria. Las víctimas son Natsuko Kako y tres guardias de NERV, que sufrieron heridas leves.
+es: El segundo caso se produjo frente al aula de arte de la Primera Escuela Secundaria. Las víctimas son Natsuko Kako y tres agentes de NERV, que sufrieron heridas leves.
 
 @5694 カヲル
 ja: 事件の犯人は謎の生命体・死徒だ。自在に姿を変化させる死徒だが、第２の事件では、犯行の様子をネルフの隊員たちが目撃し、監視カメラにも記録されている
-es: El culpable es el Ángel, una forma de vida misteriosa. Puede cambiar de apariencia a voluntad, pero en el segundo caso los guardias de NERV presenciaron el crimen, y la cámara de seguridad también lo grabó.
+es: El culpable es el Ángel, una forma de vida misteriosa. Puede cambiar de apariencia a voluntad, pero en el segundo caso los agentes de NERV presenciaron el crimen, y la cámara de seguridad también lo grabó.
 
 @5843 カヲル
 ja: そう、そしてその死徒とは……ご覧の通り、被告・綾波レイに他なりません！
@@ -192,7 +192,7 @@ es: ¿Acaso no escuchó la explicación de Kaworu Nagisa?
 
 @6308 シンジ
 ja: 聞いていました。だから、訂正したんです。ボクたちが見たのは『死徒』であって、そこにいる本物の綾波さんではないと！
-es: La escuché. Por eso la corrijo. ¡Lo que vimos fue al "Ángel", no a la verdadera Ayanami, que está ahí!
+es: La escuché. Por eso la corrijo. ¡A quien vimos fue al "Ángel", no a la verdadera Ayanami, que está ahí!
 
 @6413 カヲル
 ja: 本物の綾波レイ……？
@@ -372,7 +372,7 @@ es: ¿Cuál?
 
 @9962 カヲル
 ja: 調査中とだけ言っておこう
-es: Digamos solamente que lo estamos investigando.
+es: Solo diré que lo estamos investigando.
 
 @10017 ミサト
 ja: 苦しいわね、渚カヲル！
@@ -384,7 +384,7 @@ es: Pero no hay ninguna prueba de que el Ángel haya adoptado la forma de alguie
 
 @10144 シンジ
 ja: 証拠ならあります……！
-es: ¡Sí que la hay...!
+es: ¡Sí la hay...!
 
 @10198 カヲル
 ja: 何……？
@@ -468,7 +468,7 @@ es: La prueba es... ¡esta!
 
 @11960 カヲル
 ja: これは……？　美術室前で殺害された、加古ナツコ……！
-es: ¿Es...? ¡Natsuko Kako, la chica asesinada frente al aula de arte...!
+es: Esta es... ¡Natsuko Kako, la chica asesinada frente al aula de arte...!
 
 @12035 シンジ
 ja: そう、タイムスタンプを見てもらえばわかるように、事件後に撮影された、被害者・加古ナツコの写真です
@@ -740,15 +740,15 @@ es: (Y este caso fue para mí el primero y el último...)
 
 @17749 シンジ
 ja: ……この人、最上アオイです
-es: ...Ella, Aoi Mogami.
+es: ...Es ella: Aoi Mogami.
 
 @17813 ミサト
 ja: アオイが……！？　ウソでしょ？
-es: ¡¿Aoi...?! Es mentira, ¿verdad?
+es: ¡¿Aoi...?! Es broma, ¿verdad?
 
 @17871 シンジ
 ja: ウソじゃありません
-es: No es mentira.
+es: No es ninguna broma.
 
 @17939 カヲル
 ja: 最上アオイを死徒だとする根拠はあるのかい？
@@ -852,7 +852,7 @@ es: Pero en la segunda foto está leyendo un libro sin gafas, ¿no?
 
 @20135 シンジ
 ja: そうなんです。これは、昨日の事件後に、相田ケンスケが盗み撮りしたアオイさんの写真です。ボクも同様の現場を目撃しましたが、アオイさんはメガネなしで名簿を読んでいました
-es: Exacto. Es una foto que Kensuke Aida le tomó a escondidas a Aoi después del crimen de ayer. Yo también presencié una escena igual: Aoi estaba leyendo una lista de alumnos sin las gafas.
+es: Exacto. Es una foto que Kensuke Aida le tomó a escondidas a Aoi después del crimen de ayer. Yo también vi lo mismo: Aoi estaba leyendo una lista de alumnos sin las gafas.
 
 @20276 カヲル
 ja: コンタクトの可能性だって考えられる

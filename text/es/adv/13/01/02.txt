@@ -32,7 +32,7 @@ es: Sí. Este... ¿Se puede saber si algún Eva se activó entre anoche y esta m
 
 @1342 マヤ
 ja: それなら、ＭＡＧＩのログを調べれば、すぐに分かるわ。ちょっと待ってて……
-es: Si es eso, con revisar el registro de los MAGI se sabe enseguida. Espera un momento...
+es: Eso se sabe enseguida con revisar el registro de los MAGI. Espera un momento...
 
 @1471 マヤ
 ja: 出たわ。えっと……零号機、初号機、弐号機のどれも、１度も起動したという記録は見当たらないわ
@@ -56,11 +56,11 @@ es: Es por la investigación... del caso de Kaji, ¿verdad?
 
 @1825 シンジ
 ja: はい……念のために聞きますけど、ボクたちが乗らずにエヴァを動かすことって、できるんですか？
-es: Sí... Solo por si acaso: ¿es posible mover un Eva sin que lo pilotemos nosotros?
+es: Sí... Solo por si acaso: ¿es posible mover un Eva sin que lo piloteemos nosotros?
 
 @1901 マヤ
 ja: ……ないわけじゃ……ないけど、ＭＡＧＩに記録が残ってない以上、エヴァが起動したとは考えられないわね
-es: ...No es que sea... imposible, pero si no quedó registro en los MAGI, no cabe pensar que un Eva se haya activado.
+es: ...No es que sea... imposible, pero si no quedó registro en los MAGI, no puede ser que un Eva se haya activado.
 
 @1997 シンジ
 ja: そうですか……
@@ -216,7 +216,7 @@ es: E-esto es... ¡¿una semilla de sandía?!
 
 @6074 アスカ
 ja: スイカの種って……！　じゃあ、やっぱり初号機が……！
-es: ¡Una semilla de sandía...! ¡Entonces sí que fue la Unidad 01...!
+es: ¡Una semilla de sandía...! ¡Entonces sí fue la Unidad 01...!
 
 @6188 カヲル
 ja: シンジ君、とても残念だけど、重要参考人としてキミを拘束する
@@ -236,7 +236,7 @@ es: ¡E-espera! ¡Todavía tenemos cosas que investigar...!
 
 @6428 カヲル
 ja: それは、キミが犯人でない場合だ
-es: Eso, en caso de que tú no seas el culpable.
+es: Eso, si es que no eres tú el culpable.
 
 @6479 シンジ
 ja: だから、ボクは犯人じゃないんだってば！
@@ -252,7 +252,7 @@ es: Ni siquiera un inspector de SEELE tiene derecho a detener a Ikari sin prueba
 
 @6756 カヲル
 ja: ……しかし、シンジ君が犯人でないという証明もできない以上、このままというわけには行かない。査察官権限で、シンジ君には、謹慎を命じるよ
-es: ...Pero como tampoco se puede probar que Shinji no sea el culpable, esto no puede quedar así. Con mi autoridad de inspector, le ordeno a Shinji que quede confinado en su casa.
+es: ...Pero como tampoco se puede probar que Shinji no sea el culpable, esto no puede quedar así. Con mi autoridad de inspector, ordeno que Shinji quede confinado en su casa.
 
 @6858 アスカ
 ja: そんな……！　シンジは大事な捜査官なのよ！

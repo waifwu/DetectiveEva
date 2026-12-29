@@ -64,7 +64,7 @@ es: S-Shinji... ¿Puedes esperar un poco más para eso?
 
 @1588 シンジ
 ja: それは……かまいませんけど、なぜですか？
-es: No me importa... pero ¿por qué?
+es: No hay problema... pero ¿por qué?
 
 @1687 ミサト
 ja: ……それは……ほら、彼の体調のこともあるし
@@ -348,7 +348,7 @@ es: De repente se armó un alboroto y se fue la luz. Quise saber qué pasaba y p
 
 @7691 トウジ証言３
 ja: それで、しばらく待っとったけど、辺りが真っ暗だったせいかなあ。急に気が遠くなって、エヴァの中で寝てしもうた
-es: Así que me quedé esperando un rato. Será porque todo estaba oscurísimo, pero de pronto se me fue la cabeza y me quedé dormido ahí, dentro del Eva.
+es: Así que me quedé esperando un rato. Será porque todo estaba oscurísimo, pero de pronto sentí que me desmayaba y me quedé dormido ahí, dentro del Eva.
 
 @7840 トウジ証言１
 ja: 大したことは覚えとらん。シンクロテストとかで、エヴァに乗せられたのはいいけど……
@@ -376,7 +376,7 @@ es: Para nada. Parece que la línea estaba muerta.
 
 @8287 トウジ証言３
 ja: それで、しばらく待っとったけど、辺りが真っ暗だったせいかなあ。急に気が遠くなって、エヴァの中で寝てしもうた
-es: Así que me quedé esperando un rato. Será porque todo estaba oscurísimo, pero de pronto se me fue la cabeza y me quedé dormido ahí, dentro del Eva.
+es: Así que me quedé esperando un rato. Será porque todo estaba oscurísimo, pero de pronto sentí que me desmayaba y me quedé dormido ahí, dentro del Eva.
 
 @8397 アスカ
 ja: 寝てしまったって……あんた、何考えてんのよ

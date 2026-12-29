@@ -108,7 +108,7 @@ es: ¿Qué quiere decir?
 
 @2796 葛城博士
 ja: 碇司令と会った直後から、逮捕されるまでの記憶が定かではないからです
-es: Porque no recuerdo con claridad nada desde que me reuní con el comandante Ikari hasta que me arrestaron.
+es: Que no recuerdo con claridad nada desde que me reuní con el comandante Ikari hasta que me arrestaron.
 
 @2878 キール
 ja: では、ネルフの捜査官に尋ねる。碇シンジ、汝はいかがか？
@@ -224,7 +224,7 @@ es: Cuando se enteró, ¿no le pareció extraño?
 
 @5331 葛城博士
 ja: ……いえ、特にそういうことは
-es: ...No, no especialmente.
+es: ...No, en realidad no.
 
 @5394 カヲル
 ja: では、セカンドインパクトが発生すると判ったときは、いかがでしたか？
@@ -304,7 +304,7 @@ es: No me parece que el acusado mienta. Cambia de pregunta. Si sigues con esto y
 
 @6881 カヲル
 ja: ……ツイていましたね。被告も、あなたも
-es: ...Han tenido suerte. El acusado, y usted también.
+es: ...Tuvieron suerte. El acusado y usted también.
 
 @6949 キール
 ja: ……どういう意味だ……
@@ -396,7 +396,7 @@ es: ...Lo siento.
 
 @8798 カヲル
 ja: ……うちでの小槌を振ると、いくらでもすばらしい言葉が出るようですね。被告人に、それを貸してあげたらいかがですか？
-es: ...Ese mazo suyo debe de ser mágico: lo golpea y salen todas las bellas palabras que quiera. ¿Por qué no se lo presta al acusado?
+es: ...Ese mazo suyo debe de ser mágico: da un golpe y salen todas las bellas palabras que quiera. ¿Por qué no se lo presta al acusado?
 
 @8903 キール
 ja: ……渚カヲル。これ以上、無礼なことを口走れば、汝を法廷侮辱罪で逮捕する

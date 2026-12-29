@@ -56,19 +56,19 @@ const TWICE = { grab: ['grab', 'grab2'], lock: ['lock', 'lock2'] };
 
 const FORK = {
   en: 'Press {punch} to strike a building with the tuning/fork and locate the Angel. Get close, then/press {kick} to strike the fork against your knee/and make the Angel materialize!',
-  es: 'Pulsa {punch} para golpear un edificio con el/diapasón y localizar al Ángel. Acércate y pulsa/{kick} para golpear el diapasón contra tu rodilla./¡Así se materializará el Ángel!',
+  es: 'Presiona {punch} para golpear un edificio con el/diapasón y localizar al Ángel. Acércate y,/con {kick}, golpea el diapasón contra tu rodilla./¡Así se materializará el Ángel!',
   ja: '{punch}でビルに音叉を当て/死徒の位置を確認し接近したら、/{kick}の音叉を至近距離で/当てて死徒を実体化させろ！',
 };
 
 /** The bow has a key for each arrow. With a stick it is as in the original. */
 const CELLO = {
   en: 'Play the cello with four keys, following/the arrows in time to the melody.//{left} and {right} play the green arrows (left, right),/{farLeft} and {farRight} the orange ones. Press early,/and hold until the arrow is in the ring.',
-  es: 'Toca el chelo con cuatro teclas, siguiendo/las flechas al ritmo de la melodía.//{left} y {right} son las flechas verdes (izq., der.);/{farLeft} y {farRight}, las naranjas. Pulsa con antelación/y no sueltes hasta que la flecha entre en el aro.',
+  es: 'Toca el chelo con cuatro teclas, siguiendo/las flechas al ritmo de la melodía.//{left} y {right} son las flechas verdes (izq., der.);/{farLeft} y {farRight}, las naranjas. Presiona con antelación/y no sueltes hasta que la flecha entre en el aro.',
   ja: 'メロディにのって流れてくる矢印に従い/４つのキーでチェロを演奏します//グリーンの矢印は{left}（左）と{right}（右）/オレンジの矢印は{farLeft}（左）と{farRight}（右）/早めに押し、輪に入るまで押し続けます',
 };
 const CELLO_TOUCH = {
   en: 'Play the cello with four buttons, following/the arrows in time to the melody.//{left} and {right} play the green arrows,/{farLeft} and {farRight} the orange ones. Press early,/and hold until the arrow is in the ring.',
-  es: 'Toca el chelo con cuatro botones, siguiendo/las flechas al ritmo de la melodía.//{left} y {right} son las flechas verdes;/{farLeft} y {farRight}, las naranjas. Pulsa con antelación/y no sueltes hasta que la flecha entre en el aro.',
+  es: 'Toca el chelo con cuatro botones, siguiendo/las flechas al ritmo de la melodía.//{left} y {right} son las flechas verdes;/{farLeft} y {farRight}, las naranjas. Presiona con antelación/y no sueltes hasta que la flecha entre en el aro.',
   ja: 'メロディにのって流れてくる矢印に従い/４つのボタンでチェロを演奏します//グリーンの矢印は{left}と{right}/オレンジの矢印は{farLeft}と{farRight}/早めに押し、輪に入るまで押し続けます',
 };
 const withoutGap = (texts) => Object.fromEntries(Object.entries(texts).map(([name, text]) => [name, text.replace('//', '/')]));
@@ -92,12 +92,12 @@ export const WORDINGS = {
     xbox: null,
   },
   '大きく倒すと走り出すわ': {
-    keys: { en: 'It runs by default. Hold Shift to walk.', es: 'Normalmente corre. Mantén Shift para caminar.', ja: 'Shiftキーを離せば走り出すわ' },
+    keys: { en: 'It runs by default. Hold Shift to walk.', es: 'Normalmente corre. Mantén presionado Shift para caminar.', ja: 'Shiftキーを離せば走り出すわ' },
     touch: null,
     xbox: null,
   },
   '左スティックで『移動』ができます': {
-    keys: { en: 'Use {move} to move. Hold Shift to walk.', es: 'Muévete con {move}. Mantén Shift para caminar.', ja: '{move}で『移動』ができます' },
+    keys: { en: 'Use {move} to move. Hold Shift to walk.', es: 'Muévete con {move}. Mantén presionado Shift para caminar.', ja: '{move}で『移動』ができます' },
     touch: { en: 'Use {move} to move.', es: 'Muévete con {move}.', ja: '{move}で『移動』ができます' },
     xbox: null,
   },
@@ -113,7 +113,7 @@ export const WORDINGS = {
   },
   'そうそう　Ｌ１ボタンとＲ１ボタンでターゲットを': { en: 'Oh, right! You can use {lock}', es: '¡Ah, sí! Con {lock}', ja: 'そうそう　{lock}でターゲットを' },
   'Ｌ２ボタン・Ｒ２ボタンでつかんでから/□ボタンで「投げる」ことができます': {
-    en: 'Hold {grab} to grab,/then press {punch} to throw.', es: 'Mantén {grab} para agarrar/y presiona {punch} para lanzar.', ja: '{grab}でつかんでから/{punch}で「投げる」ことができます',
+    en: 'Hold {grab} to grab,/then press {punch} to throw.', es: 'Mantén presionado {grab} para agarrar/y luego usa {punch} para lanzar.', ja: '{grab}でつかんでから/{punch}で「投げる」ことができます',
   },
   // Fight 4
   'メロディにのって流れてくる矢印に従い/「右スティック」でチェロを演奏します//演奏は方向さえあっていれば成功となり/グリーンの矢印は浅くオレンジの矢印は/深く倒すことで、より高評価となります': {
@@ -142,7 +142,7 @@ export const WORDINGS = {
   // Fight 14
   'ペンペンが油断してゆっくりと歩いて/いるときに、そっと背後から近づいて/歩きながらＬ２ボタン・Ｒ２ボタンで/ペンペンに飛びかかってつかまえろ！': {
     en: 'When Penpen drops his guard/and walks slowly, sneak up behind him./Press {grab} while you’re walking/to pounce and catch him!',
-    es: 'Cuando Penpen se descuide y camine/despacio, acércate por detrás./¡Presiona {grab} mientras caminas/para saltarle encima y atraparlo!',
+    es: 'Cuando Penpen se descuide y camine/despacio, acércate por detrás en silencio./¡Presiona {grab} mientras caminas/para saltarle encima y atraparlo!',
     ja: 'ペンペンが油断してゆっくりと歩いて/いるときに、そっと背後から近づいて/歩きながら{grab}で/ペンペンに飛びかかってつかまえろ！',
   },
   // Fight 20

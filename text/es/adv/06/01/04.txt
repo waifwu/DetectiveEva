@@ -36,7 +36,7 @@ es: ¡Oye! ¿Quién te crees para aparecer de repente y ponerte a dar órdenes? 
 
 @1177 カヲル
 ja: キミは、惣流・アスカ・ラングレーだね？　キミも捜査官の端くれなら、ゼーレの査察官がネルフの捜査官より上位の権限を持っていることはわかっているはずだろう？
-es: Tú eres Asuka Langley Soryu, ¿verdad? Si eres investigadora, aunque sea de las últimas, sabrás que un inspector de SEELE tiene más autoridad que un investigador de NERV, ¿no?
+es: Tú eres Asuka Langley Soryu, ¿verdad? Si eres investigadora, aunque sea la de menor rango, sabrás que un inspector de SEELE tiene más autoridad que un investigador de NERV, ¿no?
 
 @1336 アスカ
 ja: 権限が何よ！　その権限とやらを振りかざして、手柄を横取りしようっての！？　いい度胸じゃないの！
@@ -160,7 +160,7 @@ es: Sí, bueno, por si acaso. Pero esto está llenísimo, y me gustaría poder u
 
 @4639 シンジ
 ja: やっぱり、変わったところはないみたいだね
-es: Parece que no hay nada raro, como pensaba.
+es: Como pensaba, parece que no hay nada raro.
 
 @4742 アスカ
 ja: そんなはずないでしょ！　もっとしっかり調べなさいよ！
@@ -224,7 +224,7 @@ es: ¿Puedo decir algo? ¿No convendría mantener vigilada esta pista, por si ac
 
 @6546 シンジ
 ja: どういうことですか？
-es: ¿Qué quieren decir?
+es: ¿Qué significa eso?
 
 @6587 青葉
 ja: だって、鈴原君たちが、ここに戻ってくるかも知れないだろ？
@@ -356,11 +356,11 @@ es: ¡Ah, sí! ¿Habrá nombres en la máquina?
 
 @10011 レイ
 ja: あるわ
-es: Los hay.
+es: Sí, hay.
 
 @10073 アスカ
 ja: って、何よ。この名前！　『ロンゲアオバ』はともかく、『ヒュウガミサト』と『アカギマヤ』って……
-es: ¡¿Y estos nombres qué son?! "Aoba Melenudo" todavía, pero "Misato Hyuga" y "Maya Akagi"...
+es: ¡¿Y estos nombres qué son?! "Aoba Melenudo" todavía pasa, pero "Misato Hyuga" y "Maya Akagi"...
 
 @10173 シンジ
 ja: ん！？
@@ -444,7 +444,7 @@ es: ¡Ah, espera, Asuka!
 
 @11921 シンジ
 ja: 青葉さんたちがスコアラーに入れた名前は、『ヒュウガミサト』『アカギマヤ』『ロンゲアオバ』……名前だけなら５人分だ
-es: Los nombres que Aoba y los demás pusieron en el marcador son "Misato Hyuga", "Maya Akagi" y "Aoba Melenudo"... Si contamos solo los nombres, hay para 5 personas.
+es: Los nombres que Aoba y los demás pusieron en el marcador son "Misato Hyuga", "Maya Akagi" y "Aoba Melenudo"... Si contamos solo los nombres, son 5 personas.
 
 @12017 レイ
 ja: 鈴原たちも名前を入れたはずだわ

@@ -12,7 +12,7 @@ es: No toco muy bien.
 
 @598 カヲル
 ja: 音は人の心を写す鏡さ。キミの奏でる音楽は、どんな心を見せてくれるのか……楽しみにしているよ
-es: El sonido es el espejo del corazón humano. ¿Qué corazón nos mostrará la música que toques? Estoy deseando oírla.
+es: El sonido es el espejo del corazón humano. ¿Qué corazón nos mostrará la música que toques? Tengo muchas ganas de oírla.
 
 @796 青葉
 ja: 第壱中学校、封鎖完了
@@ -24,7 +24,7 @@ es: Insonorización de la zona de operaciones, también lista.
 
 @952 ミサト
 ja: 零号機は？
-es: ¿La Unidad 00?
+es: ¿Y la Unidad 00?
 
 @1023 リツコ
 ja: 間もなく搬送完了。対音波防御システムも搭載済みよ
@@ -108,7 +108,7 @@ es: Lamento y tristeza... y, en medio de ellos, una esperanza que brilla débilm
 
 @2979 カヲル
 ja: シンジ君。キミはまさに人類の希望……そして、ボクの希望を賭けるに足る存在なのかも知れない
-es: Shinji. Tú eres de veras la esperanza de la humanidad... y quizá también alguien digno de que apueste en él mi propia esperanza.
+es: Shinji. De verdad eres la esperanza de la humanidad... y quizá también alguien en quien vale la pena depositar la mía.
 
 @3216 レイ
 ja: ……来た

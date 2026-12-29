@@ -124,7 +124,7 @@ es: O sea que solo quedan ustedes, los altos mandos.
 
 @12488 [subtitle]
 ja: ……ともかく、今から本件の捜査権は、君に移った
-es: ...En todo caso, desde ahora el caso queda en sus manos.
+es: ...Como sea, desde ahora el caso queda en sus manos.
 
 @12607 [subtitle]
 ja: だが、君なら、勝てるのかね

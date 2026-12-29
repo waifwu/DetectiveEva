@@ -24,7 +24,7 @@ es: ¡¿Martillo de Positrones?! ¡Suena genial! Dime, dime, ¿qué clase de arm
 
 @870 リツコ
 ja: だから、ミサトしか知らないのよ。どこに隠してあるのかもね。ただ、あの塔がポジトロンハンマーだという可能性は低いわね
-es: Ya te digo que solo Misato lo sabe. También dónde está escondido. Eso sí, es poco probable que esas torres sean el Martillo de Positrones.
+es: Te digo que solo Misato lo sabe, igual que el lugar donde está escondido. Eso sí, es poco probable que esas torres sean el Martillo de Positrones.
 
 @985 冬月
 ja: なぜかね？

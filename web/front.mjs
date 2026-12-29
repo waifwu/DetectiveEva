@@ -58,7 +58,7 @@ const SPANISH = {
   サブメニュー: 'menú de pausa',
   'ボタン確認を開く／閉じる': 'mostrar u ocultar esta ayuda',
   'ボタン機能（戦闘）': 'En los combates',
-  '移動（Shiftで歩く）': 'correr o mantener presionada la tecla Shift para caminar',
+  '移動（Shiftで歩く）': 'correr. Mantén presionada la tecla Shift para caminar',
   'パンチ／投げる': 'dar un puñetazo o lanzar lo que sostienes',
   キック: 'patada',
   '防御／回避': 'defenderte o esquivar si presionas también una tecla de dirección',
@@ -80,7 +80,7 @@ const SPANISH = {
   右クリック: 'Clic derecho',
   'ホイール↑': 'Rueda arriba',
   下スワイプ: 'Deslizar hacia abajo',
-  長押し: 'Mantener pulsado',
+  長押し: 'Mantener presionado',
 };
 
 /** One element for each language, of which front.css shows one. */

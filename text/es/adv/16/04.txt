@@ -84,7 +84,7 @@ es: ¡Esto es un Motor S2! ¡¿Se lo puso para aumentar las probabilidades del s
 
 @1881 レイ
 ja: 赤木博士の最後の言葉、このことを言っていたのね
-es: De esto hablaban las últimas palabras de la doctora Akagi.
+es: A esto se referían las últimas palabras de la doctora Akagi.
 
 @1958 アスカ
 ja: あの女、最低じゃないの！
@@ -120,7 +120,7 @@ es: ¡No lo haga, Misato!
 
 @2473 ミサト
 ja: 止めないで、シンジ君！　こうなった以上、もうお父さんを元に戻す方法はないわ！　せめて、ヒトに被害を及ぼす前に……！
-es: ¡No me detengas, Shinji! ¡Ya no hay forma de devolver a papá a como era! ¡Por lo menos, antes de que le haga daño a alguien...!
+es: ¡No me detengas, Shinji! ¡Ya no hay forma de que papá vuelva a ser el de antes! ¡Por lo menos, antes de que le haga daño a alguien...!
 
 @2562 シンジ
 ja: でも！　ダメだよ！　お父さんを殺すなんて、そんなの辛すぎるよ！

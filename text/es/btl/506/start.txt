@@ -44,7 +44,7 @@ es: Kaworu vino a buscarme...
 
 @5259 [subtitle]
 ja: 彼はここには来てないわ
-es: Él no ha venido aquí.
+es: Él no vino aquí.
 
 @5365 [subtitle]
 ja: ハァ……まったく、どんな夢見てたのかしら？
@@ -52,7 +52,7 @@ es: Ay... En serio, ¿qué clase de sueño estabas teniendo?
 
 @5506 [subtitle]
 ja: こっちの気も知らないで……
-es: Y ni idea de lo que nos hiciste pasar...
+es: Y ni te imaginas lo que nos hiciste pasar...
 
 @5551 [subtitle]
 ja: そうか、あれはボクの願望だったのか……

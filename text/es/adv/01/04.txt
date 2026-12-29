@@ -8,7 +8,7 @@ es: ¿Qué es eso de "Tercer Elegido"?
 
 @375 ミサト
 ja: チルドレンというのは、死徒を捜査し、死徒と戦う能力を持った選ばれし者。適任者ってことよ
-es: Los Elegidos son aquellos con la capacidad de investigar a los Ángeles y pelear contra ellos. Los más indicados, vaya.
+es: Los Elegidos son los que tienen la capacidad de investigar a los Ángeles y pelear contra ellos. Los más indicados, digamos.
 
 @464 シンジ
 ja: ……サードってことは、ボクの他にも……
@@ -52,7 +52,7 @@ es: Así, ¿ves? El volumen cambia según la distancia a la que esté el Ángel.
 
 @1676 シンジ
 ja: どうして、わざわざこんな形に？
-es: ¿Y por qué tenía que tener justo esta forma?
+es: ¿Y por qué le dieron justo esta forma?
 
 @1741 ミサト
 ja: それがロマンってもんでしょ？

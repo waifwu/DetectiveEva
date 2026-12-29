@@ -12,7 +12,7 @@ es: Uniforme de la Primera Escuela Secundaria./Está cubierto de sangre y hecho 
 
 @569 [evidence]
 ja: ネルフの捜査官であることを証明する手帳。/ネルフのマークが大きく描かれている。
-es: Demuestra que su portador es investigador de/NERV. Lleva el emblema de NERV en grande.
+es: Acredita a su portador como investigador de/NERV. Lleva el emblema de NERV en grande.
 
 @672 [evidence]
 ja: 情報を記録しておける電子ファイル。/捜査でつかんだ情報は、全てここに記録/されていく。
@@ -84,7 +84,7 @@ es: Hace años sufrió un grave accidente que casi la/deja ciega, y desde entonc
 
 @1991 [evidence]
 ja: メガネ着用のアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ３：３７。/理科室から外をうかがっている/様子を激写した、とのこと。/片隅に小さく、肌の白い加古ナツコが/写っている。これは確実な証拠となるだろう。
-es: Foto de Aoi con las gafas puestas./Fecha y hora: 3 de abril, 15:37./Al parecer, la fotografiaron mientras miraba/hacia fuera del laboratorio de ciencias./En una esquina se distingue a Natsuko Kako,/con la piel pálida. Debería servir de prueba.
+es: Foto de Aoi con las gafas puestas./Fecha y hora: 3 de abril, 15:37./Al parecer, la fotografiaron mirando hacia/afuera desde el laboratorio de ciencias./En una esquina se distingue a Natsuko Kako,/con la piel pálida. Será una prueba sólida.
 
 @2145 [evidence]
 ja: メガネをかけてないアオイを撮影した写真。/タイムスタンプは４／３ ＰＭ ５：０２。/話によれば、眼鏡をかけずに/本を読んでいたらしい……。
@@ -132,7 +132,7 @@ es: Contenía las imágenes de la cámara de/seguridad del aula de música./El c
 
 @3471 [evidence]
 ja: 被害者・薩摩ミミの私物。/ヒカリとの練習のために/教室に持ち込んだもの。/ちなみに運んだのは相田ケンスケらしい。
-es: Teclado personal de la víctima, Mimi Satsuma./Lo llevó al aula para practicar con Hikari./Al parecer, quien lo cargó fue Kensuke Aida.
+es: Teclado de la propia víctima, Mimi Satsuma./Lo llevó al aula para practicar con Hikari./Al parecer, quien lo cargó fue Kensuke Aida.
 
 @3573 [evidence]
 ja: 洞木ヒカリの楽譜のコピー。/被害者・薩摩ミミが、/自分でも弾いてみたいと思い、/コピーを頼んだらしい。
@@ -144,7 +144,7 @@ es: Un piano de cola de lo más normal./Con permiso, cualquiera puede tocarlo./P
 
 @3801 [evidence]
 ja: 新吉祥寺区の繁華街に突然現れた巨大建造物。/全長５０ｍ。/３本が一定の間隔を置いてならんでいる。/なめらかな感触をもつ/硬質の素材で作られており、/色は白。形はボウリングのピンに酷似。
-es: Estructuras gigantes que aparecieron de repente/en el centro de Nuevo Kichijoji. Miden 50 m./Son tres, separadas a la misma distancia./Son de un material duro y liso al tacto./De color blanco y forma muy parecida a la de/los bolos.
+es: Estructuras gigantes que aparecieron de repente/en el centro de Nuevo Kichijoji. Miden 50 m./Son tres, separadas por la misma distancia./Son de un material duro y liso al tacto./De color blanco y forma muy parecida a la de/los bolos.
 
 @3940 [evidence]
 ja: 新吉祥寺ボウルの店長/気弱そうな中年男性だ。/年齢は４０代だと予想される。
@@ -176,7 +176,7 @@ es: En el registro de recepción están escritos/los nombres de Toji y Aoba.
 
 @4544 [evidence]
 ja: 第１０レーンでボウリングをしてみても、/特に反応はなし。
-es: Se probó a jugar a los bolos en la pista 10,/pero no hubo ninguna reacción especial.
+es: Se hizo la prueba de jugar a los bolos en la/pista 10, pero no hubo ninguna reacción/especial.
 
 @4633 [evidence]
 ja: エヴァ参号機　/口周りの拘束具が破壊されている。/口周りには血が付着。/右手で顔を押さえるような/姿勢をとっているのはなぜだろうか？
@@ -188,11 +188,11 @@ es: Tiene cortes de arma blanca por todo el cuerpo./El arma usada parece ser una
 
 @4855 [evidence]
 ja: 四号機。/胸のＳ２機関を破壊されると同時に、/大量の出血により絶命。/起動前に不意打ちを受けたものと思われる。
-es: Unidad 04./Le destruyeron el Motor S2 del pecho y murió/a causa de una gran hemorragia./Parece que la atacaron por sorpresa antes/de que se activara.
+es: Unidad 04./Le destruyeron el Motor S2 del pecho y murió/de una hemorragia masiva./Parece que la atacaron por sorpresa antes/de que se activara.
 
 @4965 [evidence]
 ja: 参号機のプログレッシブナイフ。/大量の血液が付着していることから、/使用したものと考えられる。
-es: Cuchillo progresivo de la Unidad 03./Tiene mucha sangre, así que se supone/que fue usado.
+es: Cuchillo progresivo de la Unidad 03./Tiene mucha sangre, así que parece/que se usó.
 
 @5060 [evidence]
 ja: エヴァ伍号機。/首を切断され、死亡していた。/その断面は荒く、刃物で切られたのではなく/強い力によって引きちぎられた/といった感じだ。
@@ -208,7 +208,7 @@ es: Unidad 06./Murió de una sola estocada de espada de doble/filo en el Motor S
 
 @5344 [evidence]
 ja: 現場の状況などから六号機は、/剣を構えて抵抗しようとしたことが伺える。/しかし、剣に血液が付着していないため、/敵へダメージは与えられなかったようだ。
-es: Por el estado del lugar, la Unidad 06 empuñó/la espada e intentó resistirse./Pero la espada no tiene sangre, así que parece/que no logró herir al enemigo.
+es: Por el estado del lugar, se ve que la/Unidad 06 empuñó la espada e intentó/resistirse. Pero la espada no tiene sangre,/así que parece que no logró herir al enemigo.
 
 @5470 [evidence]
 ja: 七号機のボディに刺さっているのは、/伍号機の剣だと考えられる。/材質は他の両刃剣と同じだ。
@@ -272,7 +272,7 @@ es: Semilla de sandía pegada a la palma de la/Unidad 01. Es muy probable que se
 
 @6946 [evidence]
 ja: 南極調査隊が乗船した船の船員であった。/昔の新聞から確認が取れた。
-es: Fue marinero del barco que llevó a la/expedición a la Antártida./Lo confirma un periódico antiguo.
+es: Fue marinero del barco en el que viajó la/expedición antártica./Lo confirma un periódico antiguo.
 
 @7026 [evidence]
 ja: ネルフの前身である組織、ゲルヒンの/清掃員をしていた経歴を持つ。
@@ -296,11 +296,11 @@ es: Tiene un gran poder incluso dentro de SEELE./En el tribunal viene a ser el j
 
 @7484 [evidence]
 ja: エヴァンゲリオン開発の第一人者で/現在もエヴァの維持などに関わる。/ネルフにとって最も重要な科学者と言える。/碇ゲンドウの愛人でもあった。/動機、技術の面からも犯行は可能だと思われる。
-es: Máxima autoridad en el desarrollo de los/Evangelion. Aún hoy participa en su/mantenimiento. Se puede decir que es la/científica más importante para NERV./También era amante de Gendo Ikari./Por motivo y por conocimientos técnicos,/pudo haber cometido el crimen.
+es: Máxima autoridad en el desarrollo de los/Evangelion. Aún hoy participa en su/mantenimiento. Se puede decir que es la/científica más importante para NERV./También era amante de Gendo Ikari./Por sus motivos y conocimientos técnicos,/pudo haber cometido el crimen.
 
 @7677 [evidence]
 ja: ケンスケが撮影した綾波レイの写真。/妙に胸部を意識して撮っているようだ……
-es: Foto de Rei Ayanami tomada por Kensuke./Parece fijarse demasiado en el pecho...
+es: Foto de Rei Ayanami tomada por Kensuke./Parece que se fijó demasiado en el pecho...
 
 @7762 [evidence]
 ja: いつもよりバストが小さかった。/証拠になる証言か不安。

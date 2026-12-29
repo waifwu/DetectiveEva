@@ -8,7 +8,7 @@ es: ...Morirá más gente...
 
 @5667 シンジ
 ja: こんなところにいたら、ボクが危ないよ……危ないからどこかへ行かなきゃ……でも、どこに……？
-es: Si me quedo aquí, yo también corro peligro... Es peligroso, tengo que irme a alguna parte... Pero ¿adónde...?
+es: Si me quedo aquí, yo también corro peligro... No es seguro, tengo que irme a alguna parte... Pero ¿adónde...?
 
 @5757 シンジ
 ja: そっか……葛城さんのところなら……きっと……犯人を捜せば……葛城さんは、そこにいるはずだ……捜しに行かなきゃ……それに……

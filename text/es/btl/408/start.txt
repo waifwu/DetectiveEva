@@ -4,7 +4,7 @@ es: ¡Grrrr! ¡De verdad que me sacas de quicio!
 
 @1610 [subtitle]
 ja: 証拠ならあるじゃない！
-es: ¡Si pruebas sí que hay!
+es: ¡Claro que hay pruebas!
 
 @1991 [subtitle]
 ja: この五号機の剣が……

@@ -20,7 +20,7 @@ es: Shinji, ¿encontraste algo? Si puedo ayudarte, lo que sea...
 
 @772 シンジ
 ja: 別に大丈夫だよ。僕だけで十分
-es: No hace falta. Me basto yo solo.
+es: No hace falta. Puedo yo solo.
 
 @829 アスカ
 ja: あ、あんたね……
@@ -76,7 +76,7 @@ es: Hablar
 
 @2033 シンジ
 ja: （ガレキが散乱して、廃墟のような有様だ）
-es: (Hay escombros por todas partes. Esto parece una ruina.)
+es: (Hay escombros por todas partes. Parecen unas ruinas.)
 
 @2170 シンジ
 ja: （鑑識官が何人か作業している）

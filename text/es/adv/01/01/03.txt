@@ -28,7 +28,7 @@ es: (La galería comercial... Tengo que alcanzar pronto a esa chica...)
 
 @1327 シンジ
 ja: （アーケード街なら、きっと人目が多いはずだ。どこかのお店で写真を見せてみよう）
-es: (En la galería comercial seguro que hay muchos ojos. Voy a mostrar la foto en alguna tienda.)
+es: (En la galería comercial seguro que hay mucha gente. Voy a mostrar la foto en alguna tienda.)
 
 @1742 シンジ
 ja: （おかしい……なんであの子が……）
@@ -76,7 +76,7 @@ es: (Sonó la alarma, pero todavía hay bastante gente...)
 
 @3254 シンジ
 ja: （何か知っていそうな人は、残念だけどいそうにないな）
-es: (Por desgracia, no parece haber nadie que sepa algo.)
+es: (Por desgracia, no parece haber nadie que sepa nada.)
 
 @3380 シンジ
 ja: （話せそうな人はいない……さっきの男の子も僕と同じ学校なんだよな、きっと）
@@ -144,7 +144,7 @@ es: ¡Sí, es ella! ¿La conoces?
 
 @5216 ケンスケ
 ja: さあ、クラスメイトってだけで、詳しいことは何も知らないんだよなぁ。あんまり学校に来ないし、来てもほとんどしゃべらないし。謎だらけ
-es: Bueno, somos compañeros de clase, pero más que eso no sé nada. Casi no viene a la escuela, y cuando viene apenas habla. Es puro misterio.
+es: Bueno, somos compañeros de clase, pero más que eso no sé nada. Casi no viene a la escuela, y cuando viene apenas habla. Es todo un misterio.
 
 @5332 シンジ
 ja: その写真……もらえないかな？
@@ -168,11 +168,11 @@ es: Eh, bueno... Si hablamos de información secreta, no tengo más que esto...
 
 @5858 ケンスケ
 ja: やっぱり、綾波か……！　どうしてキミがこの写真を欲しがるのか？　そこに秘密があると思ったんだよなぁ
-es: ¡Entonces sí es Ayanami...! ¿Por qué querrías esta foto? Ya decía yo que ahí había un secreto.
+es: ¡Entonces sí es Ayanami...! ¿Para qué querrías esta foto? Ya decía yo que ahí había un secreto.
 
 @5959 シンジ
 ja: 秘密って言っても、ちょっと気になることがあるだけで……
-es: No es ningún secreto, solo hay algo que me intriga...
+es: No es ningún secreto, es solo que hay algo que me intriga...
 
 @6102 ケンスケ
 ja: 続けて続けて……
@@ -216,7 +216,7 @@ es: ¡Gracias!
 
 @6833 ケンスケ
 ja: そうだ、バケモノは見なかったけど綾波ならちらっと見かけたぜ
-es: Ah, cierto. Al monstruo no lo vi, pero a Ayanami sí, un momento.
+es: Ah, cierto. Al monstruo no lo vi, pero a Ayanami sí la vi un momento.
 
 @6928 シンジ
 ja: ホントに？！

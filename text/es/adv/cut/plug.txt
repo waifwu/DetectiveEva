@@ -84,7 +84,7 @@ es: ¡Anomalía en el sistema nervioso de la Unidad 01!
 
 @1526 リツコ
 ja: 異物を２つも挿入したからよ。神経パルスにノイズが混じってるんだわ
-es: Es por haber metido materia extraña por partida doble. Hay ruido en los pulsos nerviosos.
+es: Es por haber metido dos cuerpos extraños. Hay ruido en los impulsos nerviosos.
 
 @1596 青葉
 ja: シンクロ率低下！
@@ -96,7 +96,7 @@ es: ¡El Campo AT de la Unidad 00 no aguanta más!
 
 @1703 ミサト
 ja: 何を考えてるの！？
-es: ¡¿En qué está pensando?!
+es: ¡¿En qué estás pensando?!
 
 @1820 ケンスケ
 ja: これが……これがエヴァの中！
@@ -104,7 +104,7 @@ es: Esto... ¡Esto es el interior de un Eva!
 
 @1882 トウジ
 ja: すまん、転校生……！
-es: ¡Perdona, nuevo...!
+es: ¡Perdón, nuevo...!
 
 @1939 シンジ
 ja: 黙ってて！！

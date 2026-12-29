@@ -92,7 +92,7 @@ es: Esta novena "torre" apareció casi al mismo tiempo que se detectó aquí el 
 
 @4276 シンジ
 ja: い、いや、それは……どうかな
-es: N-no, bueno, eso... no sé yo.
+es: N-no, bueno, eso... no estoy tan seguro.
 
 @4343 カヲル
 ja: 死徒と戦うには、常に迅速な対応が必要とされる。これ以上無用な犠牲を出さないためには、このボウリング場を破壊するのが１番早い
@@ -188,7 +188,7 @@ es: ¿Una bola, el Ángel? Qué ideas tan originales tienes, Shinji.
 
 @6583 レイ
 ja: でも、ボールなら、失踪事件のどの現場にもあったはずよ
-es: Pero bolas había en todos los lugares donde desapareció alguien.
+es: Pero debía de haber bolas en todos los lugares donde desapareció alguien.
 
 @6665 カヲル
 ja: ふむ……

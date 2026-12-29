@@ -20,7 +20,7 @@ es: Lo siento.
 
 @841 ミサト
 ja: まあ、そんなことはどうでもいいわ。それよりシンジ君こそ、どうしてここに？
-es: Bueno, eso ya no importa. Más bien, ¿qué haces tú aquí, Shinji?
+es: Bueno, eso ya no importa. ¿Y tú qué haces aquí, Shinji?
 
 @922 シンジ
 ja: 犯人が……ここに逃げ込んだみたいなんです
@@ -32,7 +32,7 @@ es: ¡¿Qué?! ¡¿El Ángel?! ...Oye, ¡¿y tú qué estabas haciendo?!
 
 @1061 シンジ
 ja: さっきの女の子……僕をかばってケガをしたんです……だから僕、せめて、犯人がどこにいるかだけでも突き止めて、警察に……
-es: La chica de antes... quedó herida por protegerme... Así que quise al menos averiguar dónde está el criminal y avisarle a la policía...
+es: La chica de antes... quedó herida por protegerme... Así que quería al menos averiguar dónde estaba el criminal y avisarle a la policía...
 
 @1165 ミサト
 ja: ……あたしはてっきり、パニックになってその場を逃げ出したのかと思ったわ
@@ -84,7 +84,7 @@ es: Mejor llame pronto a la policía, por favor.
 
 @2377 ミサト
 ja: 警官は全滅したわ
-es: Los policías fueron aniquilados.
+es: A los policías los aniquilaron.
 
 @2448 シンジ
 ja: …………！
@@ -164,7 +164,7 @@ es: Este... ¿Para qué me llamó mi padre?
 
 @4069 ミサト
 ja: それは、お父さんに直接会って聞いたほうがいいわね
-es: Eso será mejor que se lo preguntes a él en persona.
+es: Eso mejor pregúntaselo a él en persona.
 
 @4670 碇
 ja: 久しぶりだな
@@ -264,7 +264,7 @@ es: Esa cifra no se consigue por suerte. Como dice el comandante, tú tienes un 
 
 @7494 シンジ
 ja: そんなこと言われたって……
-es: Aunque me digan eso...
+es: Por más que me digan eso...
 
 @7632 碇
 ja: やるなら早くしろ。でなければ、帰れ

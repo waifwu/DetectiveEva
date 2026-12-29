@@ -52,7 +52,7 @@ es: ¿A qué hora fue eso?
 
 @1219 ヒカリ
 ja: しっかり時計を見てたわけじゃないけど……ほら、理科準備室の前で碇君に会ったじゃない？　あの後すぐに帰り支度をしてて、気づいたから……
-es: No es que mirara bien el reloj... Pero nos encontramos frente a la sala de preparación de ciencias, ¿recuerdas? Justo después me puse a recoger mis cosas para irme, y me di cuenta...
+es: La verdad, no miré bien el reloj... Pero nos encontramos frente a la sala de preparación de ciencias, ¿recuerdas? Justo después me puse a recoger mis cosas para irme, y me di cuenta...
 
 @1319 シンジ
 ja: 大体、１７時３０分ころかな……
@@ -108,7 +108,7 @@ es: ¡Eso qué importa! Si se toma la molestia de ir a verte practicar... ¿No s
 
 @2451 ヒカリ
 ja: ち、違いますっ！　鈴原は単に、あたしのことをからかってるだけで！
-es: ¡N-No, para nada! ¡Suzuhara solo va para burlarse de mí!
+es: ¡N-no, para nada! ¡Suzuhara solo va para burlarse de mí!
 
 @2517 ミサト
 ja: んふふふ……若い、若い
@@ -192,7 +192,7 @@ es: ...¡¿No estarán sospechando de la delegada?!
 
 @4184 ヒカリ
 ja: あ、あたし……何もしてません！！
-es: ¡Y-Yo... yo no hice nada!
+es: ¡Y-yo... yo no hice nada!
 
 @4232 ミサト
 ja: あのねぇ……

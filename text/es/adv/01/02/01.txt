@@ -32,7 +32,7 @@ es: Lo sabía... Pero esto complica aún más la investigación. ¿Cómo voy a d
 
 @1139 リツコ
 ja: レイにはアリバイもないし、殺害時の目撃証言もある。ただ、ＤＮＡをコピーしたと言っても、性格や行動までコピーできるわけじゃないわ。もっと目撃証言を集めて、その違いを探すしかないんじゃないかしら？
-es: Rei no tiene coartada, y hay testigos del asesinato. Pero, por más que copie el ADN, no puede copiar también la personalidad ni la conducta. ¿No crees que solo queda reunir más testimonios y buscar esas diferencias?
+es: Rei no tiene coartada, y hay testigos del asesinato. Pero, por más que copie el ADN, no puede copiar también la personalidad ni la conducta. Solo queda reunir más testimonios y buscar esas diferencias, ¿no crees?
 
 @1290 シンジ
 ja: ……そうですね。目撃者を探してみます
@@ -44,7 +44,7 @@ es: Ritsuko, ¿no tiene las imágenes de las cámaras de seguridad de ayer, de a
 
 @1749 リツコ
 ja: 残念だけど、ここには何もないわ。死徒の波長に影響されて、すべての監視カメラが狂ってしまったの。唯一残っているのは、事件発生直後に私たちが見た、殺害現場の画像だけよ
-es: Lo siento, pero aquí no hay nada. La longitud de onda del Ángel trastornó todas las cámaras de seguridad. Lo único que queda es la imagen de la escena del crimen que vimos justo después de los hechos.
+es: Lo siento, pero aquí no hay nada. La longitud de onda del Ángel descompuso todas las cámaras de seguridad. Lo único que queda es la imagen de la escena del crimen que vimos justo después de los hechos.
 
 @1958 シンジ
 ja: これだけですか……
@@ -136,7 +136,7 @@ es: Bueno, es comprensible, pero eres nuestra única esperanza.
 
 @4220 ミサト
 ja: お願いね
-es: Te lo encargo.
+es: Lo dejo en tus manos.
 
 @4265 シンジ
 ja: ……はい
@@ -188,7 +188,7 @@ es: Ah... MAGI, se llamaban, ¿no? Menos mal que esos no se dañaron.
 
 @5449 リツコ
 ja: まったくね
-es: Desde luego.
+es: Sí, menos mal.
 
 @5521 リツコ
 ja: 油を売っている暇があって？　シンジ君
@@ -224,7 +224,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @6474 シンジ
 ja: （特に何もない。今はリツコさんがいる現場に急ごう）
-es: (No hay nada en especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
+es: (Aquí no hay nada especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
 
 @6585 シンジ
 ja: （さすがに綾波さんがここにいるわけないよな）
@@ -312,7 +312,7 @@ es: Así, ¿ves? El volumen cambia según la distancia a la que esté el Ángel.
 
 @8860 シンジ
 ja: どうして、わざわざこんな形に？
-es: ¿Y por qué tenía que tener justo esta forma?
+es: ¿Y por qué le dieron justo esta forma?
 
 @8925 ミサト
 ja: それがロマンってもんでしょ？
@@ -332,7 +332,7 @@ es: ¡El Ángel se movió al segundo piso del edificio este!
 
 @9944 ミサト
 ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
-es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú dale prioridad a proteger a los supervivientes.
+es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú ocúpate primero de proteger a los sobrevivientes.
 
 @10043 日向
 ja: ミサトさん！　パターン青の反応が弱まっています！
@@ -344,8 +344,8 @@ es: ¡Shinji, date prisa!
 
 @10207 ミサト
 ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
-es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú dale prioridad a proteger a los supervivientes.
+es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú ocúpate primero de proteger a los sobrevivientes.
 
 @10336 ミサト
 ja: ぐずぐずしてるヒマはないわ。死徒の動きは本部でトレースするから生存者の保護を優先しましょう
-es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú dale prioridad a proteger a los supervivientes.
+es: No hay tiempo que perder. Nosotros rastreamos al Ángel desde el cuartel general; tú ocúpate primero de proteger a los sobrevivientes.

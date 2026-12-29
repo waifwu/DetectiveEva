@@ -23,7 +23,7 @@ const PAGE_WORDS = {
     'Go on': 'Continuar',
     'Skip scene': 'Omitir escena',
     'Skip fight': 'Omitir combate',
-    "This browser can't draw 3D, so this scene has no picture.": 'Este navegador no puede dibujar 3D, así que esta escena no tiene imagen.',
+    "This browser can't draw 3D, so this scene has no picture.": 'Este navegador no puede mostrar gráficos 3D, así que esta escena no tiene imagen.',
   },
 };
 

@@ -1,6 +1,6 @@
 @137 レイ
 ja: 今のところ、死徒についてわかっていることは……出現時のターゲットが絞り込めないこと、犯行の後は反応そのものが消失してしまうことね
-es: Por ahora sabemos esto del Ángel: cuando aparece, no se puede precisar el objetivo, y después del crimen la señal misma desaparece.
+es: Por ahora sabemos esto del Ángel: cuando aparece, no se puede precisar su posición, y después del crimen la señal misma desaparece.
 
 @254 シンジ
 ja: …………
@@ -64,7 +64,7 @@ es: Los dos casos tienen varios puntos en común. Vamos a revisarlos a fondo. Si
 
 @1376 ミサト
 ja: シンジ君、レイ！　また出たわ、死徒よ。状況は前回・前々回と同様、学校全体に反応が出てる。すぐに捜索して！
-es: ¡Shinji, Rei! Apareció otra vez, el Ángel. Igual que las dos veces anteriores, hay señal en toda la escuela. ¡Búsquenlo de inmediato!
+es: ¡Shinji, Rei! El Ángel apareció otra vez. Igual que las dos veces anteriores, hay señal en toda la escuela. ¡Búsquenlo de inmediato!
 
 @1502 シンジ
 ja: クッ……！

@@ -12,7 +12,7 @@ es: ¿Qué es eso? ¿Una de esas historias de terror de las escuelas?
 
 @579 シンジ
 ja: ……というよりも、彼女が綾波さん以外の、もう１人の容疑者だっていう可能性がある。ということじゃないでしょうか？
-es: ...Más bien, ¿no significaría que ella podría ser otra sospechosa, además de Ayanami?
+es: ...¿Eso no la convertiría en otra sospechosa, además de Ayanami?
 
 @674 ミサト
 ja: ……確かに、死んだはずの彼女が歩いていたっていうのが本当なら、レイ以上に怪しいわね
@@ -36,7 +36,7 @@ es: (Qué silencio... No hay nadie.)
 
 @1816 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @1859 シンジ
 ja: わかりました
@@ -56,7 +56,7 @@ es: (...Nadie contesta.)
 
 @2150 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @2290 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -84,7 +84,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @3064 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @3164 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -120,7 +120,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @3947 シンジ
 ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
-es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+es: (Aquí no hay nada especial. Ahora iré al lugar donde encontré a Aoi.)
 
 @4044 シンジ
 ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
@@ -128,7 +128,7 @@ es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más
 
 @4166 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @4331 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -172,11 +172,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @5275 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @5386 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @5486 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）

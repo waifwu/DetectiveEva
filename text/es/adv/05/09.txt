@@ -1,6 +1,6 @@
 @225 ヒカリ証言１
 ja: 実は、今日の放課後に、ミミ先生にピアノを教えてもらう約束をしてたの……
-es: La verdad es que hoy, después de clases, había quedado con la profesora Mimi para que me enseñara piano...
+es: La verdad es que hoy, después de clases, había quedado con la profesora Mimi en que me enseñaría piano...
 
 @312 ヒカリ証言２
 ja: あたしが練習してたあの曲を、教えてくれることになっていて……
@@ -16,11 +16,11 @@ es: Y... cuando abrí la puerta, la profesora Mimi... ¡estaba así...!
 
 @648 ヒカリ証言１
 ja: 実は、今日の放課後に、ミミ先生にピアノを教えてもらう約束をしてたの……
-es: La verdad es que hoy, después de clases, había quedado con la profesora Mimi para que me enseñara piano...
+es: La verdad es que hoy, después de clases, había quedado con la profesora Mimi en que me enseñaría piano...
 
 @740 シンジ
 ja: 約束？
-es: ¿Habían quedado?
+es: ¿Habían quedado en eso?
 
 @777 ヒカリ
 ja: ええ。昼休みにたまたま会って、そのときにね
@@ -128,7 +128,7 @@ es: Por ahora, con esto basta...
 
 @3032 ヒカリ
 ja: あ、あたしっ……どうして！？　仲のいい先生ばっかり！
-es: Y-Yo... ¡¿Por qué?! ¡Siempre son las profesoras con las que me llevo bien!
+es: Y-yo... ¡¿Por qué?! ¡Siempre son las profesoras con las que me llevo bien!
 
 @3125 シンジ
 ja: 委員長……
@@ -180,7 +180,7 @@ es: ¿Eh?
 
 @3979 ミサト
 ja: そろそろ面倒なのが動きそうだから
-es: Es que los que dan problemas están por moverse.
+es: Es que cierta gente molesta está por entrar en acción.
 
 @4043 レイ
 ja: ……捜査、続行します

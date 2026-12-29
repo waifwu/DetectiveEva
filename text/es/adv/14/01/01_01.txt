@@ -48,7 +48,7 @@ es: Muy bien. Entonces... se abre la sesión. El acusado, al estrado.
 
 @1363 キール
 ja: 被告人、碇ゲンドウ。汝には黙秘権が認められている。話したくないこと、答えたくない質問に対しては沈黙をもって答えとすることも認められる。また、汝が当法廷において発言したことは、有利不利を問わず証拠となる。ただし、虚偽の発言を行った場合、偽証罪に問われることがある
-es: Acusado Gendo Ikari: tiene derecho a guardar silencio. Podrá callar ante aquello de lo que no desee hablar o a lo que no desee responder. Todo cuanto diga en esta sala constituirá prueba, le favorezca o no. Si declara en falso, podrá ser acusado de perjurio.
+es: Acusado Gendo Ikari: tiene derecho a guardar silencio. Podrá callar ante aquello de lo que no desee hablar o a lo que no desee responder. Todo cuanto diga en esta sala constituirá prueba, lo favorezca o no. Si declara en falso, podrá ser acusado de perjurio.
 
 @1541 碇
 ja: 問題ない
@@ -96,7 +96,7 @@ es: ¿Qué relación tenía usted con la víctima, Ryoji Kaji? ¿Y alguna vez qu
 
 @2748 碇証言１
 ja: 加持は私の部下だ。有能な男を殺す理由はない
-es: Kaji es mi subordinado. No tengo motivos para matar a un hombre competente.
+es: Kaji era mi subordinado. No tenía motivos para matar a un hombre competente.
 
 @2818 カヲル
 ja: 被告人、１０月２０日の０時前後、あなたはどこで何をしていましたか？
@@ -180,7 +180,7 @@ es: ¿Y esto qué?
 
 @4194 カヲル
 ja: ……途中は省きますが、あなたの息子さんは、このメッセージをもって、あなたを重要参考人と考えたのです
-es: ...Me salto los detalles, pero fue a partir de este mensaje como su propio hijo llegó a considerarlo a usted persona de interés.
+es: ...Omito los detalles, pero a partir de este mensaje su propio hijo llegó a considerarlo a usted persona de interés.
 
 @4291 碇
 ja: 子供の探偵ごっこでもあるまいし、私を訴えるにはあまりにもお粗末だな
@@ -204,7 +204,7 @@ es: Porque ellos dicen que soy inocente... Eso es todo.
 
 @4701 アスカ
 ja: ……司令が全否定してるのに、なんの追求も無しにあっさり終わるなんて、不気味ね
-es: ...El comandante lo niega todo y terminan así sin más, sin insistir en nada. Da mala espina.
+es: ...El comandante lo niega todo y ellos lo dejan así, sin insistir en nada. Da mala espina.
 
 @4794 レイ
 ja: こちらの出方を伺っているのかも。碇君、気をつけて
@@ -224,7 +224,7 @@ es: Sí...
 
 @5350 碇証言１
 ja: 加持は私の部下だ。有能な男を殺す理由はない
-es: Kaji es mi subordinado. No tengo motivos para matar a un hombre competente.
+es: Kaji era mi subordinado. No tenía motivos para matar a un hombre competente.
 
 @5419 碇証言２
 ja: 事件発生時刻の前後は仕事中だった……場所は職務上の秘密だ
@@ -244,7 +244,7 @@ es: Soy humano. No soy un Ángel. Por lo tanto, no maté a Kaji.
 
 @5836 碇証言１
 ja: 加持は私の部下だ。有能な男を殺す理由はない
-es: Kaji es mi subordinado. No tengo motivos para matar a un hombre competente.
+es: Kaji era mi subordinado. No tenía motivos para matar a un hombre competente.
 
 @5909 シンジ
 ja: 加持さんは有能な部下だったんですね？　加持さんの任務とは、具体的に何だったんですか？
@@ -416,7 +416,7 @@ es: Exacto.
 
 @9573 カヲル
 ja: 我に異議アリ！
-es: ¡Yo protesto!
+es: ¡Elevo una protesta!
 
 @9632 カヲル
 ja: 現場に行かなくても、殺害する方法はあります！
@@ -516,7 +516,7 @@ es: Tú no puedes mover un Eva, el arma de este crimen. ¿Por qué?
 
 @11865 碇
 ja: エヴァとシンクロできないからだ。操縦はおろか、指一本動かすことはできん
-es: Porque no puedo sincronizarme con él. No solo no puedo pilotarlo: no puedo mover ni uno de sus dedos.
+es: Porque no puedo sincronizarme con él. No solo no puedo pilotearlo: no puedo mover ni uno de sus dedos.
 
 @11978 ミサト
 ja: 異議アリ！
@@ -592,7 +592,7 @@ es: ¡Protesto!
 
 @13436 ミサト
 ja: 司令のためなら、殺人の手助けぐらいするんじゃありませんか？
-es: ¿Y no cree que por usted, comandante, sería capaz hasta de ayudar en un asesinato?
+es: ¿Y no cree que por usted, comandante, ella sería capaz hasta de ayudar en un asesinato?
 
 @13516 碇
 ja: なぜだ？

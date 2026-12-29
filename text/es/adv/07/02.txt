@@ -16,7 +16,7 @@ es: Misato. Si te cuesta decirlo tú...
 
 @516 ミサト
 ja: みんな。現場検証の感触はどう？
-es: Chicos, ¿qué impresión sacaron de la escena?
+es: Chicos, ¿qué impresión les dejó la escena?
 
 @584 アスカ
 ja: こっちは特に収穫なしね。遺留品らしい遺留品は見つからないわ。ファーストはどう？
@@ -36,7 +36,7 @@ es: A ver... De momento, la Unidad 03 me parece de lo más sospechosa, pero hay 
 
 @873 ミサト
 ja: ……そう。例えば？
-es: ...Ya. ¿Por ejemplo?
+es: ...Ya veo. ¿Por ejemplo?
 
 @929 シンジ
 ja: 気になるっていうか、まず教えてもらいたいんですが、操縦者が乗っていたのは参号機だけなんですよね？
@@ -68,7 +68,7 @@ es: En cierto sentido, lo es. Es un Plug que los sustituye a ustedes, los Elegid
 
 @1607 シンジ
 ja: え！？　じゃ、じゃあ、これさえあれば、ボクらが乗らなくてもエヴァが動かせるっていうことですか？
-es: ¡¿Eh?! E-entonces, ¿con esto los Evas pueden moverse aunque no los pilotemos nosotros?
+es: ¡¿Eh?! E-entonces, ¿con esto los Evas pueden moverse aunque no los piloteemos nosotros?
 
 @1686 リツコ
 ja: そうよ。昨夜は参号機のシンクロテストと並行して、ダミープラグのテストも行われるはずだったの。だから、四号機と伍号機には、このダミープラグが入っていたわ

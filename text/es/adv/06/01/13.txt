@@ -104,7 +104,7 @@ es: ¿A-ah, sí?
 
 @2526 店員
 ja: いや、普通にテレビなんかの話をするくらいならいいんだ。でも、神様がどうだとか、そんなお客が寄ってこなそうな話をされちゃ困るってもんだよ
-es: A ver, si hablaran normalmente de la tele y esas cosas, no me importaría. Pero que hablen de Dios y temas así, que ahuyentan a los clientes, eso sí es un problema.
+es: A ver, si hablaran de la tele y cosas así, como todo el mundo, no me importaría. Pero si se ponen a hablar de Dios y temas que ahuyentan a los clientes, eso sí es un problema.
 
 @2640 アスカ
 ja: 神様？　何それ？
@@ -116,7 +116,7 @@ es: Sí, eso ahuyentaría a los clientes.
 
 @2761 店員
 ja: そうだろう？　神様になるにはアダムとイヴがどうとかって、ホント、勘弁してほしいよ
-es: ¿Verdad que sí? Que si para convertirse en dios, que si Adán y Eva... De verdad, ya no lo aguanto.
+es: ¿Verdad que sí? Que si para convertirse en dios hace falta no sé qué de Adán y Eva... De verdad, ya no lo aguanto.
 
 @2898 店員
 ja: 今日も説教で１日が終わりそうだ……
@@ -124,7 +124,7 @@ es: Creo que hoy también se me irá el día en sermones...
 
 @2962 シンジ
 ja: ご、ごくろうさまです
-es: Q-qué trabajo tiene...
+es: D-debe de ser duro...
 
 @3084 アスカ
 ja: ったく、何よこんな時に！

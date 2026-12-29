@@ -216,11 +216,11 @@ es: ...No sé por qué, pero siento que no debemos dárselo a los adultos... Ten
 
 @4386 アスカ
 ja: あんた、ずいぶんやる気じゃない？
-es: Vaya, qué ganas tienes, ¿eh?
+es: Vaya, qué entusiasmo, ¿eh?
 
 @4434 シンジ
 ja: やる気にもなるよ……だって……
-es: Cómo no voy a tenerlas... Es que...
+es: ¿Cómo no voy a tenerlo...? Es que...
 
 @4546 碇の声
 ja: よくやったな、シンジ

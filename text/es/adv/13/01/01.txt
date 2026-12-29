@@ -12,7 +12,7 @@ es: Asuka...
 
 @496 アスカ
 ja: イヤ……っ！！！　私、こんなの認めない……っ！
-es: ¡¡No...!! ¡Yo esto no lo acepto...!
+es: ¡¡No...!! ¡Me niego a aceptarlo...!
 
 @574 レイ
 ja: ここは私と碇君で捜査するわ。あなたは休んでいたほうがいいと思う
@@ -48,7 +48,7 @@ es: ...No, yo...
 
 @1252 アスカ
 ja: ……ハッキリ言いなさいよ……どうよ……どうなのよ！　バカシンジっ！
-es: ...Dímelo claro... ¿Y bien...? ¡¿Y bien?! ¡Shinji idiota!
+es: ...Dímelo claro... Contesta... ¡Que me contestes! ¡Shinji idiota!
 
 @1397 アスカ
 ja: 冗談じゃないわ……マジ、冗談じゃないわよ……捜査から外されてたまるもんですか。加持さんを殺したホシは、私が挙げるのよ。私が、この手でっ！
@@ -144,7 +144,7 @@ es: (Con esa leve sonrisa, parece que estuviera dormido...)
 
 @5859 シンジ
 ja: 何で笑っていられるんだろう……？
-es: ¿Cómo es que puede estar sonriendo...?
+es: ¿Cómo puede estar sonriendo...?
 
 @5915 レイ
 ja: わからない
@@ -168,7 +168,7 @@ es: Pero ¿cómo...?
 
 @6367 サツキ
 ja: 少なくとも、一般の人間には不可能ね。戦車や巨大な車でひけば、こうなるかもしれないけど……それにしては、死体の表面がキレイな気もするし……
-es: Para una persona normal, desde luego, sería imposible. Si lo hubiera arrollado un tanque o un vehículo gigantesco, quizá quedaría así... Pero la superficie del cuerpo está demasiado limpia para eso...
+es: Al menos para una persona normal, sería imposible. Si lo hubiera arrollado un tanque o un vehículo gigantesco, quizá quedaría así... Pero la superficie del cuerpo está demasiado limpia para eso...
 
 @6492 シンジ
 ja: 犯人が死徒であるという可能性は？
@@ -176,7 +176,7 @@ es: ¿Es posible que el culpable sea un Ángel?
 
 @6544 サツキ
 ja: それもあると思って、昨日から今日にかけて、死徒の波長が検出されなかったか、調べてもらってるわ
-es: También lo pensé, así que pedí que revisen si entre ayer y hoy se detectó la longitud de onda de algún Ángel.
+es: También lo pensé, así que pedí que revisaran si entre ayer y hoy se detectó la longitud de onda de algún Ángel.
 
 @6707 シンジ
 ja: どれだけの重さがあればこんなことができるんだろう？
@@ -192,7 +192,7 @@ es: Pero no hay marcas de neumáticos. Y si lo hubiera arrollado algo así, el c
 
 @6925 シンジ
 ja: やっぱり、死徒の仕業なのか……？
-es: ¿Entonces sí que fue obra de un Ángel...?
+es: ¿Entonces sí fue obra de un Ángel...?
 
 @7021 シンジ
 ja: 別の箇所を調べてみよう
@@ -224,11 +224,11 @@ es: Sí. En parte será porque el suelo es de tierra, pero aun así...
 
 @7699 アスカ
 ja: 急激に大きなエネルギーが加わって死に至った場合出血は少なくなるのよ
-es: Cuando alguien muere porque recibe de golpe una energía muy grande, sangra poco.
+es: Cuando alguien muere al recibir de golpe una energía muy grande, sangra poco.
 
 @7773 アスカ
 ja: 電車に轢かれたりした死体は出血が少ないのと同じね
-es: Es lo mismo que con los cuerpos arrollados por un tren: sangran poco.
+es: Pasa lo mismo con los cuerpos arrollados por un tren: sangran poco.
 
 @7838 シンジ
 ja: へぇ、そうなの？
@@ -304,7 +304,7 @@ es: Si es un Ángel, qué fastidio. Significa que tiene algo de cerebro.
 
 @9340 シンジ
 ja: うん。ただ、死徒だったとしても、どんな能力を持っているかで状況は変わってくる
-es: Sí. Aunque, si fuera un Ángel, todo cambia según la capacidad que tenga.
+es: Sí. Aunque, si es un Ángel, todo depende de la capacidad que tenga.
 
 @9396 シンジ
 ja: まだ結論は出さない方がいい
@@ -340,7 +340,7 @@ es: ¿Cuánto pesaría lo que hizo esto?
 
 @10189 レイ
 ja: 少なくとも、普通のトラックなんかの重さでは、到底ないわね
-es: Como mínimo, el peso de un camión normal no alcanza ni de lejos.
+es: El peso de un camión normal, al menos, no alcanza ni de lejos.
 
 @10258 アスカ
 ja: 日本じゃ、２０トントラックくらいが１番大きいクラスなんでしょう？
@@ -348,11 +348,11 @@ es: En Japón, los más grandes son los camiones de 20 toneladas, ¿no?
 
 @10331 アスカ
 ja: それくらいじゃ、こうはならないわ
-es: Con algo así no quedaría de esta manera.
+es: Con uno de esos no quedaría así.
 
 @10388 シンジ
 ja: やっぱり死徒なのか……？
-es: ¿Entonces sí que fue un Ángel...?
+es: ¿Entonces sí fue un Ángel...?
 
 @10516 レイ
 ja: 別の場所を調べてみましょう
@@ -452,7 +452,7 @@ es: Creo que retrocedió. Fíjate bien en las huellas. Están más hundidas del 
 
 @12962 アスカ
 ja: あ！　分かった！　前に進むなら、つま先のほうが深くなるはずよ！？　そういうことでしょ？
-es: ¡Ah! ¡Ya entendí! Si hubiera avanzado, estaría más hundida la punta. ¡¿Es eso, no?!
+es: ¡Ah! ¡Ya entendí! Si hubiera avanzado, estaría más hundida la punta. Es eso, ¡¿no?!
 
 @13041 シンジ
 ja: そう。つまり、加持さんは後ろから襲われたわけではないということになる
@@ -464,7 +464,7 @@ es: No lo atacaron por la espalda. ¿Entonces fue de frente?
 
 @13237 レイ
 ja: 下側面からも考えられる
-es: También pudo ser desde un costado.
+es: También pudo ser desde un costado, desde abajo.
 
 @13289 アスカ
 ja: いえ、それはないわ。側面からなら、こんな体勢にはならないはずよ
@@ -504,7 +504,7 @@ es: La pista está aquí.
 
 @14485 アスカ
 ja: これが、何をどうつなげるヒントなの？
-es: ¿Y esto es la pista de qué, y cómo encaja con qué?
+es: ¿Y esto de qué es pista? ¿Cómo encaja, y con qué?
 
 @14558 レイ
 ja: これが何か？
@@ -580,11 +580,11 @@ es: Sí. Así todo encaja. Kaji vino aquí por algún motivo. Entonces apareció
 
 @16362 アスカ
 ja: こんな巨大な犯人って……やっぱり死徒なのね！
-es: Un culpable así de gigantesco... ¡Entonces sí que fue un Ángel!
+es: Un culpable así de gigantesco... ¡Entonces sí fue un Ángel!
 
 @16439 レイ
 ja: あるいは、エヴァ
-es: O bien un Eva.
+es: O un Eva.
 
 @16479 アスカ
 ja: あんたバカぁ？　私たちは昨日の夜なんかにエヴァに乗ってないし、トウジの参号機だって、ドイツに出張中なのよ。この他のどこに、エヴァがあるっていうのよ？
@@ -616,4 +616,4 @@ es: ...Eso...
 
 @16944 シンジ
 ja: とにかく、１度本部へ戻って、よく調べよう
-es: En todo caso, volvamos al cuartel general e investiguémoslo bien.
+es: En todo caso, volvamos al cuartel general a investigarlo bien.

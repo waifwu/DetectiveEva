@@ -16,7 +16,7 @@ es: (Qué silencio... No hay nadie.)
 
 @1293 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @1336 シンジ
 ja: わかりました
@@ -36,7 +36,7 @@ es: (...Nadie contesta.)
 
 @1627 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @1712 シンジ
 ja: （どこだ……、アオイさんはどこだ……）
@@ -56,7 +56,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @2117 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @2217 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科準備室に行ってみよう）
@@ -96,7 +96,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @3104 シンジ
 ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
-es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+es: (Aquí no hay nada especial. Ahora iré al lugar donde encontré a Aoi.)
 
 @3201 シンジ
 ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
@@ -104,7 +104,7 @@ es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más
 
 @3322 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @3431 シンジ
 ja: （どこだ……、アオイさんはどこだ……）
@@ -136,11 +136,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @4029 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @4140 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @4240 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科準備室かな？）

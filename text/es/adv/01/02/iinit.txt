@@ -1,6 +1,6 @@
 @217 シンジ
 ja: 死徒が１度接触したことのある人間に擬態することができる生物と仮定すると、今はあの被害者の女の子に擬態している可能性もあるってことか…何時でも外見を変えられるとなると厄介だな……
-es: Si suponemos que el Ángel puede adoptar la forma de cualquier persona con la que haya tenido contacto una vez, ahora también podría estar haciéndose pasar por la chica asesinada... Si puede cambiar de aspecto cuando quiera, es un gran problema...
+es: Si suponemos que el Ángel puede adoptar la forma de cualquier persona con la que haya tenido contacto alguna vez, ahora también podría estar haciéndose pasar por la chica asesinada... Si puede cambiar de aspecto cuando quiera, es un gran problema...
 
 @530 ケンスケ
 ja: おっす！
@@ -72,7 +72,7 @@ es: Es mi compañera de clase. ¿Cómo la voy a confundir?
 
 @1720 シンジ
 ja: どこかいつもと違ってるところはなかったかな？
-es: ¿No había en ella algo distinto de lo habitual?
+es: ¿No la notaste distinta de lo habitual?
 
 @1797 ケンスケ
 ja: さあ？　そういえば、何か変な気もしたなぁ……画像あるけど、見てみる？
@@ -116,15 +116,15 @@ es: ¿A-ah, sí...?
 
 @2724 シンジ
 ja: と、とにかく、この画像、転送させてもらうよ
-es: E-en todo caso, voy a transferir esta imagen a mi equipo.
+es: E-en fin, voy a pasar esta imagen a mi equipo.
 
 @3388 シンジ
 ja: ……ううん、やっぱり、本物の死徒を見つけない限り、綾波さんの無実を証明するのは厳しそうだな。それに、殺された子にそっくりな子をみたけど、色が白かった……ん、待てよ……？
-es: ...Mmm... Mientras no encuentre al verdadero Ángel, será difícil demostrar la inocencia de Ayanami. Y además vi a una chica idéntica a la que mataron, pero de piel blanca... Un momento...
+es: ...Mmm... Mientras no encuentre al verdadero Ángel, será difícil demostrar la inocencia de Ayanami. Y además vi a una chica idéntica a la que mataron, pero de piel pálida... Un momento...
 
 @3564 シンジ
 ja: 加古さんにそっくりで、色の白い子……そうだ！　事件のあと東校舎の２階！
-es: Una chica idéntica a Kako, pero de piel blanca... ¡Claro! ¡Después del crimen, en el segundo piso del edificio este!
+es: Una chica idéntica a Kako, pero de piel pálida... ¡Claro! ¡Después del crimen, en el segundo piso del edificio este!
 
 @3679 シンジ
 ja: 確かめなきゃ……本人なのかどうか

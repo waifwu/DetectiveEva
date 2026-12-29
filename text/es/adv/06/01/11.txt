@@ -64,7 +64,7 @@ es: Es que parece que anda corriendo por toda la ciudad, y pensé que estaría o
 
 @1635 加持
 ja: ん、ああ、まぁ、忙しいといえば忙しいな
-es: Ah, sí. Bueno, ocupado, lo que se dice ocupado, sí.
+es: Ah, sí. Bueno, se podría decir que sí, ando ocupado.
 
 @1704 シンジ
 ja: 任務なんですか？
@@ -184,7 +184,7 @@ es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
 
 @3739 レイ
 ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
-es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+es: No es para tanto. Aunque yo no lo hubiera notado, tarde o temprano alguien lo habría hecho...
 
 @3818 アスカ
 ja: 言ってくれるじゃない……
@@ -204,7 +204,7 @@ es: Tampoco tienen motivo para evitarnos.
 
 @4136 アスカ
 ja: 面倒かけてくれるわ、まったく！
-es: ¡Cuántas molestias causan, caramba!
+es: ¡Caray, no hacen más que dar problemas!
 
 @4235 アスカ
 ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！

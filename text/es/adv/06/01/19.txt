@@ -32,7 +32,7 @@ es: ¿Q-qué le pasa, Hyuga?
 
 @882 青葉
 ja: ああ。日向のヤツ、てっきり憧れの葛城さんと一緒にボウリングができると思ってたのに……いきなりの任務で出かけちゃったろ？　それでガックリしてるんだ
-es: Ah, Hyuga estaba convencido de que jugaría a los bolos con su adorada Katsuragi... y a ella le salió una misión de repente, ¿no? Por eso está por los suelos.
+es: Ah, Hyuga estaba convencido de que jugaría a los bolos con su adorada Katsuragi... y a ella le salió una misión de repente. Por eso él está por los suelos.
 
 @1007 シンジ
 ja: え？　日向さんって、ミサトさんのことが！？
@@ -56,7 +56,7 @@ es: ¡Qué vergüenza! ¡Y son adultos hechos y derechos!
 
 @1413 青葉
 ja: ま、まあ、とにかく、キミらが来てくれて助かったよ。みんなはもう中かい？
-es: B-bueno, el caso es que me salva que hayan venido. ¿Los demás ya están adentro?
+es: B-bueno, en fin, menos mal que vinieron. ¿Los demás ya están adentro?
 
 @1526 レイ
 ja: 私たち、捜査で来たの
@@ -212,7 +212,7 @@ es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
 
 @4860 レイ
 ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
-es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+es: No es para tanto. Aunque yo no lo hubiera notado, tarde o temprano alguien lo habría hecho...
 
 @4939 アスカ
 ja: 言ってくれるじゃない……
@@ -232,7 +232,7 @@ es: Tampoco tienen motivo para evitarnos.
 
 @5257 アスカ
 ja: 面倒かけてくれるわ、まったく！
-es: ¡Cuántas molestias causan, caramba!
+es: ¡Caray, no hacen más que dar problemas!
 
 @5356 アスカ
 ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！

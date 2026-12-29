@@ -36,7 +36,7 @@ es: ...Al volver a oír esta parte, parece que Kaji sabía que lo iban a matar..
 
 @1145 アスカ
 ja: それって、やっぱり加持さんがスパイだったってこと？
-es: O sea, ¿que Kaji sí era un espía?
+es: ¿O sea que Kaji sí era un espía?
 
 @1204 シンジ
 ja: そうとは言い切れないけど、加持さんの行動を良く思わない“敵”がいたのは間違いないと思う……
@@ -64,7 +64,7 @@ es: Se la hice escuchar a Maya. Y entonces...
 
 @1743 マヤ
 ja: なんだか、フラれた男が自分をフッた女に謝ってるみたいね
-es: Parece un hombre al que dejaron, pidiéndole perdón a la mujer que lo dejó.
+es: Suena como un hombre abandonado que le pide perdón a la mujer que lo dejó.
 
 @1859 アスカ
 ja: ……こう言ってたわ。加持さんとミサトはイロイロあったみたいだし……
@@ -196,7 +196,7 @@ es: Ah, y saluda a Penpen de mi parte. ¡Nos vemos!
 
 @4788 シンジ
 ja: ペンペンによろしく、か……加持さんらしいと言えば、加持さんらしいね……そういえば、ペンペンはどうしてるんだろ？
-es: "Saluda a Penpen de mi parte", ¿eh...? Muy propio de Kaji, desde luego... Por cierto, ¿cómo estará Penpen?
+es: "Saluda a Penpen de mi parte", ¿eh...? Típico de Kaji, eso sí... Por cierto, ¿cómo estará Penpen?
 
 @4913 アスカ
 ja: 日向あたりが面倒見てるんじゃないの？

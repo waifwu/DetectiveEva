@@ -28,7 +28,7 @@ es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
 
 @1417 シンジ
 ja: たぶん、この出現でも誰かを狙って現れたんだ！
-es: ¡Seguro que ahora también apareció porque viene por alguien!
+es: ¡Seguramente esta vez también apareció para atacar a alguien!
 
 @1480 レイ
 ja: もしそうなら……
@@ -100,7 +100,7 @@ es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay qu
 
 @2845 シンジ
 ja: （今調べるべきは新たに出てしまった被害者だ）
-es: (Lo que debo investigar ahora es a la nueva víctima.)
+es: (A quien debo investigar ahora es a la nueva víctima.)
 
 @2956 シンジ
 ja: （もう調べるようなものはないよ。現場検証も済んだし……）
@@ -156,7 +156,7 @@ es: Ah, ¿cómo está el edificio oeste, Ayanami?
 
 @4298 レイ
 ja: 今のところ異常は見つからないわ。私はもう少し西校舎を調べるから、碇君は東校舎をお願い
-es: Por ahora, sin anomalías. Yo revisaré un poco más el edificio oeste. Encárgate tú del este.
+es: Por ahora, sin anomalías. Yo sigo un poco más en el edificio oeste. Encárgate tú del este.
 
 @4387 シンジ
 ja: うん。でも、反応だけあって死徒が姿を見せていないということは、どこかに隠れているのかな？

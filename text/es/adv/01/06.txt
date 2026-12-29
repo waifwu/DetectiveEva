@@ -96,7 +96,7 @@ es: ¿Eh...?
 
 @2908 カヲル
 ja: いや、キミがサードチルドレンであることは、ボクにとっては喜ぶべきことなのかもしれない
-es: No, que tú seas el Tercer Elegido tal vez sea para mí un motivo de alegría.
+es: Aunque, para mí, tal vez sea un motivo de alegría que tú seas el Tercer Elegido.
 
 @2981 シンジ
 ja: ……キ、キミは一体……！？
@@ -128,11 +128,11 @@ es: ¿SEELE...? ¿Inspector...?
 
 @3417 ミサト
 ja: ネルフが対死徒の捜査を目的とした組織なら、ゼーレは死徒の目的並びに謎の解明を行い、裁く組織なの。つまり、警察と検察の関係というわけ
-es: NERV se encarga de investigar a los Ángeles. SEELE aclara sus propósitos, resuelve sus misterios y los juzga. Es decir, es como la relación entre la policía y la fiscalía.
+es: NERV se encarga de investigar a los Ángeles. SEELE aclara sus propósitos, resuelve sus misterios y los juzga. Algo así como la policía y la fiscalía.
 
 @3560 カヲル
 ja: そして、今、キミたちネルフの捜査によって得られた情報を元に、ボクは死徒を確保しに来たというわけさ
-es: Y ahora, gracias a la información que ustedes, los de NERV, han reunido, he venido a capturar al Ángel.
+es: Y ahora, gracias a la información que reunieron ustedes, los de NERV, vengo a capturar al Ángel.
 
 @3699 シンジ
 ja: 死徒って……まさか……
@@ -140,7 +140,7 @@ es: ¿El Ángel...? No será...
 
 @3782 カヲル
 ja: そう、そのまさかさ
-es: Sí, sí que lo es.
+es: Sí, así es.
 
 @3913 シンジ
 ja: ちょっと待ってよ、どうして綾波さんを？
@@ -148,7 +148,7 @@ es: ¡Espera un momento! ¿Por qué Ayanami?
 
 @3978 カヲル
 ja: どうして？　その疑問に対して、全く同じ言葉をキミに返すよ
-es: ¿Por qué? Esa misma pregunta te la devuelvo a ti.
+es: ¿Por qué? Te devuelvo la pregunta.
 
 @4052 シンジ
 ja: …………
@@ -172,7 +172,7 @@ es: ¡¿Qué?! ¡Oye, espera un momento!
 
 @4489 カヲル
 ja: 何を待つのですか？
-es: ¿Qué es lo que debo esperar?
+es: ¿Esperar a qué?
 
 @4544 ミサト
 ja: なんでレイが拘束されなければ……
@@ -180,7 +180,7 @@ es: ¿Por qué tienen que detener a Rei...?
 
 @4622 カヲル
 ja: 先程も申しましたとおり、死徒としてです。問題はないはずです。そうだろう？
-es: Como acabo de decirle, porque es un Ángel. No debería haber ningún inconveniente. ¿No crees?
+es: Como acabo de decirle, porque es un Ángel. No debería haber ningún inconveniente. ¿Verdad?
 
 @4705 シンジ
 ja: カ、カヲル君。少しだけ綾波さんと話をさせてもらえないかな
@@ -240,7 +240,7 @@ es: ¿Tu coartada...? No es que sospeche de ti...
 
 @5712 レイ
 ja: 気にする必要はないわ。仕事だもの
-es: No tienes que preocuparte. Es tu trabajo.
+es: No te preocupes. Es tu trabajo.
 
 @5759 シンジ
 ja: …………
@@ -288,7 +288,7 @@ es: ¿Saliste a la calle así como estás?
 
 @6631 レイ
 ja: ええ、私が着ていたものは、ここにはないみたいだから……
-es: Sí. La ropa que llevaba no parece estar aquí...
+es: Sí. Parece que la ropa que llevaba no está aquí...
 
 @6793 レイ証言２
 ja: 私は、死徒が最初に擬態していた生徒が殺されるのを見た。死徒は人間から血を吸った後、その人間の姿に変化した……
@@ -368,7 +368,7 @@ es: Está bien. Sé breve, por favor.
 
 @8783 シンジ
 ja: ……今、聞けるのはこのくらいかな。ところでカヲル君、なぜ綾波さんを連れて行くの？
-es: ...Creo que por ahora no puedo preguntarle más. Por cierto, Kaworu, ¿por qué te llevas a Ayanami?
+es: ...Creo que por ahora no puedo preguntarle más. Dime, Kaworu, ¿para qué te llevas a Ayanami?
 
 @8880 カヲル
 ja: 確保された死徒は、ゼーレによって調査及び研究が行われる
@@ -396,7 +396,7 @@ es: ¡No puede ser! ¿Y si ella no es un Ángel?
 
 @9252 カヲル
 ja: やはり、死だ
-es: La muerte, de todos modos.
+es: Aun así, la muerte.
 
 @9317 シンジ
 ja: どうして？　調べたら分かるんじゃないの！？
@@ -412,7 +412,7 @@ es: ¡¿La van a matar solo por pruebas circunstanciales?!
 
 @9532 カヲル
 ja: 碇君だってわかっているだろう。死徒は人類の未来を左右する恐るべき存在なんだ。疑わしきは罰せず、では済まない。ヒトの社会に、不安要素を送り返すようなことはできない。ならば、ヒト１人の犠牲は……
-es: Tú también lo sabes, Ikari. Los Ángeles son seres temibles, capaces de decidir el futuro de la humanidad. Aquí no basta con decir "en la duda, inocente". No podemos devolver una amenaza a la sociedad humana. Así pues, el sacrificio de una sola persona...
+es: Tú también lo sabes, Ikari. Los Ángeles son seres temibles, capaces de decidir el futuro de la humanidad. Aquí no basta con decir "ante la duda, inocente". No podemos devolver una amenaza a la sociedad humana. Así pues, el sacrificio de una sola persona...
 
 @9683 シンジ
 ja: ひどい……ひどいよ、そんなの……
@@ -420,7 +420,7 @@ es: Es horrible... Eso es horrible...
 
 @9730 カヲル
 ja: 勘違いしないでほしいな。これはすべてゼーレの方針なんだよ。ボクがそれを望んでいるわけではないんだ
-es: No me malinterpretes. Todo esto es la política de SEELE. No es algo que yo desee.
+es: No me malinterpretes. Todo esto es política de SEELE. No es algo que yo desee.
 
 @9809 シンジ
 ja: ……でも

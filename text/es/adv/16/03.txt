@@ -32,7 +32,7 @@ es: ¿Qué?
 
 @756 アスカ
 ja: その変なゴーグルを外して、あなたの目を見せてと言っているのよ！
-es: ¡Que se quite ese visor tan raro y nos enseñe los ojos!
+es: ¡Que se quite ese visor tan raro y nos muestre los ojos!
 
 @836 キール
 ja: それはできない相談だ
@@ -84,7 +84,7 @@ es: Presidente Keel... Con todo respeto... parece que la única forma de que ust
 
 @1879 キール
 ja: 碇シンジよ……とどまるなら今だ
-es: Shinji Ikari... Si quiere detenerse, es ahora.
+es: Shinji Ikari... Si quiere detenerse, este es el momento.
 
 @1926 キール
 ja: 私の素顔を見るか、私の話を聞くか……道は２つに１つだ。もし、私が死徒でないとわかれば『人類補完計画』という、絵空事の話はすべて無効とする。それでも良いのだな？
@@ -384,7 +384,7 @@ es: ¿Un mar hecho de seres humanos? ¿Qué quiere decir?
 
 @9150 シンジ
 ja: ＡＴフィールドを失い、個としての自我境界線を失い、原始の状態……すなわち、生命のスープとなったもの。それが、あの海の正体なんです
-es: Al perder su Campo AT, las personas perdieron la frontera del ego que las definía como individuos y volvieron a un estado primigenio... Se disolvieron en la sopa de la vida. Eso es en realidad aquel mar.
+es: Al perder su Campo AT, las personas perdieron la frontera del ego que las definía como individuos y volvieron a un estado primigenio... Se disolvieron en la sopa de la vida. Esa es la verdad sobre aquel mar.
 
 @9263 キール
 ja: 待て。そのことをどこで知った？
@@ -624,4 +624,4 @@ es: A Ritsuko... no la mates...
 
 @14411 シンジ
 ja: ……はい
-es: ...Sí.
+es: ...No lo haré.

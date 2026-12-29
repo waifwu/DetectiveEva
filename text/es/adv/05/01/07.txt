@@ -236,7 +236,7 @@ es: ...Q-quizás le pida a alguien que me reemplace.
 
 @8132 シンジ
 ja: む、無理しないで下さいね
-es: N-no se esfuerce demasiado, ¿eh?
+es: N-no se exija demasiado, ¿eh?
 
 @8208 ネルフ隊員
 ja: に、逃げていいですか？
@@ -252,7 +252,7 @@ es: ...Me lo imaginaba.
 
 @8454 シンジ
 ja: ここはもう捜査したから大丈夫かな
-es: Aquí ya investigamos, creo que está bien.
+es: Aquí ya investigamos, creo que con eso basta.
 
 @8516 レイ
 ja: そうね、もう１つの殺害現場に向かいましょう
@@ -272,7 +272,7 @@ es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
 
 @8864 シンジ
 ja: たぶん、この出現でも誰かを狙って現れたんだ！
-es: ¡Seguro que ahora también apareció porque viene por alguien!
+es: ¡Seguramente esta vez también apareció para atacar a alguien!
 
 @8927 レイ
 ja: もしそうなら……

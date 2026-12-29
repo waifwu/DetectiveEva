@@ -32,7 +32,7 @@ es: Entendido. Buscaré en otros lugares.
 
 @796 ミサト
 ja: シンジ君、他にも生存者がいるはずよ。探してちょうだい
-es: Shinji, tiene que haber más supervivientes. Búscalos.
+es: Shinji, tiene que haber más sobrevivientes. Búscalos.
 
 @859 シンジ
 ja: わかりました。他の場所を見てきます

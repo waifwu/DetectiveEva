@@ -28,7 +28,7 @@ es: ¡Esto es...!
 
 @1186 シンジ
 ja: まさか、犯人があの子のフリをして……
-es: Entonces el criminal se hizo pasar por ella...
+es: No puede ser... ¿El criminal se está haciendo pasar por ella...?
 
 @1266 店員
 ja: だから、犯人はあの子なんだって！

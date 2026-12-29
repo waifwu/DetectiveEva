@@ -96,7 +96,7 @@ es: ¡Esto es...!
 
 @2139 カヲル
 ja: そう、セカンドインパクト発生時の現場の音声記録です。殺された加持リョウジが、あなたのペットであるペンペンの首輪に隠しておいたマイクロチップに収録されていました。便宜上、ペンペンファイルと呼びましょう
-es: Así es: el registro de audio del lugar en el momento del Segundo Impacto. Estaba en un microchip que el asesinado Ryoji Kaji escondió en el collar de Penpen, la mascota de usted. Para simplificar, llamémoslo Archivo Penpen.
+es: Así es: el registro de audio del lugar en el momento del Segundo Impacto. Estaba en un microchip que el asesinado Ryoji Kaji escondió en el collar de su mascota, Penpen. Para simplificar, llamémoslo Archivo Penpen.
 
 @2288 ミサト
 ja: 加持君が……
@@ -276,7 +276,7 @@ es: ¿Cómo hacer que una humanidad que ya no puede avanzar evolucione hasta ser
 
 @5927 ミサト
 ja: 神から生まれたヒトは、知恵を手に入れ、火を手に入れることで、他の生物たちの上に立った。長い年月をかけ、科学を発達させ、核という太陽を手に入れ、様々なものを手に入れて、ヒトは神に近づこうとして来た。でも、ヒトと神の間には決定的な違い、壁があった……その壁とは……
-es: El hombre, nacido de Dios, obtuvo el saber y el fuego, y se alzó sobre los demás seres. Con los siglos desarrolló la ciencia, consiguió un sol, el átomo, y mucho más, para acercarse a Dios. Pero entre ambos había una diferencia decisiva, un muro... Y ese muro es...
+es: El hombre, nacido de Dios, obtuvo el saber y el fuego, y se alzó sobre los demás seres. Con los siglos desarrolló la ciencia, consiguió ese sol que es el átomo y mucho más, para acercarse a Dios. Pero entre ambos había una diferencia decisiva, un muro... Y ese muro es...
 
 @6106 シンジ
 ja: 命……
@@ -328,7 +328,7 @@ es: Y con lo que hemos averiguado hasta ahora se puede deducir bastante bien lo 
 
 @7088 シンジ
 ja: 光の巨人……それは、セカンドインパクトの際に目撃されたという、エヴァに良く似たアレですか？
-es: El Gigante de Luz... ¿Es aquello tan parecido a un Eva que dicen que se vio durante el Segundo Impacto?
+es: El Gigante de Luz... ¿Eso tan parecido a un Eva que, según dicen, se vio durante el Segundo Impacto?
 
 @7183 ミサト
 ja: ええ。加持君のチップによれば、セカンドインパクト発生の数ヶ月以上前に、南極で『巨人』が発見された。それは、神より生まれし、最初のヒト『アダム』だった
@@ -540,7 +540,7 @@ es: Claro... ¡Hay Ángeles que manejan a la humanidad desde las sombras y quier
 
 @12036 キール
 ja: 静粛に！　碇シンジよ。仮に、その死徒が存在するとして、それは、誰だと言うのだ？
-es: ¡Silencio en la sala! Shinji Ikari. Suponiendo que ese Ángel exista, ¿quién dice usted que es?
+es: ¡Silencio en la sala! Shinji Ikari. Suponiendo que exista un Ángel así, ¿quién dice usted que es?
 
 @12353 アスカ
 ja: 私が手を貸すまでもないわね。この中で１番怪しい奴を選べばいいのよ！
@@ -568,7 +568,7 @@ es: Me decepcionas, Shinji. Decías que no se puede llamar Ángel a alguien sin 
 
 @12905 アスカ
 ja: ったく……何やってんのよ、こんな簡単な問題に
-es: Pero bueno... ¿Qué haces? ¡Con una pregunta tan fácil!
+es: Ay, por favor... ¿Qué haces? ¡Si era una pregunta tan fácil!
 
 @12947 レイ
 ja: 碇君、もう間違えられないわ。慎重に

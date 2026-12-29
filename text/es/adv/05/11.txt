@@ -108,7 +108,7 @@ es: Ayanami. Lo que Kashii examinaba eran las imágenes de la cámara de segurid
 
 @2168 レイ
 ja: それが？
-es: ¿Y eso?
+es: ¿Y eso qué tiene que ver?
 
 @2204 シンジ
 ja: 彼女がどこまで解析作業を進めていたかはわからない。だけど……もし、殺される直前の、那智先生の演奏シーンがそこにあったとしたら？
@@ -172,7 +172,7 @@ es: Ikari, estás cansado. Será mejor que vuelvas al cuartel general a descansa
 
 @3482 シンジ
 ja: きゅ、急に何を……僕は疲れてなんていないよ
-es: ¿A-A qué viene eso...? Yo no estoy cansado.
+es: ¿A-a qué viene eso...? Yo no estoy cansado.
 
 @3540 レイ
 ja: 後は、私に任せて
@@ -200,7 +200,7 @@ es: (Poco después dejé de ser miembro de NERV. Me destituyeron.)
 
 @3863 シンジ
 ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
-es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene que ver conmigo.)
+es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene nada que ver conmigo.)
 
 @4014 シンジ
 ja: 問題は、委員長の書き込みだ。そして、トウジが言ってたこと……
@@ -208,7 +208,7 @@ es: La clave es la anotación de la delegada. Y lo que dijo Toji...
 
 @4090 レイ
 ja: 彼が言っていたのは、委員長のピアノが下手だってことくらいだったと思うけど
-es: Lo único que dijo, creo, es que la delegada toca mal el piano.
+es: Creo que lo único que dijo es que la delegada toca mal el piano.
 
 @4158 シンジ
 ja: もうひとつ言ってたよ。『いつも同じところで間違える』って
@@ -248,7 +248,7 @@ es: La melodía de la parte que la delegada no podía tocar, es decir, la que nu
 
 @4939 ミサト
 ja: なるほどね……ちょっと信じ難いオチではあるけど……
-es: Ya veo... Es un desenlace un poco difícil de creer, pero...
+es: Ya veo... Es una conclusión un poco difícil de creer, pero...
 
 @4996 リツコ
 ja: それでも、今のところそれ以外に、すべての事件に共通する条件は見当たらないわ
@@ -256,7 +256,7 @@ es: Aun así, por ahora no se ve ninguna otra condición común a todos los caso
 
 @5065 ミサト
 ja: とにかく、その曲を弾けば死徒を炙り出せるってわけね。すぐにでもエヴァを出撃させましょう
-es: En resumen, si tocamos esa pieza, haremos salir al Ángel. Que salgan los Evas de inmediato.
+es: En resumen, si tocamos esa pieza, haremos aparecer al Ángel. Que salgan los Evas de inmediato.
 
 @5155 リツコ
 ja: 気が早すぎるわ
@@ -324,7 +324,7 @@ es: ...Sabía que dirías eso.
 
 @6417 シンジ
 ja: どういうことですか？
-es: ¿Qué quieren decir?
+es: ¿Qué significa eso?
 
 @6494 ミサト
 ja: いい、シンジ君。あなたの推理をそのまま伝えたところで、ゼーレは信用しないわ。彼らを納得させるには、何としても拘留期限までに死徒を出現させ、それがヒカリちゃんじゃないことを示さなければならない
@@ -336,7 +336,7 @@ es: Sea cual sea su identidad, si tocamos esa pieza podremos hallar algún rastr
 
 @6751 レイ
 ja: ……つまり、実験するのね。私たちが
-es: ...O sea, un experimento. Con nosotros.
+es: ...O sea, un experimento. Lo haremos nosotros.
 
 @6834 シンジ
 ja: ！
@@ -368,7 +368,7 @@ es: Yo...
 
 @7587 シンジ
 ja: （こうしてる間にも、どんどん時間は過ぎていく……迷ってるヒマはないんだ。ボクがやらなきゃ、委員長が……）
-es: (Mientras lo pienso, el tiempo sigue corriendo... No hay tiempo para dudar. Si no lo hago yo, la delegada...)
+es: (Mientras lo pienso, el reloj sigue corriendo... No hay tiempo para dudar. Si no lo hago yo, la delegada...)
 
 @7715 ミサト
 ja: シンジ君
@@ -380,7 +380,7 @@ es: Lo haré. ¡Yo tocaré esa pieza!
 
 @7889 ミサト
 ja: 実験のための装備を整えるのには？
-es: ¿Cuánto para preparar el equipo del experimento?
+es: ¿Cuánto tardarás en preparar el equipo del experimento?
 
 @7954 リツコ
 ja: ６時間もらうわ。それでなんとかしてみせる

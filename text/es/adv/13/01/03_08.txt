@@ -68,7 +68,7 @@ es: ...No hay...
 
 @2101 日向
 ja: 変だな。前にリツコさんが閲覧していたような気がするんだが……
-es: Qué raro. Me parece que Ritsuko los estuvo consultando hace un tiempo...
+es: Qué raro. Me parece que Ritsuko lo consultó hace un tiempo...
 
 @2178 日向
 ja: そんな……なぜだ……なぜなんだ！？
@@ -132,7 +132,7 @@ es: ¡Se nos adelantó...! ¡Los borró todos! ¡El culpable!
 
 @3501 日向
 ja: しかし……犯人が死徒だとしても、足跡も残さずにＭＡＧＩからデータを消し去るなんて、理論上、不可能に近い……
-es: Pero... aunque el culpable sea un Ángel, borrar datos de los MAGI sin dejar huella es casi imposible en teoría...
+es: Pero... aunque el culpable sea un Ángel, en teoría es casi imposible borrar datos de los MAGI sin dejar huella...
 
 @3632 青葉
 ja: あくまでも可能性の話だけど、アクセスログを任意にいじることができれば……
@@ -148,7 +148,7 @@ es: ¡Esperen un momento! ¡Ritsuko nunca haría algo así! Además, cuando ocur
 
 @3934 日向
 ja: ……あるいは、リツコさんにやらせた人物がいる、と考えるなら……
-es: ...O bien, si pensamos que alguien le ordenó a Ritsuko que lo hiciera...
+es: ...O quizá alguien le ordenó a Ritsuko que lo hiciera...
 
 @4014 シンジ
 ja: 一体、誰が……！？
@@ -180,7 +180,7 @@ es: ¿Y tú, Primera?
 
 @4458 レイ
 ja: 可能性は否定できないわ。でも、その人物には……
-es: No se puede negar la posibilidad. Pero esa persona...
+es: No se puede descartar esa posibilidad. Pero esa persona...
 
 @4527 レイ
 ja: 碇司令にはアリバイがある
@@ -224,7 +224,7 @@ es: ¿Qué quieres decir?
 
 @5020 シンジ
 ja: 父さんは、昨日の犯行時刻、部屋で仕事をしていた。そして、執務室の出入りの記録もない
-es: A la hora del crimen, mi padre estaba trabajando en su despacho. Y no hay registro de que nadie entrara ni saliera.
+es: Ayer, a la hora del crimen, mi padre estaba trabajando en su despacho. Y no hay registro de que nadie entrara ni saliera.
 
 @5108 アスカ
 ja: だったら問題ないじゃないの
@@ -240,7 +240,7 @@ es: Si el comandante le pidió a Ritsuko que alterara el registro de los MAGI, c
 
 @5357 シンジ
 ja: ウソだ……ボクは信じない！
-es: Mentira... ¡Yo no me lo creo!
+es: No es cierto... ¡Me niego a creerlo!
 
 @5417 アスカ
 ja: シンジ……
@@ -340,7 +340,7 @@ es: Ya veo.
 
 @7385 シンジ
 ja: 証拠は、証拠は何もないんだよ。ただ、状況は父さんを指してる。だから……間違ってるかもしれないし……ボクは、間違ってて欲しいと思う。だから、父さんに聞きたいんだ。父さんは加持さんを……殺したの？
-es: Pruebas, no hay ninguna prueba. Es solo que todo apunta a ti. Así que... puedo estar equivocado... y yo quiero estar equivocado. Por eso quiero preguntártelo, padre. ¿Tú... mataste a Kaji?
+es: No hay... no hay ninguna prueba. Es solo que todo apunta a ti. Así que... puedo estar equivocado... y quiero estar equivocado. Por eso quiero preguntártelo, padre. ¿Tú... mataste a Kaji?
 
 @7511 碇
 ja: お前はどう思う？
@@ -360,7 +360,7 @@ es: Lo siento por Shinji, pero...
 
 @7761 レイ
 ja: 否定できる材料がありません
-es: No tengo nada con qué negarlo.
+es: No tengo con qué negarlo.
 
 @7821 シンジ
 ja: どうなの、父さん？

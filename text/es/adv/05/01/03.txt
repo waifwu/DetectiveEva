@@ -92,7 +92,7 @@ es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
 
 @3074 シンジ
 ja: たぶん、この出現でも誰かを狙って現れたんだ！
-es: ¡Seguro que ahora también apareció porque viene por alguien!
+es: ¡Seguramente esta vez también apareció para atacar a alguien!
 
 @3137 レイ
 ja: もしそうなら……
@@ -196,7 +196,7 @@ es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay qu
 
 @5095 シンジ
 ja: （今調べるべきは新たに出てしまった被害者だ）
-es: (Lo que debo investigar ahora es a la nueva víctima.)
+es: (A quien debo investigar ahora es a la nueva víctima.)
 
 @5206 シンジ
 ja: （もう調べるようなものはないよ。現場検証も済んだし……）

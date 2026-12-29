@@ -1,6 +1,6 @@
 @172 リツコ
 ja: 目標、完全に沈黙
-es: El blanco guarda silencio total.
+es: El objetivo quedó en completo silencio.
 
 @236 シンジ
 ja: はぁ……はぁ……はぁ……
@@ -80,4 +80,4 @@ es: El cascabel lo lleva. Simplemente, no sonó.
 
 @1937 キール
 ja: 鳴らない鈴に、意味はない。今度は、鈴に動いてもらおう
-es: Un cascabel que no suena no tiene sentido. Esta vez, haremos que el cascabel se mueva.
+es: Un cascabel que no suena no sirve de nada. Esta vez, haremos que se mueva.

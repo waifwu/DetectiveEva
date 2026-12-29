@@ -200,7 +200,7 @@ es: Los dos crímenes son obra de la misma persona. Ella... no fue.
 
 @5573 カヲル
 ja: それも、今の段階では確実じゃない。シンジ君、希望的観測だけでは裁きは覆せないよ
-es: Tampoco eso es seguro a estas alturas. Shinji, con esperanzas y nada más no se cambia un veredicto.
+es: Tampoco eso es seguro a estas alturas. Shinji, con hacerse ilusiones no se cambia un veredicto.
 
 @5659 シンジ
 ja: …………
@@ -208,7 +208,7 @@ es: ...
 
 @5739 カヲル
 ja: キミは本当に、やさしいね。けど……その優しさが、その頬の痛みと引き換えにしたものなら、少々問題だな
-es: Eres muy bueno, de verdad. Pero... si esa bondad se compró con el dolor de tu mejilla, tenemos un pequeño problema.
+es: De verdad eres bondadoso. Pero... si esa bondad se compró con el dolor de tu mejilla, tenemos un pequeño problema.
 
 @5896 シンジ
 ja: 違う……
@@ -224,4 +224,4 @@ es: No es eso. La delegada quedó libre de sospecha. Por eso la dejamos ir, nada
 
 @6241 シンジ
 ja: ボクは……優しくなんか、ない
-es: Yo... no tengo nada de bueno.
+es: Yo... no tengo nada de bondadoso.

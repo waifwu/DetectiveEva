@@ -60,7 +60,7 @@ es: ¡Está muy cerca! ¡Voy corriendo!
 
 @1215 ミサト
 ja: お願い！　日向君、死徒はどうしてる？
-es: ¡Por favor! Hyuga, ¿qué hace el Ángel?
+es: ¡Cuento contigo! Hyuga, ¿qué hace el Ángel?
 
 @1268 日向
 ja: はい、死徒は……現在……ええっ！？
@@ -84,7 +84,7 @@ es: (Qué silencio... No hay nadie.)
 
 @1868 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @1911 シンジ
 ja: わかりました
@@ -132,7 +132,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @3041 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @3141 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -168,7 +168,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @3924 シンジ
 ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
-es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+es: (Aquí no hay nada especial. Ahora iré al lugar donde encontré a Aoi.)
 
 @4021 シンジ
 ja: （ベッドは……まだ温かい。さっきまで寝ていたんだ、アオイさん）
@@ -212,11 +212,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @5013 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @5124 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @5224 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）

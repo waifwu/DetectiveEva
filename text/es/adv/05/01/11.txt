@@ -28,7 +28,7 @@ es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
 
 @1278 シンジ
 ja: たぶん、この出現でも誰かを狙って現れたんだ！
-es: ¡Seguro que ahora también apareció porque viene por alguien!
+es: ¡Seguramente esta vez también apareció para atacar a alguien!
 
 @1341 レイ
 ja: もしそうなら……
@@ -108,7 +108,7 @@ es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay qu
 
 @2941 シンジ
 ja: （今調べるべきは新たに出てしまった被害者だ）
-es: (Lo que debo investigar ahora es a la nueva víctima.)
+es: (A quien debo investigar ahora es a la nueva víctima.)
 
 @3052 シンジ
 ja: （ドアの向こうからミサトさんとリツコさんの声が聞こえてくる）
@@ -144,7 +144,7 @@ es: ¡Kaworu...!
 
 @3915 トウジ
 ja: 詰め寄ったら、ジャマや言われてこのザマや。何やねんアイツ、何の権利があっていいんちょを連れてく気やねん！　どつくくらいじゃ済まされへんぞ！！
-es: Le fui a reclamar, me dijeron que estorbaba, y mira cómo me tienen. ¿Quién se cree ese? ¡¿Con qué derecho se quiere llevar a la delegada?! ¡Esto no se arregla con un puñetazo!
+es: Le fui a reclamar, me dijeron que estorbaba, y mira cómo me tienen. ¿Quién se cree ese? ¡¿Con qué derecho se quiere llevar a la delegada?! ¡Con un puñetazo no me basta!
 
 @4033 レイ
 ja: 彼はゼーレの査察官よ。残念だけど、権利ならあるわ

@@ -4,7 +4,7 @@ es: Esto... tiene la marca de NERV. Pero es un camarón...
 
 @2113 [subtitle]
 ja: それは偽装形態だ。表面をはがしてみろ
-es: Es su camuflaje. Quítale la superficie.
+es: Es su camuflaje. Quítale la capa exterior.
 
 @2237 [subtitle]
 ja: はい

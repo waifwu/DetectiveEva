@@ -32,7 +32,7 @@ es: ¡Aoi!
 
 @2011 ミサト
 ja: シンジくん、そのままじゃ埒があかないわ。職員室に工具があるから、力押しで行きましょう！
-es: Shinji, así no vas a llegar a nada. En la sala de profesores hay herramientas: ¡vamos por la fuerza bruta!
+es: Shinji, así no vas a llegar a nada. En la sala de profesores hay herramientas: ¡usa la fuerza bruta!
 
 @2109 シンジ
 ja: わかりました
@@ -48,7 +48,7 @@ es: (Qué silencio... No hay nadie.)
 
 @2986 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @3029 シンジ
 ja: わかりました
@@ -68,7 +68,7 @@ es: (...Nadie contesta.)
 
 @3362 ケンスケ
 ja: くそおおおぉぉぉ！　まさかパットだったなんて……僕の純真な心はズタズタだ！
-es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi puro corazón quedó hecho pedazos!
+es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi inocente corazón quedó hecho pedazos!
 
 @3443 シンジ
 ja: 純真かな……？
@@ -92,7 +92,7 @@ es: (...Mejor lo dejo solo.)
 
 @3869 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @4014 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急がなくちゃ！！）
@@ -156,7 +156,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @5539 シンジ
 ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
-es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+es: (Aquí no hay nada especial. Ahora iré al lugar donde encontré a Aoi.)
 
 @5636 シンジ
 ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
@@ -168,7 +168,7 @@ es: (Por lo pronto, no parece haber nada raro en el pasillo.)
 
 @5852 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @6023 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急がなくちゃ！！）
@@ -212,7 +212,7 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @6958 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @7050 シンジ
 ja: （時間もない。最後にアオイさんから話を聞いてみよう）
@@ -304,7 +304,7 @@ es: ¡Maldición! ¡Al menos dame esas gafas!
 
 @9638 ケンスケ
 ja: ああ～これがアオイ先生の世界か。クラクラするよ……こんなに目が悪かったのか、アオイ先生……
-es: Aaah... Así que este es el mundo de la profesora Aoi. Me da vueltas todo... No sabía que veía tan mal, profesora Aoi...
+es: Aaah... Así que este es el mundo de la profesora Aoi. Todo me da vueltas... No sabía que veía tan mal, profesora Aoi...
 
 @9749 シンジ
 ja: ちょ、ちょっと！
@@ -328,7 +328,7 @@ es: Estas gafas tienen muchísimo aumento...
 
 @10529 キール
 ja: それでは、これより『第１回　綾波レイ死徒審判』を始める。ゼーレ代表・渚カヲル、準備は？
-es: Damos comienzo a la primera sesión del "Juicio de Ángel de Rei Ayanami". Representante de SEELE, Kaworu Nagisa, ¿está listo?
+es: Damos comienzo a la primera sesión del "Juicio de Ángel de Rei Ayanami". Representante de SEELE, Kaworu Nagisa, ¿estás listo?
 
 @10621 カヲル
 ja: いつでもどうぞ
@@ -340,7 +340,7 @@ es: Señores de NERV, ¿están listos?
 
 @10737 ミサト
 ja: ……お願いします！　と言いたいところなんですが、ちょーっとトラブルがありまして、シンジ君がまだなんです。審判の開始を遅らせていただけませんか？
-es: ...¡Adelante! Es lo que me gustaría decir, pero tuvimos un problemita y Shinji todavía no llega. ¿Podrían retrasar el inicio del juicio?
+es: ...¡Listos! Bueno, ya quisiera yo: tuvimos un problemita y Shinji todavía no llega. ¿Podrían retrasar el inicio del juicio?
 
 @10857 キール
 ja: 何？　審判を遅らせろと言うのか？
@@ -356,7 +356,7 @@ es: Sí, pero lo solicitamos ayer mismo...
 
 @11058 カヲル
 ja: まさか、申し立てが認められるのにもっと時間がかかるから、捜査は今日からでいい、などと思っていたんじゃあありませんよね？
-es: ¿No me diga que pensaban que tardarían más en aprobar la solicitud y que bastaba con empezar a investigar hoy?
+es: ¿Acaso pensaban que la solicitud tardaría más en aprobarse y que bastaba con empezar a investigar hoy?
 
 @11166 ミサト
 ja: そ、そんなわけないでしょうに？　どうぞ、始めちゃってくださいな！
@@ -456,7 +456,7 @@ es: Sí, se las devolví. Pero no las estaba usando. ¿Será que no ve tan mal?
 
 @13559 ケンスケ
 ja: そんなことないさ。かなりのド近眼だぜ
-es: Para nada. Es miope como un topo.
+es: Para nada. Es miopísima.
 
 @13609 シンジ
 ja: もしかしたら、コンタクトに変えるつもりかもね
@@ -508,7 +508,7 @@ es: ¿No la viste? Tú estabas ahí, ¿no?
 
 @15080 ケンスケ
 ja: 愛は盲目って言うだろう？　アオイ先生以外の女なんて、見えてても覚えてないって
-es: Dicen que el amor es ciego, ¿no? A cualquier mujer que no sea la profesora Aoi, aunque la vea, no la recuerdo.
+es: Dicen que el amor es ciego, ¿no? A cualquier mujer que no sea la profesora Aoi la veo y la olvido.
 
 @15165 シンジ
 ja: ちょっと、拡大してみてよ
@@ -528,7 +528,7 @@ es: Un momento, ¡¿esta no es la chica a la que mataron?!
 
 @15522 シンジ
 ja: （そうだ……加古ナツコだ！　それも、肌が白い）
-es: (Eso es... ¡Natsuko Kako! Y además, con la piel blanca.)
+es: (Eso es... ¡Natsuko Kako! Y además, con la piel pálida.)
 
 @15592 シンジ
 ja: 見つけた！！　これで、綾波さんを助けられるかもしれない！！
@@ -540,7 +540,7 @@ es: ¿Salvar a Ayanami? ¿De qué estás hablando?
 
 @15733 シンジ
 ja: とにかく、この画像は証拠としてもらっていくよ！
-es: ¡En todo caso, me llevo esta imagen como prueba!
+es: ¡Como sea, me llevo esta imagen como prueba!
 
 @15805 ケンスケ
 ja: 何言ってんだよ！　貴重なアオイ先生の写真を渡せるもんかよ！　そんな権利、オマエにはない！

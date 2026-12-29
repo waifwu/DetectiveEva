@@ -16,7 +16,7 @@ es: ¡¿Quéee?!
 
 @847 シンジ
 ja: ウソだよ、アスカ。考え事はしてたんだけど、ボクが考えてたのは『どうしてボクらは死徒と戦ってるのか』ってことなんだ
-es: Es mentira, Asuka. Sí estuve pensando, pero en "por qué luchamos contra los Ángeles".
+es: Es broma, Asuka. Sí estuve pensando, pero en "por qué luchamos contra los Ángeles".
 
 @950 アスカ
 ja: あんた、まだそんなこと……

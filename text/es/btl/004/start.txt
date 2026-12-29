@@ -1,3 +1,3 @@
 @2353 [help]
 ja: メロディにのって流れてくる矢印に従い、/右スティックを左右に入力し演奏します。/演奏は方向さえあっていれば成功となり、/グリーンの矢印は浅く、オレンジの矢印は/深く倒すことで、より高評価となります。
-es: Toca con el stick derecho, a izquierda o/derecha, según las flechas de la melodía./Basta con acertar la dirección. Para mejor/nota, inclínalo poco en las flechas verdes/y a fondo en las naranjas.
+es: Toca con el stick derecho, a izquierda o/derecha, según las flechas de la melodía./Basta con acertar la dirección. Para sacar/mejor calificación, inclínalo poco en las/flechas verdes y a fondo en las naranjas.

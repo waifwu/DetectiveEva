@@ -88,11 +88,11 @@ es: ...Misato...
 
 @1911 ミサト
 ja: そろそろ行かなくちゃ。始末書の山が待ってるわん！
-es: Ya me tengo que ir. ¡Una montaña de informes de disculpa me espera con los brazos abiertos!
+es: Ya me tengo que ir. ¡Una montaña de cartas de disculpa me espera con los brazos abiertos!
 
 @1986 シンジ
 ja: 始末書……？
-es: ¿Informes de disculpa...?
+es: ¿Cartas de disculpa...?
 
 @2061 ミサト
 ja: ここだけの話、今日の戦いで傷ついたエヴァ２台分の修理代だけで、戦闘機が７１機買えちゃうの……
@@ -108,4 +108,4 @@ es: Bueno, hasta mañana. Yo hoy me quedo a dormir aquí.
 
 @2319 シンジ
 ja: （僕のせいで、ミサトさんは始末書なんか書かなくちゃいけないんだな……）
-es: (Por mi culpa, Misato tiene que escribir informes de disculpa...)
+es: (Por mi culpa, Misato tiene que escribir cartas de disculpa...)

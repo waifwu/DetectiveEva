@@ -20,7 +20,7 @@ es: Ah, claro. Ahora que lo pienso, Kensuke dijo que este lugar siempre está va
 
 @756 国分寺
 ja: ……そ、そう！　認めたくはないけど、とても無理です～！
-es: ...¡E-eso! ¡Me cuesta admitirlo, pero es del todo imposible!
+es: ...¡E-eso! ¡Me duele admitirlo, pero es completamente imposible!
 
 @837 シンジ
 ja: それに、あのピンには店の名前なんかどこにも入ってなかったよ？　そんな看板を立てたって、ムダじゃない
@@ -192,7 +192,7 @@ es: Ay, ¿adónde se habrán ido los tres...?
 
 @5298 レイ
 ja: 見える範囲にはいないわね
-es: A la vista no están.
+es: No están a la vista.
 
 @5353 アスカ
 ja: みんなお子様なんだから

@@ -4,7 +4,7 @@ es: Y entonces destruí el piano con el Eva.
 
 @220 シンジ
 ja: ……けど、ピアノは、エヴァの前で虚しく崩れ落ちただけで、死徒たる証など何も示さなかった
-es: ...Pero el piano no hizo más que derrumbarse en vano ante el Eva, sin dar ninguna prueba de que fuera un Ángel.
+es: ...Pero el piano no hizo más que caer destrozado ante el Eva, sin dar ninguna prueba de que fuera un Ángel.
 
 @295 シンジ
 ja: ボクの推理は……外れたんだ

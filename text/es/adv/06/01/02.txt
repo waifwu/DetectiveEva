@@ -28,7 +28,7 @@ es: Asuka, Ayanami siempre es así.
 
 @751 アスカ
 ja: へぇ、ファーストをかばうんだ。あんたたち、そういう関係なわけ？
-es: Vaya, así que defiendes a la Primera. ¿Esa clase de relación tienen ustedes dos?
+es: Vaya, así que defiendes a la Primera. ¿Qué, hay algo entre ustedes dos?
 
 @837 シンジ
 ja: ち、違うよ！　何もないよ！
@@ -108,7 +108,7 @@ es: ¿Eh?
 
 @2870 シンジ
 ja: ねえ、アスカはなんでエヴァに乗ってるの？
-es: Oye, Asuka, ¿tú por qué pilotas el Eva?
+es: Oye, Asuka, ¿tú por qué piloteas el Eva?
 
 @2926 アスカ
 ja: あんたバカぁ？　ワケわかんない連中が攻めて来てんのよ。降りかかる火の粉は取り除くのが、あったりまえじゃない

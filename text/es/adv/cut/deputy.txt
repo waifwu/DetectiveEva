@@ -24,7 +24,7 @@ es: ¡Subcomandante!
 
 @427 冬月
 ja: 任務以外で話すのは始めてだったか、碇シンジ君？
-es: ¿Es la primera vez que hablamos de algo que no sea el trabajo, Shinji Ikari?
+es: Es la primera vez que hablamos de algo que no sea trabajo, ¿no, Shinji Ikari?
 
 @493 シンジ
 ja: そうかもしれません
@@ -36,7 +36,7 @@ es: Los genios se hacen enemigos. Ikari era el vivo ejemplo de eso.
 
 @586 冬月
 ja: それだけに組織の内、もちろん外にも敵は多かった
-es: Por eso tenía muchos enemigos, dentro de la organización y, desde luego, también fuera.
+es: Por eso tenía muchos enemigos, dentro de la organización y, por supuesto, también fuera.
 
 @651 冬月
 ja: 今までこうならなかったのが不思議なくらいだ

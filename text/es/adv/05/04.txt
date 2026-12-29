@@ -4,11 +4,11 @@ es: La delegada practica siempre el piano, eso es cierto.
 
 @285 トウジ証言２
 ja: 本人も言うとる通りヘッタクソでなぁ。毎回おんなじとこで間違えよる。聴いとるこっちも気ィ抜けるわ
-es: Como ella misma dice, toca malísimo. Siempre se equivoca en el mismo lugar. Hasta al que la oye se le van los ánimos.
+es: Como ella misma dice, toca malísimo. Siempre se equivoca en el mismo lugar. Hasta al que la oye se le baja el ánimo.
 
 @405 トウジ証言３
 ja: ……おまえを殴ったときもそうや。ちょうど、いいんちょのピアノが聴こえとったろ？
-es: ...Cuando te pegué también. Justo se oía el piano de la delegada, ¿te acuerdas?
+es: ...Y cuando te pegué, también. Justo se oía el piano de la delegada, ¿te acuerdas?
 
 @502 シンジ
 ja: …………
@@ -16,7 +16,7 @@ es: ...
 
 @579 トウジ証言４
 ja: とにかく！　いいんちょの言うたことは全部ホンマのことや。絶対人殺しなんかしてへん、わかったか！
-es: ¡En fin! Todo lo que dijo la delegada es la pura verdad. Ella jamás mataría a nadie, ¡¿entendiste?!
+es: ¡En fin! Todo lo que dijo la delegada es la pura verdad. Ella no mató a nadie, ¡eso ni lo pienses! ¿Entendiste?
 
 @744 トウジ証言１
 ja: いいんちょは、確かにいつもピアノの練習しとるで
@@ -44,11 +44,11 @@ es: ...
 
 @1212 トウジ証言２
 ja: 本人も言うとる通りヘッタクソでなぁ。毎回おんなじとこで間違えよる。聴いとるこっちも気ィ抜けるわ
-es: Como ella misma dice, toca malísimo. Siempre se equivoca en el mismo lugar. Hasta al que la oye se le van los ánimos.
+es: Como ella misma dice, toca malísimo. Siempre se equivoca en el mismo lugar. Hasta al que la oye se le baja el ánimo.
 
 @1320 シンジ
 ja: た、確かに、いいとこで止まってたよね……
-es: S-Sí, es verdad que se cortaba en la mejor parte...
+es: S-sí, es verdad que se cortaba en la mejor parte...
 
 @1374 トウジ
 ja: せやろ？　毎回アレや。ホンマに練習しとんのかっちゅー話やねん
@@ -60,15 +60,15 @@ es: ¡Claro que practico, grosero!
 
 @1511 シンジ
 ja: ご、ごめん……
-es: P-Perdón...
+es: P-perdón...
 
 @1618 トウジ証言３
 ja: ……おまえを殴ったときもそうや。ちょうど、いいんちょのピアノが聴こえとったろ？
-es: ...Cuando te pegué también. Justo se oía el piano de la delegada, ¿te acuerdas?
+es: ...Y cuando te pegué, también. Justo se oía el piano de la delegada, ¿te acuerdas?
 
 @1718 シンジ
 ja: そ、そう……だっけ
-es: ¿A-Ah, sí...?
+es: ¿A-ah, sí...?
 
 @1788 ミサト
 ja: 殴った？　へぇ、ケンカでもしたの？
@@ -92,7 +92,7 @@ es: Ugh...
 
 @2101 トウジ証言４
 ja: とにかく！　いいんちょの言うたことは全部ホンマのことや。絶対人殺しなんかしてへん、わかったか！
-es: ¡En fin! Todo lo que dijo la delegada es la pura verdad. Ella jamás mataría a nadie, ¡¿entendiste?!
+es: ¡En fin! Todo lo que dijo la delegada es la pura verdad. Ella no mató a nadie, ¡eso ni lo pienses! ¿Entendiste?
 
 @2209 シンジ
 ja: ピアノの練習のことはわかったけど……それだけじゃ、彼女が殺してないって事実の証明にはならないと思う……
@@ -104,7 +104,7 @@ es: ¡¿Qué dijiste?! ¡¿Tú también sospechas de la delegada?!
 
 @2368 シンジ
 ja: そ、そうじゃなくて、一般的な話の問題……！
-es: ¡N-No es eso, hablo en general...!
+es: ¡N-no es eso, hablo en general...!
 
 @2440 トウジ
 ja: もっかいどついたろか、ワレェ！！
@@ -204,7 +204,7 @@ es: ...Cuento contigo, nuevo.
 
 @4452 シンジ
 ja: う、うん……
-es: S-Sí...
+es: S-sí...
 
 @4605 ミサト
 ja: 表に車が待ってるわ。レイ、彼女を送ってあげて
@@ -216,7 +216,7 @@ es: Entendido... Vamos.
 
 @4752 ヒカリ
 ja: う、うん……
-es: S-Sí...
+es: S-sí...
 
 @4871 ミサト
 ja: やれやれ……

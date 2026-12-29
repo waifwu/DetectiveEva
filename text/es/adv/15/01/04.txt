@@ -76,7 +76,7 @@ es: ¡Oye! ¡¿Qué estás diciendo?!
 
 @2694 シンジ
 ja: 客観的に状況を分析しただけです。少なくとも、ゼーレのやり方なら逮捕するのに十分な状況ですよ
-es: Solo analicé la situación con objetividad. Al menos para los métodos de SEELE, basta y sobra para una detención.
+es: Solo analicé la situación con objetividad. Al menos según los métodos de SEELE, basta y sobra para una detención.
 
 @2786 ミサト
 ja: シンジ君、確かにあたしは碇司令が怪しいと思ってたし、今も思ってる。でも、疑いだけでヒトを殺すようなことはしない。神に誓ったっていいわ
@@ -100,7 +100,7 @@ es: Shinji...
 
 @3226 カヲル
 ja: やあ、捜査かい。ご苦労様
-es: Hola. ¿Investigando? Buen trabajo.
+es: Hola. ¿Investigando? Qué dedicación.
 
 @3327 ミサト
 ja: あなた、ここで何をしてるの？

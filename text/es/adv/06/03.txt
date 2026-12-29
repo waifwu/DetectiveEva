@@ -40,7 +40,7 @@ es: ¡¿Q-qué?! ¿O sea que estuvo aquí?
 
 @893 レイ
 ja: そういうことね
-es: Eso significa.
+es: Quiere decir que sí.
 
 @947 シンジ
 ja: 店長さんも、このレーンを調べようとしたんだろうね……
@@ -92,7 +92,7 @@ es: ...
 
 @1939 シンジ
 ja: いなくなった７人の共通点は、この第１０レーンでボウリングをしたことなんだ。つまり、この場所でボウリングをすると、レーンに化けていた死徒が活動を開始して、ボールを投げた人間を飲み込んで……
-es: Lo que tienen en común los 7 desaparecidos es que jugaron en esta pista 10. O sea, cuando alguien juega aquí, el Ángel que se hace pasar por la pista se activa y se traga a quien tiró la bola...
+es: Lo que tienen en común los 7 desaparecidos es que jugaron en esta pista, la 10. O sea, cuando alguien juega aquí, el Ángel que se hace pasar por la pista se activa y se traga a quien tiró la bola...
 
 @2066 アスカ
 ja: ……アンタ。もう帰っていいわよ
@@ -252,7 +252,7 @@ es: (A mí, mi padre no me va a felicitar nunca...)
 
 @6188 シンジ
 ja: トウジたちは、ボールを持ってくる前に消えてしまってるようなんだ。それに対して……
-es: Al parecer, Toji y los demás desaparecieron antes de ir a buscar las bolas. En cambio...
+es: Al parecer, Toji y los demás desaparecieron antes de traer las bolas. En cambio...
 
 @6616 アスカ
 ja: はあ！？　あんた馬鹿！？
@@ -328,7 +328,7 @@ es: (A mí, mi padre no me va a felicitar nunca...)
 
 @7987 シンジ
 ja: 青葉さんたちの時は、一応ボールが置いてあった。この点から考えると、ボールが失踪に関係してるとは考えにくいよ
-es: En el caso de Aoba y los demás, sí había una bola. Visto así, cuesta creer que la bola tenga que ver con las desapariciones.
+es: En el caso de Aoba y los demás, sí había bolas. Visto así, cuesta creer que las bolas tengan que ver con las desapariciones.
 
 @8093 アスカ
 ja: それはわかったわよ。でも、なぜスコアラーなの！？
@@ -336,7 +336,7 @@ es: Eso ya lo entendí. ¡¿Pero por qué el marcador?!
 
 @8149 シンジ
 ja: 実はちょっと前から、疑いは持ってたんだ
-es: La verdad es que hace rato que sospechaba de él.
+es: La verdad es que hace rato que sospecho de él.
 
 @8543 シンジ
 ja: 違う……これじゃないぞ
@@ -420,7 +420,7 @@ es: ...Ahora que lo dices, pusieron nombres tontos, como "Misato Hyuga" y "Maya 
 
 @10082 シンジ
 ja: そうなんだ……スコアラーに名前を入れられた、リツコさんとミサトさんも、突然姿を消してるんだよ
-es: Exacto... Ritsuko y Misato, cuyos nombres pusieron en el marcador, también desaparecieron de repente.
+es: Exacto... En el marcador pusieron los nombres de Ritsuko y Misato, y ellas también desaparecieron de repente.
 
 @10175 アスカ
 ja: そして、国分寺も、スコアラーに名前を入れたために消えたって言うの？
@@ -428,7 +428,7 @@ es: ¿Y dices que Kokubunji también desapareció por poner su nombre en el marc
 
 @10255 シンジ
 ja: たぶん、そういうことだと思う。さっき、このボウリング場で死徒のパターンが検出されたのも、国分寺さんが消えた時なんじゃないかと思うんだ
-es: Probablemente. Creo que, cuando se detectó hace un rato el patrón de Ángel en esta bolera, fue el momento en que desapareció Kokubunji.
+es: Probablemente. Creo que Kokubunji desapareció justo cuando se detectó el patrón de Ángel en esta bolera, hace un rato.
 
 @10368 アスカ
 ja: そ、そんなバカなことって……
@@ -508,7 +508,7 @@ es: ¡Eso! ¡Hay que machacar al enemigo que tenemos delante! ¡No hay mejor man
 
 @12008 レイ
 ja: ……そう
-es: ...Ya.
+es: ...Ya veo.
 
 @12062 シンジ
 ja: …………

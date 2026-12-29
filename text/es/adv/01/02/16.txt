@@ -4,7 +4,7 @@ es: (Qué silencio... No hay nadie.)
 
 @625 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @668 シンジ
 ja: わかりました
@@ -24,7 +24,7 @@ es: (...Nadie contesta.)
 
 @959 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @1099 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -60,7 +60,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @2083 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @2183 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -100,7 +100,7 @@ es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más
 
 @3087 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @3252 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -140,11 +140,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @4085 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @4196 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @4296 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）

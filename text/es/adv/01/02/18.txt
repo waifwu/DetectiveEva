@@ -4,7 +4,7 @@ es: (Qué silencio... No hay nadie.)
 
 @516 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @559 シンジ
 ja: わかりました
@@ -24,7 +24,7 @@ es: (...Nadie contesta.)
 
 @847 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @987 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -60,7 +60,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @1817 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @1917 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -96,7 +96,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @2700 シンジ
 ja: （特に何もない。今は現場にいるリツコさんの所へ行こう）
-es: (No hay nada en especial. Mejor voy a la escena. Ritsuko está ahí.)
+es: (Aquí no hay nada especial. Mejor voy a la escena. Ritsuko está ahí.)
 
 @2797 シンジ
 ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
@@ -104,7 +104,7 @@ es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más
 
 @2918 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @3083 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -144,11 +144,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @3918 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @4029 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @4129 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）

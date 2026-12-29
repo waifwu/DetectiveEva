@@ -1,6 +1,6 @@
 @4360 [subtitle]
 ja: 何これ！　エヴァ！？　誰が乗ってるのよ！
-es: ¡¿Qué es eso?! ¡¿Un Eva?! ¡¿Quién lo pilota?!
+es: ¡¿Qué es eso?! ¡¿Un Eva?! ¡¿Quién lo pilotea?!
 
 @4482 [subtitle]
 ja: エヴァンゲリオン乙型……
@@ -52,7 +52,7 @@ es: y ese mérito es de ustedes.
 
 @5686 [subtitle]
 ja: 認めないわよ！　そんな屁理屈！
-es: ¡No acepto un sofisma así!
+es: ¡No acepto un argumento tan rebuscado!
 
 @5771 [subtitle]
 ja: なんと言われようと

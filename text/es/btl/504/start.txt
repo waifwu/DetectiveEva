@@ -60,7 +60,7 @@ es: Cambien al escáner máser Tipo 66.
 
 @2265 [subtitle]
 ja: 初号機の発する電磁波からログを拾って
-es: Saquen el registro de las ondas electromagnéticas de la Unidad 01.
+es: Lean los datos en las ondas electromagnéticas de la Unidad 01.
 
 @2316 [subtitle]
 ja: ６６式メーサースキャナー起動しました
@@ -164,7 +164,7 @@ es: Asuka está llorando...
 
 @5879 [subtitle]
 ja: ボクは……どうなったんだろ……
-es: ¿Qué... habrá sido de mí...?
+es: ¿Qué... me habrá pasado...?
 
 @5927 [subtitle]
 ja: シンジ……

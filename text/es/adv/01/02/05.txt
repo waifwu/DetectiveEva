@@ -4,7 +4,7 @@ es: (Qué silencio... No hay nadie.)
 
 @5203 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @5246 シンジ
 ja: わかりました
@@ -24,7 +24,7 @@ es: (...Nadie contesta.)
 
 @5579 ケンスケ
 ja: くそおおおぉぉぉ！　まさかパットだったなんて……僕の純真な心はズタズタだ！
-es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi puro corazón quedó hecho pedazos!
+es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi inocente corazón quedó hecho pedazos!
 
 @5660 シンジ
 ja: 純真かな……？
@@ -48,7 +48,7 @@ es: (...Mejor lo dejo solo.)
 
 @6038 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @6183 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -84,7 +84,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @7013 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @7113 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -120,7 +120,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @8092 シンジ
 ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
-es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+es: (Aquí no hay nada especial. Ahora iré al lugar donde encontré a Aoi.)
 
 @8189 シンジ
 ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない。……誰かから話を聞いた方が効率的かもしれない）
@@ -132,7 +132,7 @@ es: (Por lo pronto, no parece haber nada raro en el pasillo.)
 
 @8405 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @8575 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -172,11 +172,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @9410 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @9521 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @9621 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -208,7 +208,7 @@ es: Sí, se las devolví. Pero no las estaba usando. ¿Será que no ve tan mal?
 
 @10496 ケンスケ
 ja: そんなことないさ。かなりのド近眼だぜ
-es: Para nada. Es miope como un topo.
+es: Para nada. Es miopísima.
 
 @10546 シンジ
 ja: もしかしたら、コンタクトに変えるつもりかもね
@@ -256,7 +256,7 @@ es: ¿No la viste? Tú estabas ahí, ¿no?
 
 @11654 ケンスケ
 ja: 愛は盲目って言うだろう？　アオイ先生以外の女なんて、見えてても覚えてないって
-es: Dicen que el amor es ciego, ¿no? A cualquier mujer que no sea la profesora Aoi, aunque la vea, no la recuerdo.
+es: Dicen que el amor es ciego, ¿no? A cualquier mujer que no sea la profesora Aoi la veo y la olvido.
 
 @11739 シンジ
 ja: ちょっと、拡大してみてよ
@@ -284,7 +284,7 @@ es: ¿Salvar a Ayanami? ¿De qué estás hablando?
 
 @12256 シンジ
 ja: とにかく、この画像は証拠としてもらっていくよ！
-es: ¡En todo caso, me llevo esta imagen como prueba!
+es: ¡Como sea, me llevo esta imagen como prueba!
 
 @12328 ケンスケ
 ja: 何言ってんだよ！　貴重なアオイ先生の写真を渡せるもんかよ！　そんな権利、オマエにはない！

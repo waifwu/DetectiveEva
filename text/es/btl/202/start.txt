@@ -76,7 +76,7 @@ es: ¡Suban rápido, los dos!
 
 @4162 [subtitle]
 ja: て、転校生！
-es: ¡E-El nuevo!
+es: ¡E-el nuevo!
 
 @4231 [subtitle]
 ja: 早く！！

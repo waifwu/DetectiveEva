@@ -1,6 +1,6 @@
 @1593 [help]
 ja: 「□ボタン」でビルに音叉を当て/死徒の位置を確認し接近したら、/「×ボタン」の音叉を至近距離で/当てて死徒を実体化させろ！
-es: Pulsa □ para golpear un edificio con el/diapasón y localizar al Ángel. Acércate y pulsa/× para golpear el diapasón contra tu rodilla./¡Así se materializará el Ángel!
+es: Presiona □ para golpear un edificio con el/diapasón y localizar al Ángel. Acércate y,/con ×, golpea el diapasón contra tu rodilla./¡Así se materializará el Ángel!
 
 @1985 [radio]
 ja: 繰り返しになるけど　もう一度説明するわ

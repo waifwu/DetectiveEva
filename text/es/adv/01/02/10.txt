@@ -144,7 +144,7 @@ es: Ahora no tengo tiempo para hablar. Prueba en otra parte, Shinji.
 
 @5471 リツコ
 ja: どう、シンジ君、まだ調べることはある？
-es: ¿Qué dices, Shinji? ¿Te queda algo por examinar?
+es: ¿Cómo vas, Shinji? ¿Te queda algo por examinar?
 
 @5648 シンジ
 ja: はい、もう少し調べさせてください
@@ -208,7 +208,7 @@ es: (...Nadie contesta.)
 
 @7017 ケンスケ
 ja: くそおおおぉぉぉ！　まさかパットだったなんて……僕の純真な心はズタズタだ！
-es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi puro corazón quedó hecho pedazos!
+es: ¡Maldicióoooon! ¡Pensar que era relleno...! ¡Mi inocente corazón quedó hecho pedazos!
 
 @7098 シンジ
 ja: 純真かな……？
@@ -232,7 +232,7 @@ es: (...Mejor lo dejo solo.)
 
 @7476 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @7621 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -268,7 +268,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @8451 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @8551 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -316,7 +316,7 @@ es: (Por lo pronto, no parece haber nada raro en el pasillo.)
 
 @9869 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @10039 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -356,11 +356,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @10874 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @10985 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @11085 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -384,7 +384,7 @@ es: Examinar
 
 @11689 ネルフ隊員
 ja: ……こんなもの見せられても困るんですがね
-es: ...Que me enseñe esto no me sirve de nada, la verdad.
+es: ...Con que me muestre esto no hago nada, la verdad.
 
 @11781 ネルフ隊員
 ja: ……碇シンジ捜査官。失礼しました。どうぞ
@@ -428,7 +428,7 @@ es: Sí.
 
 @13121 リツコ
 ja: あなたに余計な先入観を持たせないよう、事件に関する私の意見は控えるわ。ただし、質問には適宜答えるから、遠慮なく聞いてちょうだい
-es: Para no crearte prejuicios, me guardaré mi opinión sobre el caso. Pero responderé a lo que haga falta, así que pregunta con confianza.
+es: Para no predisponerte, me guardaré mi opinión sobre el caso. Pero responderé a lo que haga falta, así que pregunta con confianza.
 
 @13231 シンジ
 ja: はい
@@ -528,7 +528,7 @@ es: (Así que coinciden... con las huellas de Ayanami.)
 
 @17743 リツコ
 ja: どう、シンジ君、まだ調べることはある？
-es: ¿Qué dices, Shinji? ¿Te queda algo por examinar?
+es: ¿Cómo vas, Shinji? ¿Te queda algo por examinar?
 
 @17891 シンジ
 ja: はい、もう少し調べさせてください

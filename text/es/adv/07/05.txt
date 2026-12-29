@@ -12,7 +12,7 @@ es: ¿A qué te refieres?
 
 @808 シンジ
 ja: いや、まだ少しひっかかることがあって……たとえば、最初の事件の時、伍号機はなぜ途中で殺人をやめたのか……とか
-es: Es que todavía hay cosas que no me cuadran... Por ejemplo, ¿por qué la Unidad 05 dejó de matar a la mitad en el primer incidente...?
+es: Es que todavía hay cosas que no me cuadran... Por ejemplo, ¿por qué la Unidad 05 dejó la matanza a medias en el primer incidente...?
 
 @974 アスカ
 ja: あいたたた……

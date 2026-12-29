@@ -28,7 +28,7 @@ es: ¡Ah!
 
 @1551 トウジ
 ja: なんや、綾波に何か用か？
-es: ¿Qué pasa? ¿Quieres algo con Ayanami?
+es: ¿Qué pasa? ¿Necesitas algo de Ayanami?
 
 @1613 シンジ
 ja: アヤナミ？
@@ -36,7 +36,7 @@ es: ¿Ayanami?
 
 @1654 トウジ
 ja: そうや。綾波レイは、ワシのクラスメイトや。あいつがどうしたんじゃ？
-es: Claro. Rei Ayanami, una compañera de mi clase. ¿Qué pasa con ella?
+es: Claro. Rei Ayanami, una compañera de clase. ¿Qué pasa con ella?
 
 @1752 シンジ
 ja: 説明してるヒマはないんだ。ごめん！

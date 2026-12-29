@@ -24,7 +24,7 @@ es: La Unidad 03 está sujeta a la cruz, y Toji también estaba encerrado. ¿Có
 
 @703 カヲル
 ja: そこが死徒の死徒たるゆえんさ。死徒ならば、どんな非常識なことでも平気でやってのける
-es: Justamente por eso un Ángel es un Ángel. Hacen como si nada las cosas más disparatadas.
+es: Justamente por eso son Ángeles. Hacen como si nada las cosas más disparatadas.
 
 @796 シンジ
 ja: でも、今回の事件に限って言えば、参号機が犯人だって言うのは無理がありすぎるよ。それよりも、もっと怪しいヤツがいる
@@ -56,7 +56,7 @@ es: No sé... Es una corazonada.
 
 @1695 カヲル
 ja: シンジ君。すまないが、それだけでは根拠にも何もならないよ
-es: Shinji, lo siento, pero con eso solo no se fundamenta nada.
+es: Shinji, lo siento, pero eso no basta como fundamento.
 
 @1792 シンジ
 ja: （……その場しのぎの答じゃダメだ。根拠のある証拠を突き出さないと）
@@ -100,7 +100,7 @@ es: Eh... ¿No tiene pinta de Ángel?
 
 @3047 カヲル
 ja: シンジ君。それだけでは根拠が非常に薄弱だと言わざるを得ないね
-es: Shinji, me veo obligado a decirte que con eso solo tu fundamento es muy débil.
+es: Shinji, me veo obligado a decirte que, con solo eso, tu fundamento es muy débil.
 
 @3118 シンジ
 ja: （……その場しのぎの答じゃダメだ。根拠のある証拠を突き出さないと）

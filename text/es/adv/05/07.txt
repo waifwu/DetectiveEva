@@ -20,7 +20,7 @@ es: Tuve algunas pesadillas, pero estoy bien. Oye... si puedo ayudar en algo con
 
 @616 シンジ
 ja: うん。もしかしたら話を聞きに行くかもしれない。そのときはよろしく
-es: Sí. Quizá vaya a hacerte algunas preguntas. Si es así, cuento contigo.
+es: Sí. Quizá pase a hacerte algunas preguntas. Si es así, cuento contigo.
 
 @679 ヒカリ
 ja: ええ。私にできることは、それくらいだから……
@@ -32,7 +32,7 @@ es: ...
 
 @1078 シンジ
 ja: （事件の真っ最中でも、しっかり授業は受けさせられるんだもんなぁ……気になって集中なんかできなかったよ）
-es: (Ni en pleno caso me libro de las clases... Estaba tan pendiente de eso que no pude concentrarme.)
+es: (Ni en plena investigación me libro de las clases... Pensaba tanto en el caso que no pude concentrarme.)
 
 @1222 シンジ
 ja: ……よし、行こう
@@ -64,7 +64,7 @@ es: ¿Eso?
 
 @1709 トウジ
 ja: せやから、ほら、アレや
-es: Pues eso, lo que tú sabes, ¡eso!
+es: Pues eso, lo que ya sabes, ¡eso!
 
 @1752 シンジ
 ja: どれ？

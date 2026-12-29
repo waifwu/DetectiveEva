@@ -20,7 +20,7 @@ es: Ayanami...
 
 @1558 ヒカリ
 ja: ところであなた、誰？
-es: Por cierto, ¿tú quién eres?
+es: Y tú... ¿quién eres?
 
 @1621 シンジ
 ja: あっ……ボクは、碇シンジ……

@@ -16,7 +16,7 @@ es: Seguro que algo como "patético"... con esa voz tan fría.
 
 @1788 カエデ
 ja: うううう、そんな感じかも～！
-es: ¡Ay, sí, sería tal cual!
+es: ¡Ay, sí, tal cual!
 
 @1884 冬月
 ja: うぉっほん！　そこ！　何を話しているのかね？
@@ -72,7 +72,7 @@ es: Un poco, sí.
 
 @3126 加持
 ja: ま、立て直しの時間が得られただけでも、もうけもんじゃないか
-es: Bueno, ya es ganancia tener tiempo para reorganizarnos.
+es: Bueno, ya es algo haber ganado tiempo para reorganizarnos.
 
 @3207 冬月
 ja: そうも言ってはおれん。囚われた人たちの生命反応が、時間を追うごとに弱まっているとのことだ
@@ -176,4 +176,4 @@ es: ¿Q-que lo busque? Pero...
 
 @5180 カヲル
 ja: シンジ君。今回もキミの力を見せて欲しいな。僕のためにも……
-es: Shinji, muéstranos tu talento también esta vez. Hazlo por mí...
+es: Shinji, muéstranos otra vez tu talento. Hazlo también por mí...

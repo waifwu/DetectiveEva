@@ -76,7 +76,7 @@ es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay qu
 
 @1971 シンジ
 ja: （今調べるべきは新たに出てしまった被害者だ）
-es: (Lo que debo investigar ahora es a la nueva víctima.)
+es: (A quien debo investigar ahora es a la nueva víctima.)
 
 @2082 シンジ
 ja: （もう調べるようなものはないよ。現場検証も済んだし……）

@@ -72,7 +72,7 @@ es: E-ese es...
 
 @5101 [subtitle]
 ja: エヴァンゲリオン・プロダクトタイプっ！？
-es: ¡¿El Evangelion tipo producción?!
+es: ¡¿El modelo de producción del Evangelion?!
 
 @6162 [subtitle]
 ja: …………

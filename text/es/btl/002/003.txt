@@ -28,7 +28,7 @@ es: están sincronizados, pero...
 
 @538 [radio]
 ja: 一言で言うと数字が高いと強くなるってこと
-es: en pocas palabras: número más alto, más fuerza.
+es: en pocas palabras: a mayor número, más fuerza.
 
 @578 [radio]
 ja: わかった？
@@ -40,7 +40,7 @@ es: También puedes defenderte con ○,
 
 @687 [radio]
 ja: 危なくなったら必ず防御するのよ！
-es: ¡así que, si hay peligro, defiéndete sin falta!
+es: ¡así que, si hay peligro, defiéndete siempre!
 
 @749 [radio]
 ja: □ボタンでパンチ　×ボタンでキック　○ボタンで防御/防御中に左スティックで入力方向に回避を行います

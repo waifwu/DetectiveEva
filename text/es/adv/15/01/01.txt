@@ -92,11 +92,11 @@ es: Estoy bien. No hay problema.
 
 @1756 青葉
 ja: 無理するなよ
-es: No te esfuerces demasiado.
+es: No te exijas demasiado.
 
 @1781 シンジ
 ja: 無理なんてしてませんよ。ただ、普通に仕事をしているだけです
-es: No me estoy esforzando. Solo hago mi trabajo, como siempre.
+es: No me estoy exigiendo de más. Solo hago mi trabajo, como siempre.
 
 @1852 青葉
 ja: 普通にって……お前、この事件は……
@@ -140,7 +140,7 @@ es: ¡Subcomandante!
 
 @2549 冬月
 ja: 任務以外で話すのは始めてだったか、碇シンジ君？
-es: ¿Es la primera vez que hablamos de algo que no sea el trabajo, Shinji Ikari?
+es: Es la primera vez que hablamos de algo que no sea trabajo, ¿no, Shinji Ikari?
 
 @2617 シンジ
 ja: そうかもしれません
@@ -152,7 +152,7 @@ es: Los genios se hacen enemigos. Ikari era el vivo ejemplo de eso.
 
 @2713 冬月
 ja: それだけに組織の内、もちろん外にも敵は多かった
-es: Por eso tenía muchos enemigos, dentro de la organización y, desde luego, también fuera.
+es: Por eso tenía muchos enemigos, dentro de la organización y, por supuesto, también fuera.
 
 @2780 冬月
 ja: 今までこうならなかったのが不思議なくらいだ

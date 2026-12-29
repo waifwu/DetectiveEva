@@ -28,7 +28,7 @@ es: ...
 
 @1114 シンジ
 ja: ……ダメだ。遺品は１度ゼーレにも調べられてるし、こんな分かりやすいところに、大事なものを隠すハズがない
-es: ...No sirve. SEELE ya las revisó una vez, y no iba a esconder algo importante en un lugar tan obvio.
+es: ...No sirve. SEELE ya las revisó una vez, y Kaji no iba a esconder algo importante en un lugar tan obvio.
 
 @1247 アスカ
 ja: でも、加持さんはソレをミサトに渡したかったんでしょ？　どうやって伝えるつもりだったのかしら？
@@ -100,7 +100,7 @@ es: ¿Quéee?
 
 @2815 シンジ
 ja: メッセージの最後、加持さんっぽいから聞き流しちゃったけど……
-es: El final del mensaje... Lo pasamos por alto porque era muy propio de Kaji, pero...
+es: El final del mensaje... Lo pasamos por alto porque era muy típico de Kaji, pero...
 
 @2897 加持の声５
 ja: それから、ペンペンによろしく。じゃっ！

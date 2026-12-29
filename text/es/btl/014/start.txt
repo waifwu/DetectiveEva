@@ -1,6 +1,6 @@
 @2060 [help]
 ja: ペンペンが油断してゆっくりと歩いて/いるときに、そっと背後から近づいて/歩きながらＬ２ボタン・Ｒ２ボタンで/ペンペンに飛びかかってつかまえろ！
-es: Cuando Penpen se descuide y camine/despacio, acércate por detrás sin ruido./¡Mientras caminas, presiona L2 o R2/para saltarle encima y atraparlo!
+es: Cuando Penpen se descuide y camine/despacio, acércate por detrás en silencio./¡Mientras caminas, presiona L2 o R2/para saltarle encima y atraparlo!
 
 @2399 [radio]
 ja: 警戒してるな

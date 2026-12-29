@@ -4,7 +4,7 @@ es: ¿Y bien, Shinji?
 
 @246 シンジ
 ja: ……アスカと綾波さんの情報で、この事件の裏に、何かの力が働いてることはわかった……でも、まだ情報が足りない……
-es: ...Con lo que averiguaron Asuka y Ayanami, sé que detrás de este caso hay una fuerza en juego... Pero todavía me falta información...
+es: ...Con lo que averiguaron Asuka y Ayanami, sé que detrás de este caso se mueve alguna fuerza... Pero todavía me falta información...
 
 @348 アスカ
 ja: あ～ん、何か思い出せそうで出てこないわ……！
@@ -136,4 +136,4 @@ es: ...¿Y no hay imágenes de la cámara de seguridad?
 
 @4383 レイ
 ja: 司令の部屋は、重要機密ばかりだから、監視カメラはないって……
-es: En la habitación del comandante no hay cámaras, porque está llena de secretos importantes.
+es: Dicen que en el despacho del comandante no hay cámaras de seguridad, porque está lleno de información confidencial.

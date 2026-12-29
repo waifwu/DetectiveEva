@@ -4,4 +4,4 @@ es: ¡Agarra con L2 o R2 todo lo sospechoso/y encuentra el Martillo de Positrone
 
 @2720 [radio]
 ja: とにかくいろいろなものを掴んで確かめてみよう
-es: Agarraré todo lo que pueda para comprobarlo.
+es: Voy a agarrar todo lo que pueda y revisarlo.

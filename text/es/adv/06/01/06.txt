@@ -8,7 +8,7 @@ es: ¿Cómo que una idiotez?
 
 @320 アスカ
 ja: 私たちは対死徒の特別捜査官なのよ！　大きなお友だちを探すなんて、やってらんないわ！
-es: ¡Somos Investigadores Especiales Anti-Ángel! ¡No estoy para andar buscando niños grandes!
+es: ¡Somos Investigadores Especiales Anti-Ángel! ¡No estamos para andar buscando niños grandes!
 
 @419 レイ
 ja: でも、任務だから
@@ -36,7 +36,7 @@ es: ¿Qué pasa?
 
 @862 シンジ
 ja: 小さな子供が１人で逃げたならともかく、委員長たちが集団で、しかも誰にも見つからずに、ボウリング場から逃げられるかなぁ……？
-es: Si fuera un niño pequeño que se escapa solo, todavía. Pero la delegada y los otros, en grupo y sin que nadie los viera... ¿podrían salir de la bolera?
+es: Un niño pequeño que se escapa solo, todavía se entiende. Pero la delegada y los otros, en grupo y sin que nadie los viera... ¿podrían salir de la bolera?
 
 @958 レイ
 ja: 無理ね
@@ -256,7 +256,7 @@ es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
 
 @6688 レイ
 ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
-es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+es: No es para tanto. Aunque yo no lo hubiera notado, tarde o temprano alguien lo habría hecho...
 
 @6767 アスカ
 ja: 言ってくれるじゃない……
@@ -276,7 +276,7 @@ es: Tampoco tienen motivo para evitarnos.
 
 @7086 アスカ
 ja: 面倒かけてくれるわ、まったく！
-es: ¡Cuántas molestias causan, caramba!
+es: ¡Caray, no hacen más que dar problemas!
 
 @7185 アスカ
 ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！

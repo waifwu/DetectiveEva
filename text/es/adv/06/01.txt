@@ -8,7 +8,7 @@ es: ¡Uf, qué ganas de ver a la preciosura que nos mandan!
 
 @728 ケンスケ
 ja: パイロットより、弐号機だよ弐号機。プロトタイプの零号機や初号機とは違って、正式番号の付いた初めてのエヴァ……ああ、早く見たい！
-es: ¡Más que la piloto, importa la Unidad 02! No es un prototipo como la Unidad 00 y la Unidad 01: es el primer Eva con número de serie oficial... ¡Ay, ya quiero verla!
+es: ¡Más que la piloto, lo importante es la Unidad 02! No es un prototipo como la Unidad 00 y la Unidad 01: es el primer Eva con número de serie oficial... ¡Ay, ya quiero verla!
 
 @871 シンジ
 ja: どんな子なんだろ。なんだか、緊張するね、綾波さん
@@ -116,7 +116,7 @@ es: ¿Desde el cielo?
 
 @6666 加持
 ja: 遅れて申し訳ありません。出掛けに、死徒と一戦交えたもので。やはり、コレのせいですか？
-es: Lamento el retraso. Al salir tuvimos un encuentro con un Ángel. ¿Será por culpa de esto?
+es: Lamento el retraso. Al salir nos enfrentamos a un Ángel. ¿Será por culpa de esto?
 
 @6787 加持
 ja: すでにここまで復元されています、硬化ベークライトで固めてありますが、生きてます。間違いなく

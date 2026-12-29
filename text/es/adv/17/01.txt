@@ -184,7 +184,7 @@ es: ¡¿Una figura humana?!
 
 @4786 マヤ
 ja: 間もなく出ます。正面モニター！
-es: Aparecerá enseguida. ¡Monitor principal!
+es: ¡Enseguida aparecerá en el monitor principal!
 
 @5453 シンジ
 ja: どうして、カヲル君がセントラルドグマに！？

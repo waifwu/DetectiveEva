@@ -24,7 +24,7 @@ es: Misato, ¿el Ángel se ha movido desde entonces?
 
 @1678 ミサト
 ja: 反応が弱くてトレースが難しいの。だから死徒の捜索より、今は生存者を探す方を優先して
-es: La señal es débil y cuesta rastrearlo. Así que, por ahora, buscar supervivientes va antes que buscar al Ángel.
+es: La señal es débil y cuesta rastrearlo. Así que, por ahora, es más importante buscar sobrevivientes que buscar al Ángel.
 
 @1735 シンジ
 ja: わかりました
@@ -60,7 +60,7 @@ es: Pero ¿no estaba gravemente herida?
 
 @2606 シンジ
 ja: 僕も自分で確かめたわけじゃないから断言は出来ないけど、ミサトさんからの情報だから、たぶん
-es: No lo comprobé yo mismo, así que no puedo asegurarlo, pero la información viene de Misato, así que quizá...
+es: No lo comprobé yo mismo, así que no puedo asegurarlo, pero la información viene de Misato. Probablemente sea así...
 
 @2695 サツキ
 ja: 事実なのね？
@@ -68,7 +68,7 @@ es: ¿Es cierto, entonces?
 
 @2720 シンジ
 ja: はい、たぶん……いや、間違いなく
-es: Sí, quizá... No, sin duda.
+es: Sí, probablemente... No, sin duda.
 
 @2754 一同
 ja: ………………
@@ -204,7 +204,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @5937 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @6036 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -240,7 +240,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @6847 シンジ
 ja: （特に何もない。今はリツコさんがいる現場に急ごう）
-es: (No hay nada en especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
+es: (Aquí no hay nada especial. Ahora debo ir rápido a la escena, donde está Ritsuko.)
 
 @6918 シンジ
 ja: （サツキさんとカエデさん……それに護衛の隊員が何名かいる。これなら２人が危険な目にあうことはないな……）
@@ -288,11 +288,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @8096 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @8224 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @8323 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）

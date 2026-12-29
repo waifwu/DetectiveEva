@@ -4,7 +4,7 @@ es: Es muy desconfiado...
 
 @99 [radio]
 ja: 油断してるときに背後からそっと近づいて
-es: Cuando se descuide, me acercaré sin ruido por detrás
+es: Cuando se descuide, me acercaré por detrás sin hacer ruido
 
 @138 [radio]
 ja: 飛びかかってみよう

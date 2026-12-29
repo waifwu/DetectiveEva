@@ -8,7 +8,7 @@ es: (No hay nadie...)
 
 @791 シンジ
 ja: （何か知っていそうな人はいないみたいだ……）
-es: (Parece que aquí no hay nadie que sepa algo...)
+es: (Parece que aquí no hay nadie que sepa nada...)
 
 @888 シンジ
 ja: （話しかけられそうな人は……いないな）

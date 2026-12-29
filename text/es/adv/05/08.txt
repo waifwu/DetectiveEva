@@ -24,7 +24,7 @@ es: Voy a ver a la delegada. Tú avisa al cuartel general.
 
 @614 シンジ
 ja: あ、ああ……
-es: S-Sí...
+es: S-sí...
 
 @758 ミサト
 ja: シンジ君、死徒の反応が消えたわ。そっちは？
@@ -52,7 +52,7 @@ es: Misato, la delegada...
 
 @1290 ミサト
 ja: ずいぶん錯乱してたけど、やっと落ち着いたわ。……ムリもないわね、２度目の殺人現場だもの。ひどいようなら鎮静剤を使おうと思ってたんだけど……しっかりした子ね
-es: Estaba muy alterada, pero por fin se calmó. ...No es para menos: es la segunda escena de un asesinato que ve. Si seguía mal, pensaba darle un sedante, pero... es una chica fuerte.
+es: Estaba muy alterada, pero por fin se calmó. ...No es para menos: es la segunda vez que ve la escena de un asesinato. Si seguía mal, pensaba darle un sedante, pero... es una chica fuerte.
 
 @1399 シンジ
 ja: …………

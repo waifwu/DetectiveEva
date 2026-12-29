@@ -4,7 +4,7 @@ es: (Qué silencio... No hay nadie.)
 
 @574 ミサト
 ja: シンジ君。死徒の捜索より、今は生存者を探す方が優先よ
-es: Shinji, ahora buscar supervivientes va antes que buscar al Ángel.
+es: Shinji, ahora es más importante buscar sobrevivientes que buscar al Ángel.
 
 @617 シンジ
 ja: わかりました
@@ -24,7 +24,7 @@ es: (...Nadie contesta.)
 
 @908 シンジ
 ja: （静かだ……人の気配もない）
-es: (Qué silencio... No se siente ni un alma.)
+es: (Qué silencio... No hay ni un alma.)
 
 @1048 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -80,7 +80,7 @@ es: (Ya hablé con casi todos. Ahora solo falta comprobar esos testimonios.)
 
 @2305 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @2405 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -116,7 +116,7 @@ es: (Morirá más gente... ¡No, no voy a dejar que muera nadie!)
 
 @3188 シンジ
 ja: （特に何もない。今はアオイさんを見つけた現場に行こう）
-es: (No hay nada en especial. Ahora iré al lugar donde encontré a Aoi.)
+es: (Aquí no hay nada especial. Ahora iré al lugar donde encontré a Aoi.)
 
 @3285 シンジ
 ja: （綾波さんか死徒の手がかりになりそうなものは見当たらない……誰かから話を聞いた方が効率的かもしれない）
@@ -124,7 +124,7 @@ es: (No veo nada que sirva de pista sobre Ayanami o el Ángel... Quizá sea más
 
 @3406 シンジ
 ja: （そういえば、アオイさん……大丈夫かな……？　保健室で休んでいるみたいだけど）
-es: (Por cierto, Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
+es: (Y Aoi... ¿estará bien...? Creo que está descansando en la enfermería.)
 
 @3571 シンジ
 ja: （工具は職員室みたいだ。アオイさんの様子が気になる……急いで取ってこないと！！）
@@ -164,11 +164,11 @@ es: (¿Dónde guardarán las grabaciones? No creo que sea en la sala audiovisual
 
 @4452 シンジ
 ja: （やっぱり、あそこになるのかな？）
-es: (¿Será en ese lugar, después de todo?)
+es: (¿Será donde estoy pensando?)
 
 @4563 シンジ
 ja: （さて、どうしよう……話は一通りの人には聞いたし、調べるべき場所があるわけじゃない………………………………………………）
-es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco hay un lugar que deba examinar...)
+es: (Bueno, ¿y ahora qué...? Ya hablé con casi todo el mundo, y tampoco queda ningún lugar por examinar...)
 
 @4663 シンジ
 ja: （あ、そうだ。アオイさんにはまだ会ってなかった。理科室に行ってみよう）
@@ -212,11 +212,11 @@ es: Y ahí estaba el Ángel...
 
 @5655 カエデ
 ja: 死徒っていうか……綾波レイが立ってたんです。すでに、ナツコちゃんは床に倒れてて、アオイが襲われそうになってました。だから、私とサツキは綾波レイに体当たりを……その後のことは覚えていません……
-es: Más que el Ángel... la que estaba ahí de pie era Rei Ayanami. Natsuko ya estaba tirada en el suelo y Aoi estaba a punto de ser atacada. Por eso Satsuki y yo embestimos a Rei Ayanami... No recuerdo nada de lo que pasó después...
+es: Más que el Ángel... la que estaba ahí de pie era Rei Ayanami. Natsuko ya estaba tirada en el suelo y Rei estaba a punto de atacar a Aoi. Por eso Satsuki y yo la embestimos... No recuerdo nada de lo que pasó después...
 
 @5782 シンジ
 ja: 犯人はおそらく、綾波さんのクローンになった死徒です。どんなささいなことでもいいです。気になったことはありませんでしたか？
-es: El culpable es probablemente el Ángel, convertido en un clon de Ayanami. ¿Notó algo que le llamara la atención? Cualquier detalle sirve, por pequeño que sea.
+es: Lo más probable es que el culpable sea el Ángel, convertido en un clon de Ayanami. ¿Notó algo que le llamara la atención? Cualquier detalle sirve, por pequeño que sea.
 
 @5874 カエデ
 ja: ……どうだったかしら？　ただ、とても元気そうだったって言うか……健康そうな感じがしたわね

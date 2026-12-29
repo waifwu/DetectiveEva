@@ -16,11 +16,11 @@ es: ...¿Por qué? ¡¿Por qué pasó esto?!
 
 @1459 リツコ
 ja: 基地の復旧作業で０時３０分から４０分の間、ケイジが無人になったわ。その隙を突かれたのよ
-es: Por las reparaciones de la base, la Jaula se quedó vacía entre las 0:30 y las 0:40. Aprovecharon ese descuido.
+es: Por las reparaciones de la base, la Jaula se quedó sin nadie entre las 0:30 y las 0:40. Aprovecharon ese descuido.
 
 @1558 アスカ
 ja: ケイジが無人って……なんでそんなことに
-es: ¿Que la Jaula se quedó vacía...? ¿Cómo pudo pasar algo así?
+es: ¿Que la Jaula se quedó sin nadie...? ¿Cómo pudo pasar algo así?
 
 @1609 リツコ
 ja: ネルフだって、人手が無尽蔵にあるわけじゃないわ。死徒の電磁波攻撃に加えて、昨夜の台風でも基地施設に大きな被害が出ていたのよ

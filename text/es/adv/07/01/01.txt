@@ -1,6 +1,6 @@
 @621 アスカ
 ja: すごい惨状ね……何も言う気になれないわ
-es: Qué desastre... No me sale ni una palabra.
+es: Qué desastre... Me quedé sin palabras.
 
 @749 レイ
 ja: ダメ……分からないことが多すぎる
@@ -136,7 +136,7 @@ es: Supongo que sangró de tanto apretar los dientes.
 
 @5528 シンジ
 ja: 右手で、顔を押さえるような体勢になってますけど、そのあたりにケガがあるんでしょうか？
-es: Está como si se sujetara la cara con la mano derecha. ¿Tendrá una herida por ahí?
+es: Está como sujetándose la cara con la mano derecha. ¿Tendrá una herida por ahí?
 
 @5608 リツコ
 ja: 外傷は見られないけど……
@@ -264,7 +264,7 @@ es: Sí. Al menos para alguien que acaba de hacerse piloto.
 
 @9404 リツコ
 ja: 歩くのもままならないんですから
-es: A esas alturas ni siquiera caminar es fácil.
+es: En esa etapa ni siquiera caminar es fácil.
 
 @9489 シンジ
 ja: （血が付いていない剣。おそらく、使われていないんだろう）
@@ -304,11 +304,11 @@ es: ...S-sí.
 
 @10704 シンジ
 ja: （首の切断による出血でショック死。首の断面は刃物などで切断されたものではなく、引きちぎられたという感じだ）
-es: (Murió por el shock de la hemorragia al perder la cabeza. El cuello no fue cortado con un arma blanca: más bien parece arrancado.)
+es: (Murió de shock por la hemorragia al ser decapitada. El corte del cuello no es de un arma blanca: más bien parece que se lo arrancaron.)
 
 @10909 シンジ
 ja: この剣、だいぶ血がついてますね。これでかなり激しく争ったんでしょうね
-es: Esta espada tiene mucha sangre. Debieron de pelear con ella con bastante violencia.
+es: Esta espada tiene mucha sangre. Debieron de usarla en una pelea bastante violenta.
 
 @11014 リツコ
 ja: そうね。おそらく、ついている血の大半は参号機のものだと思うわ
@@ -328,7 +328,7 @@ es: Sigue con los dientes al descubierto. Los apretó hasta romper las placas de
 
 @12045 リツコ
 ja: 死徒に襲われた傷の痛みかと思ったんだけど……様子が違うわね
-es: Creía que era el dolor de las heridas que le hizo el Ángel, pero... no parece eso.
+es: Creía que era el dolor de las heridas que le hizo el Ángel, pero... parece que no.
 
 @12110 シンジ
 ja: うーん……
@@ -360,7 +360,7 @@ es: Sí.
 
 @12747 リツコ
 ja: そうね……痛みに耐える時や何かを我慢する時ね
-es: A ver... Cuando se soporta un dolor o cuando uno se aguanta algo.
+es: A ver... Cuando uno soporta un dolor o se aguanta algo.
 
 @12813 シンジ
 ja: 耐える、我慢……ですか。似通った動作ですよね？
@@ -628,7 +628,7 @@ es: ¿Qué te pasa?
 
 @21395 シンジ
 ja: よく見ると、右頬が腫れてるような気がするんですが
-es: Fijándose bien, creo que tiene hinchada la mejilla derecha.
+es: Mirándola bien, creo que tiene hinchada la mejilla derecha.
 
 @21457 リツコ
 ja: 言われてみれば、そんな風にも見えるわね

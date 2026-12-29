@@ -80,7 +80,7 @@ es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
 
 @2600 シンジ
 ja: たぶん、この出現でも誰かを狙って現れたんだ！
-es: ¡Seguro que ahora también apareció porque viene por alguien!
+es: ¡Seguramente esta vez también apareció para atacar a alguien!
 
 @2663 レイ
 ja: もしそうなら……
@@ -208,7 +208,7 @@ es: (La delegada estará... en la cama del fondo. Por ahora es mejor dejarla tra
 
 @5098 シンジ
 ja: （今調べるべきは新たに出てしまった被害者だ）
-es: (Lo que debo investigar ahora es a la nueva víctima.)
+es: (A quien debo investigar ahora es a la nueva víctima.)
 
 @5214 シンジ
 ja: （委員長は薬の効果でぐっすり眠っている）
@@ -360,7 +360,7 @@ es: ...
 
 @8377 ミサト
 ja: シンジ君、捜査に余計な先入観は不要よ
-es: Shinji, en una investigación sobran las ideas preconcebidas.
+es: Shinji, en una investigación sobran los prejuicios.
 
 @8445 ヒカリ
 ja: あたしに優しくしてくれたから？　あたしが悪いの？　あたしが……
@@ -376,7 +376,7 @@ es: De verdad eres bondadoso.
 
 @8642 トウジ
 ja: 頼むで、転校生
-es: Te lo encargo, nuevo.
+es: Cuento contigo, nuevo.
 
 @8749 シンジ
 ja: （逃げちゃダメだ……逃げちゃダメだ、逃げちゃダメだっ！）
@@ -404,7 +404,7 @@ es: ¡Es que ahora mismo la más sospechosa es ella! Además, por más que inves
 
 @9403 レイ
 ja: 碇君……それでいいの？
-es: Ikari... ¿Te parece bien así?
+es: Ikari... ¿De verdad te parece bien?
 
 @9462 シンジ
 ja: ……委員長を信じたいとは思うよ。だけど、それでもし第４の犠牲者が出てしまったら、ボクは……
@@ -456,7 +456,7 @@ es: No quiero mirar a nadie a la cara... No puedo.
 
 @10511 シンジ
 ja: 最初からわかってたんだ。ボクには、エヴァに乗る資格はない。ボクは……やさしくなんかないって
-es: Lo supe desde el principio. No tengo derecho a pilotear el Eva. Y yo... no tengo nada de bondadoso.
+es: Lo sabía desde el principio. No tengo derecho a pilotear el Eva. Y yo... no tengo nada de bondadoso.
 
 @10588 シンジ
 ja: ボクは、捜査官を辞めることにした。ミサトさんも、リツコさんも、綾波さんも、……父さんも、何も言わなかった
@@ -492,7 +492,7 @@ es: ¡Tú déjamelo a mí!
 
 @11322 カヲル
 ja: ミサトさん。こんなことは言いたくないですが、あまり強情だと、こちらも手段を選べなくなりますよ
-es: Misato. No me gusta decir esto, pero si se pone tan terca, nosotros tampoco podremos ser delicados con los medios.
+es: Misato. No me gusta decir esto, pero si se pone tan terca, nosotros tampoco podremos andarnos con contemplaciones.
 
 @11415 ミサト
 ja: 脅しのつもりかしら。結構ね。でも……たった今、重大なことを思い出したところなの
@@ -560,11 +560,11 @@ es: ...Misato, ya basta, por favor. A mí tampoco me sobra el tiempo.
 
 @12714 ミサト
 ja: ごあいさつね。だけど……この傷を受けたあたしが、公務執行妨害で彼女を現行犯逮捕していたと知っても、そんな余裕面していられるかしら
-es: Qué amable. Pero... yo, que recibí esta herida, ya la había arrestado en flagrancia por resistencia a la autoridad. ¿Sigues con esa cara tan tranquila?
+es: Qué amable. Pero... resulta que, cuando me hizo esta herida, la arresté en flagrancia por resistencia a la autoridad. ¿Sigues con esa cara tan tranquila?
 
 @12810 シンジ
 ja: 逮捕！？
-es: ¡¿Arrestado?!
+es: ¡¿La arrestó?!
 
 @12865 カヲル
 ja: おやおや。その場逃れの言い訳にしても、これは苦しすぎますね
@@ -612,7 +612,7 @@ es: Ya lo oíste. ¿En-ten-di-do, inspector Kaworu Nagisa?
 
 @13661 シンジ
 ja: まさか……本当に……？
-es: No puede ser... ¿Es de verdad...?
+es: No puede ser... ¿En serio...?
 
 @13744 カヲル
 ja: ……そんな逮捕が、本当に認められると思いますか？
@@ -632,11 +632,11 @@ es: Es un acto legítimo, conforme a la ley. Por tanto, Hikari Horaki queda bajo
 
 @14049 シンジ
 ja: ミサトさん……かっこいい
-es: Misato... Qué genial es.
+es: Misato... Qué genial...
 
 @14179 カヲル
 ja: ふふ……なるほど、そう来ますか。レベルは低いが、確かに合法で、この場合最も有効なやり方だ
-es: Je, je... Ya veo, así que por ahí va. Es de bajo nivel, pero sin duda es legal y, en este caso, lo más eficaz.
+es: Je, je... Ya veo, así que por ahí va. Es un recurso burdo, pero sin duda es legal y, en este caso, el más eficaz.
 
 @14276 ミサト
 ja: ひとこと余計よ
@@ -688,7 +688,7 @@ es: Es pronto para alegrarse. Si en 12 horas no demostramos que es inocente, no 
 
 @15276 ミサト
 ja: レイの言う通りよ。いくら私でも、次にアイツらが来たときは、おとなしく引き渡すしかないわ
-es: Rei tiene razón. La próxima vez que vengan esos, ni siquiera yo podré hacer más que entregarla sin protestar.
+es: Rei tiene razón. La próxima vez que vengan esos, hasta yo tendré que entregarla sin protestar.
 
 @15368 シンジ
 ja: はい……

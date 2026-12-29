@@ -160,7 +160,7 @@ es: Perdón, tengo prisa. Será mejor que te vayas a casa. Puede que haya un Án
 
 @3904 トウジ
 ja: お、おいっ、コラ！
-es: ¡O-Oye, tú! ¡Espera!
+es: ¡O-oye, tú! ¡Espera!
 
 @4210 シンジ
 ja: すいません、遅れました
@@ -192,7 +192,7 @@ es: ¿De verdad? ¿Segura, segura? ¡Si me estás mintiendo, te doy una paliza!
 
 @4788 シンジ
 ja: ちょ、ちょっと……寝てる人の耳元で騒いだりしたら……
-es: O-Oye... No grites al oído de alguien que está durmiendo...
+es: O-oye... No grites al oído de alguien que está durmiendo...
 
 @4965 トウジ
 ja: やかましわ！　これが落ち着いてられるかっちゅーねんッ！
@@ -200,7 +200,7 @@ es: ¡Cállate! ¡¿Cómo quieres que me calme?!
 
 @5042 シンジ
 ja: わ、わかったから……
-es: E-Está bien, ya entendí...
+es: E-está bien, ya entendí...
 
 @5122 ヒカリ
 ja: ん……

@@ -68,7 +68,7 @@ es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
 
 @1757 レイ
 ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
-es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+es: No es para tanto. Aunque yo no lo hubiera notado, tarde o temprano alguien lo habría hecho...
 
 @1836 アスカ
 ja: 言ってくれるじゃない……
@@ -88,7 +88,7 @@ es: Tampoco tienen motivo para evitarnos.
 
 @2154 アスカ
 ja: 面倒かけてくれるわ、まったく！
-es: ¡Cuántas molestias causan, caramba!
+es: ¡Caray, no hacen más que dar problemas!
 
 @2253 アスカ
 ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！

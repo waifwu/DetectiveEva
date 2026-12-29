@@ -20,11 +20,11 @@ es: ¡¿Qué?!
 
 @3133 シンジ
 ja: まだ、何も調べてないのに……間に合わないよ
-es: Pero si todavía no he investigado nada... No vamos a llegar a tiempo.
+es: Pero si todavía no he investigado nada... No nos va a alcanzar el tiempo.
 
 @3183 碇
 ja: 間に合わせろ
-es: Llega a tiempo.
+es: Haz que alcance.
 
 @3220 シンジ
 ja: そんなのムリだよ！

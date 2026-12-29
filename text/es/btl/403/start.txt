@@ -92,7 +92,7 @@ es: sigue en la escena junto con su piloto,
 
 @4416 [subtitle]
 ja: 現場にとどめてあるわ
-es: en calidad de testigos clave.
+es: ambos como personas de interés.
 
 @4460 [subtitle]
 ja: 参号機の操縦者？　誰なんですか？

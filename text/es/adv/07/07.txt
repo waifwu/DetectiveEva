@@ -1,6 +1,6 @@
 @566 カヲル
 ja: やれやれ……僕としたことが、ずいぶん回り道をしてしまったな。参号機が死徒であることは、最初からわかっていたはずなのに
-es: Vaya, vaya... Qué rodeo tan grande di, impropio de mí. Y eso que desde el principio sabía que la Unidad 03 era el Ángel.
+es: Vaya, vaya... Qué rodeo tan grande di. No es propio de mí. Y eso que desde el principio sabía que la Unidad 03 era el Ángel.
 
 @671 カヲル
 ja: でも、これで決定だ。参号機は死徒だよ。伍号機の死徒が参号機を殺さず、死んだフリを決め込んでいたのも、それで説明がつく

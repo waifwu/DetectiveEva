@@ -64,7 +64,7 @@ es: ¡O sea que siguen ahí dentro! Primera, ¿tú no te diste cuenta?
 
 @1957 レイ
 ja: 別に大したことじゃない。私が気づかなくても、そのうち誰かが気づいたはず……
-es: No es para tanto. Aunque yo no lo notara, tarde o temprano alguien lo habría notado...
+es: No es para tanto. Aunque yo no lo hubiera notado, tarde o temprano alguien lo habría hecho...
 
 @2036 アスカ
 ja: 言ってくれるじゃない……
@@ -84,7 +84,7 @@ es: Tampoco tienen motivo para evitarnos.
 
 @2354 アスカ
 ja: 面倒かけてくれるわ、まったく！
-es: ¡Cuántas molestias causan, caramba!
+es: ¡Caray, no hacen más que dar problemas!
 
 @2453 アスカ
 ja: ボウリング場に行くわよ。ファーストの読みが正しければ、３人は外に出ていないはずよ！
@@ -252,7 +252,7 @@ es: Disculpa, ¿me prestarías también para el tren de vuelta?
 
 @5682 冬月
 ja: ついでに新聞代ももらえるとありがたい
-es: Y si de paso me das para el periódico, te lo agradecería.
+es: Y si de paso me dieras para el periódico, te lo agradecería.
 
 @5738 シンジ
 ja: は、はい……
@@ -340,7 +340,7 @@ es: ¡Ay, no!
 
 @7000 冬月
 ja: 期待させておいてすまないが、また次の機会ということにしてくれないか？
-es: Perdonen que les diera esperanzas. ¿Lo dejamos para la próxima?
+es: Perdonen por haberles dado esperanzas. ¿Lo dejamos para la próxima?
 
 @7079 レイ
 ja: 残念

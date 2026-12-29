@@ -1,6 +1,6 @@
 @611 カヲル
 ja: やぁ。捜査かい？　ご苦労様
-es: Hola. ¿Investigando? Buen trabajo.
+es: Hola. ¿Investigando? Qué dedicación.
 
 @664 シンジ
 ja: あ、うん……
@@ -56,7 +56,7 @@ es: Este Ángel ha aparecido dos veces. Y las dos veces murió alguien.
 
 @2002 シンジ
 ja: たぶん、この出現でも誰かを狙って現れたんだ！
-es: ¡Seguro que ahora también apareció porque viene por alguien!
+es: ¡Seguramente esta vez también apareció para atacar a alguien!
 
 @2065 レイ
 ja: もしそうなら……
@@ -132,7 +132,7 @@ es: Ya lo sé, pero... puede que muera alguien más. No puedo calmarme, ¡hay qu
 
 @3464 シンジ
 ja: （今調べるべきは新たに出てしまった被害者だ）
-es: (Lo que debo investigar ahora es a la nueva víctima.)
+es: (A quien debo investigar ahora es a la nueva víctima.)
 
 @3575 シンジ
 ja: （もう調べるようなものはないよ。現場検証も済んだし……）
@@ -168,7 +168,7 @@ es: ¡¿Lo encontraron?!
 
 @4449 リツコ
 ja: ええ……死体がね
-es: Sí... Pero un cadáver.
+es: Sí... Un cadáver.
 
 @4504 シンジ
 ja: ！　すぐ行きます！

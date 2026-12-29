@@ -204,7 +204,7 @@ es: Oye, Misato, ¿te das cuenta de lo que estás diciendo?
 
 @5296 ミサト
 ja: わかってるわよ……でも、ここまで来て、真犯人を逃すわけにはいかない。なりふりかまってられないのよ
-es: Sí que me doy cuenta... Pero a estas alturas no puedo dejar escapar al verdadero culpable. No estoy para guardar las formas.
+es: Claro que me doy cuenta... Pero a estas alturas no puedo dejar escapar al verdadero culpable. No estoy para guardar las formas.
 
 @5393 キール
 ja: 分かるように説明したまえ
@@ -256,7 +256,7 @@ es: ¡Agh...!
 
 @6540 リツコ
 ja: ミサト……あなたが私にしたことがどういうことなのか、教えてあげるわよ……
-es: Misato... Te voy a enseñar lo que significa lo que me acabas de hacer...
+es: Misato... Vas a aprender lo que significa hacerme esto...
 
 @6778 リツコ証言１
 ja: 碇司令にはアリバイがあります。証拠もあります
@@ -312,11 +312,11 @@ es: Exijo un testimonio concreto.
 
 @8024 リツコ
 ja: 男って……バカな生き物ね。いいわ。教えてあげる。証拠として、この音声データを提出するわ！
-es: Los hombres... qué criaturas tan tontas. Está bien. Se lo voy a enseñar. ¡Presento como prueba esta grabación!
+es: Los hombres... qué criaturas tan tontas. Está bien. Se lo voy a mostrar. ¡Presento como prueba esta grabación!
 
 @8287 ミサトの声
 ja: で、人類補完計画、どこまで進んでるの？
-es: Y el Proyecto de Complementación Humana, ¿hasta dónde ha llegado?
+es: Y el Proyecto de Complementación Humana, ¿qué tan avanzado está?
 
 @8341 加持の声
 ja: それが知りたくて、オレと逢ってるのか？
@@ -508,7 +508,7 @@ es: Dice que a veces se convierte en una bestia salvaje. ¿Cuándo, por ejemplo?
 
 @11901 リツコ
 ja: ……そうね。主に夜……私と２人きりの時……と言えばわかってもらえるかしら？
-es: ...A ver. Sobre todo de noche... cuando estamos los dos solos... ¿Con eso se me entiende?
+es: ...A ver. Sobre todo de noche... cuando estamos los dos solos... ¿Con eso queda claro?
 
 @11984 シンジ
 ja: それだけではちょっと……
@@ -524,7 +524,7 @@ es: ¡Pero...! ¡¿Por qué?!
 
 @12215 キール
 ja: 教育上不適切な表現が続出する恐れがあるからだ
-es: Porque se corre el riesgo de que abunden las expresiones poco aptas para menores.
+es: Porque se corre el riesgo de que abunden las expresiones no aptas para menores.
 
 @12289 シンジ
 ja: え、えと……それはつまり……

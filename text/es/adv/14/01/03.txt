@@ -96,7 +96,7 @@ es: Sí... El asesino de Kaji... Quien maneja a los Ángeles desde las sombras e
 
 @2358 レイ
 ja: この死徒審判は仕組まれたもの。昨日、碇君が審判の申し立てをした時、渚カヲルが即座に、審判の時間を口にしたのがその証拠
-es: Este Juicio de Ángel está amañado. La prueba es que ayer, cuando Ikari presentó la protesta, Kaworu Nagisa dijo de inmediato la hora del juicio.
+es: Este Juicio de Ángel está amañado. La prueba es que ayer, cuando Ikari solicitó el juicio, Kaworu Nagisa dijo de inmediato la hora.
 
 @2463 アスカ
 ja: ……じゃあ、このマイクロチップはどうすればいいの？
@@ -156,7 +156,7 @@ es: Si Ikari confía en él, yo también. Ahora mismo no se me ocurre otra forma
 
 @3553 アスカ
 ja: ……これまで、あんたに賭けて失敗したことってなかったわよね？　いいわ、私も渚カヲルとの取引に賛成するわ
-es: ...Hasta ahora nunca me fue mal por apostar por ti, ¿verdad? Está bien, yo también estoy a favor del trato con Kaworu Nagisa.
+es: ...Hasta ahora nunca me fue mal apostando por ti, ¿verdad? Está bien, yo también estoy a favor del trato con Kaworu Nagisa.
 
 @3653 シンジ
 ja: ありがとう、アスカ、綾波さん……

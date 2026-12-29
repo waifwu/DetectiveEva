@@ -52,7 +52,7 @@ es: Gracias por la invitación. ¿Puedo esperar buenas noticias?
 
 @1693 シンジ
 ja: ああ。ボクなりに考えて出した結論だよ
-es: Sí. Es la conclusión a la que llegué a mi manera.
+es: Sí. Lo pensé y llegué a mi propia conclusión.
 
 @1743 シンジ
 ja: ボクは……死徒の正体を、この楽譜だと考える！
@@ -80,7 +80,7 @@ es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
 
 @2456 シンジ
 ja: こ、これじゃない……？
-es: ¿N-No es esto...?
+es: ¿N-no es esto...?
 
 @2506 レイ
 ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
@@ -92,7 +92,7 @@ es: Si lo ordenas paso a paso, lo verás.
 
 @2620 シンジ
 ja: う、うん……わかったよ
-es: S-Sí... Está bien.
+es: S-sí... Está bien.
 
 @2749 カヲル
 ja: ……んん、それに何の意味があるのか、僕にはわからないな
@@ -136,7 +136,7 @@ es: ...
 
 @3337 カヲル
 ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
-es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+es: Es una verdadera lástima, Shinji. Creí que iba a escuchar una deducción brillante...
 
 @3419 シンジ
 ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
@@ -144,7 +144,7 @@ es: (Después de eso no encontré ninguna pista para resolver el caso, y se llev
 
 @3484 シンジ
 ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
-es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+es: (Yo me alejé del trabajo en NERV y también de Tokio-3. Ya nunca volveré a tener nada que ver con los casos de los Ángeles...)
 
 @3651 シンジ
 ja: まず、第１の事件の被害者・那智キョウコ先生が弾いていたピアノの譜面台には、委員長が置き忘れた楽譜が残されていた
@@ -152,7 +152,7 @@ es: Primero: en el atril del piano que tocaba la víctima del primer caso, la pr
 
 @3738 カヲル
 ja: 彼女が意図的に忘れた可能性もある。もちろん、被害者を殺害する機会を得るためにね
-es: También puede que la olvidara a propósito. Para tener ocasión de matar a la víctima, claro.
+es: También puede que la dejara ahí a propósito. Para tener ocasión de matar a la víctima, claro.
 
 @3809 シンジ
 ja: そうだね。けど、それは後だ。次はこれ……
@@ -164,7 +164,7 @@ es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
 
 @4282 シンジ
 ja: こ、これじゃない……？
-es: ¿N-No es esto...?
+es: ¿N-no es esto...?
 
 @4332 レイ
 ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
@@ -176,7 +176,7 @@ es: Si lo ordenas paso a paso, lo verás.
 
 @4446 シンジ
 ja: う、うん……わかったよ
-es: S-Sí... Está bien.
+es: S-sí... Está bien.
 
 @4575 カヲル
 ja: ……んん、それに何の意味があるのか、僕にはわからないな
@@ -220,7 +220,7 @@ es: ...
 
 @5163 カヲル
 ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
-es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+es: Es una verdadera lástima, Shinji. Creí que iba a escuchar una deducción brillante...
 
 @5245 シンジ
 ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
@@ -228,7 +228,7 @@ es: (Después de eso no encontré ninguna pista para resolver el caso, y se llev
 
 @5310 シンジ
 ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
-es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+es: (Yo me alejé del trabajo en NERV y también de Tokio-3. Ya nunca volveré a tener nada que ver con los casos de los Ángeles...)
 
 @5479 シンジ
 ja: 第３の事件の被害者・薩摩ミミ先生。彼女は以前から委員長の楽譜に興味を持っていたそうだ
@@ -264,7 +264,7 @@ es: ¡Entonces la delegada, lejos de ser el Ángel, era más bien su blanco!
 
 @6122 レイ
 ja: 確かに、第１の事件と第３の事件については、わずかな時間の差で、委員長が殺されていてもおかしくはない状況ではあったけど……
-es: Es cierto que, en el primer caso y en el tercero, por una mínima diferencia de tiempo la muerta podría haber sido la delegada, pero...
+es: Es cierto que, en el primer caso y en el tercero, con una mínima diferencia de tiempo, la víctima podría haber sido la delegada, pero...
 
 @6229 シンジ
 ja: だろう？　だから……
@@ -300,7 +300,7 @@ es: ¿Ikari?
 
 @6833 シンジ
 ja: なんだろう……今、何か引っかかったような……
-es: ¿Qué será...? Siento que algo de lo que dijimos es importante...
+es: ¿Qué será...? Hay algo ahí que me dejó pensando...
 
 @6902 カヲル
 ja: まだ楽譜が死徒だと言い張るつもりかい？
@@ -376,7 +376,7 @@ es: Gracias por la invitación. ¿Puedo esperar buenas noticias?
 
 @8446 シンジ
 ja: ああ。ボクなりに考えて出した結論だよ
-es: Sí. Es la conclusión a la que llegué a mi manera.
+es: Sí. Lo pensé y llegué a mi propia conclusión.
 
 @8496 シンジ
 ja: ボクは……死徒の正体を、このピアノだと考える！
@@ -404,7 +404,7 @@ es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
 
 @9188 シンジ
 ja: こ、これじゃない……？
-es: ¿N-No es esto...?
+es: ¿N-no es esto...?
 
 @9238 レイ
 ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
@@ -416,7 +416,7 @@ es: Si lo ordenas paso a paso, lo verás.
 
 @9352 シンジ
 ja: う、うん……わかったよ
-es: S-Sí... Está bien.
+es: S-sí... Está bien.
 
 @9481 カヲル
 ja: ……んん、それに何の意味があるのか、ボクにはわからないな
@@ -460,7 +460,7 @@ es: ...
 
 @10070 カヲル
 ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
-es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+es: Es una verdadera lástima, Shinji. Creí que iba a escuchar una deducción brillante...
 
 @10152 シンジ
 ja: （その後、ボクは事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
@@ -468,7 +468,7 @@ es: (Después de eso no encontré ninguna pista para resolver el caso, y se llev
 
 @10218 シンジ
 ja: （ボクはネルフの仕事を避け、第３新東京市からも離れた。もうボクが、死徒の事件に関わることはないだろう……）
-es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+es: (Yo me alejé del trabajo en NERV y también de Tokio-3. Ya nunca volveré a tener nada que ver con los casos de los Ángeles...)
 
 @10386 シンジ
 ja: まず、第１の事件の被害者・那智キョウコ先生は、趣味でピアノを弾いていた。たまに放課後、この音楽室のピアノを借りていたそうだ
@@ -488,7 +488,7 @@ es: Shinji, ¿y eso qué tiene que ver? Como broma, no tiene gracia.
 
 @11009 シンジ
 ja: こ、これじゃない……？
-es: ¿N-No es esto...?
+es: ¿N-no es esto...?
 
 @11059 レイ
 ja: 落ち着いて、碇君。ピアノがどの事件で発見されたか、よく思い出してみて
@@ -500,7 +500,7 @@ es: Si lo ordenas paso a paso, lo verás.
 
 @11173 シンジ
 ja: う、うん……わかったよ
-es: S-Sí... Está bien.
+es: S-sí... Está bien.
 
 @11302 カヲル
 ja: ……んん、それに何の意味があるのか、僕にはわからないな
@@ -544,7 +544,7 @@ es: ...
 
 @11890 カヲル
 ja: 非常に残念だよ、シンジ君。名推理が聞けると思っていたんだけど……
-es: Qué gran lástima, Shinji. Creí que iba a escuchar una deducción brillante...
+es: Es una verdadera lástima, Shinji. Creí que iba a escuchar una deducción brillante...
 
 @11972 シンジ
 ja: （その後、僕は事件解決の糸口を見つけ出せず、委員長は死徒として連行されてしまった……）
@@ -552,7 +552,7 @@ es: (Después de eso no encontré ninguna pista para resolver el caso, y se llev
 
 @12037 シンジ
 ja: （僕はネルフの仕事を避け、第３新東京市からも離れた。　もう僕が、死徒の事件に関わることはないだろう……）
-es: (Yo me alejé del trabajo de NERV y también de Tokio-3. Ya nunca volveré a tener que ver con los casos de los Ángeles...)
+es: (Yo me alejé del trabajo en NERV y también de Tokio-3. Ya nunca volveré a tener nada que ver con los casos de los Ángeles...)
 
 @12204 シンジ
 ja: 第３の事件の被害者・薩摩ミミ先生。彼女は音楽教師で、当然日常的にこのピアノを弾いている
@@ -588,7 +588,7 @@ es: ¡Entonces la delegada, lejos de ser el Ángel, era más bien su blanco!
 
 @12854 レイ
 ja: 確かに、第１の事件と第３の事件については、わずかな時間の差で、委員長が殺されていてもおかしくない状況ではあったけど……
-es: Es cierto que, en el primer caso y en el tercero, por una mínima diferencia de tiempo la muerta podría haber sido la delegada, pero...
+es: Es cierto que, en el primer caso y en el tercero, con una mínima diferencia de tiempo, la víctima podría haber sido la delegada, pero...
 
 @12945 シンジ
 ja: だろう？　だから……
@@ -608,7 +608,7 @@ es: Esa idea más bien me favorece. Al fin y al cabo, Hikari Horaki tiene coarta
 
 @13327 シンジ
 ja: そ、そんな……
-es: N-No puede ser...
+es: N-no puede ser...
 
 @13382 レイ
 ja: 碇君……本当にこのピアノが死徒だというの？
@@ -724,7 +724,7 @@ es: Ikari, estás cansado. Será mejor que vuelvas al cuartel general a descansa
 
 @15822 シンジ
 ja: きゅ、急に何を……僕は疲れてなんていないよ
-es: ¿A-A qué viene eso...? Yo no estoy cansado.
+es: ¿A-a qué viene eso...? Yo no estoy cansado.
 
 @15880 レイ
 ja: 後は、私に任せて
@@ -752,7 +752,7 @@ es: (Poco después dejé de ser miembro de NERV. Me destituyeron.)
 
 @16203 シンジ
 ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
-es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene que ver conmigo.)
+es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene nada que ver conmigo.)
 
 @16354 シンジ
 ja: 第３の事件の被害者・薩摩ミミ先生も、やはり殺される直前まで演奏していたようだけど……それはピアノじゃなく、彼女の私物であるこのキーボードなんだ。ここでピアノという可能性は消える
@@ -792,7 +792,7 @@ es: Ikari, estás cansado. Será mejor que vuelvas al cuartel general a descansa
 
 @17273 シンジ
 ja: きゅ、急に何を……僕は疲れてなんていないよ
-es: ¿A-A qué viene eso...? Yo no estoy cansado.
+es: ¿A-a qué viene eso...? Yo no estoy cansado.
 
 @17331 レイ
 ja: 後は、私に任せて
@@ -820,7 +820,7 @@ es: (Poco después dejé de ser miembro de NERV. Me destituyeron.)
 
 @17654 シンジ
 ja: （事件は綾波さんが解決したって、噂だけ聞いたけど……もう僕には関係ない）
-es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene que ver conmigo.)
+es: (Oí rumores de que Ayanami resolvió el caso... pero eso ya no tiene nada que ver conmigo.)
 
 @17805 シンジ
 ja: 那智先生はともかく、薩摩先生が持っていたのはコピーなんだよ。楽譜そのものが死徒だとしたら、薩摩先生が殺されるのはおかしい
@@ -840,7 +840,7 @@ es: Es verdad.
 
 @18074 シンジ
 ja: 前にも言った通り、ボクはこの３つの事件はすべて同一犯だと思ってる。だからこそ、３人の事件すべてに共通する条件が存在しない限り、死徒とは断定できないんだ
-es: Como ya dije, creo que los tres casos son obra del mismo culpable. Por eso, mientras no haya una condición común a los tres, no se puede afirmar que algo sea el Ángel.
+es: Como ya dije, creo que los tres casos son obra del mismo culpable. Por eso, mientras no haya una condición común a los tres, no podemos concluir que se trate del Ángel.
 
 @18180 レイ
 ja: それは、第２の事件にアリバイのある委員長は死徒じゃない、という根拠にもなるわね

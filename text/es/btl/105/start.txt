@@ -24,7 +24,7 @@ es: ¿Mi padre construyó esto?
 
 @2128 [subtitle]
 ja: そうよ。そして、それにあなたが乗るの
-es: Así es. Y tú vas a pilotarlo.
+es: Así es. Y tú vas a pilotearlo.
 
 @2446 [subtitle]
 ja: えっ、ボクが！？　そんなのムリです！
@@ -36,7 +36,7 @@ es: Tú puedes hacerlo...
 
 @2885 [subtitle]
 ja: いいえ、あなただからできるのよ、シンジ君
-es: No. Precisamente porque eres tú puedes, Shinji.
+es: No. Puedes precisamente porque eres tú, Shinji.
 
 @2937 [subtitle]
 ja: ボクだから、って……どういうことなんですか？
