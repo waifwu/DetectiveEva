@@ -8,6 +8,7 @@ import { ChoiceScreen, CommandScreen, SkipQuestion } from '../web/windows/comman
 import { Screen } from '../web/windows/screen.mjs';
 import { Frame, Page } from '../web/windows/frame.mjs';
 import { ListScreen, Notice, Question } from '../web/windows/prompts.mjs';
+import { readData } from './assets.mjs';
 import { makeDesk } from './bare-desk.mjs';
 
 /** A story that asks when a test says so. */
@@ -352,6 +353,18 @@ test('a frame turns its pages with the tabs, and goes into them and out again', 
   assert.deepEqual([closed, frame.isOpen, empty.isOpen, desk.holds, page.shown()], [1, false, false, false, []]);
 });
 
+test('a frame that goes at once takes the page before along, also while the windows of that still close', async () => {
+  const page = await makeDesk({ isCalm: false });
+  const [first, second] = [new Full(), new Empty()];
+  const frame = page.desk.open(new Frame({ pages: [first, second] }));
+  page.run(60);
+  const [old] = first.windows;
+  page.tap('right');
+  assert.deepEqual([first.isOpen, old.gone], [false, false]);
+  frame.close({ atOnce: true });
+  assert.equal(old.gone, true);
+});
+
 test('a frame with one page has no tabs to go to', async () => {
   const page = await makeDesk();
   let closed = 0;
@@ -361,6 +374,27 @@ test('a frame with one page has no tabs to go to', async () => {
   same(page.desk.active, only);
   page.tap('cancel');
   assert.equal(closed, 1);
+});
+
+test('a tab and a question with a word of ours have it, and only that, though their files come later', async () => {
+  const waiting = [];
+  const files = new Assets((path) => new Promise((resolve) => { waiting.push(() => resolve(readData(path))); }));
+  const { desk, run } = await makeDesk({ files });
+  class Ours extends Empty {
+    static tab = { window: 23, label: '没コンテンツ', gloss: 'Cut Content', isOurs: true };
+  }
+  const frame = desk.open(new Frame({ pages: [new Empty(), new Ours()] }));
+  const look = { window: 25, panel: 1, title: '読み込み', text: 'a', about: 'b' };
+  const question = desk.open(new Question({ ...look, start: 'no', answer() {} }));
+  const notice = desk.open(new Notice(look));
+  run();
+  assert.equal(notice.windows[0].ready, false);
+  for (const arrive of waiting.splice(0)) arrive();
+  await Promise.all(files.coming);
+  run();
+  const words = ({ labels }, node) => labels.filter((label) => label.node === node).map(({ word }) => word);
+  assert.deepEqual(words(frame.windows[2], 100), ['没コンテンツ']);
+  for (const { windows: [window] } of [question, notice]) assert.deepEqual(words(window, 101), ['読み込み']);
 });
 
 test('the windows of the story can be hidden, and any key brings them back', async () => {

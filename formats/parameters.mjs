@@ -20,6 +20,13 @@ function table(reader, start, count, size) {
 
 const list = (count, read) => Array.from({ length: count }, (_, i) => read(i));
 
+/** A map of `[number, record]`. The original looks from the beginning on, and takes the first (0x351fc0, 0x352050, 0x3520d0). */
+function firstOfEach(pairs) {
+  const map = new Map();
+  for (const [number, record] of pairs) if (!map.has(number)) map.set(number, record);
+  return map;
+}
+
 /** The head that all three share: the groups of records and who has which one (0x351a60). */
 function readHead(data, kind) {
   const reader = Reader.over(data);
@@ -149,7 +156,7 @@ function readMotion(record, attacks) {
   const [group, count, first] = [record.i32(), record.u32(), record.u32()];
   if (group !== attacks.number || count > attacks.count) throw new Error('damaged parameter file: attacks are missing');
   const found = list(count, (i) => readAttack(recordAt(attacks, first + i)));
-  return { motionId, near, far, direction, angle, attacks: new Map(found.map((attack) => [attack.id, attack])) };
+  return { motionId, near, far, direction, angle, attacks: firstOfEach(found.map((attack) => [attack.id, attack])) };
 }
 
 /**
@@ -160,13 +167,13 @@ function readMotion(record, attacks) {
 export function readAttacks(data) {
   const { groups, entries } = readHead(data, KIND.attacks);
   const [characters, motions, attacks] = ATTACK_GROUPS.map((size, number) => groupOf(groups, number, size));
-  return new Map(entries.map(({ number, index }) => {
+  return firstOfEach(entries.map(({ number, index }) => {
     const record = recordAt(characters, index);
     record.skip(4);
     const [group, count, first] = [record.i32(), record.u32(), record.u32()];
     if (group !== motions.number || count > motions.count) throw new Error('damaged parameter file: motions are missing');
     const found = list(count, (i) => readMotion(recordAt(motions, first + i), attacks));
-    return [number, new Map(found.map((motion) => [motion.motionId, motion]))];
+    return [number, firstOfEach(found.map((motion) => [motion.motionId, motion]))];
   }));
 }
 

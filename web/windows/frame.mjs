@@ -119,8 +119,8 @@ export class Frame extends Screen {
 
   open() {
     this.openWindow(20, { z: Z, ...STILL });
-    this.#tabs = this.#pages.map(({ constructor: { tab } }) => this.openWindow(tab.window, { z: Z, ...STILL }));
-    this.#pages.forEach(({ constructor: { tab } }, i) => { if (tab.isOurs) this.#tabs[i].labels = tabLabels(tab.label); });
+    this.#tabs = this.#pages.map(({ constructor: { tab } }) => (
+      this.openWindow(tab.window, { z: Z, ...STILL, words: tab.isOurs ? tabLabels(tab.label) : null })));
     this.#raise(this.#at);
     this.choose({
       name: this.#name,
@@ -186,6 +186,7 @@ export class Frame extends Screen {
 
   close(how) {
     if (!this.isOpen) return;
+    if (how?.atOnce) for (const window of this.#old) window.finish(); // a key for another menu came while the page turned
     this.page.close(how);
     super.close(how);
   }
