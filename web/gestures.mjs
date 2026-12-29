@@ -38,11 +38,9 @@ export class Gestures {
   }
 
   #down(event) {
-    if (event.pointerType === 'mouse' || !event.isPrimary) {
-      this.#letGo(); // two fingers zoom the page
-      return;
-    }
-    this.#isSpent = false;
+    this.#letGo(); // it may have lifted beside the picture
+    if (event.isPrimary) this.#isSpent = false;
+    if (event.pointerType === 'mouse' || !event.isPrimary) return; // two fingers zoom the page
     const { desk } = this.#game;
     const { target, pointerId: id, timeStamp: at } = event;
     if (!desk.working || target.closest?.('input')) return;
@@ -94,5 +92,6 @@ export class Gestures {
       game.holdSkip(true);
     } else return;
     this.#isSpent = true;
+    this.#finger.isFree = false; // no stroke comes after it
   }
 }
