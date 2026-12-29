@@ -353,6 +353,18 @@ test('a frame turns its pages with the tabs, and goes into them and out again', 
   assert.deepEqual([closed, frame.isOpen, empty.isOpen, desk.holds, page.shown()], [1, false, false, false, []]);
 });
 
+test('a frame that goes at once takes the page before along, also while the windows of that still close', async () => {
+  const page = await makeDesk({ isCalm: false });
+  const [first, second] = [new Full(), new Empty()];
+  const frame = page.desk.open(new Frame({ pages: [first, second] }));
+  page.run(60);
+  const [old] = first.windows;
+  page.tap('right');
+  assert.deepEqual([first.isOpen, old.gone], [false, false]);
+  frame.close({ atOnce: true });
+  assert.equal(old.gone, true);
+});
+
 test('a frame with one page has no tabs to go to', async () => {
   const page = await makeDesk();
   let closed = 0;

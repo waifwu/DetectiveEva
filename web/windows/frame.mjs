@@ -186,6 +186,7 @@ export class Frame extends Screen {
 
   close(how) {
     if (!this.isOpen) return;
+    if (how?.atOnce) for (const window of this.#old) window.finish(); // a key for another menu came while the page turned
     this.page.close(how);
     super.close(how);
   }
