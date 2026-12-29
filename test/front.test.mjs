@@ -49,6 +49,13 @@ test('every text of it stands there in English, in Spanish and in Japanese', () 
   assert.deepEqual(all(html.slice(html.indexOf('<p class="switches"')), /<a lang="(\w+)"/g), LANGUAGES);
 });
 
+test('the link to the program is no switch of the language', () => {
+  const foot = html.slice(html.indexOf('<footer'), html.indexOf('</footer>'));
+  const [before, switches] = foot.split('<p class="switches"');
+  assert.match(before, /<a href="https:\/\/github\.com\/waifwu\/DetectiveEva">GitHub<\/a>/);
+  assert.doesNotMatch(switches, /github/);
+});
+
 test('the table of the keys has its Spanish', () => {
   const [, table] = /const SPANISH = \{(.*?)\n\};/s.exec(read('../web/front.mjs'));
   const known = new Map(Object.entries(new Function(`return {${table}}`)()));

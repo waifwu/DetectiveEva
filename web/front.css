@@ -86,7 +86,7 @@ body {
 
 .play:hover,
 .suspects a:is(:hover, :focus-visible),
-.front:not(:has(.suspects a:is(:hover, :focus-visible), .switches a:focus-visible)) .play {
+.front:not(:has(.suspects a:is(:hover, :focus-visible), .foot a:focus-visible)) .play {
   text-shadow: 0 0 0.12em #fff, 0 0 0.3em var(--ice), 0 0 0.55em var(--glow), 0 0 0.9em var(--glow);
 }
 
@@ -175,20 +175,25 @@ body {
 
 .foot {
   display: flex;
-  gap: 0.25rem 2.5em;
+  flex-wrap: wrap;
+  gap: 0.25rem min(2.5em, 6vw);
+  white-space: nowrap;
   color: var(--quiet);
   text-shadow: 0 1px 2px #000;
 }
 
 .switches { display: flex; gap: 0.75rem; }
 
-.switches a {
+.foot a {
   padding: 0.35rem 0.5rem;
   color: var(--ink);
   font-weight: 700;
 
   &:is(:hover, :focus-visible) { outline: 0; text-shadow: 0 0 0.3em var(--ice), 0 0 0.7em var(--glow); }
 }
+
+/* As easy to hit as the languages, without moving what stands beside it */
+.source a { display: block; margin: -0.75rem -0.5rem; padding-block: 0.75rem; }
 
 /* The lights go along the row once, and end on PLAY */
 @media (prefers-reduced-motion: no-preference) {
