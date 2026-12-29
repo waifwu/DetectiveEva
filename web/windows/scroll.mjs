@@ -5,8 +5,11 @@ import { byId, placeOf, pointOf } from '../dom.mjs';
 const TREMBLE = 8; // CSS pixels that a finger moves without scrolling
 const WHEEL = { pixel: 1.25, line: 40 }; // pixels of the picture
 
-/** Calls `pull(pixels)` with pixels of the picture, down if they are positive, until the function that comes back is called. */
-export function listenToScroll(pull) {
+/**
+ * Calls `pull(pixels)` with pixels of the picture, down if they are positive, until the function that comes back is called.
+ * While `isActive()` is false, as under a question, it leaves everything to what is over it.
+ */
+export function listenToScroll(pull, isActive) {
   const listening = new AbortController();
   const screen = byId('screen');
   let drag = null; // `{ id, start, y, moves }`
@@ -15,13 +18,13 @@ export function listenToScroll(pull) {
   const on = (type, act) => screen.addEventListener(type, act, { capture: true, passive: false, signal: listening.signal });
 
   on('wheel', (event) => {
-    if (event.ctrlKey) return; // zooms the page
+    if (event.ctrlKey || !isActive()) return; // zooms the page, or is not for this
     event.preventDefault();
     pull(-event.deltaY * (event.deltaMode ? WHEEL.line : WHEEL.pixel));
   });
   on('pointerdown', (event) => {
     wasDrag = false;
-    if (!event.isPrimary || event.pointerType === 'mouse') return;
+    if (!event.isPrimary || event.pointerType === 'mouse' || !isActive()) return;
     drag = { id: event.pointerId, y: placeOf(event).y, start: pointOf(event), moves: false };
   });
   on('pointermove', (event) => {

@@ -114,11 +114,12 @@ test('a damaged record is left out, and one from a file only adds to ours', () =
 
 // The screen
 
-const page = Object.assign(new EventTarget(), {
-  style: {}, getBoundingClientRect: () => ({ left: 0, top: 0, width: 640, height: 480 }), setPointerCapture() {},
-});
+let page; // of the chart that was opened last
 
 async function openChart(fill) {
+  page = Object.assign(new EventTarget(), {
+    style: {}, getBoundingClientRect: () => ({ left: 0, top: 0, width: 640, height: 480 }), setPointerCapture() {},
+  });
   globalThis.document = { getElementById: () => page };
   const desk = await makeDesk();
   const chart = new Chart();
@@ -201,4 +202,23 @@ test('a long chapter scrolls with the keys, the wheel and a finger, and the arro
   assert.ok(inView().length > 5);
   desk.tap('cancel');
   assert.equal(desk.desk.active, null);
+});
+
+test('under its question the chart stands still, and leaves the fingers to that', async () => {
+  const desk = await openChart((chart) => {
+    chart.reach(1);
+    for (const { key } of CHART[1]) chart.come(key, look());
+  });
+  const first = () => [...desk.areas()].find(([id, { lines }]) => id.startsWith('title') && lines.length)[0];
+  const before = first();
+  desk.tap('confirm');
+  desk.run(20);
+  page.dispatchEvent(Object.assign(new Event('wheel'), { deltaY: -600, deltaMode: 0 }));
+  let isKept = false;
+  page.setPointerCapture = () => { isKept = true; };
+  for (const [type, y] of [['pointerdown', 100], ['pointermove', 400], ['pointerup', 400]]) {
+    page.dispatchEvent(Object.assign(new Event(type), { pointerId: 1, isPrimary: true, pointerType: 'touch', clientX: 300, clientY: y }));
+  }
+  desk.run();
+  assert.deepEqual([first(), isKept], [before, false]);
 });

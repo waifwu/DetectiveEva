@@ -74,7 +74,7 @@ export class CutPage extends BookPage {
   get #items() {
     const slots = slotsOf(this.list);
     return slots.flatMap((entry, i) => (entry
-      ? { label: entry.label, gloss: entry.gloss, box: () => this.#window.restBox(LIST.firstBar + i) } : []));
+      ? { label: entry.label, gloss: entry.gloss, slot: i, box: () => this.#window.restBox(LIST.firstBar + i) } : []));
   }
 
   fill() {

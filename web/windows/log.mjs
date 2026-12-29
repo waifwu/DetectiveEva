@@ -222,7 +222,7 @@ export class LogScreen extends Screen {
     };
 
     on('wheel', (event) => {
-      if (event.ctrlKey) return; // zooms the page
+      if (event.ctrlKey || !this.active) return; // zooms the page, or is over a question
       event.preventDefault();
       this.#pull(-event.deltaY * (event.deltaMode ? WHEEL.line : WHEEL.pixel));
     });
@@ -230,6 +230,7 @@ export class LogScreen extends Screen {
       if (!event.isPrimary || event.button) return;
       this.#wasDrag = false;
       this.#way = 0;
+      if (!this.active) return;
       const { x, y } = placeOf(event);
       const { first, lastFirst } = this.#view;
       const isKnob = x > KNOB.left && lastFirst > 0;
@@ -246,6 +247,10 @@ export class LogScreen extends Screen {
       const drag = this.#drag;
       if (event.pointerId !== drag?.id) return;
       event.stopPropagation();
+      if (!event.buttons) { // it came up where nobody saw it, as over another window
+        this.#drag = null;
+        return;
+      }
       if (!drag.moves && Math.abs(pointOf(event).y - drag.start) > TREMBLE) {
         drag.moves = true;
         screen.setPointerCapture(event.pointerId);

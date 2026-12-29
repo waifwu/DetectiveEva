@@ -20,6 +20,7 @@ export class FightPad {
   #mode = 'fight';
   #device = coarse.matches ? 'touch' : 'keys';
   #gamepad = null; // its number
+  #down = new Map(); // by the number of each gamepad: what was down on it the last time, see `heldOf`
   #shaken = null; // what the motors were told last
   #spent = new Set(); // the numbers of its buttons that a menu has taken, until they come up
   #start = 0; // START in the step before
@@ -34,6 +35,8 @@ export class FightPad {
     }, { capture: true });
     addEventListener('gamepaddisconnected', ({ gamepad }) => {
       if (gamepad.index !== this.#gamepad) return;
+      this.#gamepad = null;
+      this.#start = 0; // it may have gone with START down
       this.#device = 'keys';
       if (this.#fight?.canPause) this.tap('start'); // the player can't go on without it
     });
@@ -118,14 +121,20 @@ export class FightPad {
     return state;
   }
 
-  /** The one that was touched last. The browser shows it only once a button has been pressed. Null if none is touched now. */
+  /**
+   * The one on which something went down last. What is always down on another one doesn't count, nor a stick that only rests
+   * badly. The browser shows a gamepad only once a button has been pressed. Null if there is none.
+   */
   #findGamepad() {
-    const touched = [...navigator.getGamepads?.() ?? []].findLast((gamepad) => (
-      heldOf(gamepad).size > 0 || Object.values(readGamepad(gamepad)).some(Boolean)));
-    if (!touched) return null;
-    this.#gamepad = touched.index;
-    if (heldOf(touched).size) this.#device = signsOf(touched.id); // and not for a stick that only rests badly
-    return touched;
+    const gamepads = [...navigator.getGamepads?.() ?? []].filter((gamepad) => gamepad?.connected);
+    const down = new Map(gamepads.map((gamepad) => [gamepad.index, heldOf(gamepad)]));
+    for (const [index, held] of down) {
+      if ([...held].some((one) => !this.#down.get(index)?.has(one))) this.#gamepad = index;
+    }
+    this.#down = down;
+    const gamepad = gamepads.find(({ index }) => index === this.#gamepad) ?? gamepads.at(-1) ?? null;
+    if (down.get(gamepad?.index)?.size) this.#device = signsOf(gamepad.id);
+    return gamepad;
   }
 
   /** What a gamepad does in the fight, without the button that has just ended the pause: it would strike a blow. */

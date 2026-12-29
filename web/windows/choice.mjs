@@ -40,7 +40,8 @@ const STEPS = { up: [false, -1], down: [false, 1], left: [true, -1], right: [tru
  * - `pick(index)`: confirm or click. Give false if nothing happened: then there is no sound
  * - `cancel()`: the same for the way back. Without it there is none
  * - `index`: where it starts. `wrap` and `repeat` as for `Cursor`
- * - `sideways`: a row and not a list. `columns`: a grid, filled line by line
+ * - `sideways`: a row and not a list. `columns`: a grid, filled line by line. If places in it are free, every item has a
+ *   `slot`: the number of its place
  * - `turn(step)`: the keys of the other direction, or in a grid the way out at the left or right side
  * - `edge(step)`: the way out at the ends, if it doesn't `wrap`
  * - `slide(index, value)`: a slider was moved
@@ -90,7 +91,7 @@ export class Choice {
     const { columns, turn } = this.#options;
     this.#items = items;
     this.#index = index;
-    this.#along.count = columns ? Math.ceil(items.length / columns) : items.length;
+    this.#along.count = columns ? Math.ceil((this.#slotOf(items.length - 1) + 1) / columns) : items.length;
     this.#across.count = columns ?? (turn ? 1 : 0);
     this.#stale = true;
     this.#light();
@@ -126,10 +127,19 @@ export class Choice {
     this.#options.light?.(active || !reachable ? this.#index : -1);
   }
 
+  /** The number of its place in a grid. */
+  #slotOf(index) {
+    return this.#items[index]?.slot ?? index;
+  }
+
+  /** The item at a place in a grid. Where a line is not full, it is the last one before that. */
+  #itemAt(slot) {
+    return this.#items.findLastIndex((_, index) => this.#slotOf(index) <= slot);
+  }
+
   #move(index) {
-    const next = Math.min(index, this.#items.length - 1); // the last line of a grid can be a short one
-    if (next === this.#index) return;
-    this.#index = next;
+    if (index === this.#index) return;
+    this.#index = index;
     this.#stale = true;
     this.#light();
     soundCursor(this.#desk);
@@ -140,11 +150,12 @@ export class Choice {
     const { columns, turn, edge } = this.#options;
     if (this.#screen.ready) this.#age += 1;
     const live = this.#live && this.#screen.active;
-    this.#along.index = columns ? Math.floor(this.#index / columns) : this.#index;
-    this.#across.index = columns ? this.#index % columns : 0;
+    const slot = this.#slotOf(this.#index);
+    this.#along.index = columns ? Math.floor(slot / columns) : this.#index;
+    this.#across.index = columns ? slot % columns : 0;
     const [along, across] = [this.#along.update(live), this.#across.update(live)];
     if (along === 'moved' || across === 'moved') {
-      this.#move(columns ? this.#along.index * columns + this.#across.index : this.#along.index);
+      this.#move(columns ? this.#itemAt(this.#along.index * columns + this.#across.index) : this.#along.index);
     }
     if (along === 'end') edge?.(this.#along.heading);
     if (across === 'end') turn?.(this.#across.heading);

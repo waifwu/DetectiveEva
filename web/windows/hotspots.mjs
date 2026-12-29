@@ -16,6 +16,7 @@ const TOUCH = '(pointer: coarse)';
 const CURRENT = { tab: 'aria-selected', option: 'aria-selected', radio: 'aria-checked', menuitemradio: 'aria-checked' };
 
 const groupsIn = new WeakMap(); // by element: the groups over the same picture must not cover each other
+let touched = null; // where the finger came down: `{ group, node }`, or null beside all of them
 
 const overlap = (a, b, side) => a[side] < b[side + 2] && b[side] < a[side + 2];
 
@@ -59,7 +60,6 @@ export class Hotspots {
   #parent;
   #group = el('div', { class: 'hotspots' }); // on the page only while there is something in it
   #spots = new Map(); // by id: `{ item, node, control, label, gloss }`
-  #touched = null; // where the finger came down
   #quiet = false; // while the focus is moved from here, and not by the player
   #on;
 
@@ -71,6 +71,8 @@ export class Hotspots {
     const place = () => groupsIn.get(element).forEach((group) => group.#place());
     new ResizeObserver(place).observe(element);
     matchMedia(TOUCH).addEventListener('change', place);
+    // It comes before the spot's own listener. Of the finger before this one nobody may have seen where it lifted.
+    addEventListener('pointerdown', ({ isPrimary }) => { if (isPrimary) touched = null; }, { capture: true });
   }
 
   /**
@@ -180,13 +182,13 @@ export class Hotspots {
     node.addEventListener('pointerdown', (event) => {
       if (event.pointerType === 'mouse') return;
       node.releasePointerCapture(event.pointerId); // or all that follows would come to this one
-      this.#touched = node;
+      touched = { group: this, node };
       point();
     });
     node.addEventListener('pointerup', (event) => {
       // Where it started, the browser makes a click of it.
-      const slid = event.pointerType !== 'mouse' && this.#touched && this.#touched !== node;
-      this.#touched = null;
+      const slid = event.pointerType !== 'mouse' && touched?.group === this && touched.node !== node;
+      touched = null;
       if (slid && !spot.item.disabled) this.#on.pick(spot.item.id, spot.item);
     });
   }

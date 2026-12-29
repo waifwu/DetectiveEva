@@ -325,6 +325,7 @@ export class ModelKit {
     this.#loading += 1;
     this.#loadPicture(path).catch(() => null).then((image) => {
       this.#loading -= 1;
+      if (this.#disposed) image?.close();
       if (!image || this.#disposed) return;
       slot.value = settle(new Texture(image), { filter, wrapU: 'clamp', wrapV: 'clamp' });
       slot.value.needsUpdate = true;
@@ -335,8 +336,10 @@ export class ModelKit {
   /** Frees the graphics card. Figures made from this kit must be gone. */
   dispose() {
     this.#disposed = true;
-    for (const texture of this.#textures.values()) texture.image?.close?.();
-    for (const texture of this.textures) texture.dispose();
+    for (const texture of this.textures) {
+      texture.image?.close?.();
+      texture.dispose();
+    }
     for (const { geometry, ribbons } of this.parts) {
       geometry.dispose();
       ribbons?.dispose();
