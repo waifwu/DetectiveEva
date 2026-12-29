@@ -1,6 +1,6 @@
 // Converts the disc's 3D models to .glb files. Run with --help to see how.
 
-import { existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { availableParallelism } from 'node:os';
 import { basename, dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -149,12 +149,17 @@ const isInside = (path, folder) => {
   return way === '' || !(way === '..' || way.startsWith(`..${sep}`) || resolve(way) === way);
 };
 
-/** Written under another name first, so that a stopped run leaves no half files behind. */
+/** Written under another name first, so that a stopped run leaves no half models behind. If the disk is full, that one goes, too. */
 function writeModel(out, name, bytes) {
   const file = join(out, `${name}.glb`);
   mkdirSync(dirname(file), { recursive: true });
-  writeFileSync(`${file}.part`, bytes);
-  renameSync(`${file}.part`, file);
+  try {
+    writeFileSync(`${file}.part`, bytes);
+    renameSync(`${file}.part`, file);
+  } catch (error) {
+    rmSync(`${file}.part`, { force: true });
+    throw error;
+  }
 }
 
 function work({ data, out }) {
