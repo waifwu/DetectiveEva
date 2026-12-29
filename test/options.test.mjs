@@ -14,7 +14,7 @@ import { audioFile } from './files.mjs';
 
 const KEY = 'detective-evangelion.settings';
 const USUAL = {
-  storyVoice: 9, storyMusic: 5, storyEffects: 2, fightVoice: 9, fightMusic: 5, fightEffects: 5, textSpeed: 2, autoPause: 2, skip: 2,
+  storyVoice: 9, storyMusic: 5, storyEffects: 2, fightVoice: 9, fightMusic: 5, fightEffects: 5, textSpeed: 3, autoPause: 2, skip: 2,
 };
 
 /** Puts these settings into a stand-in for the browser's storage. */
@@ -216,15 +216,15 @@ test('confirm and cancel both lead back to the tabs, with the same sound', async
 test('nothing but the values is lit while the cursor is on the tabs', async () => {
   const page = await openOptions({ start: 1 });
   const [words] = page.inPage.windows;
-  assert.deepEqual(lit(words), [109, 115, 121]); // the first row is for the language, and has labels of its own
+  assert.deepEqual(lit(words), [110, 115, 121]); // the first row is for the language, and has labels of its own
   assert.deepEqual(ownLabels(words), [['言語', true], ['English', false], ['Español', false], ['日本語', true]]);
   page.tap('down');
-  assert.deepEqual(lit(words), [101, 109, 115, 121]);
+  assert.deepEqual(lit(words), [101, 110, 115, 121]);
   assert.deepEqual(ownLabels(words), [['言語', false], ['English', false], ['Español', false], ['日本語', true]]);
   page.tap('cancel');
-  assert.deepEqual(lit(words), [109, 115, 121]);
+  assert.deepEqual(lit(words), [110, 115, 121]);
   page.click('Skip: off'); // the mouse reaches the page from there
-  assert.deepEqual([where(page), lit(words), page.game.settings.skip], ['page', [103, 109, 115, 119], 0]);
+  assert.deepEqual([where(page), lit(words), page.game.settings.skip], ['page', [103, 110, 115, 119], 0]);
 });
 
 test('the values of a row go round, and a click takes one directly', async () => {
@@ -267,7 +267,7 @@ test('the full screen has the first row, in the place of the vibration, and foll
   assert.equal(page.shown().length, 2 + 1 + 5 + 20);
   const rows = ['フルスクリーン', '言語', '文字表示速度', 'オートテキスト', 'メッセージスキップ'].map((label) => middleOf(page, label));
   rows.slice(1).forEach((y, i) => assert.ok(Math.abs(y - rows[i] - 42.5) < 1.5, `${rows}`)); // equally far apart
-  assert.deepEqual([page.caption, lit(words)], ['Full screen: off', [100, 106, 109, 115, 121]]);
+  assert.deepEqual([page.caption, lit(words)], ['Full screen: off', [100, 106, 110, 115, 121]]);
 
   page.tap('right'); // it is off already
   assert.deepEqual([fullScreen.asked, page.takeSounds()], [[], []]);
@@ -275,21 +275,21 @@ test('the full screen has the first row, in the place of the vibration, and foll
   assert.deepEqual([fullScreen.asked, page.takeSounds(), page.caption], [[true], [77], 'Full screen: off']); // not yet
   fullScreen.isOn = true;
   page.run();
-  assert.deepEqual([page.caption, lit(words)], ['Full screen: on', [100, 105, 109, 115, 121]]);
+  assert.deepEqual([page.caption, lit(words)], ['Full screen: on', [100, 105, 110, 115, 121]]);
   page.tap('left');
   assert.deepEqual(fullScreen.asked, [true]);
   page.click('Full screen: off');
   assert.deepEqual(fullScreen.asked, [true, false]);
 
   page.tap('down', 'down', 'right');
-  assert.equal(page.game.settings.textSpeed, 3);
+  assert.equal(page.game.settings.textSpeed, 4);
   fullScreen.isOn = false; // with a key of the browser
   page.run();
-  assert.deepEqual([page.caption, lit(words)], ['Text speed: rather fast', [101, 106, 110, 115, 121]]);
+  assert.deepEqual([page.caption, lit(words)], ['Text speed: fast', [101, 106, 111, 115, 121]]);
   page.tap('cancel');
   fullScreen.isOn = true;
   page.run();
-  assert.deepEqual(lit(words), [105, 110, 115, 121]); // also from the tabs
+  assert.deepEqual(lit(words), [105, 111, 115, 121]); // also from the tabs
 });
 
 test('the language changes at once, and the page is there again with the cursor in its place', async (t) => {
@@ -311,7 +311,7 @@ test('the language changes at once, and the page is there again with the cursor 
   await settle();
   assert.deepEqual([page.game.languages, language(), where(page)], [['es', 'en'], 'en', 'page']);
   assert.deepEqual(page.groups.flatMap(({ items }) => items).filter(({ pressed }) => pressed).map(({ gloss }) => gloss),
-    ['Full screen: off', 'Language: English', 'Text speed: normal', 'Auto speed: normal', 'Skip: every line']);
+    ['Full screen: off', 'Language: English', 'Text speed: rather fast', 'Auto speed: normal', 'Skip: every line']);
   assert.deepEqual(ownLabels(page.inPage.windows[0]), [['言語', true], ['English', true], ['Español', false], ['日本語', false]]);
   page.click('Language: Japanese');
   await settle();

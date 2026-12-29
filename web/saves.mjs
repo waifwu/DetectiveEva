@@ -38,18 +38,27 @@ export function writeSave(slot, save) {
   }
 }
 
-/** Puts saves in their slots as they are, with their old times. `saves` is a `Map`. All of them, or none if there is no room. */
-export function restoreSaves(saves) {
-  const before = new Map();
+/** Restore the slots and the accompanying records together, keeping the original bytes for rollback. */
+export function restoreSaves(saves, records = {}) {
+  const entries = [...saves].map(([slot, save]) => [keyOf(slot), save]);
+  for (const [name, value] of Object.entries(records)) entries.push([`${PREFIX}.${name}`, value]);
+  const written = [];
   try {
-    for (const [slot, save] of saves) {
-      before.set(slot, localStorage.getItem(keyOf(slot)));
-      localStorage.setItem(keyOf(slot), JSON.stringify(save));
+    const changes = entries.map(([key, value]) => ({
+      key, before: localStorage.getItem(key), after: JSON.stringify(value),
+    })).filter(({ before, after }) => before !== after);
+    // Make room first. Undoing in reverse order then fits even at the storage limit.
+    const growth = ({ before, after }) => after.length - (before?.length ?? 0);
+    for (const change of changes.sort((a, b) => growth(a) - growth(b))) {
+      localStorage.setItem(change.key, change.after);
+      written.push(change);
     }
     return true;
   } catch {
-    for (const slot of before.keys()) deleteSave(slot); // then those from before have their room again
-    for (const [slot, text] of before) if (text !== null) localStorage.setItem(keyOf(slot), text);
+    for (const { key, before } of written.reverse()) {
+      if (before === null) localStorage.removeItem(key);
+      else localStorage.setItem(key, before);
+    }
     return false;
   }
 }
@@ -147,14 +156,18 @@ export function dateOf({ time }) {
 /** What outlives a playthrough: how many were finished, pictures seen, lines read, and the last chapter reached, 1 to 6. */
 export const readLasting = () => read('lasting', { finished: 0, seen: [], reached: 0 });
 
-/** Adds to what is stored, which another tab may have added to since. Returns both together. */
-export function addLasting({ finished = 0, seen = [], reached = 0 }) {
+/** Reads the latest record, including changes in another tab, without writing until the caller is ready. */
+export function mergedLasting({ finished = 0, seen = [], reached = 0 }) {
   const stored = readLasting();
-  const lasting = {
+  return {
     finished: Math.max(finished, stored.finished),
     seen: [...new Set([...stored.seen, ...seen])],
     reached: Math.max(reached, stored.reached),
   };
+}
+
+export function addLasting(record) {
+  const lasting = mergedLasting(record);
   write('lasting', lasting);
   return lasting;
 }

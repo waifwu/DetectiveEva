@@ -8,6 +8,7 @@
 // a file and back. Scrolling up opens the log, too. The buttons of a gamepad do the same, see menu-pad.mjs.
 // Everywhere, also in a fight, Alt and Enter lead to the full screen and back. What fingers do stands in gestures.mjs.
 
+import { followBack } from './app.mjs';
 import { byId, placeOf } from './dom.mjs';
 import { Gestures } from './gestures.mjs';
 import { MenuPad } from './menu-pad.mjs';
@@ -56,6 +57,7 @@ export class Input {
       if (key in KEYS) game.desk.release(KEYS[key]);
       if (key === SKIP) this.#letGoOfSkip();
     });
+    followBack(() => this.#leave());
     addEventListener('blur', () => {
       game.pad.letGo();
       game.plain.releaseAll();
@@ -128,13 +130,24 @@ export class Input {
     event.stopImmediatePropagation();
   }
 
-  /** The way back, and where there is none the pause menu. */
+  /** The Back of a phone, from everywhere. Gives false on the title screen, where nothing is left to close. */
+  #leave() {
+    const dialog = document.querySelector('dialog[open]');
+    if (dialog) dialog.close();
+    else if (this.#game.isFighting) this.#game.pauseFight();
+    else return this.#goBack(document.body);
+    return true;
+  }
+
+  /** The way back, and where there is none the pause menu. Gives false if there is neither. */
   #goBack(target) {
     const { desk, plain, menus } = this.#game;
     const isDrawn = desk.active !== null || desk.hidden;
     const isUsed = isDrawn ? desk.press('cancel') : plain.key({ key: 'Escape', target });
     desk.release('cancel');
+    const { canPause } = menus;
     if (!isUsed) menus.openPause();
+    return isUsed || canPause;
   }
 
   #holdSkip() {

@@ -1,9 +1,10 @@
 // All saves in one file on the player's disk: as a copy, or to go on in another browser. It has the lasting record and the
 // flowchart in it, but neither the settings nor the language.
 
-import { addToChart, cleanChart, readChart } from './chart.mjs';
+import { saveInApp } from './app.mjs';
+import { cleanChart, mergedChart, readChart } from './chart.mjs';
 import { el } from './dom.mjs';
-import { AUTO, QUICK, SLOTS, addLasting, readLasting, readSave, restoreSaves } from './saves.mjs';
+import { AUTO, QUICK, SLOTS, mergedLasting, readLasting, readSave, restoreSaves } from './saves.mjs';
 
 const APP = 'detective-evangelion';
 const VERSION = 1;
@@ -19,7 +20,7 @@ export function packSaves(now = new Date()) {
   const lasting = readLasting();
   const chart = readChart();
   const count = Object.keys(saves).length;
-  if (!count && !lasting.finished && !lasting.seen.length) return null;
+  if (!count && !lasting.finished && !lasting.seen.length && !lasting.reached && !Object.keys(chart.visits).length) return null;
   const day = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map((n) => String(n).padStart(2, '0')).join('-');
   const text = JSON.stringify({ app: APP, version: VERSION, saved: now.toISOString(), saves, lasting, chart });
   return { name: `${APP}-saves-${day}.json`, text, count };
@@ -64,19 +65,21 @@ export function readSaveFile(text, works) {
     count: saves.size,
     replaced: slots.filter(isOther),
     commit() {
-      if (!restoreSaves(saves)) return false;
-      addLasting({ finished, seen, reached });
-      addToChart(chart);
-      return true;
+      const records = {};
+      if (finished || seen.length || reached) records.lasting = mergedLasting({ finished, seen, reached });
+      if (Object.keys(chart.visits).length) records.chart = mergedChart(chart);
+      return restoreSaves(saves, records);
     },
   };
 }
 
-/** The browser puts a text among the player's downloads. */
-export function download({ name, text }) {
+/** A browser starts the download in this click. Android first opens the document picker. */
+export function download({ name, text }, saved) {
+  if (saveInApp({ name, text }, saved)) return;
   const address = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
   el('a', { href: address, download: name }).click();
   setTimeout(() => URL.revokeObjectURL(address), 60000); // the browser may still be reading it
+  saved();
 }
 
 /**

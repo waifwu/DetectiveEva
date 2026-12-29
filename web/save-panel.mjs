@@ -47,8 +47,11 @@ export class SavePanel {
 
   #export() {
     const file = this.#on.pack();
-    if (file) download(file);
-    this.#say(file ? `Exported to ${file.name}.` : 'There is nothing to export yet.');
+    if (!file) return this.#say('There is nothing to export yet.');
+    this.#say('');
+    download(file, () => {
+      if (this.#dialog.open) this.#say(`Exported to ${file.name}.`);
+    });
   }
 
   #import(text) {

@@ -378,8 +378,10 @@ export class FilePage extends Page {
       this.#say('書き出すデータがありません。', 'There is nothing to export yet.', look);
       return;
     }
-    download(file);
-    this.#say('データをファイルに\n書き出しました。', `Exported to ${file.name}, ${countOf(file.count)}.`, look);
+    download(file, () => {
+      if (!this.isOpen || !this.reachable) return;
+      this.#say('データをファイルに\n書き出しました。', `Exported to ${file.name}, ${countOf(file.count)}.`, look);
+    });
   }
 
   #import(text, look) {

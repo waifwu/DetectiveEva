@@ -182,10 +182,14 @@ function writeChart(chart) {
   }
 }
 
-/** Adds the steps that aren't in the record yet, from a file. */
-export function addToChart({ visits }) {
+/** Only take steps from a backup that aren't in the current record yet. */
+export function mergedChart({ visits }) {
   const { visits: ours } = readChart();
-  writeChart({ version: VERSION, visits: { ...visits, ...ours } });
+  return { version: VERSION, visits: { ...visits, ...ours } };
+}
+
+export function addToChart(chart) {
+  writeChart(mergedChart(chart));
 }
 
 /** The record of one page. What another tab has written comes in at every step. */

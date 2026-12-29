@@ -4,7 +4,7 @@
 // behind the `#`, so that the browser's Back closes it.
 
 import { byId, el } from './dom.mjs';
-import { LANGUAGES, addressFor, firstLanguage, keepLanguage, showLanguage } from './language.mjs';
+import { LANGUAGES, addressFor, firstLanguage, keepLanguage } from './language.mjs';
 import { PAGES } from './windows/help-pages.mjs';
 
 const TITLES = { en: 'Detective Evangelion', es: 'Detective Evangelion', ja: '名探偵エヴァンゲリオン' };
@@ -28,7 +28,7 @@ function speak(language) {
   byId('play').href = `/play${location.search}`;
   for (const one of switches) {
     one.hidden = one.lang === language;
-    one.href = addressFor(one.lang, location.search) || '/';
+    one.href = addressFor(one.lang, location.search);
   }
 }
 
@@ -152,7 +152,11 @@ document.querySelector('.back').addEventListener('click', (event) => {
   history.pushState(null, '', location.pathname + location.search);
   follow();
 });
-addEventListener('popstate', follow);
+addEventListener('popstate', () => {
+  // Switching language replaces only the current history entry. Back or Forward can restore a different query.
+  speak(firstLanguage());
+  follow();
+});
 
 /** As in the game, the arrows move from one to the next, and Escape goes back. */
 addEventListener('keydown', (event) => {
@@ -166,8 +170,6 @@ addEventListener('keydown', (event) => {
   all[at < 0 ? 0 : (at + step + all.length) % all.length].focus({ focusVisible: true });
 });
 
-const language = firstLanguage();
-showLanguage(language);
-speak(language);
+speak(firstLanguage());
 follow();
 hasStarted = true;

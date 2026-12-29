@@ -4,6 +4,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
+import { Chart, readChart } from '../web/chart.mjs';
 import { packSaves, readSaveFile } from '../web/save-file.mjs';
 import {
   AUTO, QUICK, SLOTS, addLasting, deleteSave, hasStorage, lastWritten, linesOf, pictureOf, readLasting, readSave, writeSave,
@@ -46,7 +47,7 @@ test('blocked storage reads as empty and refuses everything', () => {
   assert.equal(hasStorage(), false);
   assert.equal(lastWritten(), null);
   assert.deepEqual(readLasting(), { finished: 0, seen: [], reached: 0 });
-  assert.equal(readSettings().textSpeed, 2);
+  assert.equal(readSettings().textSpeed, 3);
   assert.deepEqual(addLasting({ finished: 1, seen: [19005] }), { finished: 1, seen: [19005], reached: 0 });
 });
 
@@ -134,7 +135,7 @@ test('a save with parts that are missing or of the wrong kind can still be liste
 test('settings and record of the wrong kind fall back to the defaults', () => {
   const items = storage();
   writeSettings({ textSpeed: null, stray: 1 });
-  assert.deepEqual([readSettings().textSpeed, readSettings().stray], [2, undefined]);
+  assert.deepEqual([readSettings().textSpeed, readSettings().stray], [3, undefined]);
   addLasting({ finished: 1, seen: [19005] });
   const key = [...items.keys()].find((name) => name.endsWith('lasting'));
   items.set(key, '{"finished":1,"seen":null}');
@@ -151,6 +152,60 @@ test('two tabs add to the lasting record together', () => {
 // All saves in a file
 
 const works = () => true;
+
+test('a chapter or a flowchart alone can be exported and restored', () => {
+  for (const kind of ['chapter', 'chart']) {
+    storage();
+    if (kind === 'chapter') addLasting({ reached: 3 });
+    else new Chart().reach(2);
+    const before = [readLasting(), readChart()];
+    const backup = packSaves();
+    assert.equal(backup.count, 0);
+    storage();
+    assert.equal(readSaveFile(backup.text, works).commit(), true);
+    assert.deepEqual([readLasting(), readChart()], before, kind);
+  }
+});
+
+test('a failed progress or chart write rolls back changed and new slots and the previous record', () => {
+  storage();
+  writeSave('1', save({ line: 'new' }));
+  writeSave('2', save({ line: 'another' }));
+  addLasting({ reached: 4, seen: [19001, 19002] });
+  new Chart().reach(4);
+  const { text } = packSaves();
+  for (const part of ['lasting', 'chart']) {
+    const items = storage();
+    writeSave('1', save({ line: 'previous' }));
+    addLasting({ reached: 2, seen: [19003] });
+    new Chart().reach(2);
+    const before = new Map(items);
+    const put = localStorage.setItem;
+    let atFailure;
+    localStorage.setItem = (key, value) => {
+      if (key.endsWith(`.${part}`)) {
+        atFailure = [readSave('1')?.line, readSave('2')?.line, readLasting().reached];
+        throw new Error('QuotaExceededError');
+      }
+      put(key, value);
+    };
+    assert.equal(readSaveFile(text, works).commit(), false);
+    assert.equal(atFailure[0], 'new');
+    if (part === 'chart') assert.deepEqual(atFailure, ['new', 'another', 4]);
+    assert.deepEqual(items, before, part);
+  }
+});
+
+test('a progress-only import reports failure with full or blocked storage', () => {
+  storage();
+  addLasting({ finished: 1 });
+  const { text } = packSaves();
+  for (const options of [{ blocked: true }, { room: 0 }]) {
+    const items = storage(options);
+    assert.equal(readSaveFile(text, works).commit(), false);
+    assert.equal(items.size, 0);
+  }
+});
 
 test('all saves come back from their file as they were, with their times, and the lasting record is added', () => {
   const items = storage();

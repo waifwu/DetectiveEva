@@ -5,6 +5,9 @@ import { readFileSync } from 'node:fs';
 import { dirname, join, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { pickLanguage } from './web/first-language.mjs';
+import { PREFIX } from './web/storage.mjs';
+
 const HERE = dirname(fileURLToPath(import.meta.url));
 const START = ['/web/main.mjs', '/web/game.mjs'];
 const DATA = ['/scripts.json', '/extras.json', '/3d.json'];
@@ -20,8 +23,23 @@ export function pageModules() {
   return [...found];
 }
 
-/** The page with all that in its head. It asks for the English texts itself, as it doesn't need them in Japanese. */
-export function withPreloads(html) {
+/** Stands before the styles, or it would wait for them. `then`: what to do with `language`. */
+const withLanguage = (html, then) => html.replace(/(?=  <link rel="stylesheet")/, () => `  <script>{
+    let kept = null;
+    try { kept = localStorage.getItem('${PREFIX}.language'); } catch {}
+    const language = (${pickLanguage})(location.search, kept, navigator.languages);
+    ${then}
+  }</script>\n`);
+
+/** The front page, which shows its texts in the right language from the first moment on. */
+export const frontPage = (html) => withLanguage(html, 'document.documentElement.lang = language;');
+
+const LOAD_TEXTS = `const href = { en: '/english.json', es: '/spanish.json' }[language];
+    if (href) document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'fetch', crossOrigin: 'anonymous', href }));`;
+
+/** The page of the game with all that in its head. It asks for the texts of its language, and in Japanese it needs none. */
+export function withPreloads(page) {
+  const html = withLanguage(page, LOAD_TEXTS);
   const links = [
     ...DATA.map((address) => `<link rel="preload" as="fetch" crossorigin href="${address}">`),
     ...pageModules().map((address) => `<link rel="modulepreload" href="${address}">`),

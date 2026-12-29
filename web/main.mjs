@@ -2,8 +2,9 @@
 // What it needs stands in the head of the page as well, see preloads.mjs.
 
 import { useTexts } from '../engine/translation.mjs';
+import { tellApp } from './app.mjs';
 import { byId } from './dom.mjs';
-import { firstLanguage, hasTexts, loadTexts, showLanguage, writeInPage } from './language.mjs';
+import { firstLanguage, hasTexts, loadTexts, writeInPage } from './language.mjs';
 import { notice } from './menus.mjs';
 import { followScreen, layDown } from './phone.mjs';
 import { Preloader, countAll, loadProgram, readJson } from './preloader.mjs';
@@ -17,7 +18,7 @@ layDown(!new URLSearchParams(location.search).has('plain'));
 const preloader = new Preloader();
 try {
   const language = firstLanguage();
-  showLanguage(language);
+  tellApp(language);
   writeInPage(document.querySelector('#preloader p'), 'Now loading', language);
   if (!hasTexts(language)) delete WEIGHTS.texts;
   const progress = Object.fromEntries(Object.entries(WEIGHTS).map(([name, weight]) => [name, preloader.part(weight)]));

@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 import { CUT_SCRIPTS } from './cut-scripts.mjs';
 import { readExtras } from './extras.mjs';
-import { withPreloads } from './preloads.mjs';
+import { frontPage, withPreloads } from './preloads.mjs';
 import { GAME, listScripts, readScript } from './test/files.mjs';
 import { LANGUAGES, picturesOf, readTexts } from './text/texts.mjs';
 
@@ -55,7 +55,7 @@ const asJson = (data) => Buffer.from(JSON.stringify(data));
 
 /** What is made anew each time it is asked for, so that a change shows as soon as the page is loaded again. By address. */
 export const FRESH = {
-  '/': () => readFileSync(join(FOLDERS.web, 'front.html')),
+  '/': () => Buffer.from(frontPage(readFileSync(join(FOLDERS.web, 'front.html'), 'utf8'))),
   '/play': () => Buffer.from(withPreloads(readFileSync(join(FOLDERS.web, 'index.html'), 'utf8'))),
   '/english.json': () => asJson(readTexts('en')),
   '/spanish.json': () => asJson(readTexts('es')),
