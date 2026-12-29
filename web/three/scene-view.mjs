@@ -37,7 +37,8 @@ export class SceneView {
   #samples = new Map(); // by model handle: a figure nobody sees
   #tiny = new WebGLRenderTarget(4, 4, { samples: SMOOTHING }); // of the same kind, or graphics drivers start over
   #drawn = false; // whether the canvas shows this world
-  #focused = false; // the last picture had a focus of its own
+  #focus = 0; // how strong the focus of a pause was in the last picture
+  #waits = false; // something that belongs in it was still on its way
 
   /** Throws if there is no WebGL. */
   constructor() {
@@ -67,7 +68,8 @@ export class SceneView {
    * Gives the canvas with the world on it, or null if there is nothing to show. `steps` is how many
    * steps the engine has made since the last call: with 0 the picture stays, and `blur` counts them.
    * `cover` is the stage's sheet over the whole screen and `behind` a canvas to lay under the 3D;
-   * the filters of the original treat both. `focus` is that of a pause, over the world's own soft focus.
+   * the filters of the original treat both. `focus` is that of a pause, over the world's own soft focus. It is drawn
+   * anew as it grows, and then only when something comes that was still on its way.
    */
   draw(world, { steps = 1, cover = null, behind = null, focus = null } = {}) {
     if (this.lost) return null;
@@ -75,8 +77,10 @@ export class SceneView {
       if (this.#drawn) this.#wipe();
       return null;
     }
-    if (!steps && this.#drawn && !focus && !this.#focused) return this.canvas;
-    this.#focused = focus !== null;
+    const level = focus?.alpha ?? 0;
+    if (!steps && this.#drawn && level === this.#focus && !(level && this.#waits)) return this.canvas;
+    this.#focus = level;
+    this.#waits = false;
     this.#aim(world.camera);
     this.#view.fog = world.fog;
     this.#view.time = world.place?.time ?? 0;
@@ -86,6 +90,7 @@ export class SceneView {
     this.#filters.begin(behind);
     this.#renderer.render(this.#scene, this.#camera);
     this.#filters.finish(world, { steps, cover, pause: focus });
+    this.#waits ||= !this.#sprites.ready || [...this.#kits.values()].some((kit) => kit?.ready === false);
     this.#drawn = true;
     return this.canvas;
   }
@@ -164,7 +169,11 @@ export class SceneView {
   /** The drawing of a model file, made at its first use. Null while files are on their way, and for a bad file. */
   #kitOf({ model, inks = null, paints = null }) {
     if (this.#kits.has(model)) return this.#kits.get(model);
-    if (!model?.data || !isThere(inks) || !isThere(paints)) return null;
+    if (![model, inks, paints].every(isThere)) {
+      this.#waits = true;
+      return null;
+    }
+    if (!model?.data) return null;
     let kit = null;
     try {
       kit = new ModelKit(model.data, { inks: inks?.data, paints: paints?.data, path: model.path });
