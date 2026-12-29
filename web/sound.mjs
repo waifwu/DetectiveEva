@@ -47,7 +47,9 @@ export function loadTune(n) {
 function takePlayer(url) {
   const player = tunes.get(url);
   tunes.delete(url);
-  return player && !player.error ? player : playerFor(url);
+  if (player && !player.error) return player;
+  if (player) dropPlayer(player);
+  return playerFor(url);
 }
 
 /** A voice, effect or jingle. It counts as playing from the moment it is asked for. */
@@ -71,7 +73,7 @@ class Shot {
     sound.buffer(url).then((buffer) => {
       if (this.ended) return;
       if (!buffer) {
-        this.ended = true;
+        this.#end();
         return;
       }
       this.buffer = buffer;
@@ -85,14 +87,18 @@ class Shot {
     const source = new AudioBufferSourceNode(context, { buffer, loop });
     source.connect(this.gain);
     source.onended = () => {
-      if (this.source !== source) return;
-      this.ended = true;
-      this.gain.disconnect();
-      this.place?.pan.disconnect();
+      if (this.source === source) this.#end();
     };
     source.start(0, this.at);
     this.source = source;
     this.began = context.currentTime - this.at;
+  }
+
+  /** Nothing comes from it any more. */
+  #end() {
+    this.ended = true;
+    this.gain.disconnect();
+    this.place?.pan.disconnect();
   }
 
   /** Stops where it is until `hold(false)`. */
@@ -127,9 +133,13 @@ class Shot {
 
   stop(frames = 0) {
     if (this.ended) return;
+    if (!this.source) { // it is held, or still loads
+      this.#end();
+      return;
+    }
     this.ended = true;
     ramp(this.context, this.gain.gain, 0, Math.max(frames, 1));
-    this.source?.stop(this.context.currentTime + Math.max(frames, 1) / 60);
+    this.source.stop(this.context.currentTime + Math.max(frames, 1) / 60);
   }
 }
 
@@ -192,10 +202,11 @@ export class Sound {
 
   /**
    * At every click and key press. Some first keys, such as Escape, don't let sound start: a later one does. And some
-   * browsers want one for every tune, but a story starts its music between them.
+   * browsers want one for every tune, but a story starts its music between them. After a phone call or an alarm Safari
+   * calls the sound 'interrupted', and not 'suspended'.
    */
   wake() {
-    if (this.context.state === 'suspended') this.setAsleep(false);
+    if (this.context.state !== 'running') this.setAsleep(false);
     else if (this.#refused) this.#playTune();
   }
 
@@ -210,7 +221,7 @@ export class Sound {
       return;
     }
     // Sound starts again a moment after the page does. Until then nothing has ended.
-    const awake = () => { this.asleep = false; };
+    const awake = () => { this.asleep = this.hidden; }; // it may be out of sight again by then
     this.waking = setTimeout(awake, WAKING);
     this.context.resume().then(awake, awake);
     this.#playTune();
@@ -362,6 +373,7 @@ export class Sound {
     const { tune, leavingTune } = this;
     if (tune?.next) {
       clearTimeout(tune.next);
+      dropPlayer(tune.player);
       tune.gain.disconnect();
       this.tune = null;
       if (n && frames && leavingTune) return leavingTune.endsAt - performance.now();
@@ -508,7 +520,7 @@ export class Sound {
     voice?.stop();
     effect?.stop();
     if (parked) {
-      this.#dropTune(SAMPLE_TUNE.frames);
+      this.#clearPlayer(0, SAMPLE_TUNE.frames);
       this.tune = parked.tune;
     } else if (before) this.music(before.n, before.volume, SAMPLE_TUNE.frames, before.loop);
   }
