@@ -255,6 +255,23 @@ test('nobody can hold the false Eva, and no blow costs it any points', () => {
   assert.equal(angel.hp, 58);
 });
 
+test('she can act again when it runs away while it sucks at her', () => {
+  const game = begin(FIGHT, { scripts: ONLY_FIGHTS });
+  const { battle } = game;
+  const { eva, angel } = look(game);
+  learn(game, 4);
+  eva.setPosition([-735, 2, -210]);
+  angel.setPosition([-735, 2, -395]);
+  angel.setTurn(turnOfYaw(Math.PI));
+  angel.mind.target = eva;
+  angel.mind.setState('decide');
+  until(game, () => angel.mind.state === 'suck', 2 * SECOND);
+  assert.deepEqual([angel.hasVictim, eva.mindOff], [true, true]);
+  angel.hp = 40; // a car that she threw before
+  until(game, () => angel.mind.state === 'flee', 5);
+  assert.deepEqual([angel.hasVictim, eva.mindOff, battle.canPause], [false, false, true]);
+});
+
 // As in the original
 
 /** Both at their places after all lessons but `missing`, the dice at their beginning. `moves`: where she is put later, by step. */

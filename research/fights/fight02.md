@@ -138,6 +138,8 @@ FLEE       0x324e70   stand, route as in ROAM
 
 - 305 to 310 are cars, 314 two bus stops, 315 four trees that fall over (body.md 1.3). All are ordinary objects: she can lift a car and throw it, and it costs the angel 6 points (measured). The angel does nothing with them. It walks along its route and is stopped by them as by everything else.
 - The house at which it sucks is part of the map and stays there. Nothing in 0x324a70 or 0x31e820 touches it.
+- SUCK has no exit (+0x1d4 of the mind is empty). A thing that she threw before the feeler struck her can hit the angel while it sucks. If that takes it below 70 or 30 percent it flees, and her mind stays off (+0x254) for good: nobody else switches it on, she can't pause, and the angel comes to a house far away and stays there. Ours gives it back to her, a difference on purpose. Seen with a car thrown 42 steps after the feeler began, from 130 cm.
+- As a house it keeps the two blobs under the feet that it had in its own shape. The shadow (0x308410) counts the feet of the first model, and leaves the blob of a foot that the model of now doesn't have where it is.
 - 201, 101 and 216 have their sounds in their own clips' event lists. Effects: 432 at blows, 442 at each change of shape.
 - Who does nothing at all is never beaten: the angel finds a house within the first round, becomes one, and in this shape it neither walks (ROAM) nor strikes at somebody farther than 300. Who stands right beside the house and never guards loses 5 points about every 170 steps, that is all 100 in a minute.
 - Lost and won both leave the event list for 002/end: adv 01/10 with n[10] = 2 or 1. No question whether to try again.
