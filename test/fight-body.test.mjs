@@ -94,6 +94,33 @@ test('a damaged table is refused, whatever is wrong with it', () => {
   }
 });
 
+test('of two characters, motions or attacks with the same number the first counts', () => {
+  const data = Uint8Array.from(readData('prm/atkparam.hpd'));
+  const view = new DataView(data.buffer);
+  const u32 = (at) => view.getUint32(at, true);
+  const [characters, motions, attacks] = [0, 1, 2].map((i) => u32(u32(0x1c) + i * 0x10 + 0xc));
+  const usual = readAttacks(data);
+  // The second of each kind gets the number of the first.
+  const entry = u32(0x20);
+  const [first, second] = [u32(entry), u32(entry + 0xc)];
+  view.setUint32(entry + 0xc, first, true);
+  assert.deepEqual(readAttacks(data).get(first), usual.get(first));
+  view.setUint32(entry + 0xc, second, true);
+
+  const at = Array.from({ length: usual.size }, (_, i) => entry + i * 0xc).find((one) => u32(one) === EVA01);
+  const motion = motions + u32(characters + u32(at + 8) * 0x10 + 0xc) * 0x1c;
+  const attack = attacks + u32(motion + 0x18) * 0x1c;
+  const eva = usual.get(EVA01);
+  const [one, other] = eva.keys();
+  const [blow, next] = eva.get(one).attacks.keys();
+  assert.deepEqual([motion, motion + 0x1c, attack, attack + 0x1c].map((place) => view.getUint16(place, true)), [one, other, blow, next]);
+  view.setUint16(motion + 0x1c, one, true);
+  view.setUint16(attack + 0x1c, blow, true);
+  eva.delete(other);
+  eva.get(one).attacks.delete(next);
+  assert.deepEqual(readAttacks(data).get(EVA01), eva);
+});
+
 test('the dice are a Mersenne twister', () => {
   const dice = new Dice(5489);
   let last;
