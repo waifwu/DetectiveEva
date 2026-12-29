@@ -479,8 +479,9 @@ export class WindowView {
   #fill(parts, soft) {
     const batch = this.#batch;
     batch.clear();
-    const sharp = soft?.level > 0 ? parts.findIndex(({ z }) => z <= soft.z) : -1;
-    return parts.reduce((complete, part, i) => {
+    const isSoft = soft?.level > 0;
+    const sharp = isSoft ? parts.findIndex(({ z }) => z <= soft.z) : -1;
+    const complete = parts.reduce((complete, part, i) => {
       if (i === sharp) batch.blur(soft.level);
       if (part.mesh) this.#addMesh(part);
       else if (part.picture) this.#addPicture(part);
@@ -488,6 +489,8 @@ export class WindowView {
       else return this.#addText(part) && complete;
       return complete;
     }, true);
+    if (isSoft && sharp < 0) batch.blur(soft.level); // the pause is gone, and all comes back from behind it
+    return complete;
   }
 
   #addMesh({ window, mesh: { geometry, texture, adds, matrix: m }, mesh }) {
