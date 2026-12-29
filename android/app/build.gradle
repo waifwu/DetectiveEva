@@ -43,7 +43,8 @@ android {
     sourceSets.main.assets.srcDirs = [site]
 
     androidResources {
-        noCompress '' // stored as they are, so that the app can give out parts of them. Pictures and sound wouldn't get smaller
+        // Stored as they are, so that the app can give out parts of them. They wouldn't get smaller anyway.
+        noCompress 'opus', 'webm', 'flac', 'png', 'jpg'
         // The usual list, and what is only for Cloudflare or belongs to the front page: the app opens the game itself.
         ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:<dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!_headers:!404.html:!index.html:!front.css:!front.mjs:!<dir>front'
     }

@@ -341,6 +341,13 @@ test('all shapes of one are tried before those that it carries', () => {
   const frames = () => [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
   body.join(carried, frames);
   assert.ok(hands.touch(body)[1] === body.list[0], 'the second hand on the body comes before the first on the thing');
+  body.move(-100, 0);
+  assert.deepEqual([body, carried].map(({ list }) => list[0].at[0]), [-45, -95], 'it goes along');
+  body.move(100, 0);
+  body.part(carried);
+  assert.ok(hands.touch(body)[1] === body.list[0]);
+  body.move(100, 0);
+  assert.deepEqual([hands.touch(body), carried.list[0].at[0]], [null, 5], 'it is left behind and no longer felt');
 });
 
 test('within a pair of nodes the own first shape counts, between nodes the first of the others', () => {

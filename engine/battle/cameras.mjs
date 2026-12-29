@@ -32,8 +32,10 @@ const distance = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 
 function nearestOf(points, place) {
   let nearest = 0;
+  let least = distance(points[0], place);
   for (let i = 1; i < points.length; i += 1) {
-    if (distance(points[i], place) < distance(points[nearest], place)) nearest = i;
+    const away = distance(points[i], place);
+    if (away < least) [nearest, least] = [i, away];
   }
   return nearest;
 }
@@ -43,6 +45,8 @@ class RailWay {
   #eye;
   #target;
   #duration;
+  #keys; // the points of the target's keys, `[x, y, z, time]`
+  #last = { place: [], pass: null }; // the answer for the last place, for one who stands still
 
   /** Whether the camera may take it. */
   active = true;
@@ -52,12 +56,14 @@ class RailWay {
     this.#eye = track('cameraPosition');
     this.#target = track('cameraTarget');
     this.#duration = duration;
+    const { times, values } = this.#target;
+    this.#keys = Array.from(times, (time, i) => [...values.subarray(i * 3, i * 3 + 3), time]);
   }
 
   /** The time at which the target comes nearest to a place. It halves in from the nearest key (0x2e3a48). */
   passes(place) {
-    const { times, values } = this.#target;
-    let points = Array.from(times, (time, i) => [...values.subarray(i * 3, i * 3 + 3), time]);
+    if (place.every((part, i) => part === this.#last.place[i])) return this.#last.pass;
+    let points = this.#keys;
     let nearest = nearestOf(points, place);
     while (points.length > 1) {
       const from = points[Math.max(nearest - 1, 0)];
@@ -68,7 +74,8 @@ class RailWay {
       points = [from, ...between, to];
       nearest = nearestOf(points, place);
     }
-    return { time: points[nearest][3], distance: distance(points[nearest], place) };
+    this.#last = { place: [...place], pass: { time: points[nearest][3], distance: distance(points[nearest], place) } };
+    return this.#last.pass;
   }
 
   #point(time) {
