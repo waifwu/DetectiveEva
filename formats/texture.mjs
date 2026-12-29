@@ -56,6 +56,34 @@ function readColors(bytes, count, format) {
 const wordAt = (x, y) => ((y >> 1) << 4) | ((x >> 1) << 2) | ((y & 1) << 1) | (x & 1);
 
 /**
+ * Where the pixels of a block are in the upload, by `y * width + x`: the row in the block, the byte in that row, and
+ * the bit it starts at.
+ */
+function readingOrder(bits) {
+  const wide = bits === 4; // these blocks are 32x16 pixels, uploaded as 16x8
+  const width = wide ? 32 : 16;
+  const lanes = 32 / bits;
+  const order = { width, rows: new Uint8Array(width * 16), places: new Uint8Array(width * 16), shifts: new Uint8Array(width * 16) };
+  // Where each 32-bit word of a block sits in the upload.
+  const words = [];
+  for (let y = 0; y < 8; y += 1) for (let x = 0; x < 8; x += 1) words[wordAt(x, y)] = { x, y };
+  for (let y = 0; y < 16; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      const lower = (y >> 1) & 1;
+      const swap = (lower ^ ((y >> 2) & 1)) * 4;
+      const lane = ((x >> 3) * 2 + lower) % lanes;
+      const word = words[wordAt((x & 7) ^ swap, ((y >> 2) << 1) | (y & 1))];
+      const i = y * width + x;
+      order.rows[i] = word.y;
+      order.places[i] = wide ? (word.x + (lane >> 2) * 8) * 2 + ((lane >> 1) & 1) : word.x * 4 + lane;
+      order.shifts[i] = wide ? (lane & 1) * 4 : 0;
+    }
+  }
+  return order;
+}
+const ORDERS = { 4: readingOrder(4), 8: readingOrder(8) };
+
+/**
  * Palette pictures are uploaded as if they were half as wide and half as high with
  * bigger pixels: 32-bit ones for 8-bit pictures, 16-bit ones for 4-bit pictures.
  * Both are cut into 256-byte blocks that sit in the same place, so only the order
@@ -63,36 +91,15 @@ const wordAt = (x, y) => ((y >> 1) << 4) | ((x >> 1) << 2) | ((y & 1) << 1) | (x
  */
 function unswizzle(bytes, width, height, bits) {
   const out = new Uint8Array(width * height);
-  const wide = bits === 4; // these blocks are 32x16 pixels, uploaded as 16x8
-  const blockWidth = wide ? 32 : 16;
-  const lanes = 32 / bits;
-  const sources = new Int32Array(blockWidth * 16);
-  for (let y = 0; y < 16; y += 1) {
-    for (let x = 0; x < blockWidth; x += 1) {
-      const lower = (y >> 1) & 1;
-      const swap = (lower ^ ((y >> 2) & 1)) * 4;
-      const word = wordAt((x & 7) ^ swap, ((y >> 2) << 1) | (y & 1));
-      sources[y * blockWidth + x] = word * lanes + (x >> 3) * 2 + lower;
-    }
-  }
-  // Where each 32-bit word of a block sits in the upload.
-  const places = new Int32Array(64);
-  for (let y = 0; y < 8; y += 1) for (let x = 0; x < 8; x += 1) places[wordAt(x, y)] = y * 256 + x;
-  const pitch = width / 2;
+  const { width: blockWidth, rows, places, shifts } = ORDERS[bits];
+  const mask = (1 << bits) - 1;
+  const pitch = (width * bits) / 4; // bytes in a row of the upload
   for (let y = 0; y < height; y += 1) {
     const top = (y >> 4) * 8;
     for (let x = 0; x < width; x += 1) {
-      const source = sources[(y & 15) * blockWidth + (x % blockWidth)];
-      const place = places[Math.floor(source / lanes)];
-      const lane = source % lanes;
-      const row = (top + (place >> 8)) * pitch;
-      const left = Math.floor(x / blockWidth) * (blockWidth / 2) + (place & 255);
-      if (wide) {
-        const at = (row + left + (lane >> 2) * 8) * 2 + ((lane >> 1) & 1);
-        out[y * width + x] = (bytes[at] >> ((lane & 1) * 4)) & 15;
-      } else {
-        out[y * width + x] = bytes[(row + left) * 4 + lane];
-      }
+      const i = (y & 15) * blockWidth + (x % blockWidth);
+      const block = Math.floor(x / blockWidth) * 32;
+      out[y * width + x] = (bytes[(top + rows[i]) * pitch + block + places[i]] >> shifts[i]) & mask;
     }
   }
   return out;
@@ -142,12 +149,12 @@ function readPixels(header, pixels, palette) {
   if (packets) palette.skip(PACKET_HEADER);
   const size = 1 << bits;
   const colors = readColors(palette.bytes((size * BITS[header.paletteFormat]) / 8), size, header.paletteFormat);
-  const rgba = new Uint8Array(count * 4);
-  for (let i = 0; i < count; i += 1) {
-    const slot = (bits === 8 ? paletteSlot(indexes[i]) : indexes[i]) * 4;
-    rgba.set(colors.subarray(slot, slot + 4), i * 4);
-  }
-  return rgba;
+  // Whole colours at once, or large pictures take long.
+  const stored = new Uint32Array(colors.buffer);
+  const inOrder = bits === 8 ? stored.map((_, i) => stored[paletteSlot(i)]) : stored;
+  const rgba = new Uint32Array(count);
+  for (let i = 0; i < count; i += 1) rgba[i] = inOrder[indexes[i]];
+  return new Uint8Array(rgba.buffer);
 }
 
 function readHeader(reader) {
