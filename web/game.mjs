@@ -472,7 +472,7 @@ export class Game {
       texts = await loadTexts(name);
     } catch (error) {
       console.warn(`The texts of the language can't be loaded: ${error.message}`);
-      return false;
+      return name !== this.#nextLanguage; // the player has gone on to another one meanwhile
     }
     await null; // not in the middle of a key press, for all screens are opened anew
     if (name !== this.#nextLanguage || name === language()) return true;

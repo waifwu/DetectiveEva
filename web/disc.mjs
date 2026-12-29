@@ -52,6 +52,7 @@ export function readPicture(path, { priority = 'auto' } = {}) {
   if (known) return known;
   const read = async () => {
     const answer = await fetch(path.startsWith('/') ? path : `/3d/${path}`, { priority });
+    if (!answer.ok && answer.status !== 404) throw new Error(`the server answered ${answer.status}`);
     return answer.ok ? answer.blob() : null;
   };
   const picture = read();
