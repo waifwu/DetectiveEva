@@ -404,6 +404,13 @@ test('a feeler is pulled out in about six seconds, and the other stays', () => {
   run(arena, 100);
   assert.equal(girl.arms[0].visible, false, 'it has gone back into her');
   assert.equal(girl.arms[1].hp, 100);
+  const count = () => girl.arms.map(({ links }) => links.list.filter(({ there }) => there).length);
+  assert.deepEqual(count(), [0, 9], 'a hidden one can\'t be hit, and strikes nobody');
+  const everywhere = new Solids({ nodes: [{ bone: 0, mask: HIT.wall, shapes: [{ box: false, center: [0, 100, 0], half: [0, 0, 0], radius: 500 }] }] }, HIT.wall);
+  everywhere.place(() => [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
+  assert.equal(everywhere.touch(girl.arms[0].links), null);
+  assert.ok(everywhere.touch(girl.arms[1].links));
+  assert.equal(girl.pulledArms, 1);
 });
 
 test('what was pulled out grows again, with fewer points', () => {
@@ -419,6 +426,7 @@ test('what was pulled out grows again, with fewer points', () => {
   assert.equal(girl.stuckBits, 0b100, 'not yet');
   run(arena, 700);
   assert.deepEqual([girl.stuckBits, girl.arms[0].hp, girl.arms[0].hpMax], [0b110, 75, 75]);
+  assert.ok(girl.arms[0].links.list.every(({ there }) => there), 'and can be hit again');
 });
 
 test('a blow takes 25 points from a feeler, but never the last one', () => {

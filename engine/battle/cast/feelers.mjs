@@ -586,8 +586,12 @@ export class Feeler extends Bodied {
     scales[bone * 3 + 2] = length;
   }
 
-  /** The middle of a link, for its box. */
+  /**
+   * The middle of a link, for its box. The boxes count only while it is seen (0x317630), or a blow could give a pulled one
+   * a point again.
+   */
   linkFrame = (i) => {
+    if (this.#state === 'hidden') return null;
     const middle = mix(this.#nodes[i], this.#nodes[i + 1], 0.5);
     return compose(matrix, this.#toWorld(middle), joined(this.turn, this.#turns[i]));
   };
