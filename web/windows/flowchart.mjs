@@ -72,7 +72,7 @@ export class FlowchartScreen extends Screen {
   }
 
   open() {
-    this.#stopListening = listenToScroll((pixels) => this.#pull(pixels));
+    this.#stopListening = listenToScroll((pixels) => this.#pull(pixels), () => this.active);
     this.#layer = this.openWindow(null, { z: Z });
     this.#arrows = this.addButtons(new Arrows(this, { turn: (step) => this.#turn(step), has: (step) => this.#neighbour(step) !== undefined, stay: 15 }));
     this.#arrows.open(ARROWS.window, ARROWS);

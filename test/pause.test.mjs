@@ -11,6 +11,7 @@ import { GameOverScreen } from '../web/windows/game-over.mjs';
 import { HelpScreen } from '../web/windows/help.mjs';
 import { LogScreen, LogView } from '../web/windows/log.mjs';
 import { PauseMenu } from '../web/windows/pause.mjs';
+import { Question } from '../web/windows/prompts.mjs';
 import { createAssets } from './assets.mjs';
 import { makeDesk } from './bare-desk.mjs';
 import { blankPicture } from './files.mjs';
@@ -367,6 +368,38 @@ test('keys and wheel scroll the log', async () => {
   assert.deepEqual(page.takeSounds(), []);
   page.tap('cancel');
   assert.equal(turn(100), false); // the page scrolls again
+});
+
+const pointer = (type, x, y, more) => screen.dispatchEvent(Object.assign(new Event(type), {
+  pointerId: 1, isPrimary: true, pointerType: 'mouse', button: 0, buttons: 1, clientX: x, clientY: y, ...more,
+}));
+
+test('the knob goes with the mouse, and stays where it is once the button has come up out of sight', async () => {
+  const page = await makeGame({ story: { log: entriesOf(...Array(8).fill(2)) } });
+  page.open(LogScreen);
+  const first = () => {
+    page.run(1);
+    return page.shown()[0][0];
+  };
+  pointer('pointerdown', 590, 420);
+  pointer('pointermove', 590, 240);
+  assert.equal(first(), '2');
+  pointer('pointermove', 590, 60, { buttons: 0 });
+  pointer('pointermove', 590, 60);
+  assert.equal(first(), '2');
+});
+
+test('under a question the log stands still', async () => {
+  const page = await makeGame({ story: { log: entriesOf(...Array(8).fill(2)) } });
+  page.open(LogScreen);
+  page.desk.open(new Question({ text: 'クイックセーブをロードしますか？', about: 'Load?', start: 'yes', answer() {} }));
+  page.run(20);
+  screen.dispatchEvent(Object.assign(new Event('wheel'), { deltaY: -300, deltaMode: 0 }));
+  pointer('pointerdown', 590, 60);
+  pointer('pointerup', 590, 60, { buttons: 0 });
+  page.tap('cancel');
+  page.run(20);
+  assert.equal(page.shown()[0][0], '4');
 });
 
 test('an empty log says so', async () => {
