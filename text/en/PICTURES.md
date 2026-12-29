@@ -1,6 +1,6 @@
 # English pictures
 
-The server lists the PNGs under `pictures/` each time the page loads. The [English game](http://localhost:8130/play) uses those files. [Japanese mode](http://localhost:8130/play?ja) reads the extracted game files directly. The [Spanish game](http://localhost:8130/play?es) has its own plain cards in `text/es/pictures`, drawn by `tools/cards.swift`, and takes all other pictures from here. All of them use the same saves.
+The server lists the PNGs under `pictures/` each time the page loads. The [English game](http://localhost:8130/play) uses those files. [Japanese mode](http://localhost:8130/play?ja) reads the extracted game files directly. The [Spanish game](http://localhost:8130/play?es) uses [its own pictures](../../README.md#changing-the-translations) when available and takes the rest from here. All of them use the same saves.
 
 The scene lettering adds 20 event pictures, 26 backgrounds, two portraits, one menu sheet and 23 model textures. The gallery also has four matching thumbnails for pictures 128, 142, 313 and 316.
 

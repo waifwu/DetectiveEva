@@ -270,16 +270,19 @@ test('what Spanish has no picture for is shown in English', () => {
 });
 
 test('the preview, story, gallery, background and window pictures switch with the language', () => {
-  const groups = {
-    'tex/cg': '036 128 142 313 314 315 316 370 371 372 407 980 981 982 983 985 987 988 997 999',
-    'tex/tcg': '128 142 313 316',
-    'tex/bg': '008 010 011 012 015 016 019 020 023 024 026 029 031 040 056 061 069 077 078 079 097 106 109 119 124 127',
-    'tex/std/016': '006 007',
-    win: '013',
-  };
-  for (const [book, prefix] of [[english, '/en/'], [BOOKS.es, '/en/'], [null, '/']]) {
+  const groups = [
+    ['tex/cg', '046 128 313 314 315 316 370 371 372 980 981 982 983 985 987', '/es/'],
+    ['tex/tcg', '046 128 313 316', '/es/'],
+    ['tex/cg', '036 142 407 988 997 999', '/en/'],
+    ['tex/tcg', '142', '/en/'],
+    ['tex/bg', '008 010 011 012 015 016 019 020 023 024 026 029 031 040 056 061 069 077 078 079 097 106 109 119 124 127', '/en/'],
+    ['tex/std/016', '006 007', '/en/'],
+    ['win', '013', '/en/'],
+  ];
+  for (const book of [english, BOOKS.es, null]) {
     useTexts(book);
-    for (const [folder, numbers] of Object.entries(groups)) {
+    for (const [folder, numbers, spanishPrefix] of groups) {
+      const prefix = book === BOOKS.es ? spanishPrefix : book === english ? '/en/' : '/';
       for (const n of numbers.split(' ')) {
         const path = `${folder}/${n}`;
         assert.equal(pictureAddress(path), `${prefix}${path}.png`);

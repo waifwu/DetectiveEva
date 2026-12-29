@@ -84,7 +84,9 @@ Controls on the front page lists all of them. So does the help in the game (H), 
 
 The English is in `text/en` and the Spanish in `text/es`, one file for each script, with the Japanese above every line. Change an `en:` or `es:` line, reload the page, and it is there. `words.txt` has the names, places, choices and menus. [`text/en/PICTURES.md`](text/en/PICTURES.md) explains the pictures with English words.
 
-The Spanish was made from the Japanese and is neutral Latin American. Of the pictures it has only the plain cards with chapters, places, dates and times, and shows the English ones otherwise. `swift tools/cards.swift` draws the cards again from the list in it (macOS only).
+The Spanish translation uses neutral Latin American Spanish. The game looks in `text/es/pictures` for each picture and falls back to English. On macOS, `swift tools/cards.swift` redraws the chapter, place, date and time cards.
+
+The [Spanish ImageGen prompts](text/es/picture-prompts.json) cover the NERV and SEELE diagram, welcome banner, desk, laptop documents and preview. Only the lettering was transferred to the English images. Pictures 313–316 share the same handwriting. The tiny newspaper columns remain indistinct in the source art. To update the gallery, resize pictures 046, 128, 313 and 316 from `tex/cg` to 147 × 110 pixels and save them under the same names in `tex/tcg`.
 
 ## Put it on Cloudflare
 
