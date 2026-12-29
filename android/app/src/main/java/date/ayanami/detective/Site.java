@@ -49,7 +49,7 @@ final class Site {
         String method = request.getMethod();
         String path = request.getUrl().getPath();
         if (!has(request.getUrl()) || path == null || !("GET".equals(method) || "HEAD".equals(method))) return refuse(403, "Forbidden");
-        String name = path.equals("/play") ? "play.html" : path.substring(1);
+        String name = path.equals("/play") ? "play.html" : path.replaceFirst("^/", "");
         String type = TYPES.get(name.substring(name.lastIndexOf('.') + 1).toLowerCase(Locale.ROOT));
         if (type == null) type = "application/octet-stream"; // the game's own kinds
         String charset = type.startsWith("text/") || type.endsWith("json") ? "utf-8" : null;
@@ -72,8 +72,15 @@ final class Site {
                 return refuse(416, "Range Not Satisfiable");
             }
             headers.put("Content-Range", "bytes " + range[0] + "-" + range[1] + "/" + size);
+            InputStream whole;
+            try {
+                whole = file.createInputStream(); // closes the file with itself
+            } catch (IOException e) {
+                file.close();
+                throw e;
+            }
             // The web view goes to the first byte itself, and gives the length. The end is ours.
-            return new WebResourceResponse(type, charset, 206, "Partial Content", headers, new Beginning(file.createInputStream(), range[1] + 1));
+            return new WebResourceResponse(type, charset, 206, "Partial Content", headers, new Beginning(whole, range[1] + 1));
         } catch (IOException e) {
             return refuse(404, "Not Found");
         }
