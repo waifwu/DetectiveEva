@@ -110,7 +110,7 @@ export class BowlerMind extends PlayerMind {
     this.#showArrow();
     owner.turnToward(0, joined(owner.turn, [0, -pad.stick[0] * DEGREE, 0, 1]));
     if (!pad.pressed('square')) return;
-    owner.bowl();
+    if (!owner.bowl()) return; // the original goes on, and waits for a hammer that she still holds (0x33b9cc)
     this.#dropArrow();
     this.#thrown = owner.held;
     this.#endAim();

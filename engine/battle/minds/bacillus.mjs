@@ -115,8 +115,10 @@ export class BacillusMind extends ComputerMind {
       this.#ghost -= dt;
       if (this.#ghost <= 0) owner.collides.move = true;
     }
+    // The original asks for both. If she can be caught in the step after a blow, the blow then ends the scene as it begins,
+    // and she stays hidden and hollow for ever (0x32b980).
     if (owner.hasHit && state !== 'struck') this.setState('struck');
-    if (this.#canBeCaught()) {
+    else if (this.#canBeCaught()) {
       owner.showTrail(false);
       this.setState('underFoot');
       this.isUnderFoot = true;

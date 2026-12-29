@@ -148,6 +148,8 @@ Slots 67 to 70 are clips 503 to 506. Her windows and the stance: hud.md 6.2, con
   of houses she can hang while the stick pushes past them: comparison `stuck`.
 - After a throw the camera follows the hammer. Once it is slow the mind makes the picture dark, and comes back with Eva 01 only
   if it was all dark in the step before and the hammer is still slow (0x310490 and the states of control.md 8.3).
+- Different here, on purpose: if the throw is refused she goes on aiming. The original ends the aiming all the same (0x33b9cc), and the
+  player can do nothing until the hammer has left her hands. It has not been seen in play, only made by hand.
 
 ## 9. Compared with the running original
 

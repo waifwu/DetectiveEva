@@ -178,6 +178,25 @@ test('with next to no sync rate her foot goes up slowly, and she still stamps on
   assert.deepEqual([ball.hp, ball.mind.isUnderFoot], [20 - STAMP, false]);
 });
 
+test('a blow in the step in which it could be caught as well counts first', () => {
+  const game = beginIt();
+  const { own, ball, asuka, rei } = game;
+  for (const one of [asuka, rei]) one.mindOff = true;
+  for (let i = 0; i < 5; i += 1) step(game);
+  const [x, y, z] = own.position;
+  ball.setPosition([x + 50, y, z]);
+  ball.body.velocity = [0, 0, 0];
+  ball.setAir(AIR_STATE.ground);
+  ball.hasHit = true;
+  assert.equal(own.state, STATE.idle);
+  step(game);
+  assert.deepEqual([ball.mind.state, ball.mind.isUnderFoot], ['struck', false]);
+  until(game, () => ball.mind.state === 'hop', 10 * SECOND);
+  assert.deepEqual([own.vanished, own.collides.move, ball.vanished, ball.collides.move], [false, true, false, true]);
+  play(game);
+  assert.equal(game.battle.result, 1, 'and the fight can be won');
+});
+
 test('another button, or none in a second, and it gets away', () => {
   for (const [options, steps] of [[{ answers: false, delay: 5 }, 180], [{ delay: 1000 }, 200]]) {
     const game = beginIt();

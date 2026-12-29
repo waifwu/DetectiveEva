@@ -156,6 +156,7 @@ Clip 522 (slot 104): power 4, force 20, mark 432, sound 1015, its hit bits from 
 - `Continuation` has `isComing` from the beginning of the scene until a button is shown. It is ours: the line on the page can say that a button is coming, and the touch controls already show all eight. The original shows nothing then, and a press does nothing in either.
 - The step in which 102 and 104 come back pushes her aside one step earlier than in the original, if they stood where she stands. **[I]** the original moves their shapes only at the end of that step.
 - She stamps as soon as her foot is up. The original asks for the stamp once, 78 steps after the right button, and doesn't look whether it is granted (0x33c5cc to 0x33c5ec). Below a sync rate of about 0.18 clip 102 still runs then, the stamp is refused, and both wait for ever. It takes about 40 minutes of blows and wrong buttons to get there.
+- If the ball has struck her and could be caught in the same step, the blow counts, and the scene doesn't begin. The original asks for both (0x32b980): the scene begins, the blow ends it in the next step, and she stays hidden, without shapes, for ever. That needs a leap that meets her at the end of a step aside and comes down at once. It has not been seen in play, only made by hand.
 
 ## 8. Checked against the running original
 

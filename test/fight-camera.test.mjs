@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 
 import { HIT, castRay, pierce } from '../formats/hits.mjs';
-import { FightCamera, rumbleOf } from '../engine/battle/cameras.mjs';
+import { BowlingBall, FightCamera, rumbleOf } from '../engine/battle/cameras.mjs';
 import { Place } from '../engine/place.mjs';
 import { createAssets } from './assets.mjs';
 
@@ -316,4 +316,13 @@ test('a blow shakes the controller by its points, guarded or not', () => {
   assert.deepEqual(shake(5, 3), { large: 0.8, small: 1, frames: 6 });
   assert.deepEqual(shake(10), { large: 1, small: 1, frames: 7 });
   assert.deepEqual([shake(0), shake(5, 2), shake(5, 4)], [null, null, null]);
+});
+
+test('behind a ball that lies still or falls straight down no wall is asked for without a direction', () => {
+  for (const velocity of [[0, 0, 0], [0, -3, 0]]) {
+    const asked = [];
+    const camera = new BowlingBall({ cmn, wallOn: (...line) => { asked.push(...line.flat()); return null; } });
+    const { eye, target } = camera.step({ eye: [0, 0, 500], target: [0, 0, 0] }, { subject: { position: [0, 3, 0], velocity } });
+    assert.ok([...asked, ...eye, ...target].every(Number.isFinite), `${velocity}`);
+  }
 });

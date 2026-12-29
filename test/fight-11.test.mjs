@@ -133,6 +133,20 @@ for (const [name, { way, seed, from, to, pad, falls: wanted, end }] of Object.en
   });
 }
 
+test('a throw that she can\'t make yet leaves her aiming, and the next press counts', () => {
+  const { arena: { player }, bowling, run } = bowlAt(11, { way: 800, seed: 1, places: lane([-1796, -1716], [-1393, -3064]) });
+  const { bowl } = player;
+  let asked = 0;
+  player.bowl = function refusedOnce() {
+    asked += 1;
+    return asked > 1 && bowl.call(this);
+  };
+  let flies = 0;
+  run((t) => ({ r2: t >= 5 ? 1 : 0, square: [90, 150, 200].includes(t) ? 1 : 0 }), 400, (t) => { if (bowling.ballInFlight) flies ||= t; });
+  assert.equal(asked, 2);
+  assert.ok(flies > 200, `it flies from step ${flies} on`);
+});
+
 test('with the second throw the last three fall and it is won, in the same step as in the original', () => {
   const places = lane([-1528, -688], [-194, -169]);
   const { arena, bowling, battle, run } = bowlAt(11, { way: 5500, seed: 8, places });

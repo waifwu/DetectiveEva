@@ -420,6 +420,20 @@ test('a feeler is pulled out in about six seconds, and the other stays', () => {
   assert.equal(girl.pulledArms, 1);
 });
 
+test('a feeler that begins where it ends can be held, too', () => {
+  const { arena, shinji, girl, rei } = feelers(...beside(150, 62));
+  const [arm] = girl.arms;
+  shinji.grab(PULL);
+  run(arena, 5);
+  rei.nodePosition = () => [...arm.position];
+  const record = shinji.attackRecord();
+  shinji.attackRecord = () => ({ ...record, sound: 0 }); // it has no place without a touch
+  assert.equal(arm.getCaught(shinji), true);
+  assert.equal(arm.holder, shinji);
+  arm.release();
+  assert.equal(arm.holder, null);
+});
+
 test('what was pulled out grows again, with fewer points', () => {
   const { arena, shinji, girl } = feelers(...beside(150, 62));
   girl.arms[0].hp = 2;

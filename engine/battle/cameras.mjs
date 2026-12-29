@@ -369,7 +369,9 @@ export class BowlingBall {
 
   /** If a wall comes between the eye and the line of sight above the ball, it goes 1 behind that side of the wall that is nearer. */
   #beforeWall(eye, target, place) {
-    const rise = flat(minus(place, target)) / flat(minus(eye, target));
+    const far = flat(minus(eye, target));
+    if (far === 0) return eye; // straight above a ball that has no direction
+    const rise = flat(minus(place, target)) / far;
     const above = [place[0], target[1] + (eye[1] - target[1]) * rise, place[2]];
     const way = minus(eye, above);
     const length = Math.hypot(...way);

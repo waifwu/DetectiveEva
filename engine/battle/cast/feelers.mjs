@@ -449,7 +449,7 @@ export class Feeler extends Bodied {
   #nodeNear(place) {
     const root = this.position;
     const way = minus(this.#aim(), root);
-    const length = Math.hypot(...way);
+    const length = Math.hypot(...way) || 1;
     const part = dot(times(way, 1 / length), minus(place, root)) / length;
     const node = Math.trunc(Math.min(Math.max(part, 0), 1) * COUNT + 0.5);
     return Math.min(Math.max(node, 1), COUNT - 2);
