@@ -208,6 +208,18 @@ test('a save taken on a message brings that message back', () => {
   assert.equal(story.variables.number(0), 0);
 });
 
+test('a save can be tried without its pictures, and a damaged one is still turned down', () => {
+  const text = '<bg n=5>\n<chr n=1 L p=2>\nシンジ：<m 3>「こんにちは」';
+  const state = play(text, { frames: 600 }).story.save();
+  const { story } = play(text, { frames: 0 });
+  story.stage.loadPicture = () => null;
+  story.load(state);
+  assert.equal(story.stage.pictureId, 5);
+  assert.equal(story.stage.sprites.length, 1);
+  assert.throws(() => story.load({ ...state, at: { ...state.at, stack: [{ script: 'no/such', pos: 0 }] } }), /does not exist/);
+  assert.throws(() => story.load({ ...state, stage: {} }));
+});
+
 /** A story whose commands do their work but never leave the script. */
 class Checker extends Story {
   open() { return true; }
