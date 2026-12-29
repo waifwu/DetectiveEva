@@ -257,6 +257,7 @@ export class Game {
       if (!this.desk.working) this.plain.page = 'extra';
     }
     this.#ahead.clear();
+    this.scenery.forgetAhead();
     this.#isDue = true;
   }
 

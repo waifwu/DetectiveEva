@@ -57,18 +57,42 @@ export class Scenery {
    */
   async load(name, text) {
     if (this.#ahead.has(name)) return;
-    const others = [this.assets, ...this.#ahead.values()]; // scenes in a row have the same figures
-    const assets = new Assets(readLater, (path) => others.map((one) => one.peek(path)).find(Boolean) ?? null);
+    const assets = new Assets(readLater, (path) => this.#find(path));
     this.#ahead.set(name, assets);
-    if (this.#ahead.size > MOST_AHEAD) this.#ahead.delete(this.#ahead.keys().next().value);
-    const files = filesOfCutscene(await text, assets);
+    if (this.#ahead.size > MOST_AHEAD) this.#drop(this.#ahead.keys().next().value);
+    const isOut = () => this.#ahead.get(name) !== assets; // it is on, or no longer near
+    const script = await text;
+    if (isOut()) return;
+    const files = filesOfCutscene(script, assets);
     while (!files.ready) {
-      if (this.#ahead.get(name) !== assets) return; // it is on, or no longer near
       await pause(LOOKS);
+      if (isOut()) return;
     }
     const signs = files.handles.flatMap(({ data }) => data?.textures ?? []).map(({ name }) => translatedPicture(`3d/${name}`));
     const pictures = [...files.pictures, ...signs.filter(Boolean)]; // `SceneView` asks for them one model after the other
     await Promise.all(pictures.map((path) => readPicture(path, { priority: 'low' })));
+  }
+
+  /**
+   * The handle of a file that one of those here has: scenes in a row have the same figures. It looks at who is here now,
+   * because whoever kept a list of them would keep all their files, too.
+   */
+  #find(path) {
+    for (const one of [this.assets, ...this.#ahead.values()]) {
+      const handle = one.peek(path);
+      if (handle) return handle;
+    }
+    return null;
+  }
+
+  #drop(name) {
+    this.#ahead.get(name)?.forget();
+    this.#ahead.delete(name);
+  }
+
+  /** What was loaded ahead isn't near any more. */
+  forgetAhead() {
+    for (const name of [...this.#ahead.keys()]) this.#drop(name);
   }
 
   /**
@@ -78,7 +102,7 @@ export class Scenery {
     this.clear();
     const ahead = this.#ahead.get(name);
     if (ahead) this.assets.adopt(ahead);
-    this.#ahead.delete(name);
+    this.#drop(name);
     this.#used = true;
     const next = { text, sounds, files: null, waited: 0, seen: performance.now() };
     this.#next = next;
