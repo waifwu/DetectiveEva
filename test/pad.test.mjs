@@ -37,12 +37,14 @@ const hold = (...names) => {
     return { pressed, value: Number(pressed) };
   });
 };
-Object.defineProperty(globalThis, 'navigator', { value: { getGamepads: () => [gamepad] }, configurable: true });
+const gamepads = [gamepad];
+Object.defineProperty(globalThis, 'navigator', { value: { getGamepads: () => gamepads }, configurable: true });
 const { FightPad } = await import('../web/pad.mjs');
 
 beforeEach(() => {
   hold();
   gamepad.axes = [0, 0, 0, 0];
+  gamepads.splice(0, Infinity, gamepad);
   kept.clear();
   forgetBindings();
 });
@@ -334,4 +336,50 @@ test('a gamepad that goes pauses the fight, but no press is kept for one that st
   assert.equal(goes(() => {}), true);
   assert.equal(goes((fight) => { fight.paused = true; }), false);
   assert.equal(goes((fight) => { fight.frozen = true; }), false);
+});
+
+test('a gamepad that goes with START down pauses the fight, too', () => {
+  const fight = fakeFight();
+  const pad = new FightPad();
+  fight.frozen = true;
+  hold('start');
+  pad.step(fight); // nothing can be paused yet
+  fight.frozen = false;
+  pad.step(fight);
+  assert.equal(fight.paused, false);
+  gamepads.length = 0;
+  listeners.at(-1)({ gamepad });
+  pad.step(fight);
+  assert.equal(fight.paused, true);
+});
+
+test('a second gamepad that lies there takes nothing from the first, until something is pressed on it', () => {
+  const buttons = (...down) => Array.from({ length: 16 }, (_, i) => ({ pressed: down.includes(i), value: Number(down.includes(i)) }));
+  const other = { id: 'Xbox 360 Controller', index: 1, connected: true, axes: [0, 0, 0, 0], buttons: buttons() };
+  gamepads.push(other);
+  // Its stick rests badly, or it is no gamepad at all: pedals at their end, or a switch that is on.
+  for (const lying of [{ axes: [0.2, 0, 0, 0] }, { axes: [0, -1, 0, 0] }, { buttons: buttons(NUMBERS.l3) }]) {
+    Object.assign(other, { axes: [0, 0, 0, 0], buttons: buttons() }, lying);
+    const fight = fakeFight();
+    const pad = new FightPad();
+    const read = () => {
+      pad.step(fight);
+      const { square, triangle, lx, ly } = fight.arena.pad.state;
+      return { square, triangle, lx, ly };
+    };
+    hold();
+    read();
+    hold('square');
+    assert.deepEqual(read(), { square: 1, triangle: 0, lx: 0, ly: 0 });
+    assert.deepEqual([pad.device, [...pad.held()]], ['gamepad', [NUMBERS.square]]);
+    hold();
+    assert.deepEqual(read(), { square: 0, triangle: 0, lx: 0, ly: 0 });
+    gamepad.axes = [0.4, 0, 0, 0]; // walks
+    assert.equal(read().lx, 0.4);
+    gamepad.axes = [0, 0, 0, 0];
+
+    other.buttons = buttons(NUMBERS.triangle);
+    assert.equal(read().triangle, 1);
+    assert.equal(pad.device, 'xbox');
+  }
 });
