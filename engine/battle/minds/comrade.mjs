@@ -12,6 +12,7 @@ const FORGETS = 300; // steps
 const COMPLAINT = { voices: [152, 153], lines: [154, 155], kind: 3, speaker: 4 };
 
 export class ComradeMind extends ComputerMind {
+  getsUp = true;
   #pause = 0;
   #blows = 0;
   #since = 0; // the last of them

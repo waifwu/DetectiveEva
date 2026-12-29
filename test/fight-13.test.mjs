@@ -165,6 +165,19 @@ test('near the ball the scene begins: the two alone, a button, and the stamp cos
   assert.ok(asuka.position[0] > -FAR && rei.position[0] > -FAR);
 });
 
+test('with next to no sync rate her foot goes up slowly, and she still stamps on it', () => {
+  const game = beginIt();
+  const { own, ball, asks } = game;
+  play(game, {}, () => ball.mind.isUnderFoot);
+  own.setSync(0.05, true);
+  play(game, { delay: 1 }, () => asks.button);
+  play(game, { delay: 1 }, () => ball.mind.isAimedAt);
+  step(game);
+  assert.equal(own.slot, 102, 'the ball is ready before her foot is');
+  until(game, () => ball.hp < 20, 5 * SECOND);
+  assert.deepEqual([ball.hp, ball.mind.isUnderFoot], [20 - STAMP, false]);
+});
+
 test('another button, or none in a second, and it gets away', () => {
   for (const [options, steps] of [[{ answers: false, delay: 5 }, 180], [{ delay: 1000 }, 200]]) {
     const game = beginIt();
