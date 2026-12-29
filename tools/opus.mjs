@@ -49,11 +49,13 @@ const convert = ({ from, to, rate, container }) => new Promise((resolve, reject)
 });
 
 const total = jobs.length;
+let done = 0;
 console.log(`${total} files to convert`);
 await Promise.all(Array.from({ length: Math.min(MOST_AT_ONCE, availableParallelism()) }, async () => {
   while (jobs.length) {
     await convert(jobs.shift());
-    if (jobs.length % 500 === 0) console.log(`${total - jobs.length} of ${total}`);
+    done += 1;
+    if (done % 500 === 0) console.log(`${done} of ${total}`);
   }
 }));
 console.log('done');

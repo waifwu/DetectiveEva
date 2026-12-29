@@ -5,7 +5,7 @@
 //
 // GAME_DIR picks another extracted game folder. wrangler.toml tells Cloudflare's own tool where the copy is.
 
-import { constants, copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { constants, copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -108,7 +108,7 @@ async function check(site) {
   if (wrong.length) process.exitCode = 1;
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) { // the way here may be a link
   const [option, site] = process.argv.slice(2);
   try {
     if (!option) build();
