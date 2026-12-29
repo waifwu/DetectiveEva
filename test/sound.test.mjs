@@ -226,3 +226,24 @@ test('a page that goes out of sight again while the sound comes back is still as
   assert.deepEqual([sound.asleep, sound.speaking()], [false, true]);
   sound.setAsleep(true); // ends the timer
 });
+
+test('a tune that plays once and is over does not begin again when the player comes back', async () => {
+  const sound = makeSound();
+  sound.music(27, 1, 0, false); // of the staff roll
+  await settle();
+  const { player } = sound.tune;
+  let plays = 0;
+  player.play = async () => { plays += 1; };
+  const comeBack = () => {
+    sound.setAsleep(true);
+    sound.setAsleep(false);
+    sound.hold(true);
+    sound.hold(false);
+  };
+  comeBack();
+  assert.equal(plays, 2, 'it goes on in the middle');
+  player.ended = true;
+  comeBack();
+  assert.equal(plays, 2);
+  sound.setAsleep(true); // ends the timer
+});

@@ -265,6 +265,7 @@ export class Sound {
     const { tune, hidden, held, paused } = this;
     this.#refused = false;
     if (!tune || tune.next || !tune.player.src || hidden || (held && !tune.player.loop) || (paused && !tune.isSample)) return;
+    if (tune.player.ended) return; // it plays once, and would begin anew
     tune.player.play().catch(({ name }) => { this.#refused = name === 'NotAllowedError'; });
   }
 
