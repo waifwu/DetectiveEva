@@ -5,12 +5,13 @@ import { read, write } from './storage.mjs';
 export const LOUDEST = 9;
 
 /**
- * As in a new game of the original (0x2c74c0), but for `skip`, which is 0 there. Volumes go from 0 to 9, and there are
- * two sets of them: one for the story and its cutscenes, one for fights. `skip`: 0 off, 1 passes over lines already
- * read, 2 over every line.
+ * As in a new game of the original (0x2c74c0), but for `storyEffects`, which is 5 there, and `skip`, which is 0. Volumes go
+ * from 0 to 9, and there are two sets of them: one for the story and its cutscenes, one for fights. The sounds of the
+ * menus and buttons are effects of the story, and with a mouse there are many of them. `skip`: 0 off, 1 passes over lines
+ * already read, 2 over every line.
  */
 const USUAL = {
-  storyVoice: 9, storyMusic: 5, storyEffects: 5, fightVoice: 9, fightMusic: 5, fightEffects: 5,
+  storyVoice: 9, storyMusic: 5, storyEffects: 2, fightVoice: 9, fightMusic: 5, fightEffects: 5,
   textSpeed: 2, autoPause: 2, skip: 2,
 };
 const HIGHEST = { textSpeed: 5, autoPause: 5, skip: 2 };

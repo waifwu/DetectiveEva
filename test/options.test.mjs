@@ -14,7 +14,7 @@ import { audioFile } from './files.mjs';
 
 const KEY = 'detective-evangelion.settings';
 const USUAL = {
-  storyVoice: 9, storyMusic: 5, storyEffects: 5, fightVoice: 9, fightMusic: 5, fightEffects: 5, textSpeed: 2, autoPause: 2, skip: 2,
+  storyVoice: 9, storyMusic: 5, storyEffects: 2, fightVoice: 9, fightMusic: 5, fightEffects: 5, textSpeed: 2, autoPause: 2, skip: 2,
 };
 
 /** Puts these settings into a stand-in for the browser's storage. */
@@ -140,7 +140,7 @@ test('up and down go through the volumes, left and right change them, up to both
 test('each volume is a slider for the mouse, with its steps on the bars', async () => {
   const page = await openOptions();
   const sliders = ROWS.map((name) => page.spots().get(name));
-  assert.deepEqual(sliders.map(({ range: { value } }) => value), [9, 5, 5, 9, 5, 5]);
+  assert.deepEqual(sliders.map(({ range: { value } }) => value), [9, 5, 2, 9, 5, 5]);
   const [, bars] = page.inPage.windows;
   sliders.forEach(({ box: [left, top, right, bottom], range: { min, max } }, row) => {
     const step = (right - left) / (max - min + 1);
@@ -162,7 +162,7 @@ test('the note of a row plays a sample at its volume, until the page is left', a
   page.click('Listen: voices in fights');
   assert.deepEqual([page.log[0][0], page.levels.voice, page.levels.music], ['voice', 3 / 9, 5 / 9]);
   page.click('Listen: music in fights');
-  assert.deepEqual([page.log[1], page.levels], [['music', 18], { voice: 3 / 9, music: 1, effects: 5 / 9 }]);
+  assert.deepEqual([page.log[1], page.levels], [['music', 18], { voice: 3 / 9, music: 1, effects: 2 / 9 }]);
   assert.deepEqual([page.caption, lit(page.inPage.windows[0])], [ROWS[4], [106]]);
 
   page.slide(ROWS[5], 0); // the samples of the others keep their volume
