@@ -324,10 +324,21 @@ button.plate:active::before { background: var(--pewter); }
   display: grid;
   align-content: center;
   justify-items: center;
-  padding: 0;
+  width: max-content; /* a long word goes on into the free place beside it */
+  min-width: 100%;
+  justify-self: center;
+  padding: 0 3px;
   font: 500 0.8125rem/1.2 system-ui, sans-serif;
   touch-action: none;
 }
+
+.pad-buttons :is(.pad-lock, .pad-left) { justify-self: start; }
+.pad-buttons :is(.pad-grab, .pad-right) { justify-self: end; }
+.pad-buttons.pad-bow button { width: auto; justify-self: stretch; }
+
+/* In the upper row no place is free, and "Agarrar" is longer than "Grab". */
+.game:has(> .touch:lang(es)) { --wider: 0.5rem; }
+.touch:lang(es) .pad-buttons:not(.pad-bow) { grid-template-columns: repeat(2, var(--key)) calc(var(--key) + 0.5rem); }
 
 .pad-buttons button.down { color: var(--on-ice); }
 .pad-buttons button.down::before { background: var(--ice); }
@@ -397,8 +408,9 @@ button.plate:active::before { background: var(--pewter); }
 
 /* The stick at the left, the buttons at the right. Skip is far from what the right thumb does. */
 .lying .game.touching {
-  --wide: min(var(--page-height) * 4 / 3, var(--page-width) - var(--stick) - 3 * var(--key) - 2.5rem);
-  grid-template: 1fr auto / minmax(calc(var(--stick) + 1rem), 1fr) auto minmax(calc(3 * var(--key) + 1.5rem), 1fr);
+  --pad: calc(3 * var(--key) + var(--wider, 0px) + 1.5rem);
+  --wide: min(var(--page-height) * 4 / 3, var(--page-width) - var(--stick) - var(--pad) - 1rem);
+  grid-template: 1fr auto / minmax(calc(var(--stick) + 1rem), 1fr) auto minmax(var(--pad), 1fr);
   > .touch:not([hidden]) { display: contents; }
   > .scene-tools #skip-scene { grid-area: 1 / 1; }
   > .scene-tools :is(#open-pause, #pause-fight) { grid-area: 1 / 3; }

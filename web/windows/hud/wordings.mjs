@@ -6,7 +6,7 @@ import { language } from '../../../engine/translation.mjs';
 import { signOf } from '../../pad-bindings.mjs';
 import { hasOriginalButtons, isGamepad } from './names.mjs';
 
-/** In the middle of a sentence. `dodge` is `move` in a text that has named it before. */
+/** In the middle of a sentence. What stands on the buttons for fingers is as in names.mjs. `dodge` is `move` in a text that has named it before. */
 const NAMES = {
   en: {
     keys: {
@@ -24,8 +24,8 @@ const NAMES = {
       left: 'S', right: 'K', farLeft: 'A', farRight: 'L',
     },
     touch: {
-      move: 'el stick', dodge: 'stick', punch: '“Punch”', kick: '“Kick”', guard: '“Guard”', jump: '“Jump”', grab: '“Grab”', lock: '“Lock”',
-      left: '“Left”', right: '“Right”', farLeft: '“Far left”', farRight: '“Far right”',
+      move: 'el stick', dodge: 'stick', punch: '“Puño”', kick: '“Patada”', guard: '“Defensa”', jump: '“Salto”', grab: '“Agarrar”', lock: '“Fijar”',
+      left: '“Izquierda”', right: '“Derecha”', farLeft: '“Izquierda a fondo”', farRight: '“Derecha a fondo”',
     },
   },
   ja: {
@@ -68,9 +68,21 @@ const CELLO = {
 };
 const CELLO_TOUCH = {
   en: 'Play the cello with four buttons, following/the arrows in time to the melody.//{left} and {right} play the green arrows,/{farLeft} and {farRight} the orange ones. Press early,/and hold until the arrow is in the ring.',
-  es: 'Toca el chelo con cuatro botones, siguiendo/las flechas al ritmo de la melodía.//{left} y {right} son las flechas verdes;/{farLeft} y {farRight}, las naranjas. Presiona con antelación/y no sueltes hasta que la flecha entre en el aro.',
+  es: 'Toca el chelo siguiendo las flechas al ritmo de la melodía.//{left} y {right} son las flechas verdes;/{farLeft} y {farRight}, las naranjas./Presiona con antelación y no sueltes/hasta que la flecha entre en el aro.',
   ja: 'メロディにのって流れてくる矢印に従い/４つのボタンでチェロを演奏します//グリーンの矢印は{left}と{right}/オレンジの矢印は{farLeft}と{farRight}/早めに押し、輪に入るまで押し続けます',
 };
+
+const ATTACKS = {
+  en: '{punch} to punch, {kick} to kick, {guard} to guard/Guard + {dodge} to dodge in any direction',
+  es: '{punch}: puño, {kick}: patada, {guard}: defensa/Defensa + {dodge} para esquivar en esa dirección',
+  ja: '{punch}でパンチ　{kick}でキック　{guard}で防御/防御中に{dodge}で入力方向に回避を行います',
+};
+/** In Spanish the buttons are called by the same words. */
+const ATTACKS_TOUCH = {
+  ...ATTACKS,
+  es: '{punch} y {kick} para atacar, {guard} para defenderte/{guard} + {dodge} para esquivar en esa dirección',
+};
+
 const withoutGap = (texts) => Object.fromEntries(Object.entries(texts).map(([name, text]) => [name, text.replace('//', '/')]));
 
 /**
@@ -107,9 +119,7 @@ export const WORDINGS = {
   'キック系は×ボタン': { en: 'You kick with {kick}.', es: 'Las patadas, con {kick}.', ja: 'キック系は{kick}' },
   '○ボタンで防御することもできるから': { en: 'You can also guard with {guard},', es: 'También puedes defenderte con {guard},', ja: '{guard}で防御することもできるから' },
   '□ボタンでパンチ　×ボタンでキック　○ボタンで防御/防御中に左スティックで入力方向に回避を行います': {
-    en: '{punch} to punch, {kick} to kick, {guard} to guard/Guard + {dodge} to dodge in any direction',
-    es: '{punch}: puño, {kick}: patada, {guard}: defensa/Defensa + {dodge} para esquivar en esa dirección',
-    ja: '{punch}でパンチ　{kick}でキック　{guard}で防御/防御中に{dodge}で入力方向に回避を行います',
+    keys: ATTACKS, touch: ATTACKS_TOUCH, xbox: ATTACKS,
   },
   'そうそう　Ｌ１ボタンとＲ１ボタンでターゲットを': { en: 'Oh, right! You can use {lock}', es: '¡Ah, sí! Con {lock}', ja: 'そうそう　{lock}でターゲットを' },
   'Ｌ２ボタン・Ｒ２ボタンでつかんでから/□ボタンで「投げる」ことができます': {

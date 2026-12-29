@@ -47,9 +47,9 @@ const CONTROLS = {
 
 /** The buttons for fingers have the colours of the arrows, and a stick needs no names for a little and for far. */
 const BOW_WITHOUT_KEYS = {
-  touch: [['Left', 'Green arrows to the left'], ['Right', 'Green arrows to the right'],
-    ['Far left', 'Orange arrows to the left'], ['Far right', 'Orange arrows to the right'],
-    ['Stick', 'Get out of the way']],
+  touch: [['{left}', 'Green arrows to the left'], ['{right}', 'Green arrows to the right'],
+    ['{farLeft}', 'Orange arrows to the left'], ['{farRight}', 'Orange arrows to the right'],
+    ['{walkAside}', 'Get out of the way']],
   gamepad: [['Right stick', 'Lean the bow: a little for green arrows, far for orange ones'],
     ['Left stick', 'Get out of the way'], ['{pause}', DOES.pause]],
 };
@@ -92,7 +92,7 @@ const SPANISH = {
   'Up, and down again': 'Subir y volver a bajar',
   'Lean the bow: a little for green arrows, far for orange ones': 'Mover el arco: poco para verdes, a fondo para naranjas',
 };
-/** The names of the controls. What stands on the buttons for fingers is English in every language. */
+/** The names of the controls. Those of the buttons for fingers stand in names.mjs. */
 const SPANISH_NAMES = [
   [/\bSpace\b/, 'Espacio'], [/^WASD and /, 'WASD e '], [/^half way$/, 'a medias'], [/ or /, ' o '],
   [/^Left stick\b/, 'Stick izq.'], [/^Right stick\b/, 'Stick der.'], [/^Both sticks$/, 'Ambos sticks'], [/ up \+/, ' arriba +'],
@@ -170,7 +170,7 @@ const PIANO = {
 /** Fight 11. With fingers Grab stays pressed by itself (see `Latch` in pad-keys.mjs). */
 const BOWL = {
   keys: 'Keep holding {grab} to carry the Positron Hammer. {punch} gets ready, {aim} aims, {punch} throws. All ten pins have to fall with two throws, or they stand up again.',
-  touch: 'Grab the hammer. Punch to get ready, stick to aim, Punch to bowl. Two throws for all ten pins.', // there is no room for more
+  touch: '{grab} the hammer. {punch} to get ready, stick to aim, {punch} to bowl. Two throws for all ten pins.', // there is no room for more
   gamepad: 'Keep holding {grab} to carry the Positron Hammer. {punch} gets ready, {aim} aims, {punch} throws. All ten pins have to fall with two throws, or they stand up again.',
 };
 
@@ -208,12 +208,12 @@ const TEXTS = [
   ['左スティック', '{move} to run, {walk} to walk'],
   ['△ボタン', {
     keys: '{jump} to jump, {grab} to take hold of something',
-    touch: 'The button Jump, and Grab to take hold of something',
+    touch: 'The button {jump}, and {grab} to take hold of something',
     gamepad: '{jump} to jump, {grab} to take hold of something',
   }],
   ['□ボタンでパンチ', {
     keys: '{punch} to punch, {kick} to kick, {guard} to guard. Keep holding {guard} and {steer} to dodge',
-    touch: 'The buttons Punch, Kick and Guard. Keep holding Guard and {steer} to dodge',
+    touch: 'The buttons {punch}, {kick} and {guard}. Keep holding {guard} and {steer} to dodge',
     gamepad: '{punch} to punch, {kick} to kick, {guard} to guard. Keep holding {guard} and {steer} to dodge',
   }],
   ['死徒を倒せ', 'Defeat the Angel'],
@@ -279,7 +279,7 @@ export function angelGloss({ shape, way }, device = 'keys') {
 const CHAINS = 'The higher the sync rate, the more punches and kicks go together. {punch} and {kick} again and again.';
 const LOCKS = {
   keys: '{lock} locks on to the Angel, so that you always look at it. {lock} again lets go.',
-  touch: 'The button Lock locks on to the Angel, so that you always look at it. Press it again to let go.',
+  touch: 'The button {lock} locks on to the Angel, so that you always look at it. Press it again to let go.',
   gamepad: 'Keep holding {lock} to lock on to the Angel, so that you always look at it.',
 };
 /** What Misato says about the controls, by the beginning of the line. The rest of it stands in the big texts too. */
@@ -304,12 +304,12 @@ export function hintOf(line, device = 'keys') {
 export const SMALL = {
   carry: {
     keys: 'Keep holding {grab}. {punch} gets ready to bowl',
-    touch: 'Punch gets ready to bowl. Grab puts the hammer down',
+    touch: '{punch} gets ready to bowl. {grab} puts the hammer down',
     gamepad: 'Keep holding {grab}. {punch} gets ready to bowl',
   },
   bowl: {
     keys: 'Keep holding {grab}. {aim} to aim, {punch} bowls',
-    touch: 'The stick aims, Punch bowls',
+    touch: 'The stick aims, {punch} bowls',
     gamepad: 'Keep holding {grab}. {aim} to aim, {punch} bowls',
   },
   stamp: 'Get ready: one {shown} is shown for a second, and pressing it stamps on the Angel',

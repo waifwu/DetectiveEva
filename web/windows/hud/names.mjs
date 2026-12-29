@@ -2,6 +2,7 @@
 // from here, so that they say what has to be pressed and not what a PlayStation 2 had. The keys themselves stand in
 // pad-keys.mjs.
 
+import { language } from '../../../engine/translation.mjs';
 import { isUsual, signOf } from '../../pad-bindings.mjs';
 import { ORIGINALS } from '../../pad-keys.mjs';
 
@@ -30,6 +31,14 @@ const NAMES = {
   },
 };
 
+/** What stands on the buttons for fingers, by the English. In Japanese it is English, like all that the page itself says. */
+const SPANISH_BUTTONS = {
+  Punch: 'Puño', Kick: 'Patada', Guard: 'Defensa', Jump: 'Salto', Duck: 'Agacharse', Grab: 'Agarrar', Lock: 'Fijar', Next: 'Otro',
+  Left: 'Izquierda', Right: 'Derecha', 'Far left': 'Izquierda a fondo', 'Far right': 'Derecha a fondo', Pause: 'Pausa',
+};
+export const onButton = (english) => (language() === 'es' && SPANISH_BUTTONS[english]) || english;
+const onButtons = (names) => names.split(' + ').map(onButton).join(' + ');
+
 /** What the player may have in hand. 'gamepad' is one with the signs of a PlayStation, 'xbox' any other. */
 export const DEVICES = ['keys', 'touch', 'gamepad', 'xbox'];
 
@@ -47,7 +56,10 @@ function nameOnGamepad(control, device) {
   }
 }
 
-export const nameOf = (control, device = 'keys') => (isGamepad(device) ? nameOnGamepad(control, device) : NAMES[device][control]);
+export function nameOf(control, device = 'keys') {
+  if (isGamepad(device)) return nameOnGamepad(control, device);
+  return device === 'touch' ? onButtons(NAMES.touch[control]) : NAMES[device][control];
+}
 
 /** Puts the names in: `{punch}` becomes J. */
 export const fill = (text, device) => text.replace(/\{(\w+)\}/g, (_, name) => nameOf(name, device));
@@ -62,7 +74,7 @@ const BUTTONS = {
 };
 const ACTIONS = Object.fromEntries(Object.entries(ORIGINALS).map(([action, button]) => [button, action]));
 export const buttonName = (button, device = 'keys') => (
-  isGamepad(device) ? signOf('fight', ACTIONS[button], device) : BUTTONS[device][button]);
+  isGamepad(device) ? signOf('fight', ACTIONS[button], device) : onButton(BUTTONS[device][button]));
 
 /** Whether the pictures of buttons in the game's windows are right for the player. */
 export const hasOriginalButtons = (device) => device === 'gamepad' && isUsual('fight');

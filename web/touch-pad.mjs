@@ -1,14 +1,19 @@
 // The controls of a fight for fingers: a stick and buttons beside or below the picture. They press keys (see pad-keys.mjs),
 // so that what a button does is written down only once. The stick gives its own two numbers.
 
+import { language } from '../engine/translation.mjs';
 import { byId, el, placeIn } from './dom.mjs';
 import { Latch } from './pad-keys.mjs';
+import { onButton } from './windows/hud/names.mjs';
 
-/** What stands on a button, the key that it presses, and an arrow for those that have a direction. The game's texts name them so. */
+/**
+ * What stands on a button in English, the key that it presses, and an arrow for those that have a direction. The game's texts
+ * name them so, and names.mjs has the Spanish. `says` is for a screen reader, where the name alone says too little.
+ */
 const BUTTONS = [
   { name: 'Lock', code: 'KeyQ', place: 'lock' },
   { name: 'Grab', code: 'KeyE', place: 'grab' },
-  { name: 'Next', code: 'Period', sign: '→', place: 'next', says: 'Lock on to another one' },
+  { name: 'Next', code: 'Period', sign: '→', place: 'next', says: { en: 'Lock on to another one', es: 'Cambiar de blanco' } },
   { name: 'Jump', code: 'KeyI', place: 'top' },
   { name: 'Punch', code: 'KeyJ', place: 'left' },
   { name: 'Guard', code: 'KeyL', place: 'right' },
@@ -28,7 +33,8 @@ const BOW = [
 ];
 
 const REACH = 0.36; // of the ring, from its middle: there the stick is fully out
-const TOP = '.pad-top';
+const GROUPS = { pad: { en: 'Fight controls', es: 'Controles del combate' }, bow: { en: 'The bow', es: 'El arco' } };
+const inWords = (words) => words[language()] ?? words.en;
 const GRAB = 'KeyE';
 const DUCKS = 1; // Shinji fights this one himself, and covers his head instead (0x33a2e0)
 
@@ -40,6 +46,9 @@ export class TouchPad {
   #tilt = [0, 0];
   #latch = new Latch(); // of the button Grab
   #grab;
+  #write = []; // for each button and each group: puts its words on it
+  #written = null; // the language, and whether there is something to duck
+  #isDucking = false;
   #root = byId('touch');
 
   /** `keys`: the `Keys` to press. `press(code)` and `release(code)`: through the pad, which knows who is locked on to. */
@@ -47,17 +56,28 @@ export class TouchPad {
     this.#keys = { press, release };
     this.#knob = el('span', { class: 'knob' });
     this.#stick = el('div', { class: 'stick', 'aria-hidden': 'true' }, this.#knob);
-    const right = el('div', { class: 'pad-buttons', role: 'group', 'aria-label': 'Fight controls' },
-      ...[...BUTTONS, ...SHOULDERS].map((button) => this.#makeButton(button)));
-    const bow = el('div', { class: 'pad-buttons pad-bow', role: 'group', 'aria-label': 'The bow' }, ...BOW.map((button) => this.#makeButton(button)));
+    const right = this.#makeGroup('pad-buttons', GROUPS.pad, [...BUTTONS, ...SHOULDERS]);
+    const bow = this.#makeGroup('pad-buttons pad-bow', GROUPS.bow, BOW);
     this.#root.replaceChildren(this.#stick, right, bow);
     this.#listenToStick();
     this.#root.addEventListener('contextmenu', (event) => event.preventDefault()); // from a long press
   }
 
+  #makeGroup(name, words, buttons) {
+    const group = el('div', { class: name, role: 'group' }, ...buttons.map((button) => this.#makeButton(button)));
+    this.#write.push(() => group.setAttribute('aria-label', inWords(words)));
+    return group;
+  }
+
   #makeButton({ name, code, sign = null, place, says }) {
-    const button = el('button', { type: 'button', class: `plate pad-${place}`, 'aria-label': says ?? name },
-      el('span', {}, name), sign && el('span', { class: 'sign', 'aria-hidden': 'true' }, sign));
+    const label = el('span');
+    const button = el('button', { type: 'button', class: `plate pad-${place}` },
+      label, sign && el('span', { class: 'sign', 'aria-hidden': 'true' }, sign));
+    this.#write.push(() => {
+      const word = onButton(place === 'top' && this.#isDucking ? 'Duck' : name);
+      label.textContent = word;
+      button.setAttribute('aria-label', says ? inWords(says) : word);
+    });
     const letGo = () => {
       button.classList.remove('down');
       this.#keys.release(code);
@@ -132,10 +152,17 @@ export class TouchPad {
     if (this.#root.dataset.mode === (mode ?? '')) return;
     this.#root.dataset.mode = mode ?? '';
     this.#root.hidden = mode === null;
-    const [top, name] = [this.#root.querySelector(TOP), id === DUCKS ? 'Duck' : 'Jump'];
-    top.setAttribute('aria-label', name);
-    top.firstChild.textContent = name;
     if (mode === null) this.#letGoOfStick();
+    else this.#writeWords(id === DUCKS);
+  }
+
+  #writeWords(isDucking) {
+    const wanted = `${language()} ${isDucking}`;
+    if (wanted === this.#written) return;
+    this.#written = wanted;
+    this.#isDucking = isDucking;
+    this.#root.lang = language() === 'es' ? 'es' : 'en';
+    for (const write of this.#write) write();
   }
 
   read() {

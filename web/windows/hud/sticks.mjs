@@ -5,6 +5,7 @@
 //   and starts at 24 or at 0, so that the two lean to opposite sides (0x33c6f0)
 // - 'Continuation': `button`, null or a name as in the pad: 'square', 'l1' ... `isComing`: one will be shown soon
 
+import { language } from '../../../engine/translation.mjs';
 import { PLATE } from '../plate.mjs';
 import { pressGloss, smallGloss } from './glosses.mjs';
 import { HudScreen } from './hud-screen.mjs';
@@ -18,7 +19,7 @@ const TURN = 51; // its picture is where it began after 48, and 3 come at a time
 
 /** What takes the place of a stick, where the player hasn't one, and the middle of its picture. */
 const KEYS = {
-  AnalogStick: { x: 370, words: { keys: 'IJKL', touch: 'Buttons' } },
+  AnalogStick: { x: 370, words: { keys: 'IJKL', touch: { en: 'Buttons', es: 'Botones' } } },
   AnalogStick2: { x: 260, words: { keys: 'WASD' } },
 };
 const KEY = { y: 266, height: 40, size: 22, z: 390 };
@@ -46,7 +47,8 @@ export class StickScreen extends HudScreen {
   step() {
     const { part } = this;
     const { x, words } = KEYS[part.kind];
-    const text = words[this.device()] ?? null;
+    const word = words[this.device()] ?? null;
+    const text = word?.en ? word[language()] ?? word.en : word;
     const time = (part.time ?? 0) % TURN;
     this.#window.hidden = !part.isShown;
     this.#window.change(STICK, { time });

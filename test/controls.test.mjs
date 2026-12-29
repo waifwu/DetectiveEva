@@ -13,8 +13,8 @@ import { readUnits } from '../text/units.mjs';
 import { signsOf } from '../web/pad-keys.mjs';
 import { lineOf } from '../web/windows/hud/controls-line.mjs';
 import { FightHud } from '../web/windows/hud/fight-hud.mjs';
-import { controlsOf } from '../web/windows/hud/glosses.mjs';
-import { DEVICES, buttonName } from '../web/windows/hud/names.mjs';
+import { controlsOf, controlsShown, smallGloss } from '../web/windows/hud/glosses.mjs';
+import { DEVICES, buttonName, nameOf, onButton } from '../web/windows/hud/names.mjs';
 import { FightPause } from '../web/windows/hud/pause.mjs';
 import { WORDINGS, wordingOf } from '../web/windows/hud/wordings.mjs';
 import { makeDesk } from './bare-desk.mjs';
@@ -232,6 +232,45 @@ test('the pictures of the pad make way for keys, but not with a PlayStation game
     page.run(3);
     assert.equal(textOf(windowsOf(11)), device === 'gamepad' ? undefined : buttonName('l2', device), device);
     assert.equal(fight.hud[0].button, 'l2');
+  }
+});
+
+/** What the texts call the buttons for fingers, by the English on them. */
+const ON_BUTTONS = {
+  punch: 'Punch', kick: 'Kick', guard: 'Guard', jump: 'Jump', grab: 'Grab', lock: 'Lock',
+  left: 'Left', right: 'Right', farLeft: 'Far left', farRight: 'Far right',
+};
+
+test('the buttons for fingers have Spanish names in Spanish, and stay English in Japanese', () => {
+  const all = [...Object.values(ON_BUTTONS), 'Next', 'Duck'];
+  for (const words of [english, null]) {
+    useTexts(words);
+    for (const name of all) assert.equal(onButton(name), name);
+    assert.equal(nameOf('special', 'touch'), 'Stick up + Guard + Grab');
+  }
+  useTexts(readTexts('es'));
+  for (const name of all) assert.notEqual(onButton(name), name);
+  assert.equal(new Set(all.map(onButton)).size, all.length);
+  assert.equal(onButton('A'), 'A'); // has no word on it
+  assert.deepEqual(['square', 'cross', 'circle', 'triangle', 'l1', 'l2', 'r1'].map((button) => buttonName(button, 'touch')),
+    ['Puño', 'Patada', 'Defensa', 'Salto', 'Fijar', 'Agarrar', 'A']);
+  assert.ok(controlsShown(2, 'touch').some(({ control }) => control === 'Stick arriba + Defensa + Agarrar'));
+  assert.match(smallGloss('carry', 'touch'), /^Puño .* Agarrar /);
+});
+
+test('the texts of the fights call the buttons for fingers what stands on them', () => {
+  for (const [language, words] of LANGUAGES) {
+    useTexts(words);
+    const names = new Set(Object.values(ON_BUTTONS).map(onButton));
+    const named = new Set();
+    for (const source of Object.keys(WORDINGS)) {
+      const text = wordingOf(source, 'touch') ?? '';
+      for (const [, name] of text.matchAll(/“([^”]+)”|「([A-Z][^」]*)」/g).map(([all, one, other]) => [all, one ?? other])) {
+        assert.ok(names.has(name), `${language}: ${name}`);
+        named.add(name);
+      }
+    }
+    assert.deepEqual([...names].filter((name) => !named.has(name)), [], language);
   }
 });
 
