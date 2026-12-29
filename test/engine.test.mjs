@@ -185,6 +185,12 @@ test('a character that came apart stays gone after loading, until the next pose'
   assert.equal(again.sprites[0].erasing, null);
 });
 
+test('a save has all flags but those of pictures seen and messages read', () => {
+  const variables = new Variables();
+  for (const i of [0, 7, 18999, 19000, 25000, 29999, 30000, 34999]) variables.setFlag(i, true);
+  assert.deepEqual(variables.save().flags, [0, 7, 18999, 30000, 34999]);
+});
+
 test('a save taken on a message brings that message back', () => {
   const text = 'n[4]=9\n<bg n=5>\n<chr n=1 L p=2>\nシンジ：<m 3>「こんにちは」\nn[0]=1\n「おわり」';
   const first = play(text, { frames: 600 });
