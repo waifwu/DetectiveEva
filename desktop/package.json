@@ -1,0 +1,25 @@
+{
+  "name": "detective-evangelion",
+  "productName": "Detective Evangelion",
+  "version": "1.0.0",
+  "description": "Detective Evangelion as a Mac and a Windows app",
+  "author": "waifwu",
+  "private": true,
+  "type": "module",
+  "main": "main.mjs",
+  "releases": "https://github.com/waifwu/DetectiveEva/releases",
+  "scripts": {
+    "site": "node ../tools/cloudflare.mjs",
+    "start": "npm run site && electron .",
+    "build:mac": "npm run site && node --require ./graceful-fs.cjs node_modules/electron-builder/cli.js --mac --arm64 --publish never",
+    "build:win": "npm run site && electron-builder --win --x64 --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "graceful-fs": "^4.2.12"
+  }
+}

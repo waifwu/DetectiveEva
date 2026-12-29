@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Detective Evangelion</string>
+    <string name="found">Version %1$s is out</string>
+    <string name="found_more">You have version %1$s. The update is %2$d MB and downloads while you play. Your saves stay.</string>
+    <string name="update">Update</string>
+    <string name="later">Later</string>
+    <string name="allow">Allow updates</string>
+    <string name="allow_more">Android asks once whether this app may install updates. Turn it on for Detective Evangelion on the next screen, then come back.</string>
+    <string name="settings">Open settings</string>
+    <string name="loading">Downloading version %1$s</string>
+    <string name="play">Keep playing</string>
+    <string name="cancel">Cancel</string>
+    <string name="ready">Version %1$s is ready</string>
+    <string name="ready_more">Save first if you are in the middle of the story. The game closes while it is installed.</string>
+    <string name="install">Install</string>
+    <string name="failed">The update didn\'t work</string>
+    <string name="ok">OK</string>
+    <string name="saved">Saved</string>
+    <string name="not_saved">Couldn\'t save the file</string>
+</resources>

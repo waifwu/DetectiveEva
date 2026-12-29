@@ -10,3 +10,13 @@
 /t/
 /.playwright-cli/
 .DS_Store
+
+# What building the apps leaves behind. The apps hold the game's files. Whoever has the key can sign updates.
+/desktop/node_modules/
+/desktop/release/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/keystore.properties
+*.keystore

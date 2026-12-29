@@ -6,7 +6,7 @@ A rewrite of the PlayStation 2 game 名探偵エヴァンゲリオン (*Meitante
 
 - The whole story: six chapters, the 3D cutscenes, the ending, the picture gallery and the music room
 - All 17 fights of the story
-- English, Spanish and Japanese, which can be switched at any moment
+- English, Spanish and Japanese, which can be switched at any moment. It opens in the language of your browser, or in English
 - Keyboard, mouse, touch and gamepad
 - 40 save files, a quick save, hints and a flowchart that leads back to earlier points
 - A page in EXTRA with what was cut from the game: deleted dialogue, unused places, pictures, recordings and prototype fights
@@ -42,14 +42,38 @@ GAME_DIR="/path/to/Meitantei Evangelion" node server.mjs
 node server.mjs
 ```
 
-Then open http://localhost:8130. That is the front page, with Play, About, Controls, Downloads (still empty) and links to other Evangelion games. The game itself is at http://localhost:8130/play. `PORT` sets another port. The server only answers the computer it runs on.
+Then open http://localhost:8130. That is the front page, with Play, About, Controls, Downloads for the apps and links to other Evangelion games. The game itself is at http://localhost:8130/play. `PORT` sets another port. The server only answers the computer it runs on.
 
 | Address | What it does |
 |---|---|
+| http://localhost:8130/play?en | Starts in English, whatever your browser is set to |
 | http://localhost:8130/play?es | Starts in Spanish |
 | http://localhost:8130/play?ja | Starts in Japanese |
 | http://localhost:8130/play?all | Opens every chapter and all of EXTRA, without changing your own record |
 | http://localhost:8130/play?plain | Simple menus instead of the game's animated windows. Fights are skipped and count as won |
+
+## Apps
+
+`desktop` makes an app for the Mac (Apple silicon, macOS 13 or later) and one for Windows (10 or later), `android` one for Android (8 or later). The [latest release](https://github.com/waifwu/DetectiveEva/releases/latest) has them ready to install. They hold the whole game, open it at once in the language of the system, and play without a connection.
+
+```bash
+cd desktop
+npm install
+npm run build:mac
+npm run build:win
+cd ../android
+./gradlew assembleRelease
+```
+
+They end up in `desktop/release` and `android/app/build/outputs/apk/release`. The Android app needs the Android SDK, and a key of your own: `android/keystore.properties` names it, with `storeFile`, `storePassword`, `keyAlias` and `keyPassword`.
+
+**Updates.** Each app looks for a newer version when it starts, asks, downloads it while the game goes on, and installs it. The desktop apps also have a line for it in the Help menu. For a new version, change `version` in `desktop/package.json`, run `npm install` there, build all three, and put these files into a release on GitHub whose tag is `v` and the version:
+
+- `DetectiveEvangelion.dmg` and `latest-mac.yml`
+- `DetectiveEvangelion-Setup.exe`, `DetectiveEvangelion-Setup.exe.blockmap` and `latest.yml`
+- `DetectiveEvangelion.apk`, signed with the same key as before, or Android refuses it
+
+The desktop apps have no certificate of Apple's or Microsoft's, so both systems warn when they are opened for the first time.
 
 ## Keys
 
@@ -136,16 +160,18 @@ They need the game's files, too, and `data/packs` besides.
 | `web` | The front page, and the game's page: drawing, sound, input, menus |
 | `formats` | Readers for the game's file formats |
 | `text` | The English and Spanish text and pictures |
+| `desktop`, `android` | The apps |
 | `test` | Tests, and pages that show single figures, scenes and windows |
 | `tools` | The tools above |
 | `research` | Notes on how the original's fights work. Comments in the code call `research/fights` "specs" |
 
 ## Known limits
 
+- The Windows app was built on a Mac and not yet tried on Windows. The Android app was tried on an emulated phone.
 - Tried in Chrome, and in Safari on a simulated iPhone (without the front page). Not tried in Firefox, on a real phone or with a real gamepad.
 - In long fights, fighters can end up some centimetres away from where the original has them.
 - Some of the deleted scenes have no picture, because the disc doesn't have it either.
 
 ## Rights
 
-The game, its story, art, sound and characters belong to their owners. The text and pictures in `text/en` and `text/es` are based on them, and so is the icon in `web/icon`, which is drawn from the game's own save icon. three.js is under the MIT licence, see [`web/vendor/three/LICENSE`](web/vendor/three/LICENSE).
+The game, its story, art, sound and characters belong to their owners. The text and pictures in `text/en` and `text/es` are based on them, and so are the icons in `web/icon`, `desktop/icon` and `android`, which are drawn from the game's own save icon. three.js is under the MIT licence, see [`web/vendor/three/LICENSE`](web/vendor/three/LICENSE).

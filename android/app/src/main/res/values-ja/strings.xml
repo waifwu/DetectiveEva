@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="found">バージョン %1$s が公開されました</string>
+    <string name="found_more">現在のバージョンは %1$s です。アップデートは %2$d MBで、プレイ中にダウンロードされます。セーブデータはそのまま残ります。</string>
+    <string name="update">アップデート</string>
+    <string name="later">あとで</string>
+    <string name="allow">アップデートを許可</string>
+    <string name="allow_more">このアプリによるアップデートのインストールを許可するか、Androidが一度だけ確認します。次の画面でDetective Evangelionをオンにして、ここに戻ってください。</string>
+    <string name="settings">設定を開く</string>
+    <string name="loading">バージョン %1$s をダウンロード中</string>
+    <string name="play">プレイを続ける</string>
+    <string name="cancel">キャンセル</string>
+    <string name="ready">バージョン %1$s の準備ができました</string>
+    <string name="ready_more">ストーリーの途中なら、先にセーブしてください。インストール中はゲームが終了します。</string>
+    <string name="install">インストール</string>
+    <string name="failed">アップデートできませんでした</string>
+    <string name="ok">OK</string>
+    <string name="saved">保存しました</string>
+    <string name="not_saved">ファイルを保存できませんでした</string>
+</resources>

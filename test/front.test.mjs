@@ -56,6 +56,14 @@ test('the link to the program is no switch of the language', () => {
   assert.doesNotMatch(switches, /github/);
 });
 
+test('the downloads are the files that the apps are built as', () => {
+  const files = all(html, /href="https:\/\/github\.com\/waifwu\/DetectiveEva\/releases\/latest\/download\/([^"]+)"/g);
+  assert.deepEqual(files, ['DetectiveEvangelion-Setup.exe', 'DetectiveEvangelion.dmg', 'DetectiveEvangelion.apk']);
+  const builder = read('../desktop/electron-builder.yml');
+  for (const name of ['DetectiveEvangelion-Setup.', 'DetectiveEvangelion.']) assert.ok(builder.includes(`artifactName: ${name}`), name);
+  assert.match(read('../android/app/build.gradle'), /DetectiveEvangelion\.apk/);
+});
+
 test('the table of the keys has its Spanish', () => {
   const [, table] = /const SPANISH = \{(.*?)\n\};/s.exec(read('../web/front.mjs'));
   const known = new Map(Object.entries(new Function(`return {${table}}`)()));

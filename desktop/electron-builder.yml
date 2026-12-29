@@ -1,0 +1,62 @@
+# How the Mac app (npm run build:mac) and the Windows app (npm run build:win) are packed. The game's files are the copy of the
+# site that tools/cloudflare.mjs makes. They go beside the app's own files.
+appId: date.ayanami.detective
+productName: Detective Evangelion
+copyright: "Detective Evangelion (2007) belongs to its makers. Unofficial player by waifwu."
+
+directories:
+  output: release
+  buildResources: icon
+
+files:
+  - main.mjs
+  - preload.cjs
+  - serve.mjs
+  - texts.mjs
+  - updater.mjs
+  - mac-update.mjs
+  - package.json
+
+# Without the front page: the app opens the game itself.
+extraResources:
+  - from: ../dist
+    to: site
+    filter:
+      - "**/*"
+      - "!_headers"
+      - "!404.html"
+      - "!index.html"
+      - "!web/front/**"
+      - "!web/front.css"
+      - "!web/front.mjs"
+      - "!**/.DS_Store"
+
+# The languages of the game. The system then shows the app in the one it is set to.
+electronLanguages: [en-US, es, es-419, ja]
+
+# The files have the same name in every release: the updaters and the links to the newest release ask for these.
+mac:
+  target: [{ target: dmg, arch: arm64 }]
+  category: public.app-category.games
+  icon: icon/mac.png
+  identity: "-" # a signature that names nobody. Without any, a Mac with Apple silicon runs nothing
+  hardenedRuntime: false
+dmg:
+  artifactName: DetectiveEvangelion.${ext}
+
+win:
+  target: [{ target: nsis, arch: x64 }]
+  icon: icon/windows.png
+nsis:
+  artifactName: DetectiveEvangelion-Setup.${ext}
+  shortcutName: Detective Evangelion
+  oneClick: true
+  perMachine: false # so neither the installer nor an update asks for an administrator
+  deleteAppDataOnUninstall: false # the saves stay
+
+# Where the Windows app looks for updates. It also makes latest.yml and latest-mac.yml, which belong into each release.
+publish:
+  provider: github
+  owner: waifwu
+  repo: DetectiveEva
+  releaseType: release

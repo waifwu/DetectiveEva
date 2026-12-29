@@ -1,0 +1,90 @@
+// The Android app: the page of the website in a window of its own, with the game's files inside.
+//
+//   ./gradlew assembleRelease      after "npm run site" in ../desktop. It writes app/build/outputs/apk/release/DetectiveEvangelion.apk
+//
+// -PappVersion and -Preleases pick another version, and another place for the updates, to try them out.
+
+plugins {
+    id 'com.android.application'
+}
+
+// One version for all apps: they come out together.
+def desktop = new groovy.json.JsonSlurper().parse(rootProject.file('../desktop/package.json'))
+def appVersion = (findProperty('appVersion') ?: desktop.version) as String
+def releases = (findProperty('releases') ?: desktop.releases) as String
+def (major, minor, patch) = appVersion.tokenize('.').collect { it as int }
+
+// The copy of the website that ../tools/cloudflare.mjs makes.
+def site = rootProject.file('../dist')
+// The key that signs a release. Android takes an update only if it has the same one, so it must not get lost. It is not in
+// the repository, and the file with its passwords isn't either.
+def keys = rootProject.file('keystore.properties')
+def key = new Properties()
+if (keys.exists()) keys.withInputStream { key.load(it) }
+
+android {
+    namespace 'date.ayanami.detective'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'date.ayanami.detective'
+        minSdk 26
+        targetSdk 36
+        versionCode major * 10000 + minor * 100 + patch
+        versionName appVersion
+        buildConfigField 'String', 'RELEASES', "\"${releases}\""
+        manifestPlaceholders = [cleartext: releases.startsWith('http:')]
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    sourceSets.main.assets.srcDirs = [site]
+
+    androidResources {
+        noCompress '' // stored as they are, so that the app can give out parts of them. Pictures and sound wouldn't get smaller
+        // The usual list, and what is only for Cloudflare or belongs to the front page: the app opens the game itself.
+        ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:<dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!_headers:!404.html:!index.html:!front.css:!front.mjs:!<dir>front'
+    }
+
+    signingConfigs {
+        release {
+            if (keys.exists()) {
+                storeFile rootProject.file(key.getProperty('storeFile'))
+                storePassword key.getProperty('storePassword')
+                keyAlias key.getProperty('keyAlias')
+                keyPassword key.getProperty('keyPassword')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig keys.exists() ? signingConfigs.release : null // without it Android installs nothing
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+    }
+
+    // The same name in every release: the updates and the links to the newest release ask for it.
+    applicationVariants.configureEach { variant ->
+        variant.outputs.configureEach { output ->
+            output.outputFileName = variant.buildType.name == 'release' && keys.exists() ? 'DetectiveEvangelion.apk' : "DetectiveEvangelion-${variant.buildType.name}.apk"
+        }
+    }
+}
+
+tasks.named('preBuild') {
+    doFirst {
+        if (!new File(site, 'play.html').exists()) throw new GradleException("No copy of the site at ${site}. Run \"npm run site\" in desktop first.")
+    }
+}
